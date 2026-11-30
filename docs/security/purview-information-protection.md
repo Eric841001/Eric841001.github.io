@@ -27,7 +27,7 @@ Review effective permissions, sensitive data and protection policies before givi
 
 <section className="kc-topic-hero" aria-label="Purview information protection hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Microsoft Purview Data Governance</span>
+    <span className="kc-topic-hero__eyebrow">Microsoft Purview 데이터 보안·규정 준수</span>
     <h2>Classify, protect and govern data before AI scales it</h2>
     <div className="kc-topic-hero__lede">Purview should connect discovery, sensitivity labels, DLP, retention, audit, eDiscovery, Information Barriers and Copilot readiness into one data control model.</div>
     <div className="kc-hero-signal-row" aria-label="Purview information protection signals">
@@ -85,7 +85,7 @@ Review effective permissions, sensitive data and protection policies before givi
     <div className="kc-journey-node">
       <small>02</small>
       <strong>Classify</strong>
-      <span>Use sensitivity labels, trainable classifiers and data map signals.</span>
+      <span>Use sensitivity labels, trainable classifiers and sensitive information types.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
@@ -106,6 +106,19 @@ Review effective permissions, sensitive data and protection policies before givi
 </div>
 
 ---
+
+## Purview 데이터 거버넌스 기능 종료 {/* #purview-data-governance-retirement */}
+
+Microsoft는 2026년 11월 12일 Microsoft Purview의 **데이터 거버넌스 기능**을 종료한다고 발표했습니다. 대상은 Unified Catalog와 기존 Purview 데이터 거버넌스 기능(옛 Azure Purview)이며, 파트너 공지는 Data Map과 Workflows도 포함된다고 안내합니다.
+
+- **새 계정:** 새 Purview 데이터 거버넌스 계정은 더 이상 만들 수 없습니다.
+- **기존 사용:** 기존 기능은 **2027년 11월 12일까지 유지 관리 모드**로 운영되며, 이날 지원이 끝납니다.
+- **대체 방향:** Microsoft는 데이터 거버넌스를 Microsoft Fabric으로 모으고, OneLake 카탈로그를 새 거버넌스 기반으로 안내합니다.
+- **영향 없는 범위:** 이 문서가 다루는 민감도 레이블, DLP, 보존, 감사, eDiscovery, 정보 장벽 등 **Purview 데이터 보안·규정 준수 기능은 이번 종료와 관계없습니다.**
+
+Unified Catalog나 Data Map으로 데이터 자산 목록·계보를 관리하고 있다면 2027년 11월 12일 전에 이전 계획을 세우세요. 새 프로젝트에서는 이 두 기능을 전제로 설계하지 마세요.
+
+출처: [Purview 데이터 거버넌스 개요의 종료 안내](https://learn.microsoft.com/en-us/purview/data-governance-overview), [Microsoft 공식 발표(2026년 11월 12일)](https://techcommunity.microsoft.com/blog/microsoft-security-blog/a-next-step-in-the-evolution-of-the-microsoft-data-governance-strategy/4572227), [Partner Center 11월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#update-on-the-microsoft-data-governance-strategy).
 
 ## Business Scenario
 

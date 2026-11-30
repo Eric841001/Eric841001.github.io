@@ -26,7 +26,7 @@ Microsoft는 2026년 10월 21일 공개 미리 보기로 소개한 Customer Conv
 웹 채팅과 음성 채널은 인증과 배포 조건이 다릅니다. **Speech 채널은 최종 사용자 로그인을 지원하지 않으므로, 사용자 자격 증명이 필요한 지식 원본은 Chat에서만 사용할 수 있습니다.** 음성에서도 같은 자료를 조회할 수 있다고 가정하지 마세요.
 
 - **웹 사이트:** 자동 생성되는 데모 사이트는 내부 시험용입니다. 고객에게 데모 URL을 배포하지 말고 Web chat의 스크립트를 실제 사이트에 넣어 사용합니다.
-- **Teams Phone:** Copilot Studio 테넌트·사용자 라이선스와 시나리오에 맞는 Teams Phone 라이선스가 필요합니다. 제작자가 채널을 활성화한 뒤 Teams 관리자가 리소스 계정에 전화번호와 라이선스를 설정합니다.
+- **Teams Phone:** Copilot Studio 테넌트·사용자 라이선스와 시나리오에 맞는 Teams Phone 라이선스가 필요합니다. 제작자가 채널을 활성화한 뒤 Teams 관리자가 리소스 계정에 전화번호와 라이선스를 설정합니다. 관리자는 Power Platform 관리 센터의 `Security > Identity and access > Agent access channels`(미리 보기)에서 환경 그룹이나 환경 단위로 Teams Phone 채널 게시를 막을 수 있습니다. 환경 그룹 정책이 환경 정책보다 우선하고, 이미 게시된 채널이 막히면 채널 화면에 오류가 표시됩니다. [채널 게시 제어](https://learn.microsoft.com/en-us/power-platform/admin/security/configure-channel-connected-agent-publishing)
 - **Dynamics 365 Contact Center:** 웹 채팅 연결은 작업 스트림을 자동으로 만들지만, 음성의 `Connected` 표시는 설정 완료를 뜻하지 않습니다. 관리자가 음성 작업 스트림을 만들고 Teams 리소스 계정 연결·동기화와 번호 할당을 끝내야 합니다.
 - **환경 이동:** 일부 컨택 센터 연결에는 Dynamics 365 앱을 사용할 수 있는 환경이 필요합니다. 환경 선택만 바꿔서는 에이전트가 옮겨지지 않으므로 내보내기·가져오기를 사용합니다.
 

@@ -235,7 +235,7 @@ Financial data integration depends on the specific provider, connector and envir
 
 ## Custom Skills
 
-Use the current [official custom skills procedure](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-skills): open Copilot settings, select **Manage plugins & skills → Custom skills**, create the OneDrive skills folder if needed, then open the folder from the provided link. Do not assume a fixed localized OneDrive path.
+Use the current [official custom skills procedure](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-skills): open the Copilot pane **Settings** menu (**…**), select **Manage plugins → Custom skills**, create the OneDrive skills folder if needed, then open the folder from the provided link. Do not assume a fixed localized OneDrive path.
 
 Each custom skill has its own folder containing `SKILL.md`, with required `name` and `description` frontmatter and instructions in the body. The folder name must match the `name` value; Copilot skips folders that do not match. After adding or renaming a skill in OneDrive, select **Refresh** in the Custom skills dialog. Review its data access, instructions and outputs before enabling it. Skill-builder is rolling out; the manual folder procedure is a distinct option.
 
@@ -286,7 +286,7 @@ Measure whether the shared instructions reduce repeated setup and review effort.
 
 ### Available Today
 
-The support guide documents selecting skills, managing them and creating custom skills manually in OneDrive. Skill-builder is rolling out separately. Turning a skill off stops automatic use; a direct @mention can still invoke it, so this toggle is not a security block.
+The support guide documents selecting skills, managing them and creating custom skills manually in OneDrive. To use a skill, type `@` followed by the skill name, or select **Add → Choose plugins** and pick it; turn skills on or off under **Settings (…) → Manage plugins**. Skill-builder is rolling out separately. Turning a skill off stops automatic use; a direct @mention can still invoke it, so this toggle is not a security block.
 
 ### Upcoming
 
