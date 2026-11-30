@@ -300,9 +300,9 @@
   },
   "/knowledge/azure/identity": {
     "file": "docs/azure/identity.md",
-    "checkedOn": "2026-11-23",
+    "checkedOn": "2026-11-30",
     "kind": "기술·운영 가이드",
-    "scope": "긴급 접근 계정의 도메인, 인증 방법과 정책 제외 조건을 Microsoft 지침과 대조했습니다.",
+    "scope": "2026-11-30 추가 대조: PIM 앱 역할(미리 보기)의 Microsoft 365 E7 요건, 에이전트·에이전트 ID 자격 할당, 정식 라이선스 미발표, PIM 개요의 할당 대상 표. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -323,17 +323,17 @@
       {
         "title": "PIM overview",
         "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure",
-        "checkedFor": "역할 활성화의 승인·기간·사유·감사 기능과 앱 역할 미리 보기의 Governance 요구 및 P2 단독 부족 설명을 확인했습니다."
+        "checkedFor": "할당 대상 표가 앱 역할(미리 보기)을 E7 라이선스 항목으로 표시합니다."
       },
       {
         "title": "PIM app roles",
         "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/concept-pim-for-app-roles",
-        "checkedFor": "미리 보기, 그룹 구성원별 활성화, 새 토큰 필요, 비활성화·만료 후 기존 토큰과 세션이 즉시 무효화되지 않는 동작을 확인했습니다."
+        "checkedFor": "앱 역할 PIM 미리 보기에는 Microsoft 365 E7 라이선스 플랜이 필요하고, 에이전트·에이전트 ID도 자격 할당을 받을 수 있으며 정식 라이선스 요건은 아직 발표되지 않았습니다."
       },
       {
         "title": "PIM app role assignments",
         "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/app-roles-assign",
-        "checkedFor": "앱 역할 할당 세부 문서는 E7을 요구합니다. 개요의 Governance 설명과 달라 단독 사용권 자격을 확정하지 않았습니다."
+        "checkedFor": "할당 문서도 같은 E7 미리 보기 요건과 기존 할당 관리 권한 유지를 설명하며, E7이 관리자 개인 또는 대상별로 필요한지는 명시하지 않습니다."
       },
       {
         "title": "Azure RBAC practices",
@@ -377,9 +377,9 @@
   },
   "/knowledge/azure/overview": {
     "file": "docs/azure/overview.md",
-    "checkedOn": "2026-11-05",
+    "checkedOn": "2026-11-30",
     "kind": "기술·운영 가이드",
-    "scope": "이번에 대조·수정한 항목: Azure Automation의 캐나다 시간대 오차·임시 매핑·수정 일정 미정. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
+    "scope": "2026-11-30 추가 대조: 캐나다 시간대 변경 안내의 11월 24일 개정(Azure Products 큰 영향 없음, Azure Automation 별도 항목 삭제). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -395,7 +395,7 @@
       {
         "title": "canada-timezone",
         "url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes",
-        "checkedFor": "Azure Automation의 캐나다 시간대 오차·임시 매핑·수정 일정 미정"
+        "checkedFor": "11월 24일 개정본은 Azure Products를 No significant impact anticipated로 분류하며 Azure Automation 임시 매핑은 현재 본문에 없고 변경 기록에만 남아 있습니다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
@@ -1690,9 +1690,9 @@
   },
   "/knowledge/knowledge-center/gsa-whitelist-design": {
     "file": "docs/knowledge-center/gsa-whitelist-design.md",
-    "checkedOn": "2026-11-16",
+    "checkedOn": "2026-11-30",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조 범위: UTR과 GSA 트래픽 Conditional Access의 클라이언트·원격 네트워크 차이, Microsoft 프로필 Tunnel과 활성화 역할",
+    "scope": "2026-11-30 추가 대조: TRv2 Microsoft 계정 테넌트 정책으로 개인 계정의 Microsoft Copilot 접근 차단, Office·OneDrive와 공유되는 모바일 앱 ID. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -1728,7 +1728,7 @@
       {
         "title": "tenant-restrictions-v2",
         "url": "https://learn.microsoft.com/en-us/entra/external-id/tenant-restrictions-v2",
-        "checkedFor": "UTR의 구성 테넌트 제외와 소비자 계정 정책·익명 접근 제한"
+        "checkedFor": "Microsoft 계정 테넌트 정책으로 개인 계정의 Microsoft Copilot 접근을 차단하는 절차와, Office·OneDrive가 공유하는 모바일 앱 ID d3590ed6-52b3-4102-aeff-aad2292ab01c의 영향을 확인했습니다."
       },
       {
         "title": "UTR prerequisites",
@@ -2535,9 +2535,9 @@
   },
   "/knowledge/microsoft365/exchange-online": {
     "file": "docs/microsoft365/exchange-online.md",
-    "checkedOn": "2026-11-05",
+    "checkedOn": "2026-11-30",
     "kind": "기술·운영 가이드",
-    "scope": "이번에 대조·수정한 항목: 11월 2일 개정된 캐나다 시간대 안내의 Exchange 보정 일정과 미확정 상태.",
+    "scope": "2026-11-30 추가 대조: 캐나다 시간대 변경 안내의 11월 24일 개정(Outlook·Exchange Online 업데이트 배포 완료, cmdlet으로 회의 보정). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2583,7 +2583,7 @@
       {
         "title": "canada-timezone",
         "url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes",
-        "checkedFor": "11월 2일 개정된 캐나다 시간대 안내의 Exchange 보정 일정과 미확정 상태"
+        "checkedFor": "11월 24일 개정본은 Outlook·Exchange Online을 Updates have been released로 분류하고 관리자에게 Exchange Online PowerShell cmdlet으로 회의 보정을 권장합니다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
@@ -2785,9 +2785,9 @@
   },
   "/knowledge/microsoft365/teams": {
     "file": "docs/microsoft365/teams.md",
-    "checkedOn": "2026-11-18",
+    "checkedOn": "2026-11-30",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조: 표준·비공개·공유 채널의 저장소, 그룹 만료와 개별 게스트 접근 종료의 차이, 공유 채널 B2B direct connect와 게스트 접근 설정의 선행 조건.",
+    "scope": "2026-11-30 추가 대조: 캐나다 시간대 변경 안내의 11월 24일 개정(Teams Rooms·Auto Attendant·Events 해결 방법 제공, Events 임시 값·Shifts 항목 삭제). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2803,7 +2803,7 @@
       {
         "title": "canada-timezone",
         "url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes",
-        "checkedFor": "Teams Events 임시 시간대·Auto Attendant 수동 설정·Shifts 조사 상태"
+        "checkedFor": "11월 24일 개정본은 Teams Rooms·Auto Attendant·Events를 Workarounds available로 분류하고 Edge·WebView2 업데이트를 권장하며, Events 임시 시간대 값과 Shifts 항목은 본문에 없습니다."
       },
       {
         "title": "External user entitlement lifecycle",
@@ -3913,9 +3913,9 @@
   },
   "/knowledge/security/data-lifecycle": {
     "file": "docs/security/data-lifecycle.md",
-    "checkedOn": "2026-11-18",
+    "checkedOn": "2026-11-30",
     "kind": "기술·운영 가이드",
-    "scope": "2026-11-18 추가 대조: SharePoint·OneDrive Priority Cleanup의 영구 삭제·시뮬레이션·두 관리자 검토와 eDiscovery 보류 시 추가 승인. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "2026-11-30 추가 대조: SharePoint·OneDrive Priority Cleanup 영구 삭제 후 복구 한계(검색·Copilot·eDiscovery 비노출, 고객이 접근할 수 없는 90일 보호 사본, 지원 요청을 통한 최선 노력 복구). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -3931,7 +3931,7 @@
       {
         "title": "Priority Cleanup permanent deletion",
         "url": "https://learn.microsoft.com/en-us/purview/priority-cleanup-permanent-deletion",
-        "checkedFor": "공개 미리 보기, 휴지통 우회·보류 재정의, 검토 집합 제외, 하루 전 감사 설정과 다른 관리자의 활성화 조건을 확인했습니다."
+        "checkedFor": "영구 삭제 항목은 검색·Copilot·eDiscovery에서 찾을 수 없고, 고객이 접근할 수 없는 90일 보호 사본은 지원 요청으로만 최선 노력 복구되며 복구가 보장되지 않습니다."
       },
       {
         "title": "Data Lifecycle Management scope",
@@ -4188,9 +4188,9 @@
   },
   "/knowledge/security/dlp": {
     "file": "docs/security/dlp.md",
-    "checkedOn": "2026-11-22",
+    "checkedOn": "2026-11-30",
     "kind": "기술·운영 가이드",
-    "scope": "2026-11-22: 네트워크 DLP 라이선스 조합, 암호화 파일의 메타데이터·본문 검사 차이, 사용자 지정 정책 팁 미지원, 소비자용 Copilot 범위와 초기 배포·로그 지연을 대조했습니다.",
+    "scope": "2026-11-30 추가 대조: 네트워크 데이터 보안의 Azure Firewall 연동(미리 보기) 라이선스와 종량제 불필요 조건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -4231,7 +4231,7 @@
       {
         "title": "purview-network",
         "url": "https://learn.microsoft.com/en-us/purview/dlp-network-data-security-learn",
-        "checkedFor": "GSA는 E7 또는 E5 상당+Internet Access 상당 조합입니다. 관리되지 않는 앱 기능에서 Copilot은 소비자용만 대상입니다. 초기 배포 최대 24시간, 연동 후 기록 최대 30분을 확인했습니다."
+        "checkedFor": "Azure Firewall 연동(미리 보기)은 매핑된 계정의 Purview E5 상당 사용권과 AI Security 추가 기능을 켠 Azure Firewall Premium이 필요하며, GSA·Azure Firewall 연동에는 종량제 설정이 필요하지 않습니다."
       },
       {
         "title": "dlp-label-tips",

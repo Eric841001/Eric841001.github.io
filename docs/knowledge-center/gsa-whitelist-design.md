@@ -153,7 +153,7 @@ Typical customer requirements include:
 
 ## Tenant Restriction Design
 
-Consumer Microsoft accounts require a policy for the Microsoft account tenant (`9188040d-6c67-4c5b-b112-36a304b66dad`). User-level targeting is not supported for those accounts; application-level targeting is available. Blocking this tenant does not block every Windows service or B2B sign-in, and anonymous consumer OneDrive access needs separate controls. See [TRv2 consumer-account scope and limitations](https://learn.microsoft.com/en-us/entra/external-id/tenant-restrictions-v2).
+Consumer Microsoft accounts require a policy for the Microsoft account tenant (`9188040d-6c67-4c5b-b112-36a304b66dad`). User-level targeting is not supported for those accounts; application-level targeting is available. Blocking this tenant does not block every Windows service or B2B sign-in, and anonymous consumer OneDrive access needs separate controls. See [TRv2 consumer-account scope and limitations](https://learn.microsoft.com/en-us/entra/external-id/tenant-restrictions-v2). The same Microsoft account tenant policy can block personal-account access to Microsoft Copilot by blocking its web, desktop and mobile application IDs while other apps stay allowed. The mobile ID (`d3590ed6-52b3-4102-aeff-aad2292ab01c`) is shared with Office and OneDrive, so test personal-account sign-ins to those apps before enforcing. See [block personal Microsoft account access to Microsoft Copilot](https://learn.microsoft.com/en-us/entra/external-id/tenant-restrictions-v2#block-personal-microsoft-account-access-to-microsoft-copilot).
 
 ## Objective
 

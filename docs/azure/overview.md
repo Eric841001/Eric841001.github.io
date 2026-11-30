@@ -118,9 +118,9 @@ Azure 도입에 필요한 랜딩 존, ID, 네트워크, 보안과 비용 관리 
 
 ## 캐나다 시간대 변경과 예약 실행 {/* #canada-automation-time-zone */}
 
-Azure Automation은 2026년 11월 1일 이후 미국과 연결된 Mountain·Pacific·Central 시간대를 쓰는 일정에서 한 시간 오차가 생길 수 있습니다. 임시 매핑은 Alberta → `Canada Central Standard Time`(Saskatchewan), British Columbia → `Yukon Standard Time`(반복·예약 트리거는 Arizona), Manitoba → `SA Pacific Standard Time`(Bogota)입니다. 새 주별 시간대 ID는 아직 사용하지 말고 예약 실행 시각을 확인하세요. 수정 배포일은 미정입니다.
+2026년 11월 2일 개정 안내는 Azure Automation 일정에 한 시간 오차가 생길 수 있다며 임시 시간대 매핑(Alberta → `Canada Central Standard Time`, British Columbia → `Yukon Standard Time`, Manitoba → `SA Pacific Standard Time`)을 제시했습니다. 11월 24일 기준 공식 안내는 Azure 제품 전체를 큰 영향이 예상되지 않는 항목으로 분류하고 Automation 항목을 따로 두지 않습니다. 임시 매핑을 적용한 일정이 있다면 현재 시간대 설정과 예약 실행 시각을 다시 확인하세요.
 
-출처: [Microsoft의 제품별 시간대 변경 안내](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes). 다른 Azure 제품에 큰 영향이 예상되지 않는다는 설명에도 Azure Automation은 예외로 명시돼 있습니다.
+출처: [Microsoft의 제품별 시간대 변경 안내](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes). 현재 안내는 Azure Products를 "No significant impact anticipated"로 표시합니다.
 
 ## References
 

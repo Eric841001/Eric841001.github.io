@@ -110,10 +110,10 @@ Standard 그룹은 **하루 두 번** 갱신됩니다. 즉시 접근을 허용�
 
 PIM for app roles는 애플리케이션이 정의한 역할에도 활성화 절차를 적용하는 미리 보기 기능입니다. 그룹에 자격을 부여해도 구성원 각자가 활성화해야 하며, 한 사람의 활성화가 그룹 전체에 적용되지는 않습니다. 활성화 후에는 새 토큰을 받아야 역할이 반영됩니다. 역할을 비활성화하거나 기간이 만료되어도 이미 발급된 토큰이나 앱 세션이 즉시 무효화되지는 않습니다. [앱 역할의 활성화와 세션 동작](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/concept-pim-for-app-roles)
 
-- **사용자가 앱 역할을 활성화할 때** [활성화 절차의 사전 요건](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/app-roles-activate)에는 Microsoft Entra ID Governance 라이선스가 명시돼 있습니다. 활성화할 앱 역할의 자격도 있어야 합니다. [PIM 개요](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure)에 따르면 P2만으로는 이 미리 보기를 사용할 수 없습니다.
-- **관리자가 앱 역할 자격을 할당할 때** [할당 절차](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/app-roles-assign)는 미리 보기 기능에 E7이 필요하다고 설명합니다. 에이전트 또는 에이전트 ID에 자격을 부여할 때는 대상마다 E7이 필요합니다.
+- **사용자가 앱 역할을 활성화할 때** [활성화 절차의 사전 요건](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/app-roles-activate)에는 Microsoft Entra ID Governance 라이선스가 명시돼 있습니다. 활성화할 앱 역할의 자격도 있어야 합니다. 현재 [PIM 개요](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure)의 할당 대상 표는 앱 역할(미리 보기)을 E7 라이선스 항목으로 표시합니다.
+- **관리자가 앱 역할 자격을 할당할 때** [할당 절차](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/app-roles-assign)와 [개념 문서](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/concept-pim-for-app-roles)는 이 미리 보기를 사용하려면 Microsoft 365 E7 라이선스 플랜이 필요하다고 설명합니다. 에이전트와 에이전트 ID도 미리 보기에서 자격 할당을 받을 수 있지만, 기능은 바뀔 수 있고 정식 라이선스 요건은 아직 발표되지 않았습니다. 기존 할당 관리 권한은 그대로입니다.
 
-할당 문서에는 E7 요건이 관리자 개인에게만 적용된다는 설명이 없습니다. Governance만 보유한 조직은 구매 전에 대상이 사용자인지 에이전트인지 밝히고, 해당 계약으로 앱 역할의 할당과 활성화를 모두 사용할 수 있는지 Microsoft에 확인하세요.
+공식 문서에는 E7 요건이 관리자 개인에게만 적용되는지, 대상별로 필요한지에 대한 설명이 없습니다. Governance만 보유한 조직은 구매 전에 대상이 사용자인지 에이전트인지 밝히고, 해당 계약으로 앱 역할의 할당과 활성화를 모두 사용할 수 있는지 Microsoft에 확인하세요.
 
 ## Security
 

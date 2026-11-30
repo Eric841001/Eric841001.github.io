@@ -555,7 +555,7 @@ Validate:
 
 해당 지역의 사용자는 Windows를 업데이트하고 Outlook에서 새 시간대를 선택해야 합니다. **기존 일정은 자동으로 이전되지 않으므로** 11월 1일 이후의 단일·반복 회의와 참석자의 표시 시간을 확인하세요. 한국 사용자도 해당 지역과의 회의가 있다면 초대장 시간을 함께 대조하세요.
 
-11월 2일 개정된 공식 안내에서는 제품별 상태 표와 권장 작업 모두 단일 회의 보정용 Exchange Online PowerShell 명령의 목표일을 **11월 4일**로 안내합니다. 11월 5일 확인 시점에도 제공 완료 공지는 없고, 반복 회의 보정 일정은 미정입니다. 목표일이 지났다는 이유만으로 배포가 끝났다고 판단하지 말고 [현재 공식 안내](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes)에서 제공 상태와 적용 절차를 확인하세요.
+11월 24일 기준 공식 안내는 Outlook·Exchange Online을 **업데이트 배포 완료(Updates have been released)** 상태로 분류하고, 관리자에게 Exchange Online PowerShell cmdlet으로 회의를 보정하도록 안내합니다. 보정 후에는 단일·반복 회의 모두 참석자 화면의 시간을 확인하고, 적용 절차는 [현재 공식 안내](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes)에서 확인하세요.
 
 ## References
 
