@@ -1,7 +1,7 @@
 ---
 id: copilot-studio
 title: "Microsoft Copilot Studio"
-description: "Microsoft Copilot Studio - Microsoft Copilot Studio is the enterprise platform for building, extending, deploying and governing AI agents."
+description: "Copilot Studio로 AI 에이전트를 만들고 배포하는 방법과 지식 원본, 도구, 보안 검토, 배포 채널, 크레딧 한도 설정과 운영 지표를 정리했습니다."
 sidebar_label: "Copilot Studio"
 toc_max_heading_level: 2
 ---
@@ -26,49 +26,49 @@ toc_max_heading_level: 2
 
 </ReadingSummary>
 
-Microsoft Copilot Studio is the enterprise platform for building, extending, deploying and governing AI agents.
+Microsoft Copilot Studio는 기업에서 AI 에이전트를 만들고 확장하고 배포하며 관리하는 플랫폼입니다.
 
-It enables business users, power users and developers to create agents that connect to enterprise knowledge, automate workflows, call business systems and extend Microsoft 365 Copilot.
+현업 사용자, 파워 유저와 개발자가 사내 지식에 연결하고, 워크플로를 자동화하고, 업무 시스템을 호출하고, Microsoft 365 Copilot을 확장하는 에이전트를 만들 수 있습니다.
 
-Copilot Studio should not be positioned only as a chatbot builder. It is a core component of the Microsoft Agent Platform for enabling enterprise-scale Agentic AI.
+Copilot Studio는 챗봇 제작 도구로도 쓰이지만, 기업 규모의 에이전트형 AI(Agentic AI)를 운영하는 Microsoft Agent Platform의 핵심 구성 요소로 계획하세요.
 
-> **Executive lens:** Copilot Studio should be governed like an enterprise application platform: every agent needs an owner, knowledge boundary, action boundary, lifecycle rule and measurement model.
+> **경영진 관점:** Copilot Studio는 기업용 애플리케이션 플랫폼처럼 관리해야 합니다. 모든 에이전트에는 소유자, 지식 범위, 작업 범위, 수명 주기 규칙과 측정 방식이 필요합니다.
 
-<div className="kc-journey-map" aria-label="Copilot Studio agent lifecycle">
+<div className="kc-journey-map" aria-label="Copilot Studio 에이전트 수명 주기">
   <div className="kc-journey-map__header">
-    <span>Agent Lifecycle</span>
-    <strong>Idea to governed portfolio</strong>
+    <span>에이전트 수명 주기</span>
+    <strong>아이디어에서 관리되는 포트폴리오까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
   <small>01</small>
-  <strong>Idea</strong>
-  <span>Business problem, user journey and value hypothesis.</span>
+  <strong>아이디어</strong>
+  <span>업무 문제, 사용자 여정과 기대 가치를 정리합니다.</span>
 </div>
     <div className="kc-journey-node">
   <small>02</small>
-  <strong>Design</strong>
-  <span>Knowledge, tools, identity, channels and test criteria.</span>
+  <strong>설계</strong>
+  <span>지식, 도구, ID, 채널과 시험 기준을 정합니다.</span>
 </div>
     <div className="kc-journey-node kc-journey-node--control">
   <small>03</small>
-  <strong>Govern</strong>
-  <span>Security, DLP, owner, lifecycle and release approval.</span>
+  <strong>관리</strong>
+  <span>보안, DLP, 소유자, 수명 주기와 출시 승인을 확인합니다.</span>
 </div>
     <div className="kc-journey-node">
   <small>04</small>
-  <strong>Publish</strong>
-  <span>Environment, channel, support path and change control.</span>
+  <strong>게시</strong>
+  <span>환경, 채널, 지원 경로와 변경 관리를 정합니다.</span>
 </div>
     <div className="kc-journey-node">
   <small>05</small>
-  <strong>Operate</strong>
-  <span>Monitoring, feedback, analytics and cost review.</span>
+  <strong>운영</strong>
+  <span>모니터링, 피드백, 분석과 비용을 검토합니다.</span>
 </div>
     <div className="kc-journey-node kc-journey-node--outcome">
   <small>06</small>
-  <strong>Portfolio</strong>
-  <span>Reuse, retirement, consolidation and value tracking.</span>
+  <strong>포트폴리오</strong>
+  <span>재사용, 폐기, 통합과 가치 추적을 관리합니다.</span>
 </div>
   </div>
 </div>
@@ -84,53 +84,53 @@ Copilot Studio should not be positioned only as a chatbot builder. It is a core 
 
 </ReadingSummary>
 
-<section aria-label="Microsoft Copilot Studio hero" className="kc-topic-hero kc-topic-hero--agent">
+<section aria-label="Microsoft Copilot Studio 소개" className="kc-topic-hero kc-topic-hero--agent">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Copilot Studio Enterprise Agent Platform</span>
-    <h2>Build business agents with governance from day one</h2>
-    <p>Copilot Studio turns repeatable business scenarios into governed agents, workflows and controlled actions. The enterprise design question is not only “can we build an agent?” It is “can we own, secure, publish, measure and retire it?”</p>
-    <div aria-label="Copilot Studio operating signals" className="kc-hero-signal-row">
-      <span>Build</span>
-      <span>Ground</span>
-      <span>Govern</span>
-      <span>Operate</span>
+    <span className="kc-topic-hero__eyebrow">Copilot Studio 기업용 에이전트 플랫폼</span>
+    <h2>처음부터 관리 기준을 갖춘 업무 에이전트 만들기</h2>
+    <p>Copilot Studio를 사용하면 반복되는 업무 시나리오를 관리되는 에이전트, 워크플로와 통제된 작업으로 바꿀 수 있습니다. 설계 단계에서는 에이전트를 만들 수 있는지와 함께, 누가 소유하고 어떻게 보호하고 게시하고 측정하며 언제 폐기할지도 정해야 합니다.</p>
+    <div aria-label="Copilot Studio 운영 단계" className="kc-hero-signal-row">
+      <span>구축</span>
+      <span>근거 연결</span>
+      <span>관리</span>
+      <span>운영</span>
     </div>
-    <div aria-label="Copilot Studio related pages" className="kc-topic-hero__actions">
-      <a href="/knowledge/copilot/copilot-studio-2026-platform-update" className="kc-topic-button kc-topic-button--primary">2026 Platform Update</a>
+    <div aria-label="Copilot Studio 관련 페이지" className="kc-topic-hero__actions">
+      <a href="/knowledge/copilot/copilot-studio-2026-platform-update" className="kc-topic-button kc-topic-button--primary">2026 플랫폼 업데이트</a>
       <a href="/knowledge/copilot/agent-factory-operating-model" className="kc-topic-button">Agent Factory</a>
       <a href="/knowledge/copilot/multi-agent-framework" className="kc-topic-button">Multi-Agent Framework</a>
     </div>
   </div>
-  <div aria-label="Copilot Studio operating model visual" className="kc-factory-panel">
+  <div aria-label="Copilot Studio 운영 모델 그림" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Agent Delivery Loop</span>
-      <strong>Build to operate</strong>
+      <span>에이전트 제공 순환</span>
+      <strong>구축에서 운영까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#business-context" className="kc-factory-card">
         <small>01</small>
-        <strong>Idea</strong>
-        <span>Business problem, user journey and measurable value.</span>
+        <strong>아이디어</strong>
+        <span>업무 문제, 사용자 여정과 측정 가능한 가치를 정리합니다.</span>
       </a>
       <a href="#microsoft-agent-build-spectrum" className="kc-factory-card">
         <small>02</small>
-        <strong>Design</strong>
-        <span>Platform fit, knowledge, tools, identity and channels.</span>
+        <strong>설계</strong>
+        <span>플랫폼 적합성, 지식, 도구, ID와 채널을 정합니다.</span>
       </a>
       <a href="#security-and-governance" className="kc-factory-card">
         <small>03</small>
-        <strong>Gate</strong>
-        <span>Security, DLP, owner, lifecycle and release approval.</span>
+        <strong>승인 관문</strong>
+        <span>보안, DLP, 소유자, 수명 주기와 출시 승인을 확인합니다.</span>
       </a>
       <a href="#analytics-and-operations" className="kc-factory-card">
         <small>04</small>
-        <strong>Operate</strong>
-        <span>Monitoring, feedback, cost, portfolio and retirement.</span>
+        <strong>운영</strong>
+        <span>모니터링, 피드백, 비용, 포트폴리오와 폐기를 관리합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Enterprise rule</strong>
-      <span>Every Copilot Studio agent should have owner, data boundary, action boundary, quality check, cost signal and support path before production exposure.</span>
+      <strong>기업 운영 원칙</strong>
+      <span>모든 Copilot Studio 에이전트는 운영 환경에 공개하기 전에 소유자, 데이터 범위, 작업 범위, 품질 검사, 비용 지표와 지원 경로를 갖춰야 합니다.</span>
     </div>
   </div>
 </section>
@@ -140,13 +140,13 @@ Copilot Studio should not be positioned only as a chatbot builder. It is a core 
 <ReadingSection>
 <ReadingSummary>
 
-## 2026 Platform Shift
+## 2026년 플랫폼 변화 {/* #2026-platform-shift */}
 
 </ReadingSummary>
 
-Copilot Studio has changed materially in 2026. The platform now needs to be discussed in terms of new agent experience, Work IQ, reusable skills, memory, computer use, agent inventory, Entra agent identities, agent-to-agent connectivity and Copilot Credit forecasting.
+Copilot Studio는 2026년에 크게 바뀌었습니다. 이제 새 에이전트 환경, Work IQ, 재사용 가능한 스킬, 메모리, 컴퓨터 사용(computer use), 에이전트 인벤토리, Entra 에이전트 ID, 에이전트 간 연결과 Copilot Credit 예측을 함께 검토해야 합니다.
 
-For the current architecture and governance implications, start here: [Copilot Studio 2026 Platform Update](./copilot-studio-2026-platform-update)
+현재 아키텍처와 관리 측면의 영향은 다음 문서에서 먼저 확인하세요. [Copilot Studio 2026 플랫폼 업데이트](./copilot-studio-2026-platform-update)
 
 ---
 
@@ -155,25 +155,25 @@ For the current architecture and governance implications, start here: [Copilot S
 <ReadingSection>
 <ReadingSummary>
 
-## Business Context
+## 업무 배경 {/* #business-context */}
 
 </ReadingSummary>
 
-Many organizations want to introduce "one agent per user" or department-level AI agents, but they face practical challenges.
+많은 조직이 "사용자마다 에이전트 하나" 또는 부서 단위 AI 에이전트를 도입하려 하지만, 실제로는 다음과 같은 어려움을 겪습니다.
 
-### Business User Challenges
+### 현업 사용자의 어려움 {/* #business-user-challenges */}
 
-- Users understand business problems but do not know how to build agents.
-- Business teams want to test ideas quickly without waiting for development teams.
-- Users need agents that reflect their own workflows, data and terminology.
+- 사용자는 업무 문제는 잘 알지만 에이전트를 만드는 방법은 모릅니다.
+- 현업 팀은 개발팀을 기다리지 않고 아이디어를 빨리 시험해 보고 싶어 합니다.
+- 사용자에게는 자기 업무 흐름, 데이터와 용어를 반영한 에이전트가 필요합니다.
 
-### Developer Team Challenges
+### 개발팀의 어려움 {/* #developer-team-challenges */}
 
-- Development demand is higher than available resources.
-- Central IT must prioritize enterprise-wide systems over department-level ideas.
-- Minor changes and business logic updates often depend on developers.
+- 개발 요청이 가용 인력보다 많습니다.
+- 중앙 IT 부서는 부서 단위 아이디어보다 전사 시스템을 먼저 처리해야 합니다.
+- 작은 변경이나 업무 로직 수정도 개발자에게 의존하는 경우가 많습니다.
 
-Copilot Studio addresses this gap by enabling low-code agent creation while still allowing professional extensibility where needed.
+Copilot Studio는 로우코드로 에이전트를 만들 수 있게 하면서, 필요한 곳에서는 개발자가 기능을 확장할 수 있게 해 이 간극을 줄입니다.
 
 ---
 
@@ -182,53 +182,53 @@ Copilot Studio addresses this gap by enabling low-code agent creation while stil
 <ReadingSection>
 <ReadingSummary>
 
-## Microsoft Agent Build Spectrum
+## Microsoft 에이전트 구축 방식 {/* #microsoft-agent-build-spectrum */}
 
 </ReadingSummary>
 
-<div aria-label="Microsoft agent build spectrum" className="kc-journey-map">
+<div aria-label="Microsoft 에이전트 구축 방식" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Microsoft Agent Build Spectrum</span>
-    <strong>No-code, low-code and pro-code agent delivery</strong>
+    <span>Microsoft 에이전트 구축 방식</span>
+    <strong>노코드, 로우코드, 프로코드 에이전트 제공</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
       <strong>Agent Builder</strong>
-      <span>General users create simple personal or team agents.</span>
+      <span>일반 사용자가 개인용 또는 팀용 간단한 에이전트를 만듭니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
       <strong>Copilot Studio</strong>
-      <span>Business makers build governed business agents and workflows.</span>
+      <span>현업 제작자가 관리되는 업무 에이전트와 워크플로를 만듭니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
       <strong>Power Platform</strong>
-      <span>Power Automate and Power Apps add workflow, approvals and app surfaces.</span>
+      <span>Power Automate와 Power Apps로 워크플로, 승인과 앱 화면을 추가합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
       <strong>Pro-code</strong>
-      <span>Foundry, Logic Apps and Agents SDK support complex integration and custom agents.</span>
+      <span>Foundry, Logic Apps와 Agents SDK로 복잡한 통합과 사용자 지정 에이전트를 구현합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Governance</strong>
-      <span>All build paths require owner, data, tool, security and lifecycle controls.</span>
+      <strong>관리 체계</strong>
+      <span>어떤 방식으로 만들든 소유자, 데이터, 도구, 보안과 수명 주기 통제가 필요합니다.</span>
     </div>
   </div>
 </div>
 
-| Platform | Primary User | Purpose |
+| 플랫폼 | 주 사용자 | 용도 |
 |---|---|---|
-| Agent Builder | General users | Create simple agents from Microsoft 365 Copilot |
-| Copilot Studio | Power users and business makers | Build and deploy business agents |
-| Power Automate | Automation makers | Automate workflows and approvals |
-| Power Apps | App makers | Build business apps and interfaces |
-| Microsoft Foundry | Developers and AI engineers | Build large-scale custom agents |
-| Logic Apps | Integration developers | Build enterprise workflow engines |
-| Microsoft 365 Agents SDK | Developers | Build custom agents for Microsoft 365 channels |
+| Agent Builder | 일반 사용자 | Microsoft 365 Copilot에서 간단한 에이전트 만들기 |
+| Copilot Studio | 파워 유저와 현업 제작자 | 업무 에이전트 구축과 배포 |
+| Power Automate | 자동화 제작자 | 워크플로와 승인 자동화 |
+| Power Apps | 앱 제작자 | 업무 앱과 화면 구축 |
+| Microsoft Foundry | 개발자와 AI 엔지니어 | 대규모 사용자 지정 에이전트 구축 |
+| Logic Apps | 통합 개발자 | 전사 워크플로 엔진 구축 |
+| Microsoft 365 Agents SDK | 개발자 | Microsoft 365 채널용 사용자 지정 에이전트 구축 |
 
 ---
 
@@ -237,25 +237,25 @@ Copilot Studio addresses this gap by enabling low-code agent creation while stil
 <ReadingSection>
 <ReadingSummary>
 
-## What Copilot Studio Is
+## Copilot Studio란 {/* #what-copilot-studio-is */}
 
 </ReadingSummary>
 
-Copilot Studio is a graphical low-code tool for creating agents and agent flows.
+Copilot Studio는 에이전트와 에이전트 흐름(agent flow)을 만드는 그래픽 기반 로우코드 도구입니다.
 
-It supports:
+지원 기능은 다음과 같습니다.
 
-- Natural language-based agent creation
-- Knowledge grounding
-- Topics and orchestration
-- Tools and actions
-- Connectors
-- Agent flows
-- Microsoft Teams deployment
-- Website deployment
-- Authentication
-- Analytics and diagnostics
-- Governance and lifecycle management
+- 자연어로 에이전트 만들기
+- 지식 기반 응답(grounding)
+- 토픽과 오케스트레이션
+- 도구와 작업
+- 커넥터
+- 에이전트 흐름
+- Microsoft Teams 배포
+- 웹사이트 배포
+- 인증
+- 분석과 진단
+- 관리와 수명 주기 관리
 
 ---
 
@@ -264,7 +264,7 @@ It supports:
 <ReadingSection>
 <ReadingSummary>
 
-## Core Architecture
+## 핵심 아키텍처 {/* #core-architecture */}
 
 </ReadingSummary>
 
@@ -288,21 +288,21 @@ It supports:
 <ReadingSection>
 <ReadingSummary>
 
-## Copilot Studio Building Blocks
+## Copilot Studio 구성 요소 {/* #copilot-studio-building-blocks */}
 
 </ReadingSummary>
 
-| Component | Description |
+| 구성 요소 | 설명 |
 |---|---|
-| Agent | AI interface that interacts with users and systems |
-| Topic | Conversation path or intent handling logic |
-| Knowledge | Grounding source for agent responses |
-| Tool | Function or capability the agent can invoke |
-| Connector | Integration with Microsoft or third-party systems |
-| Agent Flow | Workflow automation used by the agent |
-| Prompt | Reusable instruction or task definition |
-| MCP Server | External tool/resource provider using Model Context Protocol |
-| Analytics | Usage, performance and quality monitoring |
+| Agent | 사용자 및 시스템과 상호 작용하는 AI 인터페이스 |
+| Topic | 대화 경로 또는 의도 처리 로직 |
+| Knowledge | 에이전트 답변의 근거가 되는 원본 |
+| Tool | 에이전트가 호출할 수 있는 기능 |
+| Connector | Microsoft 또는 타사 시스템과의 통합 |
+| Agent Flow | 에이전트가 사용하는 워크플로 자동화 |
+| Prompt | 재사용 가능한 지시 또는 작업 정의 |
+| MCP Server | Model Context Protocol을 사용하는 외부 도구·리소스 제공자 |
+| Analytics | 사용량, 성능과 품질 모니터링 |
 
 ---
 
@@ -311,65 +311,65 @@ It supports:
 <ReadingSection>
 <ReadingSummary>
 
-## Agent Types
+## 에이전트 유형 {/* #agent-types */}
 
 </ReadingSummary>
 
-### 1. Knowledge Agent
+### 1. 지식 에이전트 {/* #1-knowledge-agent */}
 
-Provides answers based on enterprise knowledge.
+사내 지식을 바탕으로 답변합니다.
 
-Examples:
+예:
 
-- Policy assistant
-- HR knowledge agent
-- IT FAQ agent
-- Product documentation agent
+- 정책 안내 도우미
+- HR 지식 에이전트
+- IT FAQ 에이전트
+- 제품 문서 에이전트
 
-### 2. Transaction Agent
+### 2. 트랜잭션 에이전트 {/* #2-transaction-agent */}
 
-Executes actions through tools and connectors.
+도구와 커넥터로 작업을 실행합니다.
 
-Examples:
+예:
 
-- Create service request
-- Update CRM record
-- Submit approval
-- Register expense request
+- 서비스 요청 생성
+- CRM 레코드 업데이트
+- 승인 요청 제출
+- 경비 청구 등록
 
-### 3. Workflow Agent
+### 3. 워크플로 에이전트 {/* #3-workflow-agent */}
 
-Orchestrates multi-step business processes.
+여러 단계로 이루어진 업무 프로세스를 조정합니다.
 
-Examples:
+예:
 
-- Employee onboarding
-- Customer request handling
-- Contract review workflow
-- Security incident intake
+- 직원 온보딩
+- 고객 요청 처리
+- 계약 검토 워크플로
+- 보안 사고 접수
 
-### 4. Autonomous Agent
+### 4. 자율 에이전트 {/* #4-autonomous-agent */}
 
-Runs based on trigger, schedule or event.
+트리거, 일정 또는 이벤트에 따라 실행됩니다.
 
-Examples:
+예:
 
-- Monitor incoming requests
-- Analyze recurring reports
-- Detect overdue tasks
-- Generate operational summaries
+- 들어오는 요청 모니터링
+- 정기 보고서 분석
+- 기한이 지난 작업 탐지
+- 운영 요약 생성
 
-### 5. Multi-Agent Pattern
+### 5. 다중 에이전트 패턴 {/* #5-multi-agent-pattern */}
 
-Coordinates multiple specialized agents.
+여러 전문 에이전트를 조정합니다.
 
-Examples:
+예:
 
-- Coordinator Agent
-- Knowledge Agent
-- Action Agent
-- Review Agent
-- Reporting Agent
+- 조정 에이전트
+- 지식 에이전트
+- 작업 에이전트
+- 검토 에이전트
+- 보고 에이전트
 
 ---
 
@@ -378,54 +378,54 @@ Examples:
 <ReadingSection>
 <ReadingSummary>
 
-## Agent Lifecycle
+## 에이전트 수명 주기 {/* #agent-lifecycle */}
 
 </ReadingSummary>
 
-<div className="kc-journey-map" aria-label="Copilot Studio agent lifecycle">
+<div className="kc-journey-map" aria-label="Copilot Studio 에이전트 수명 주기 단계">
   <div className="kc-journey-map__header">
-    <span>Agent Lifecycle</span>
-    <strong>Discover, design, build, validate, operate and improve</strong>
+    <span>에이전트 수명 주기</span>
+    <strong>발굴, 설계, 구축, 검증, 운영과 개선</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
   <small>01</small>
-  <strong>Discover</strong>
-  <span>Business problem, user group, value case and target scenario.</span>
+  <strong>발굴</strong>
+  <span>업무 문제, 사용자 그룹, 기대 가치와 대상 시나리오를 정합니다.</span>
 </div>
     <div className="kc-journey-node">
   <small>02</small>
-  <strong>Design</strong>
-  <span>Agent scope, knowledge, tools, data boundary and governance model.</span>
+  <strong>설계</strong>
+  <span>에이전트 범위, 지식, 도구, 데이터 범위와 관리 모델을 정합니다.</span>
 </div>
     <div className="kc-journey-node">
   <small>03</small>
-  <strong>Build</strong>
-  <span>Agent, topics, actions, flows, prompts and deployment channel.</span>
+  <strong>구축</strong>
+  <span>에이전트, 토픽, 작업, 흐름, 프롬프트와 배포 채널을 만듭니다.</span>
 </div>
     <div className="kc-journey-node kc-journey-node--control">
   <small>04</small>
-  <strong>Validate</strong>
-  <span>Functional, security, permission, quality and pilot user validation.</span>
+  <strong>검증</strong>
+  <span>기능, 보안, 권한, 품질을 시험하고 파일럿 사용자와 검증합니다.</span>
 </div>
     <div className="kc-journey-node kc-journey-node--outcome">
   <small>05</small>
-  <strong>Operate</strong>
-  <span>Deploy, monitor, improve, retire or expand the agent.</span>
+  <strong>운영</strong>
+  <span>에이전트를 배포하고 모니터링하며 개선, 폐기 또는 확대합니다.</span>
 </div>
   </div>
 </div>
 
-| Stage | Key Output |
+| 단계 | 주요 산출물 |
 |---|---|
-| Discover | Business problem and target scenario |
-| Design | Agent scope, knowledge, tools and governance |
-| Build | Agent, topics, tools and flows |
-| Test | Functional and security validation |
-| Pilot | Limited user validation |
-| Deploy | Production release |
-| Monitor | Usage, quality and risk tracking |
-| Improve | Iterative enhancement |
+| 발굴 | 업무 문제와 대상 시나리오 |
+| 설계 | 에이전트 범위, 지식, 도구와 관리 체계 |
+| 구축 | 에이전트, 토픽, 도구와 흐름 |
+| 시험 | 기능 및 보안 검증 |
+| 파일럿 | 제한된 사용자 대상 검증 |
+| 배포 | 운영 환경 출시 |
+| 모니터링 | 사용량, 품질과 위험 추적 |
+| 개선 | 반복적인 기능 개선 |
 
 ---
 
@@ -434,25 +434,25 @@ Examples:
 <ReadingSection>
 <ReadingSummary>
 
-## Knowledge Architecture
+## 지식 아키텍처 {/* #knowledge-architecture */}
 
 </ReadingSummary>
 
-Test whether the selected knowledge sources produce accurate, relevant answers for the intended users.
+선택한 지식 원본이 대상 사용자에게 정확하고 관련성 있는 답변을 내는지 시험하세요.
 
-The sources below are design candidates, not interchangeable built-in connections. Use the [supported knowledge-source and authentication matrix](https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-copilot-studio) for the selected harness. Fabric and external systems need their supported agent, connector or API integration. A [demo website is for testing](https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-fundamentals-publish-channels), not a production customer channel.
+아래 원본은 설계 후보이며, 서로 바꿔 쓸 수 있는 기본 제공 연결이 아닙니다. 선택한 하네스(harness)에 대해서는 [지원되는 지식 원본과 인증 방식 표](https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-copilot-studio)를 확인하세요. Fabric과 외부 시스템은 지원되는 에이전트, 커넥터 또는 API 통합이 필요합니다. [데모 웹사이트는 시험용](https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-fundamentals-publish-channels)이며 운영 환경의 고객 채널로 쓰면 안 됩니다.
 
-Recommended knowledge sources:
+권장 지식 원본:
 
-| Source | Use Case |
+| 원본 | 용도 |
 |---|---|
-| SharePoint | Policies, procedures, project documents |
-| Dataverse | Business data and structured entities |
-| Files | Manuals, guides, templates |
-| Public Websites | Public-facing information |
-| Microsoft Graph | Microsoft 365 context |
-| Fabric | Analytical and enterprise data |
-| External Systems | CRM, ERP, ITSM, HR systems |
+| SharePoint | 정책, 절차, 프로젝트 문서 |
+| Dataverse | 업무 데이터와 구조화된 엔터티 |
+| 파일 | 매뉴얼, 가이드, 템플릿 |
+| 공개 웹사이트 | 외부 공개 정보 |
+| Microsoft Graph | Microsoft 365 컨텍스트 |
+| Fabric | 분석 데이터와 전사 데이터 |
+| 외부 시스템 | CRM, ERP, ITSM, HR 시스템 |
 
 ### SharePoint 문서가 제작자에게만 검색될 때
 
@@ -471,11 +471,11 @@ Recommended knowledge sources:
 <ReadingSection>
 <ReadingSummary>
 
-## Tool and Action Architecture
+## 도구와 작업 아키텍처 {/* #tool-and-action-architecture */}
 
 </ReadingSummary>
 
-Add actions when a scenario requires a system change, and test permissions, confirmation and recovery before release.
+시나리오에서 시스템을 변경해야 할 때 작업을 추가하고, 출시 전에 권한, 확인 절차와 복구 방법을 시험하세요.
 
 <ArchitectureFigure
   id="copilot-studio-tool-and-action-architecture"
@@ -490,13 +490,13 @@ Add actions when a scenario requires a system change, and test permissions, conf
   ]}
 />
 
-| Tool Type | Example |
+| 도구 유형 | 예 |
 |---|---|
-| Power Automate Flow | Approval, ticket creation, notification |
+| Power Automate Flow | 승인, 티켓 생성, 알림 |
 | Connector | ServiceNow, Salesforce, SAP, Dataverse |
-| REST API | Custom business system integration |
-| MCP Server | Reusable external tools and resources |
-| Prompt Tool | Standardized reasoning task |
+| REST API | 사내 업무 시스템 연동 |
+| MCP Server | 재사용 가능한 외부 도구와 리소스 |
+| Prompt Tool | 표준화된 추론 작업 |
 
 ---
 
@@ -505,32 +505,32 @@ Add actions when a scenario requires a system change, and test permissions, conf
 <ReadingSection>
 <ReadingSummary>
 
-## MCP Integration
+## MCP 통합 {/* #mcp-integration */}
 
 </ReadingSummary>
 
-MCP capabilities vary by harness. In the [standard-harness procedure](https://learn.microsoft.com/en-us/microsoft-copilot-studio/mcp-add-components-to-agent), server resources must be exposed as tool outputs to be used by the agent. Review enabled tools and connector data policies; the protocol itself does not grant access or enforce business approvals.
+MCP 기능은 하네스마다 다릅니다. [표준 하네스 절차](https://learn.microsoft.com/en-us/microsoft-copilot-studio/mcp-add-components-to-agent)에서는 서버 리소스를 도구 출력으로 노출해야 에이전트가 사용할 수 있습니다. 활성화된 도구와 커넥터 데이터 정책을 검토하세요. 프로토콜 자체가 접근 권한을 부여하거나 업무 승인을 강제하지는 않습니다.
 
-Model Context Protocol expands agent extensibility.
+Model Context Protocol(MCP)을 사용하면 에이전트의 확장 범위가 넓어집니다.
 
-MCP enables agents to connect to external tools and resources in a reusable way.
+MCP로 에이전트를 외부 도구와 리소스에 재사용 가능한 방식으로 연결할 수 있습니다.
 
-### MCP Use Cases
+### MCP 활용 사례 {/* #mcp-use-cases */}
 
-- Connect existing enterprise tools
-- Reuse agent capabilities across systems
-- Expose external data or actions to agents
-- Standardize tool integration
-- Support scalable agent ecosystems
+- 기존 사내 도구 연결
+- 여러 시스템에서 에이전트 기능 재사용
+- 외부 데이터나 작업을 에이전트에 노출
+- 도구 통합 방식 표준화
+- 확장 가능한 에이전트 생태계 지원
 
-### MCP Connection Options
+### MCP 연결 방법 {/* #mcp-connection-options */}
 
-| Option | Description |
+| 방법 | 설명 |
 |---|---|
-| MCP onboarding wizard | Recommended method inside Copilot Studio |
-| Custom connector | Power Apps or Power Automate custom connector approach |
-| API key authentication | Simple server-level authentication |
-| OAuth 2.0 authentication | User-delegated access model |
+| MCP 온보딩 마법사 | Copilot Studio 안에서 권장하는 방법 |
+| 사용자 지정 커넥터 | Power Apps 또는 Power Automate 사용자 지정 커넥터 방식 |
+| API 키 인증 | 간단한 서버 수준 인증 |
+| OAuth 2.0 인증 | 사용자 위임 접근 방식 |
 
 ---
 
@@ -539,19 +539,19 @@ MCP enables agents to connect to external tools and resources in a reusable way.
 <ReadingSection>
 <ReadingSummary>
 
-## No-Code, Low-Code and Pro-Code Positioning
+## 노코드, 로우코드, 프로코드 선택 기준 {/* #no-code-low-code-and-pro-code-positioning */}
 
 </ReadingSummary>
 
-| Approach | Target User | Recommended Platform |
+| 방식 | 대상 사용자 | 권장 플랫폼 |
 |---|---|---|
-| No-code agent creation | General user | Agent Builder |
-| Low-code business agent | Power user / maker | Copilot Studio |
-| Workflow automation | Business automation owner | Power Automate |
-| Business app plus agent | App maker | Power Apps + Copilot Studio |
-| Enterprise AI service | Developer / AI engineer | Microsoft Foundry |
-| Enterprise integration | Integration developer | Logic Apps |
-| Custom Microsoft 365 agent | Developer | Microsoft 365 Agents SDK |
+| 노코드 에이전트 만들기 | 일반 사용자 | Agent Builder |
+| 로우코드 업무 에이전트 | 파워 유저 / 제작자 | Copilot Studio |
+| 워크플로 자동화 | 업무 자동화 담당자 | Power Automate |
+| 업무 앱과 에이전트 결합 | 앱 제작자 | Power Apps + Copilot Studio |
+| 전사 AI 서비스 | 개발자 / AI 엔지니어 | Microsoft Foundry |
+| 전사 시스템 통합 | 통합 개발자 | Logic Apps |
+| 사용자 지정 Microsoft 365 에이전트 | 개발자 | Microsoft 365 Agents SDK |
 
 ---
 
@@ -560,40 +560,40 @@ MCP enables agents to connect to external tools and resources in a reusable way.
 <ReadingSection>
 <ReadingSummary>
 
-## Enterprise Agent Platform View
+## 기업용 에이전트 플랫폼 구성 {/* #enterprise-agent-platform-view */}
 
 </ReadingSummary>
 
-<div aria-label="Enterprise agent platform view" className="kc-journey-map">
+<div aria-label="기업용 에이전트 플랫폼 구성" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Enterprise Agent Platform View</span>
-    <strong>Experience, agent platform, data and control plane</strong>
+    <span>기업용 에이전트 플랫폼 구성</span>
+    <strong>사용자 환경, 에이전트 플랫폼, 데이터와 컨트롤 플레인</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Experience</strong>
-      <span>Microsoft 365 Copilot, Teams, websites and business apps.</span>
+      <strong>사용자 환경</strong>
+      <span>Microsoft 365 Copilot, Teams, 웹사이트와 업무 앱.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Agent platform</strong>
-      <span>Copilot Studio, Foundry and Microsoft 365 Agents SDK.</span>
+      <strong>에이전트 플랫폼</strong>
+      <span>Copilot Studio, Foundry와 Microsoft 365 Agents SDK.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Data</strong>
-      <span>Graph, Fabric, Dataverse, lakehouse, warehouse and external systems.</span>
+      <strong>데이터</strong>
+      <span>Graph, Fabric, Dataverse, 레이크하우스, 웨어하우스와 외부 시스템.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Control plane</strong>
-      <span>Entra ID, Purview, Defender, analytics and Agent365 governance.</span>
+      <strong>컨트롤 플레인</strong>
+      <span>Entra ID, Purview, Defender, 분석과 Agent365 관리.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Business outcome</strong>
-      <span>Governed agents automate work, answer questions and orchestrate processes.</span>
+      <strong>업무 성과</strong>
+      <span>관리되는 에이전트가 업무를 자동화하고, 질문에 답하고, 프로세스를 조정합니다.</span>
     </div>
   </div>
 </div>
@@ -605,23 +605,23 @@ MCP enables agents to connect to external tools and resources in a reusable way.
 <ReadingSection>
 <ReadingSummary>
 
-## Security and Governance
+## 보안과 관리 {/* #security-and-governance */}
 
 </ReadingSummary>
 
-Copilot Studio must be governed as part of the enterprise AI control plane.
+Copilot Studio는 전사 AI 컨트롤 플레인의 일부로 관리해야 합니다.
 
-### Governance Domains
+### 관리 영역 {/* #governance-domains */}
 
-| Domain | Governance Requirement |
+| 영역 | 관리 요구 사항 |
 |---|---|
-| Identity | Entra ID authentication and access control |
-| Agent Ownership | Assign business and technical owners |
-| Data Access | Validate knowledge and connector permissions |
-| Tool Usage | Review tools, APIs, flows and MCP servers |
-| Compliance | Apply Purview and audit requirements |
-| Monitoring | Track usage, risk and performance |
-| Lifecycle | Review, retire or update agents regularly |
+| ID | Entra ID 인증과 접근 제어 |
+| 에이전트 소유권 | 업무 소유자와 기술 소유자 지정 |
+| 데이터 접근 | 지식 원본과 커넥터 권한 검증 |
+| 도구 사용 | 도구, API, 흐름과 MCP 서버 검토 |
+| 규정 준수 | Purview와 감사 요구 사항 적용 |
+| 모니터링 | 사용량, 위험과 성능 추적 |
+| 수명 주기 | 에이전트를 정기적으로 검토, 폐기 또는 업데이트 |
 
 ---
 
@@ -630,40 +630,40 @@ Copilot Studio must be governed as part of the enterprise AI control plane.
 <ReadingSection>
 <ReadingSummary>
 
-## Agent Governance Model
+## 에이전트 관리 모델 {/* #agent-governance-model */}
 
 </ReadingSummary>
 
-<div aria-label="Copilot Studio agent governance model" className="kc-journey-map">
+<div aria-label="Copilot Studio 에이전트 관리 모델" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Agent Governance Model</span>
-    <strong>Shared accountability before production release</strong>
+    <span>에이전트 관리 모델</span>
+    <strong>운영 출시 전에 책임을 나누어 정합니다</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>AI governance board</strong>
-      <span>Sets policy, prioritization, risk appetite and operating cadence.</span>
+      <strong>AI 관리 위원회</strong>
+      <span>정책, 우선순위, 위험 허용 수준과 운영 주기를 정합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Agent owner</strong>
-      <span>Owns business value, requirements, adoption and lifecycle decisions.</span>
+      <strong>에이전트 소유자</strong>
+      <span>업무 가치, 요구 사항, 사용 확산과 수명 주기 결정을 책임집니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Platform team</strong>
-      <span>Manages environments, connectors, capacity, deployment and operations.</span>
+      <strong>플랫폼 팀</strong>
+      <span>환경, 커넥터, 용량, 배포와 운영을 관리합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Security and compliance</strong>
-      <span>Reviews data, tools, permissions, DLP, audit and regulatory requirements.</span>
+      <strong>보안·규정 준수 담당</strong>
+      <span>데이터, 도구, 권한, DLP, 감사와 규제 요구 사항을 검토합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Approved agent</strong>
-      <span>Agent is released with owner, policy, monitoring and retirement path.</span>
+      <strong>승인된 에이전트</strong>
+      <span>소유자, 정책, 모니터링과 폐기 경로를 갖춘 상태로 출시합니다.</span>
     </div>
   </div>
 </div>
@@ -675,20 +675,20 @@ Copilot Studio must be governed as part of the enterprise AI control plane.
 <ReadingSection>
 <ReadingSummary>
 
-## Security Review Checklist
+## 보안 검토 점검표 {/* #security-review-checklist */}
 
 </ReadingSummary>
 
-| Area | Review Question |
+| 영역 | 검토 질문 |
 |---|---|
-| Identity | Who can use the agent? |
-| Knowledge | What data sources are connected? |
-| Permissions | Does the agent expose sensitive data? |
-| Tools | What actions can the agent execute? |
-| Connectors | Are connectors approved and secured? |
-| MCP | Is the MCP server trusted and authenticated? |
-| Logging | Are conversations and actions auditable? |
-| DLP | Are Power Platform DLP policies applied? |
+| ID | 누가 에이전트를 사용할 수 있습니까? |
+| 지식 | 어떤 데이터 원본이 연결되어 있습니까? |
+| 권한 | 에이전트가 민감한 데이터를 노출합니까? |
+| 도구 | 에이전트가 어떤 작업을 실행할 수 있습니까? |
+| 커넥터 | 커넥터가 승인되었고 보호되고 있습니까? |
+| MCP | MCP 서버를 신뢰할 수 있고 인증이 적용되어 있습니까? |
+| 로깅 | 대화와 작업을 감사할 수 있습니까? |
+| DLP | Power Platform DLP 정책이 적용되어 있습니까? |
 
 ---
 
@@ -697,20 +697,20 @@ Copilot Studio must be governed as part of the enterprise AI control plane.
 <ReadingSection>
 <ReadingSummary>
 
-## Deployment Channels
+## 배포 채널 {/* #deployment-channels */}
 
 </ReadingSummary>
 
-Copilot Studio agents can be deployed through several channels.
+Copilot Studio 에이전트는 여러 채널로 배포할 수 있습니다.
 
-| Channel | Use Case |
+| 채널 | 용도 |
 |---|---|
-| Microsoft Teams | Internal employee support |
-| Microsoft 365 Copilot | Extend M365 Copilot experience |
-| Website | Customer or employee web support |
-| Demo site | Pilot and validation |
-| Custom app | Embedded business process |
-| Azure Bot Service channels | Extended channel deployment |
+| Microsoft Teams | 사내 직원 지원 |
+| Microsoft 365 Copilot | M365 Copilot 환경 확장 |
+| 웹사이트 | 고객 또는 직원 대상 웹 지원 |
+| 데모 사이트 | 파일럿과 검증 |
+| 사용자 지정 앱 | 업무 프로세스에 포함 |
+| Azure Bot Service 채널 | 추가 채널로 배포 |
 
 ---
 
@@ -719,24 +719,24 @@ Copilot Studio agents can be deployed through several channels.
 <ReadingSection>
 <ReadingSummary>
 
-## Analytics and Operations
+## 분석과 운영 {/* #analytics-and-operations */}
 
 </ReadingSummary>
 
-Agent operations should continuously track performance.
+에이전트 운영 담당자는 성능을 계속 추적해야 합니다.
 
-### Operational Metrics
+### 운영 지표 {/* #operational-metrics */}
 
-| Metric | Purpose |
+| 지표 | 목적 |
 |---|---|
-| Active Users | Adoption tracking |
-| Conversation Volume | Demand tracking |
-| Resolution Rate | Effectiveness measurement |
-| Escalation Rate | Human handoff requirement |
-| Failed Topics | Improvement opportunity |
-| Tool Invocation | Action usage tracking |
-| User Satisfaction | Experience quality |
-| Cost and Capacity | Consumption governance |
+| 활성 사용자 | 사용 확산 추적 |
+| 대화량 | 수요 추적 |
+| 해결률 | 효과 측정 |
+| 에스컬레이션 비율 | 상담원 연결 필요도 확인 |
+| 실패한 토픽 | 개선 대상 파악 |
+| 도구 호출 | 작업 사용량 추적 |
+| 사용자 만족도 | 사용 경험 품질 |
+| 비용과 용량 | 사용량 관리 |
 
 ---
 
@@ -745,19 +745,19 @@ Agent operations should continuously track performance.
 <ReadingSection>
 <ReadingSummary>
 
-## Use Case Portfolio
+## 활용 사례 포트폴리오 {/* #use-case-portfolio */}
 
 </ReadingSummary>
 
-### IT Helpdesk Agent
+### IT 헬프데스크 에이전트 {/* #it-helpdesk-agent */}
 
-Separate guidance from state-changing actions.
+안내 기능과 상태를 바꾸는 작업을 분리합니다.
 
-- **Guidance path:** Answer password-help and service questions from approved knowledge with source links. This path must not change account, ticket or asset state.
-- **Action path:** Ticket creation or an account reset calls an approved tool, connector, API or flow. Configure end-user authentication when the agent must identify the user, and block makers from supplying their own credentials for supported connectors where that restriction is required. The environment or environment-group setting also affects existing agents and their Power Automate tools. Requiring end-user credentials can break scheduled or autonomous background runs that have no active user; test those paths before changing the setting.
-- **Control path:** Use Power Platform data policies to control channels, connectors and HTTP requests; use Microsoft Purview audit logs for Copilot Studio activities; and configure human handoff when the agent cannot complete the request.
+- **안내 경로:** 승인된 지식을 근거로 출처 링크와 함께 암호 관련 도움말과 서비스 문의에 답합니다. 이 경로에서는 계정, 티켓, 자산 상태를 바꾸면 안 됩니다.
+- **실행 경로:** 티켓 생성이나 계정 재설정은 승인된 도구, 커넥터, API 또는 흐름을 호출합니다. 에이전트가 사용자를 식별해야 하면 최종 사용자 인증을 구성하세요. 이 제한이 필요한 경우 지원되는 커넥터에서 제작자가 자기 자격 증명을 넣지 못하도록 막으세요. 환경 또는 환경 그룹 설정은 기존 에이전트와 해당 Power Automate 도구에도 적용됩니다. 최종 사용자 자격 증명을 요구하면 활성 사용자가 없는 예약 실행이나 자율 백그라운드 실행이 실패할 수 있으니, 설정을 바꾸기 전에 이 경로를 시험하세요.
+- **통제 경로:** Power Platform 데이터 정책으로 채널, 커넥터와 HTTP 요청을 통제하고, Microsoft Purview 감사 로그로 Copilot Studio 활동을 기록하며, 에이전트가 요청을 끝낼 수 없을 때 상담원에게 넘기도록 구성합니다.
 
-Microsoft sources: [tool user authentication](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-enduser-authentication), [credential restrictions](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-no-maker-authentication), [data policies](https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-data-loss-prevention), [audit](https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-logging-copilot-studio), and [human handoff](https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-hand-off).
+Microsoft 참고 문서: [도구 사용자 인증](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-enduser-authentication), [자격 증명 제한](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-no-maker-authentication), [데이터 정책](https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-data-loss-prevention), [감사](https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-logging-copilot-studio), [상담원 연결](https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-hand-off)
 
 #### 한국어 요약
 
@@ -767,37 +767,37 @@ Microsoft sources: [tool user authentication](https://learn.microsoft.com/en-us/
 - **실행 경로:** 티켓 생성이나 계정 재설정은 승인된 도구, 커넥터, API 또는 흐름을 호출합니다. 에이전트가 사용자를 식별해야 하면 최종 사용자 인증을 구성하고, 해당 제한이 필요한 지원 커넥터에서는 제작자가 자신의 자격 증명을 제공하지 못하도록 차단합니다. 환경 또는 환경 그룹에 적용한 설정은 기존 에이전트와 Power Automate 도구에도 영향을 줍니다. 최종 사용자 인증을 강제하면 로그인할 사용자가 없는 예약·자율 실행 작업이 실패할 수 있으므로, 변경 전에 해당 작업을 시험하세요.
 - **통제 경로:** Power Platform 데이터 정책으로 채널, 커넥터와 HTTP 요청을 제어하고, Microsoft Purview 감사 로그로 Copilot Studio 활동을 확인하며, 에이전트가 요청을 완료할 수 없을 때 상담원에게 대화를 넘기도록 구성합니다.
 
-### HR Agent
+### HR 에이전트 {/* #hr-agent */}
 
-- Leave policy guidance
-- Benefits inquiry
-- Onboarding checklist
-- Employee FAQ
-- HR ticket routing
+- 휴가 정책 안내
+- 복리후생 문의
+- 온보딩 점검표
+- 직원 FAQ
+- HR 티켓 분류·전달
 
-### Sales Agent
+### 영업 에이전트 {/* #sales-agent */}
 
-- Customer meeting preparation
-- Opportunity summary
-- Proposal drafting support
-- CRM update
-- Follow-up tracking
+- 고객 미팅 준비
+- 영업 기회 요약
+- 제안서 초안 작성 지원
+- CRM 업데이트
+- 후속 조치 추적
 
-### Finance Agent
+### 재무 에이전트 {/* #finance-agent */}
 
-- Budget inquiry
-- Variance analysis request
-- Report generation
-- Approval routing
-- Policy validation
+- 예산 문의
+- 차이 분석 요청
+- 보고서 생성
+- 승인 요청 전달
+- 정책 준수 확인
 
-### Security Agent
+### 보안 에이전트 {/* #security-agent */}
 
-- Security policy search
-- Incident intake
-- Risk classification
-- Escalation routing
-- Compliance guidance
+- 보안 정책 검색
+- 사고 접수
+- 위험 분류
+- 에스컬레이션 전달
+- 규정 준수 안내
 
 ---
 
@@ -806,18 +806,18 @@ Microsoft sources: [tool user authentication](https://learn.microsoft.com/en-us/
 <ReadingSection>
 <ReadingSummary>
 
-## Recommended Delivery Approach
+## 권장 진행 방식 {/* #recommended-delivery-approach */}
 
 </ReadingSummary>
 
-| Phase | Key Activities | Deliverables |
+| 단계 | 주요 활동 | 산출물 |
 |---|---|---|
-| Phase 1. Assessment | Identify target scenarios and systems | Use case backlog |
-| Phase 2. Design | Define agent architecture, data, tools and governance | Agent design document |
-| Phase 3. Build | Build agent, knowledge, topics, tools and flows | Pilot-ready agent |
-| Phase 4. Validate | Test responses, security, permissions and actions | Test report |
-| Phase 5. Deploy | Publish to Teams, web or Copilot | Production agent |
-| Phase 6. Operate | Monitor adoption, quality and risk | Operations dashboard |
+| 1단계. 평가 | 대상 시나리오와 시스템 파악 | 활용 사례 백로그 |
+| 2단계. 설계 | 에이전트 아키텍처, 데이터, 도구와 관리 체계 정의 | 에이전트 설계서 |
+| 3단계. 구축 | 에이전트, 지식, 토픽, 도구와 흐름 구축 | 파일럿 준비가 된 에이전트 |
+| 4단계. 검증 | 답변, 보안, 권한과 작업 시험 | 시험 보고서 |
+| 5단계. 배포 | Teams, 웹 또는 Copilot에 게시 | 운영 에이전트 |
+| 6단계. 운영 | 사용 확산, 품질과 위험 모니터링 | 운영 대시보드 |
 
 ---
 
@@ -826,22 +826,22 @@ Microsoft sources: [tool user authentication](https://learn.microsoft.com/en-us/
 <ReadingSection>
 <ReadingSummary>
 
-## Licensing and Capacity Considerations
+## 라이선스와 용량 검토 사항 {/* #licensing-and-capacity-considerations */}
 
 </ReadingSummary>
 
-Licensing should be reviewed before production rollout.
+운영 환경에 배포하기 전에 라이선스를 검토하세요.
 
-Consider:
+검토할 항목:
 
-- Microsoft 365 Copilot licensing
-- Copilot Studio licensing
-- Copilot Credits and the selected harness’s usage-based billing
-- Power Platform capacity
-- Dataverse capacity
-- Connector licensing
-- Azure consumption
-- Third-party system licensing
+- Microsoft 365 Copilot 라이선스
+- Copilot Studio 라이선스
+- Copilot Credits와 선택한 하네스의 사용량 기반 청구
+- Power Platform 용량
+- Dataverse 용량
+- 커넥터 라이선스
+- Azure 사용량
+- 타사 시스템 라이선스
 
 ### 환경과 에이전트의 크레딧 한도 설정 {/* #credit-limits */}
 
@@ -860,40 +860,40 @@ Consider:
 <ReadingSection>
 <ReadingSummary>
 
-## Decision Framework
+## 플랫폼 선택 기준 {/* #decision-framework */}
 
 </ReadingSummary>
 
-<div aria-label="Copilot Studio decision framework" className="kc-journey-map">
+<div aria-label="Copilot Studio 플랫폼 선택 기준" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Decision Framework</span>
-    <strong>Choose the simplest governed platform that can meet the requirement</strong>
+    <span>플랫폼 선택 기준</span>
+    <strong>요구 사항을 충족하는 플랫폼 중 가장 단순하고 관리 가능한 것을 고릅니다</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Requirement</strong>
-      <span>Clarify user group, business process, data source, action and risk level.</span>
+      <strong>요구 사항</strong>
+      <span>사용자 그룹, 업무 프로세스, 데이터 원본, 작업과 위험 수준을 명확히 합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Simple agent</strong>
-      <span>Use Agent Builder for lightweight personal or team knowledge use cases.</span>
+      <strong>간단한 에이전트</strong>
+      <span>개인이나 팀의 가벼운 지식 활용 사례에는 Agent Builder를 씁니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Business agent</strong>
-      <span>Use Copilot Studio for governed knowledge, tools, flows and channels.</span>
+      <strong>업무 에이전트</strong>
+      <span>관리가 필요한 지식, 도구, 흐름과 채널에는 Copilot Studio를 씁니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Complex AI</strong>
-      <span>Use Foundry, SDK or Logic Apps when model, integration or custom code depth is required.</span>
+      <strong>복잡한 AI</strong>
+      <span>모델, 통합 또는 사용자 지정 코드를 깊이 다뤄야 하면 Foundry, SDK 또는 Logic Apps를 씁니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Governance review</strong>
-      <span>Every option passes owner, data, tool, security and lifecycle checks.</span>
+      <strong>관리 검토</strong>
+      <span>어떤 방식이든 소유자, 데이터, 도구, 보안과 수명 주기 검토를 통과해야 합니다.</span>
     </div>
   </div>
 </div>
@@ -905,20 +905,20 @@ Consider:
 <ReadingSection>
 <ReadingSummary>
 
-## Best Practices
+## 모범 사례 {/* #best-practices */}
 
 </ReadingSummary>
 
-1. Start with high-value, low-risk scenarios.
-2. Define the business owner before building.
-3. Limit knowledge sources to approved repositories.
-4. Validate permissions before pilot.
-5. Separate pilot agents from production agents.
-6. Apply Power Platform DLP policies.
-7. Review tools and MCP servers before use.
-8. Monitor usage and failed conversations.
-9. Establish agent lifecycle governance.
-10. Measure business value, not only usage.
+1. 가치가 크고 위험이 낮은 시나리오부터 시작합니다.
+2. 구축 전에 업무 소유자를 정합니다.
+3. 지식 원본은 승인된 저장소로 제한합니다.
+4. 파일럿 전에 권한을 검증합니다.
+5. 파일럿 에이전트와 운영 에이전트를 분리합니다.
+6. Power Platform DLP 정책을 적용합니다.
+7. 도구와 MCP 서버는 사용 전에 검토합니다.
+8. 사용량과 실패한 대화를 모니터링합니다.
+9. 에이전트 수명 주기 관리 체계를 마련합니다.
+10. 사용량과 함께 업무 가치도 측정합니다.
 
 ---
 
@@ -927,18 +927,18 @@ Consider:
 <ReadingSection>
 <ReadingSummary>
 
-## Common Risks
+## 자주 발생하는 위험 {/* #common-risks */}
 
 </ReadingSummary>
 
-| Risk | Impact | Mitigation |
+| 위험 | 영향 | 대응 |
 |---|---|---|
-| Poorly defined use case | Low adoption | Start with scenario discovery |
-| Uncontrolled knowledge source | Data exposure | Approve and govern knowledge |
-| Excessive tool permission | Business process risk | Review tool actions |
-| No ownership model | Operational failure | Assign business and IT owners |
-| No monitoring | Quality degradation | Use analytics and review cadence |
-| License misunderstanding | Cost issue | Validate licensing and capacity early |
+| 활용 사례 정의 부족 | 낮은 사용률 | 시나리오 발굴부터 시작 |
+| 통제되지 않은 지식 원본 | 데이터 노출 | 지식 원본 승인과 관리 |
+| 과도한 도구 권한 | 업무 프로세스 위험 | 도구 작업 검토 |
+| 소유 체계 부재 | 운영 실패 | 업무 소유자와 IT 소유자 지정 |
+| 모니터링 부재 | 품질 저하 | 분석 기능과 정기 검토 주기 운영 |
+| 라이선스 오해 | 비용 문제 | 라이선스와 용량을 초기에 검증 |
 
 ---
 
@@ -947,20 +947,20 @@ Consider:
 <ReadingSection>
 <ReadingSummary>
 
-## Executive Positioning
+## 경영진 보고 관점 {/* #executive-positioning */}
 
 </ReadingSummary>
 
-Copilot Studio should be positioned as an enterprise agent platform.
+Copilot Studio는 기업용 에이전트 플랫폼으로 소개하세요.
 
-Evaluate the platform against agreed pilot targets:
+합의한 파일럿 목표에 비추어 플랫폼을 평가합니다.
 
-- Compare development effort with the existing process.
-- Record which tasks business teams can maintain.
-- Reuse reviewed agent templates where appropriate.
-- Test connections to the required business systems.
-- Assign owners and review agent usage.
-- Compare process time, errors and operating cost before expanding.
+- 기존 프로세스와 개발 공수를 비교합니다.
+- 현업 팀이 직접 유지 관리할 수 있는 작업을 기록합니다.
+- 적절한 경우 검토를 마친 에이전트 템플릿을 재사용합니다.
+- 필요한 업무 시스템과의 연결을 시험합니다.
+- 소유자를 지정하고 에이전트 사용량을 검토합니다.
+- 확대하기 전에 처리 시간, 오류와 운영 비용을 비교합니다.
 
 ---
 
@@ -969,22 +969,22 @@ Evaluate the platform against agreed pilot targets:
 <ReadingSection>
 <ReadingSummary>
 
-## Deliverables
+## 산출물 {/* #deliverables */}
 
 </ReadingSummary>
 
-A Copilot Studio engagement should produce:
+Copilot Studio 프로젝트에서는 다음 산출물을 만들어야 합니다.
 
-- Agent Opportunity Assessment
-- Use Case Backlog
-- Agent Architecture
-- Knowledge Source Design
-- Tool and Connector Design
-- Security and Governance Review
-- Pilot Agent
-- Deployment Plan
-- Operations Dashboard
-- Agent Lifecycle Framework
+- 에이전트 도입 기회 평가
+- 활용 사례 백로그
+- 에이전트 아키텍처
+- 지식 원본 설계
+- 도구와 커넥터 설계
+- 보안·관리 검토
+- 파일럿 에이전트
+- 배포 계획
+- 운영 대시보드
+- 에이전트 수명 주기 프레임워크
 
 ---
 
@@ -993,13 +993,13 @@ A Copilot Studio engagement should produce:
 <ReadingSection>
 <ReadingSummary>
 
-## References
+## 참고 자료 {/* #references */}
 
 </ReadingSummary>
 
-- Microsoft Copilot Studio Documentation
-- [Copilot Studio 2026 Platform Update](./copilot-studio-2026-platform-update)
-- Power Platform Documentation
+- Microsoft Copilot Studio 문서
+- [Copilot Studio 2026 플랫폼 업데이트](./copilot-studio-2026-platform-update)
+- Power Platform 문서
 - Microsoft 365 Agents SDK
 - Microsoft Foundry
 - Microsoft Entra
@@ -1021,6 +1021,8 @@ A Copilot Studio engagement should produce:
 - Copilot adoption
 - Copilot readiness
 - Copilot 도입
+- Copilot 도입 준비
+- AI 에이전트 관리
 - AI 에이전트 운영 모델
 
 </ReadingSection>

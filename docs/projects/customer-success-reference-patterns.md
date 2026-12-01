@@ -3,362 +3,439 @@ id: customer-success-reference-patterns
 title: "고객 성공 참조 패턴"
 sidebar_label: "고객 성공 참조 패턴"
 sidebar_position: 2
-description: Anonymized customer success reference patterns for Microsoft 365, Security, Copilot, Azure, migration and governance projects.
+description: "Microsoft 365, 보안, Copilot, Azure, 마이그레이션, 거버넌스 프로젝트 경험을 고객 정보 없이 업종·시나리오·접근 방식·산출물 기준으로 정리한 익명 참조 패턴입니다."
 toc_max_heading_level: 2
 ---
 
 # 고객 성공 참조 패턴
 
-<section aria-label="Customer success reference patterns hero" className="kc-topic-hero">
+<ReadingControls />
+
+<section aria-label="고객 성공 참조 패턴 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Anonymized Enterprise Reference Patterns</span>
-    <h2>Turn real delivery experience into reusable success patterns</h2>
-    <p>This page summarizes public-safe customer success patterns across Microsoft 365, Security, Copilot, AI Agents, Azure, migration and governance projects. Customer names, account identifiers, project names, commercial details and internal file names are intentionally excluded.</p>
-    <div aria-label="Reference pattern signals" className="kc-hero-signal-row">
-      <span>Industry</span>
-      <span>Scenario</span>
-      <span>Approach</span>
-      <span>Outcome</span>
+    <span className="kc-topic-hero__eyebrow">익명화한 엔터프라이즈 참조 패턴</span>
+    <h2>실제 수행 경험을 재사용할 수 있는 성공 패턴으로 정리하기</h2>
+    <p>이 페이지는 Microsoft 365, 보안, Copilot, AI 에이전트, Azure, 마이그레이션, 거버넌스 프로젝트에서 공개해도 되는 고객 성공 패턴을 정리합니다. 고객명, 계정 식별자, 프로젝트명, 계약·상업 정보, 내부 파일명은 의도적으로 제외했습니다.</p>
+    <div aria-label="참조 패턴 구성 요소" className="kc-hero-signal-row">
+      <span>업종</span>
+      <span>시나리오</span>
+      <span>접근 방식</span>
+      <span>결과</span>
     </div>
-    <div aria-label="Customer success related pages" className="kc-topic-hero__actions">
-      <a href="/knowledge/projects/case-study-retail-m365-security-policy" className="kc-topic-button kc-topic-button--primary">Retail Security Pattern</a>
-      <a href="/knowledge/projects/case-study-enterprise-ai-agent-factory" className="kc-topic-button">Agent Factory Pattern</a>
-      <a href="/knowledge/contact" className="kc-topic-button">Request Private Reference</a>
+    <div aria-label="고객 성공 관련 페이지" className="kc-topic-hero__actions">
+      <a href="/knowledge/projects/case-study-retail-m365-security-policy" className="kc-topic-button kc-topic-button--primary">유통 보안 패턴</a>
+      <a href="/knowledge/projects/case-study-enterprise-ai-agent-factory" className="kc-topic-button">Agent Factory 패턴</a>
+      <a href="/knowledge/contact" className="kc-topic-button">비공개 사례 요청</a>
     </div>
   </div>
-  <div aria-label="Reference pattern operating model" className="kc-factory-panel">
+  <div aria-label="참조 패턴 운영 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Reference Model</span>
-      <strong>Safe, reusable, executive-ready</strong>
+      <span>참조 모델</span>
+      <strong>안전하고, 재사용할 수 있고, 경영진 보고에 쓸 수 있는 형태</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#industry-patterns" className="kc-factory-card">
         <small>01</small>
-        <strong>Industry</strong>
-        <span>Manufacturing, finance, logistics, retail, construction and healthcare.</span>
+        <strong>업종</strong>
+        <span>제조, 금융, 물류, 유통, 건설, 헬스케어.</span>
       </a>
       <a href="#reference-principles" className="kc-factory-card">
         <small>02</small>
-        <strong>Boundary</strong>
-        <span>Customer names, project names and commercial details are removed.</span>
+        <strong>공개 경계</strong>
+        <span>고객명, 프로젝트명, 계약·상업 정보를 제거합니다.</span>
       </a>
       <a href="#pattern-to-asset-mapping" className="kc-factory-card">
         <small>03</small>
-        <strong>Assets</strong>
-        <span>Assessment, architecture, SOW, WBS, runbook and governance outputs.</span>
+        <strong>산출물</strong>
+        <span>평가, 아키텍처, SOW, WBS, 런북, 거버넌스 산출물.</span>
       </a>
       <a href="#reference-metrics" className="kc-factory-card">
         <small>04</small>
-        <strong>Value</strong>
-        <span>Readiness, control, adoption, stability and delivery repeatability.</span>
+        <strong>가치</strong>
+        <span>준비도, 통제, 활용, 안정성, 반복 가능한 수행.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Confidentiality rule</strong>
-      <span>Public pages explain the repeatable pattern. Detailed customer evidence and document samples should be shared only through direct request and appropriate confidentiality boundaries.</span>
+      <strong>기밀 유지 원칙</strong>
+      <span>공개 페이지에서는 반복 적용할 수 있는 패턴만 설명합니다. 자세한 고객 근거와 문서 샘플은 직접 요청을 받은 경우에만 적절한 기밀 유지 범위 안에서 공유하세요.</span>
     </div>
   </div>
 </section>
 
-This page summarizes anonymized customer success patterns derived from enterprise proposal, WBS, SOW, security review, migration and enablement assets. Customer names, account identifiers and project-specific commercial details are intentionally excluded.
+이 페이지는 엔터프라이즈 제안서, WBS, SOW, 보안 검토, 마이그레이션, 역량 강화 자료에서 도출한 익명 고객 성공 패턴을 정리합니다. 고객명, 계정 식별자, 프로젝트별 계약·상업 정보는 의도적으로 제외했습니다.
+
+<ReadingSection open>
+<ReadingSummary>
 
 ## 한국어 요약
+
+</ReadingSummary>
 
 고객 프로젝트 경험에서 공개할 수 있는 작업 방식과 문서 구성을 정리했습니다. 고객명, 프로젝트명과 계약 정보는 제외했습니다.
 
 제조·금융·물류·유통 등 업종별 과제와 Microsoft 365, 보안, Copilot과 이전 작업의 접근 방법을 참고하세요.
 
-## Reference Pattern Map
+</ReadingSection>
 
-| Step | Pattern Element | Public-Safe Reference Meaning |
+<ReadingSection>
+<ReadingSummary>
+
+## 참조 패턴 지도 {/* #reference-pattern-map */}
+
+</ReadingSummary>
+
+| 단계 | 패턴 요소 | 공개 가능한 참조의 의미 |
 |---|---|---|
-| 01 | Industry Context | Manufacturing, finance, retail, logistics and other enterprise patterns. |
-| 02 | Business Situation | Risk, adoption, migration, governance or modernization need. |
-| 03 | Microsoft Workloads | M365, Security, Copilot, Azure, migration and governance workloads. |
-| 04 | Delivery Approach | Assessment, design, rollout, handover and operating model. |
-| 05 | Reusable Assets | SOW, WBS, workbook, runbook, risk register and executive report. |
-| 06 | Public-Safe Story | Industry, scenario, approach and outcome without customer identifiers. |
+| 01 | 업종 맥락 | 제조, 금융, 유통, 물류 등 엔터프라이즈 패턴. |
+| 02 | 비즈니스 상황 | 위험, 활용 확산, 마이그레이션, 거버넌스 또는 현대화 요구. |
+| 03 | Microsoft 워크로드 | M365, 보안, Copilot, Azure, 마이그레이션, 거버넌스 워크로드. |
+| 04 | 수행 방식 | 평가, 설계, 배포, 인수인계, 운영 모델. |
+| 05 | 재사용 산출물 | SOW, WBS, 워크북, 런북, 위험 관리 대장, 경영진 보고서. |
+| 06 | 공개 가능한 사례 | 고객 식별 정보 없이 업종, 시나리오, 접근 방식, 결과만 서술. |
 
-## Reference Principles
+</ReadingSection>
 
-- Describe the customer only by industry, scale and operating context.
-- Reuse delivery lessons, not confidential implementation details.
-- Convert project artifacts into repeatable frameworks: assessment, architecture, governance, rollout and operation.
-- Keep success measures business-readable: risk reduction, adoption readiness, migration control, service stability and governance maturity.
+<ReadingSection>
+<ReadingSummary>
 
-## Executive Review Lens
+## 참조 원칙 {/* #reference-principles */}
 
-| Executive Question | How This Page Helps |
+</ReadingSummary>
+
+- 고객은 업종, 규모, 운영 환경으로만 설명합니다.
+- 기밀 구현 세부 사항이 아니라 수행 과정에서 얻은 교훈을 재사용합니다.
+- 프로젝트 산출물을 평가, 아키텍처, 거버넌스, 배포, 운영의 반복 가능한 프레임워크로 바꿉니다.
+- 성공 지표는 위험 감소, 활용 준비도, 마이그레이션 통제, 서비스 안정성, 거버넌스 성숙도처럼 업무 담당자가 읽을 수 있는 말로 씁니다.
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 경영진 검토 관점 {/* #executive-review-lens */}
+
+</ReadingSummary>
+
+| 경영진 질문 | 이 페이지가 답하는 방식 |
 |---|---|
-| Can this experience be reused safely? | customer names, account identifiers and commercial details are excluded |
-| Which industries are represented? | manufacturing, finance, logistics, retail, construction, healthcare and enterprise group patterns |
-| What is reusable? | assessment model, architecture pattern, SOW/WBS structure, governance checklist and handover approach |
-| What outcome should be expected? | agree measurable readiness, ownership and delivery targets; assess achieved results after implementation |
-| How can a private reference be requested? | use [Contact and Asset Request](../contact) with industry, workload and desired output type |
+| 이 경험을 안전하게 재사용할 수 있는가? | 고객명, 계정 식별자, 계약·상업 정보를 제외했습니다 |
+| 어떤 업종을 다루는가? | 제조, 금융, 물류, 유통, 건설, 헬스케어, 대기업 그룹 패턴 |
+| 무엇을 재사용할 수 있는가? | 평가 모델, 아키텍처 패턴, SOW/WBS 구조, 거버넌스 체크리스트, 인수인계 방식 |
+| 어떤 결과를 기대해야 하는가? | 측정 가능한 준비도, 소유권, 수행 목표를 합의하고, 구현 후 실제 결과를 평가합니다 |
+| 비공개 사례는 어떻게 요청하는가? | [문의·자료 요청](../contact)에서 업종, 워크로드, 원하는 산출물 유형을 함께 보내세요 |
 
-## Industry Patterns
+</ReadingSection>
 
-<div aria-label="Customer success industry patterns" className="kc-platform-fit">
+<ReadingSection>
+<ReadingSummary>
+
+## 업종별 패턴 {/* #industry-patterns */}
+
+</ReadingSummary>
+
+<div aria-label="업종별 고객 성공 패턴" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-    <small>Manufacturing</small>
-    <strong>Copilot adoption</strong>
-    <span>Readiness, pilot, governance, role-based scenarios and executive value reporting.</span>
+    <small>제조</small>
+    <strong>Copilot 도입</strong>
+    <span>준비도, 파일럿, 거버넌스, 역할별 시나리오, 경영진 가치 보고.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Financial Services</small>
-    <strong>Security architecture</strong>
-    <span>SaaS control, audit evidence, exception management and approval workflow.</span>
+    <small>금융</small>
+    <strong>보안 아키텍처</strong>
+    <span>SaaS 통제, 감사 증적, 예외 관리, 승인 워크플로.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Logistics</small>
-    <strong>Exchange modernization</strong>
-    <span>Migration planning, collaboration continuity, security review and hypercare.</span>
+    <small>물류</small>
+    <strong>Exchange 현대화</strong>
+    <span>마이그레이션 계획, 협업 연속성, 보안 검토, 하이퍼케어.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Retail</small>
-    <strong>M365 security policy</strong>
-    <span>Identity, endpoint, data protection, policy gaps and prioritized roadmap.</span>
+    <small>유통</small>
+    <strong>M365 보안 정책</strong>
+    <span>ID, 엔드포인트, 데이터 보호, 정책 공백, 우선순위 로드맵.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Construction</small>
-    <strong>SharePoint governance</strong>
-    <span>File governance, information architecture, permissions and lifecycle control.</span>
+    <small>건설</small>
+    <strong>SharePoint 거버넌스</strong>
+    <span>파일 거버넌스, 정보 구조, 권한, 수명 주기 통제.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Healthcare</small>
-    <strong>Compliance baseline</strong>
-    <span>Identity, device, DLP, evidence-ready policy documentation and operations ownership.</span>
+    <small>헬스케어</small>
+    <strong>컴플라이언스 기준선</strong>
+    <span>ID, 디바이스, DLP, 증적으로 쓸 수 있는 정책 문서, 운영 소유권.</span>
   </div>
 </div>
 
-| Industry | Business Situation | Microsoft Workloads | Success Pattern |
+| 업종 | 비즈니스 상황 | Microsoft 워크로드 | 성공 패턴 |
 |---|---|---|---|
-| Manufacturing and automotive | Large workforce, mixed office and plant environments, strict governance needs | Microsoft 365, Copilot, Teams, SharePoint, OneDrive, Entra ID, Intune | Build a phased adoption model that separates executive alignment, technical readiness, pilot enablement and operating governance. |
-| Financial services | Regulated network, SaaS access controls, audit and exception management | Conditional Access, Defender, Purview, Global Secure Access, M365 security baseline | Treat security architecture, approval workflow and compensating controls as first-class deliverables before production rollout. |
-| Logistics and distribution | Large distributed teams, mail and collaboration modernization, operational continuity | Exchange Online, Teams, SharePoint, Defender for Office 365 | Pair migration planning with security review, admin guide and post-cutover support to reduce operational disruption. |
-| Retail and consumer goods | Microsoft 365 security and policy modernization across headquarters, field and collaboration environments | Entra ID, Conditional Access, Intune, Defender, Purview, SharePoint, OneDrive, Teams, Exchange, Power Platform | Convert license capability, current-state assessment and policy gaps into a prioritized security improvement backlog and prerequisite roadmap. |
-| Construction and engineering | Heavy file collaboration, legacy storage, permission complexity | SharePoint, Teams, OneDrive, file migration, information architecture | Redesign information architecture and permissions before moving data to avoid simply transferring legacy sprawl. |
-| Healthcare and life sciences | Identity, device and compliance controls for sensitive business processes | Entra ID, Intune, Defender, Purview, DLP | Implement baseline controls with evidence-ready policy documentation and operational ownership. |
+| 제조·자동차 | 대규모 인력, 사무실과 공장이 섞인 환경, 엄격한 거버넌스 요구 | Microsoft 365, Copilot, Teams, SharePoint, OneDrive, Entra ID, Intune | 경영진 합의, 기술 준비, 파일럿 지원, 운영 거버넌스를 나눈 단계별 도입 모델을 만듭니다. |
+| 금융 | 규제 대상 네트워크, SaaS 접근 통제, 감사와 예외 관리 | Conditional Access, Defender, Purview, Global Secure Access, M365 보안 기준선 | 운영 배포 전에 보안 아키텍처, 승인 워크플로, 보완 통제를 핵심 산출물로 다룹니다. |
+| 물류·유통망 | 분산된 대규모 팀, 메일·협업 현대화, 운영 연속성 | Exchange Online, Teams, SharePoint, Defender for Office 365 | 마이그레이션 계획에 보안 검토, 관리자 가이드, 전환 후 지원을 함께 묶어 운영 중단을 줄입니다. |
+| 유통·소비재 | 본사, 현장, 협업 환경 전반의 Microsoft 365 보안·정책 현대화 | Entra ID, Conditional Access, Intune, Defender, Purview, SharePoint, OneDrive, Teams, Exchange, Power Platform | 라이선스 기능, 현황 평가, 정책 공백을 우선순위가 매겨진 보안 개선 백로그와 선행 조건 로드맵으로 바꿉니다. |
+| 건설·엔지니어링 | 대용량 파일 협업, 레거시 저장소, 복잡한 권한 | SharePoint, Teams, OneDrive, 파일 마이그레이션, 정보 구조 | 데이터를 옮기기 전에 정보 구조와 권한을 재설계해, 무질서하게 늘어난 기존 구조를 그대로 옮기지 않도록 합니다. |
+| 헬스케어·생명과학 | 민감한 업무 프로세스를 위한 ID, 디바이스, 컴플라이언스 통제 | Entra ID, Intune, Defender, Purview, DLP | 증적으로 쓸 수 있는 정책 문서와 운영 소유권을 갖춘 기준선 통제를 구현합니다. |
 
-## Success Story Templates
+</ReadingSection>
 
-For more detailed examples, see:
+<ReadingSection>
+<ReadingSummary>
 
-- [Manufacturing Copilot Adoption Case Study](./case-study-manufacturing-copilot-adoption)
-- [Enterprise AI Agent Factory Case Study](./case-study-enterprise-ai-agent-factory)
-- [Financial SaaS Security Case Study](./case-study-financial-saas-security)
-- [Logistics Exchange Online Modernization Case Study](./case-study-logistics-exchange-modernization)
-- [Enterprise Group Governance Case Study](./case-study-enterprise-group-governance)
-- [Retail Microsoft 365 Security Policy Modernization Case Study](./case-study-retail-m365-security-policy)
+## 성공 사례 템플릿 {/* #success-story-templates */}
 
-## Pattern-to-Asset Mapping
+</ReadingSummary>
 
-<div aria-label="Pattern to asset mapping" className="kc-reference-flow">
+더 자세한 사례는 다음 문서를 참고하세요.
+
+- [제조 Copilot 도입 사례](./case-study-manufacturing-copilot-adoption)
+- [엔터프라이즈 AI Agent Factory 사례](./case-study-enterprise-ai-agent-factory)
+- [금융 SaaS 보안 사례](./case-study-financial-saas-security)
+- [물류 Exchange Online 현대화 사례](./case-study-logistics-exchange-modernization)
+- [대기업 그룹 거버넌스 사례](./case-study-enterprise-group-governance)
+- [유통 Microsoft 365 보안 정책 현대화 사례](./case-study-retail-m365-security-policy)
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 패턴별 산출물 매핑 {/* #pattern-to-asset-mapping */}
+
+</ReadingSummary>
+
+<div aria-label="패턴별 산출물 매핑" className="kc-reference-flow">
   <div className="kc-reference-flow__source">
-    <small>Customer Challenge</small>
-    <strong>Business risk, adoption target or migration scope</strong>
-    <span>The public story starts from the problem pattern, not the customer identity.</span>
+    <small>고객 과제</small>
+    <strong>비즈니스 위험, 활용 목표 또는 마이그레이션 범위</strong>
+    <span>공개 사례는 고객이 누구인지가 아니라 문제 패턴에서 시작합니다.</span>
   </div>
   <div className="kc-reference-flow__columns">
     <div className="kc-reference-flow__lane">
-      <small>Discovery and Architecture</small>
+      <small>조사·아키텍처</small>
       <div>
-        <strong>Assessment Workbook</strong>
-        <span>Current state, gap, readiness and risk register.</span>
+        <strong>평가 워크북</strong>
+        <span>현황, 격차, 준비도, 위험 관리 대장.</span>
       </div>
       <div>
-        <strong>Reference Architecture</strong>
-        <span>Identity, data, endpoint, workload and control model.</span>
+        <strong>참조 아키텍처</strong>
+        <span>ID, 데이터, 엔드포인트, 워크로드, 통제 모델.</span>
       </div>
       <div>
-        <strong>Security / Governance Controls</strong>
-        <span>Policy, evidence, owner and exception process.</span>
+        <strong>보안·거버넌스 통제</strong>
+        <span>정책, 증적, 소유자, 예외 처리 절차.</span>
       </div>
     </div>
     <div className="kc-reference-flow__lane">
-      <small>Delivery and Enablement</small>
+      <small>수행·역량 강화</small>
       <div>
         <strong>SOW / WBS</strong>
-        <span>Scope, milestone, dependency, owner and acceptance criteria.</span>
+        <span>범위, 마일스톤, 의존성, 소유자, 인수 기준.</span>
       </div>
       <div>
-        <strong>Delivery Plan</strong>
-        <span>Wave, pilot, rollout, change impact and validation plan.</span>
+        <strong>수행 계획</strong>
+        <span>웨이브, 파일럿, 배포, 변경 영향, 검증 계획.</span>
       </div>
       <div>
-        <strong>Runbook / Handover</strong>
-        <span>Operations, ownership, escalation and support rhythm.</span>
+        <strong>런북·인수인계</strong>
+        <span>운영, 소유권, 에스컬레이션, 지원 주기.</span>
       </div>
     </div>
   </div>
   <div className="kc-reference-flow__outcome">
     <div>
-      <small>Executive Metrics</small>
-      <strong>Risk reduction, adoption, stability and delivery repeatability</strong>
+      <small>경영진 지표</small>
+      <strong>위험 감소, 활용, 안정성, 반복 가능한 수행</strong>
     </div>
     <div>
-      <small>Public Output</small>
-      <strong>Anonymized reference pattern by industry, scenario and asset type</strong>
+      <small>공개 산출물</small>
+      <strong>업종, 시나리오, 산출물 유형별 익명 참조 패턴</strong>
     </div>
   </div>
 </div>
 
-## Reference Request Checklist
+</ReadingSection>
 
-When requesting a deeper customer success reference, provide only public-safe context:
+<ReadingSection>
+<ReadingSummary>
 
-| Item | Example |
+## 참조 요청 체크리스트 {/* #reference-request-checklist */}
+
+</ReadingSummary>
+
+더 자세한 고객 성공 사례를 요청할 때는 공개해도 되는 정보만 보내세요.
+
+| 항목 | 예시 |
 |---|---|
-| Industry | manufacturing, finance, logistics, retail, healthcare, enterprise group |
-| Workload | Microsoft 365, Security, Copilot, AI Agent, Azure, Migration |
-| Purpose | executive briefing, proposal support, architecture workshop, delivery planning |
-| Desired asset | case study summary, WBS sample, risk register, roadmap, architecture note |
-| Confidentiality boundary | public pattern, sanitized sample, internal review only |
+| 업종 | 제조, 금융, 물류, 유통, 헬스케어, 대기업 그룹 |
+| 워크로드 | Microsoft 365, 보안, Copilot, AI 에이전트, Azure, 마이그레이션 |
+| 목적 | 경영진 브리핑, 제안 지원, 아키텍처 워크숍, 수행 계획 |
+| 원하는 산출물 | 사례 요약, WBS 샘플, 위험 관리 대장, 로드맵, 아키텍처 노트 |
+| 기밀 유지 범위 | 공개 패턴, 비식별 처리한 샘플, 내부 검토 전용 |
 
-### Manufacturing: Copilot Adoption Operating Model
+### 제조: Copilot 도입 운영 모델 {/* #manufacturing-copilot-adoption-operating-model */}
 
-**Challenge:** The organization wanted to introduce Microsoft 365 Copilot while controlling data exposure, license value and executive expectations.
+**과제:** 데이터 노출, 라이선스 가치, 경영진의 기대를 관리하면서 Microsoft 365 Copilot을 도입하려 했습니다.
 
-**Approach:**
+**접근 방식:**
 
-- Define Copilot readiness across identity, data, security, licensing and user enablement.
-- Build a phased WBS covering assessment, pilot, governance, training, measurement and expansion.
-- Align adoption activities with business roles rather than generic tool training.
-- Prepare executive review material that links adoption scope to value realization and risk controls.
+- ID, 데이터, 보안, 라이선스, 사용자 지원 전반에서 Copilot 준비 기준을 정의했습니다.
+- 평가, 파일럿, 거버넌스, 교육, 측정, 확산을 포함하는 단계별 WBS를 만들었습니다.
+- 일반적인 도구 교육 대신 업무 역할에 맞춰 활용 활동을 구성했습니다.
+- 도입 범위를 가치 실현과 위험 통제에 연결한 경영진 검토 자료를 준비했습니다.
 
-**Reusable Outcome:**
+**재사용 가능한 결과물:**
 
-- Copilot adoption SOW
-- WBS and milestone plan
-- governance operating model
-- use case prioritization model
-- cost and license governance framework
+- Copilot 도입 SOW
+- WBS와 마일스톤 계획
+- 거버넌스 운영 모델
+- 활용 사례 우선순위 모델
+- 비용·라이선스 거버넌스 프레임워크
 
-### Enterprise AI Agent Factory: Copilot Studio and Agent Portfolio
+### 엔터프라이즈 AI Agent Factory: Copilot Studio와 에이전트 포트폴리오 {/* #enterprise-ai-agent-factory-copilot-studio-and-agent-portfolio */}
 
-**Challenge:** The organization wanted to move from general Copilot interest to practical AI Agent prototypes across business functions such as research reporting, pricing analysis, HR inquiry, market intelligence, ESG risk review and proposal support.
+**과제:** Copilot에 대한 일반적인 관심을 넘어, 리서치 보고, 가격 분석, HR 문의, 시장 정보, ESG 위험 검토, 제안 지원 같은 업무 기능에서 실제 AI 에이전트 프로토타입을 만들고자 했습니다.
 
-**Approach:**
+**접근 방식:**
 
-- Collect candidate Agent ideas from business teams and normalize them into a common intake format.
-- Prioritize Agent candidates by business value, data readiness, risk, complexity and reuse potential.
-- Separate knowledge-only Agents from action-capable Agents that require stronger approval and audit controls.
-- Define Agent ownership, knowledge source, permission boundary, human review point and lifecycle model.
-- Build pilot Agents using Copilot Studio or Agent Builder and connect them to an Agent Factory operating model.
+- 현업 팀에서 에이전트 후보 아이디어를 모아 공통 접수 양식으로 정리했습니다.
+- 비즈니스 가치, 데이터 준비도, 위험, 복잡도, 재사용 가능성으로 에이전트 후보의 우선순위를 정했습니다.
+- 지식 응답만 하는 에이전트와, 더 강한 승인·감사 통제가 필요한 작업 실행형 에이전트를 구분했습니다.
+- 에이전트 소유권, 지식 원본, 권한 경계, 사람의 검토 지점, 수명 주기 모델을 정의했습니다.
+- Copilot Studio 또는 Agent Builder로 파일럿 에이전트를 만들고 Agent Factory 운영 모델에 연결했습니다.
 
-**Reusable Outcome:**
+**재사용 가능한 결과물:**
 
-- AI Agent opportunity assessment
-- Agent prioritization matrix
-- Copilot Studio pilot plan
-- Agent governance model
-- enterprise Agent catalog
-- Agent Factory operating model
-- executive AI Agent roadmap
+- AI 에이전트 기회 평가
+- 에이전트 우선순위 매트릭스
+- Copilot Studio 파일럿 계획
+- 에이전트 거버넌스 모델
+- 전사 에이전트 카탈로그
+- Agent Factory 운영 모델
+- 경영진용 AI 에이전트 로드맵
 
-### Financial Services: SaaS and Microsoft 365 Security Architecture
+### 금융: SaaS와 Microsoft 365 보안 아키텍처 {/* #financial-services-saas-and-microsoft-365-security-architecture */}
 
-**Challenge:** The organization needed to validate Microsoft 365 and Copilot usage in a tightly controlled network and regulatory environment.
+**과제:** 엄격하게 통제되는 네트워크와 규제 환경에서 Microsoft 365와 Copilot 사용을 검증해야 했습니다.
 
-**Approach:**
+**접근 방식:**
 
-- Map identity, endpoint, network and data protection controls into a single security reference architecture.
-- Document Conditional Access, Defender, Purview and SaaS exception controls.
-- Separate pilot approval, production approval and operational monitoring.
-- Prepare security committee-ready evidence such as control matrix, exception list and risk response.
+- ID, 엔드포인트, 네트워크, 데이터 보호 통제를 하나의 보안 참조 아키텍처로 정리했습니다.
+- Conditional Access, Defender, Purview, SaaS 예외 통제를 문서화했습니다.
+- 파일럿 승인, 운영 승인, 운영 모니터링을 구분했습니다.
+- 통제 매트릭스, 예외 목록, 위험 대응처럼 보안 위원회에 제출할 수 있는 증적을 준비했습니다.
 
-**Reusable Outcome:**
+**재사용 가능한 결과물:**
 
-- Microsoft 365 security baseline
-- SaaS access control design
-- network allowlist and exception workflow
-- risk register
-- compliance review package
+- Microsoft 365 보안 기준선
+- SaaS 접근 통제 설계
+- 네트워크 허용 목록과 예외 워크플로
+- 위험 관리 대장
+- 컴플라이언스 검토 패키지
 
-### Retail: Microsoft 365 Security Policy Modernization
+### 유통: Microsoft 365 보안 정책 현대화 {/* #retail-microsoft-365-security-policy-modernization */}
 
-**Challenge:** The organization needed to assess Microsoft 365 security and policy configuration across identity, access, collaboration, endpoint, data protection and Power Platform governance.
+**과제:** ID, 접근, 협업, 엔드포인트, 데이터 보호, Power Platform 거버넌스 전반의 Microsoft 365 보안·정책 구성을 평가해야 했습니다.
 
-**Approach:**
+**접근 방식:**
 
-- Map license capabilities to feasible Microsoft 365 security and management controls.
-- Review Entra ID, admin roles, guest access, authentication and Conditional Access policy posture.
-- Assess SharePoint, OneDrive, Teams and Exchange governance boundaries.
-- Define prerequisites for Entra ID join, Intune enrollment, device classification and endpoint security policy rollout.
-- Review Purview Information Protection, sensitivity labeling, DLP and Power Platform governance direction.
-- Convert findings into prioritized improvement items with prerequisite, owner, impact and validation criteria.
+- 라이선스 기능을 실제 적용 가능한 Microsoft 365 보안·관리 통제에 연결했습니다.
+- Entra ID, 관리자 역할, 게스트 접근, 인증, Conditional Access 정책 상태를 검토했습니다.
+- SharePoint, OneDrive, Teams, Exchange의 거버넌스 경계를 평가했습니다.
+- Entra ID 조인, Intune 등록, 디바이스 분류, 엔드포인트 보안 정책 배포의 선행 조건을 정의했습니다.
+- Purview Information Protection, 민감도 레이블, DLP, Power Platform 거버넌스 방향을 검토했습니다.
+- 발견 사항을 선행 조건, 소유자, 영향, 검증 기준이 있는 우선순위 개선 항목으로 바꿨습니다.
 
-**Reusable Outcome:**
+**재사용 가능한 결과물:**
 
-- Microsoft 365 license-to-capability analysis
-- identity and access policy assessment
-- collaboration governance review
-- Intune and endpoint security roadmap
-- Purview Information Protection and DLP planning guide
-- Power Platform governance checklist
-- security improvement backlog and follow-up roadmap
+- Microsoft 365 라이선스-기능 분석
+- ID·접근 정책 평가
+- 협업 거버넌스 검토
+- Intune·엔드포인트 보안 로드맵
+- Purview Information Protection·DLP 계획 가이드
+- Power Platform 거버넌스 체크리스트
+- 보안 개선 백로그와 후속 로드맵
 
-### Logistics: Exchange Online and Collaboration Modernization
+### 물류: Exchange Online과 협업 현대화 {/* #logistics-exchange-online-and-collaboration-modernization */}
 
-**Challenge:** The organization needed to modernize mail and collaboration while maintaining business continuity for distributed users.
+**과제:** 분산된 사용자의 업무 연속성을 유지하면서 메일과 협업 환경을 현대화해야 했습니다.
 
-**Approach:**
+**접근 방식:**
 
-- Run pre-assessment for source environment, mail flow, identity, security and migration constraints.
-- Build cutover planning around pilot users, coexistence, rollback and hypercare.
-- Include Exchange Online security review and administrator operating guide.
-- Document firewall, endpoint and service dependency requirements before migration.
+- 원본 환경, 메일 흐름, ID, 보안, 마이그레이션 제약을 사전 평가했습니다.
+- 파일럿 사용자, 공존, 롤백, 하이퍼케어를 중심으로 전환 계획을 세웠습니다.
+- Exchange Online 보안 검토와 관리자 운영 가이드를 포함했습니다.
+- 마이그레이션 전에 방화벽, 엔드포인트, 서비스 의존성 요구 사항을 문서화했습니다.
 
-**Reusable Outcome:**
+**재사용 가능한 결과물:**
 
-- migration pre-assessment checklist
-- migration WBS
-- cutover and rollback runbook
-- Exchange Online security review
-- administrator guide
+- 마이그레이션 사전 평가 체크리스트
+- 마이그레이션 WBS
+- 전환·롤백 런북
+- Exchange Online 보안 검토
+- 관리자 가이드
 
-### Enterprise Group: Entra ID, Intune and Device Governance
+### 대기업 그룹: Entra ID, Intune, 디바이스 거버넌스 {/* #enterprise-group-entra-id-intune-and-device-governance */}
 
-**Challenge:** The organization required consistent identity and device governance across multiple business units.
+**과제:** 여러 사업부에 걸쳐 일관된 ID·디바이스 거버넌스가 필요했습니다.
 
-**Approach:**
+**접근 방식:**
 
-- Define dynamic group, device enrollment and compliance policy standards.
-- Align Intune and Entra ID implementation with operational support ownership.
-- Prepare troubleshooting guides for enrollment errors and policy exceptions.
-- Use a policy workbook to make decisions traceable.
+- 동적 그룹, 디바이스 등록, 준수 정책 표준을 정의했습니다.
+- Intune과 Entra ID 구현을 운영 지원 소유권과 맞췄습니다.
+- 등록 오류와 정책 예외에 대한 문제 해결 가이드를 준비했습니다.
+- 정책 워크북으로 의사 결정 근거를 추적할 수 있게 했습니다.
 
-**Reusable Outcome:**
+**재사용 가능한 결과물:**
 
-- Entra ID and Intune implementation guide
-- device compliance policy matrix
-- dynamic group design
-- troubleshooting playbook
-- operations handover checklist
+- Entra ID·Intune 구현 가이드
+- 디바이스 준수 정책 매트릭스
+- 동적 그룹 설계
+- 문제 해결 플레이북
+- 운영 인수인계 체크리스트
 
-## Reference Metrics
+</ReadingSection>
 
-Use these metrics when converting project experience into executive-facing success stories:
+<ReadingSection>
+<ReadingSummary>
 
-| Metric Area | Example Measure |
+## 참조 지표 {/* #reference-metrics */}
+
+</ReadingSummary>
+
+프로젝트 경험을 경영진용 성공 사례로 정리할 때 다음 지표를 사용하세요.
+
+| 지표 영역 | 측정 예시 |
 |---|---|
-| Readiness | number of workloads assessed, risk items closed, pilot groups approved |
-| Adoption | enabled user groups, use cases prioritized, champions trained |
-| Security | Conditional Access coverage, DLP policy readiness, Defender onboarding scope |
-| Migration | migration batches completed, failed item rate, rollback readiness |
-| Governance | policy decisions recorded, exception owners assigned, operating model approved |
-| Value | license utilization, productivity scenarios validated, avoided operational risk |
+| 준비도 | 평가한 워크로드 수, 종료한 위험 항목, 승인된 파일럿 그룹 |
+| 활용 | 활성화한 사용자 그룹, 우선순위를 정한 활용 사례, 교육한 챔피언 |
+| 보안 | Conditional Access 적용 범위, DLP 정책 준비도, Defender 온보딩 범위 |
+| 마이그레이션 | 완료한 마이그레이션 배치, 실패 항목 비율, 롤백 준비도 |
+| 거버넌스 | 기록한 정책 결정, 지정한 예외 소유자, 승인된 운영 모델 |
+| 가치 | 라이선스 활용률, 검증한 생산성 시나리오, 회피한 운영 위험 |
 
-## Publishing Guidance
+</ReadingSection>
 
-When publishing these references externally:
+<ReadingSection>
+<ReadingSummary>
 
-- Do not include customer names, project code names, internal file names or commercial terms.
-- Use industry descriptors such as "manufacturing group", "regulated financial institution" or "logistics enterprise".
-- Describe concrete delivery patterns without exposing customer-specific architecture diagrams.
-- Keep the story focused on problem, approach, reusable asset and business outcome.
+## 공개 지침 {/* #publishing-guidance */}
+
+</ReadingSummary>
+
+이 참조 사례를 외부에 공개할 때는 다음을 지키세요.
+
+- 고객명, 프로젝트 코드명, 내부 파일명, 계약 조건을 포함하지 않습니다.
+- "제조 그룹", "규제 대상 금융기관", "물류 기업" 같은 업종 표현을 사용합니다.
+- 고객별 아키텍처 다이어그램을 노출하지 않고 구체적인 수행 패턴을 설명합니다.
+- 문제, 접근 방식, 재사용 산출물, 비즈니스 결과에 집중해 서술합니다.
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 검색 키워드
+
+</ReadingSummary>
 
 이 문서는 다음과 같은 검색어와 관련됩니다.
 
@@ -376,8 +453,18 @@ When publishing these references externally:
 - Copilot Studio 고객 사례
 - AI 에이전트 도입 사례
 - SOW WBS customer reference
+- Microsoft 365 고객 성공 사례
+- Microsoft 보안 고객 사례
+- Microsoft 365 마이그레이션 사례
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 컨설팅 활용 사례
+
+</ReadingSummary>
 
 이 가이드는 다음과 같은 컨설팅 상황에서 활용할 수 있습니다.
 
@@ -387,26 +474,42 @@ When publishing these references externally:
 - SOW, WBS, 위험 등록부, 운영 기준 문서 산출물 재사용
 - 고객명을 공개하지 않고 수행 업무와 공개 가능한 결과 설명
 
-## Executive Reference Model
+</ReadingSection>
 
-<div aria-label="Executive customer reference model" className="kc-outcome-grid">
+<ReadingSection>
+<ReadingSummary>
+
+## 경영진용 참조 모델 {/* #executive-reference-model */}
+
+</ReadingSummary>
+
+<div aria-label="경영진용 고객 참조 모델" className="kc-outcome-grid">
   <div className="kc-outcome-card">
-    <small>CONTEXT</small>
-    <strong>Industry and business pressure</strong>
-    <span>Explain the industry, operating environment and business challenge without revealing customer identity.</span>
+    <small>맥락</small>
+    <strong>업종과 비즈니스 압박</strong>
+    <span>고객이 누구인지 드러내지 않고 업종, 운영 환경, 비즈니스 과제를 설명합니다.</span>
   </div>
   <div className="kc-outcome-card">
-    <small>METHOD</small>
-    <strong>Architecture and delivery pattern</strong>
-    <span>Connect Microsoft capabilities, consulting workstreams, decision points and reusable delivery assets.</span>
+    <small>방법</small>
+    <strong>아키텍처와 수행 패턴</strong>
+    <span>Microsoft 기능, 컨설팅 작업 흐름, 의사 결정 지점, 재사용 가능한 수행 산출물을 연결합니다.</span>
   </div>
   <div className="kc-outcome-card">
-    <small>VALUE</small>
-    <strong>Reusable success narrative</strong>
-    <span>Separate intended outcomes from measured results, and record the measurement period and supporting evidence.</span>
+    <small>가치</small>
+    <strong>재사용 가능한 성공 사례</strong>
+    <span>기대 결과와 측정한 결과를 구분하고, 측정 기간과 근거 자료를 기록합니다.</span>
   </div>
 </div>
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
+</ReadingSummary>
+
 <BriefingCTA />
+
+</ReadingSection>

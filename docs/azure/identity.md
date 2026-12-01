@@ -1,7 +1,7 @@
 ---
 title: "Azure ID 관리"
 toc_max_heading_level: 2
-description: Azure identity architecture guide for Microsoft Entra ID, RBAC, PIM, Conditional Access, managed identities and privileged access governance.
+description: Azure에서 Microsoft Entra ID, RBAC, PIM, Conditional Access, 관리 ID로 관리자와 워크로드의 액세스를 설계하고 권한 있는 액세스를 관리하는 방법을 설명합니다.
 sidebar_label: "ID 관리"
 ---
 
@@ -19,34 +19,34 @@ sidebar_label: "ID 관리"
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
     <span className="kc-eyebrow">AZURE IDENTITY CONTROL PLANE</span>
-    <h2>Make every Azure action accountable</h2>
-    <p>Azure identity design defines who can administer, deploy, automate and operate cloud resources across platform, security and workload teams.</p>
+    <h2>모든 Azure 작업의 책임자를 분명히 합니다</h2>
+    <p>Azure ID 설계는 플랫폼, 보안, 워크로드 팀 가운데 누가 클라우드 리소스를 관리, 배포, 자동화, 운영할 수 있는지 정합니다.</p>
   </div>
-  <div aria-label="Azure identity focus" className="kc-hero-metrics">
+  <div aria-label="Azure ID 중점 영역" className="kc-hero-metrics">
     <div>
       <strong>RBAC</strong>
-      <span>Roles</span>
+      <span>역할</span>
     </div>
     <div>
       <strong>PIM</strong>
-      <span>Privilege</span>
+      <span>권한</span>
     </div>
     <div>
       <strong>CA</strong>
-      <span>Access</span>
+      <span>액세스</span>
     </div>
     <div>
       <strong>MI</strong>
-      <span>Workload</span>
+      <span>워크로드</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Azure identity design defines how users, administrators, workloads and applications access cloud resources.
+Azure ID 설계는 사용자, 관리자, 워크로드, 애플리케이션이 클라우드 리소스에 어떻게 액세스하는지 정합니다.
 
-In modern Microsoft architecture, identity is the control plane for Azure, Microsoft 365, security operations and Copilot access. A weak identity design creates risk across every workload.
+현재 Microsoft 아키텍처에서 ID는 Azure, Microsoft 365, 보안 운영, Copilot 액세스를 통제하는 기준입니다. ID 설계가 약하면 모든 워크로드에 위험이 생깁니다.
 
 ## 한국어 요약
 
@@ -74,19 +74,19 @@ Microsoft Entra의 2026년 11월 업데이트(2026-11-06)에 따르면, 조직�
 
 출처: [What's new in Microsoft Entra — November 2026](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/what%E2%80%99s-new-in-microsoft-entra-november-2026/4556457).
 
-## Business Scenario
+## 비즈니스 시나리오 {/* #business-scenario */}
 
-- Secure Azure administrator access
-- Standardize RBAC and privileged access
-- Integrate Azure workloads with Entra ID
-- Prepare landing zone governance
-- Reduce standing privilege and unmanaged accounts
+- Azure 관리자 액세스 보호
+- RBAC와 권한 있는 액세스 표준화
+- Azure 워크로드와 Entra ID 통합
+- 랜딩 존 거버넌스 준비
+- 상시 권한과 관리되지 않는 계정 축소
 
-## Architecture
+## 아키텍처 {/* #architecture */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>Identity control model</span>
-  <strong>Least privilege by design</strong>
+  <span>ID 통제 모델</span>
+  <strong>설계 단계부터 최소 권한 적용</strong>
 </div><ArchitectureFigure
   id="azure-identity-architecture"
   title="Azure ID와 접근 권한"
@@ -99,14 +99,14 @@ Microsoft Entra의 2026년 11월 업데이트(2026-11-06)에 따르면, 조직�
   ]}
 /></div>
 
-## Implementation
+## 구현 {/* #implementation */}
 
-1. Define administrative role model.
-2. Protect routine privileged accounts with MFA and Conditional Access; keep emergency access independent of policies that could block sign-in.
-3. Use PIM for routine eligible admin access; keep emergency Global Administrator assignments permanently active.
-4. Assign RBAC through groups where possible.
-5. Separate platform, security and workload responsibilities.
-6. Review service principals and managed identities.
+1. 관리자 역할 모델을 정의합니다.
+2. 평소 사용하는 권한 있는 계정은 MFA와 Conditional Access로 보호합니다. 긴급 접근 계정은 로그인을 차단할 수 있는 정책의 영향을 받지 않도록 분리합니다.
+3. 평소의 관리자 액세스는 PIM의 활성화 대상(eligible) 할당으로 운영합니다. 긴급 접근용 Global Administrator 할당은 영구 활성 상태로 유지합니다.
+4. 가능하면 RBAC는 그룹을 통해 할당합니다.
+5. 플랫폼, 보안, 워크로드 책임을 분리합니다.
+6. 서비스 주체와 관리 ID를 검토합니다.
 
 ## 긴급 접근 계정과 PIM 적용 범위
 
@@ -125,45 +125,45 @@ PIM for app roles는 애플리케이션이 정의한 역할에도 활성화 절�
 
 공식 문서에는 E7 요건이 관리자 개인에게만 적용되는지, 대상별로 필요한지에 대한 설명이 없습니다. Governance만 보유한 조직은 구매 전에 대상이 사용자인지 에이전트인지 밝히고, 해당 계약으로 앱 역할의 할당과 활성화를 모두 사용할 수 있는지 Microsoft에 확인하세요.
 
-## Security
+## 보안 {/* #security */}
 
-- Use least privilege roles.
-- Avoid permanent owner access.
-- Protect break-glass accounts.
-- Monitor risky sign-ins and role activation.
-- Review application permissions regularly.
+- 최소 권한 역할을 사용합니다.
+- 영구 Owner 액세스를 피합니다.
+- 긴급 접근(break-glass) 계정을 보호합니다.
+- 위험한 로그인과 역할 활성화를 모니터링합니다.
+- 애플리케이션 권한을 정기적으로 검토합니다.
 
-## Decision Checklist
+## 의사결정 체크리스트 {/* #decision-checklist */}
 
-| Decision | Recommended Question |
+| 결정 항목 | 확인할 질문 |
 |---|---|
-| Admin model | Which teams need platform, security or workload roles? |
-| Privileged access | Which roles require PIM activation and approval? |
-| Break-glass | How are emergency accounts protected and monitored? |
-| Workload identity | Which applications use managed identities or service principals? |
-| Access review | How often are RBAC and app permissions reviewed? |
+| 관리자 모델 | 어떤 팀에 플랫폼, 보안, 워크로드 역할이 필요합니까? |
+| 권한 있는 액세스 | 어떤 역할에 PIM 활성화와 승인이 필요합니까? |
+| 긴급 접근 | 긴급 접근 계정을 어떻게 보호하고 모니터링합니까? |
+| 워크로드 ID | 어떤 애플리케이션이 관리 ID나 서비스 주체를 사용합니까? |
+| 액세스 검토 | RBAC와 앱 권한을 얼마나 자주 검토합니까? |
 
-## Delivery Artifacts
+## 제공 산출물 {/* #delivery-artifacts */}
 
-- Azure identity target design
-- RBAC and PIM role matrix
-- Conditional Access baseline
-- Break-glass account procedure
-- Managed identity and service principal review checklist
+- Azure ID 목표 설계
+- RBAC 및 PIM 역할 매트릭스
+- Conditional Access 기본 정책
+- 긴급 접근 계정 절차
+- 관리 ID 및 서비스 주체 검토 체크리스트
 
-## Customer Success Pattern
+## 고객 적용 패턴 {/* #customer-success-pattern */}
 
-| Industry | Scenario | Pattern |
+| 산업 | 시나리오 | 패턴 |
 |---|---|---|
-| Manufacturing | Azure landing zone rollout | PIM-first admin model and subscription role separation |
-| Finance | Privileged access control | Approval-based role activation and evidence review |
-| SaaS | Cloud platform governance | Managed identity standard and app permission review |
+| 제조 | Azure 랜딩 존 배포 | PIM 우선 관리자 모델과 구독별 역할 분리 |
+| 금융 | 권한 있는 액세스 통제 | 승인 기반 역할 활성화와 증거 검토 |
+| SaaS | 클라우드 플랫폼 거버넌스 | 관리 ID 표준과 앱 권한 검토 |
 
-## Lessons Learned
+## 운영 교훈 {/* #lessons-learned */}
 
-Identity cleanup should happen before broad Azure expansion. Review RBAC and privileged access before expanding workloads, and plan how existing assignments will be migrated.
+Azure를 넓게 확장하기 전에 ID를 정리해야 합니다. 워크로드를 늘리기 전에 RBAC와 권한 있는 액세스를 검토하고, 기존 할당을 어떻게 옮길지 계획합니다.
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Azure identity and access architecture](https://learn.microsoft.com/en-us/azure/architecture/identity/identity-get-started)
 - [Microsoft Entra licensing](https://learn.microsoft.com/en-us/entra/fundamentals/licensing)
@@ -175,17 +175,19 @@ Identity cleanup should happen before broad Azure expansion. Review RBAC and pri
 - Azure privileged access
 - managed identity governance
 - Azure 권한 관리
+- Azure ID 아키텍처
+- 관리 ID 거버넌스
 
-## Validation Evidence
+## 검증 증거 {/* #validation-evidence */}
 
-| Evidence | Purpose |
+| 증거 | 목적 |
 |---|---|
-| RBAC role matrix | Confirms platform, security and workload ownership |
-| PIM activation policy | Shows approval, duration and justification requirements |
-| Break-glass test record | Records whether the tested emergency access path worked, including authentication method and test date |
-| Service principal review | Records reviewed app permissions, managed identities and unresolved access findings |
+| RBAC 역할 매트릭스 | 플랫폼, 보안, 워크로드 담당 범위를 확인합니다 |
+| PIM 활성화 정책 | 승인, 활성화 기간, 사유 입력 요건을 보여 줍니다 |
+| 긴급 접근 시험 기록 | 시험한 긴급 접근 경로가 동작했는지 인증 방법과 시험 날짜와 함께 기록합니다 |
+| 서비스 주체 검토 | 검토한 앱 권한, 관리 ID, 해결되지 않은 액세스 발견 사항을 기록합니다 |
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
 - [Azure Landing Zone](./landing-zone)
 - [Azure Landing Zone Architecture](../architecture/azure-landing-zone-architecture)

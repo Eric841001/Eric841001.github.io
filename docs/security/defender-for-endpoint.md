@@ -17,56 +17,56 @@ sidebar_label: "Defender for Endpoint"
 
 <section className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">ENDPOINT SECURITY OPERATIONS</span>
-    <h2>Turn endpoint telemetry into trusted access decisions</h2>
-    <p>Microsoft Defender for Endpoint should be designed as the device signal layer for Zero Trust, Defender XDR and Copilot readiness. The outcome is not only malware protection. The outcome is trusted device posture, incident evidence, vulnerability visibility and response ownership.</p>
+    <span className="kc-topic-hero__eyebrow">엔드포인트 보안 운영</span>
+    <h2>엔드포인트 원격 분석 데이터를 신뢰할 수 있는 접근 결정에 활용하기</h2>
+    <p>Microsoft Defender for Endpoint는 Zero Trust, Defender XDR, Copilot 준비를 위한 기기 신호 계층으로 설계합니다. 악성 코드 방어와 함께 신뢰할 수 있는 기기 상태, 인시던트 증거, 취약점 가시성과 대응 책임자를 확보하는 것이 목표입니다.</p>
     <div className="kc-topic-hero__actions">
       <a href="./defender-xdr" className="kc-topic-button kc-topic-button--primary">Defender XDR</a>
       <a href="./conditional-access" className="kc-topic-button">Conditional Access</a>
-      <a href="../knowledge-center/mde-atomic-red-team" className="kc-topic-button">Detection Validation</a>
+      <a href="../knowledge-center/mde-atomic-red-team" className="kc-topic-button">탐지 검증</a>
     </div>
   </div>
-  <div aria-label="Endpoint operating model" className="kc-factory-panel">
+  <div aria-label="엔드포인트 운영 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Endpoint Loop</span>
-      <strong>Signal ready</strong>
+      <span>엔드포인트 운영 순환</span>
+      <strong>신호 준비</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#deployment-journey" className="kc-factory-card">
         <small>01</small>
-        <strong>Onboard</strong>
-        <span>Windows, macOS, Linux, servers and privileged devices.</span>
+        <strong>온보딩</strong>
+        <span>Windows, macOS, Linux, 서버와 권한 있는 기기.</span>
       </a>
       <a href="#control-model" className="kc-factory-card">
         <small>02</small>
-        <strong>Control</strong>
-        <span>ASR, tamper protection, device groups and security baselines.</span>
+        <strong>통제</strong>
+        <span>ASR, 변조 방지, 기기 그룹과 보안 기준.</span>
       </a>
       <a href="#operations-model" className="kc-factory-card">
         <small>03</small>
-        <strong>Operate</strong>
-        <span>Alerts, device timeline, vulnerability backlog and response.</span>
+        <strong>운영</strong>
+        <span>경고, 기기 타임라인, 취약점 처리 목록과 대응.</span>
       </a>
       <a href="#evidence-and-metrics" className="kc-factory-card">
         <small>04</small>
-        <strong>Improve</strong>
-        <span>Coverage, exceptions, test evidence and executive reporting.</span>
+        <strong>개선</strong>
+        <span>적용 범위, 예외, 테스트 증거와 경영진 보고.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Endpoint risk is a business signal</strong>
-      <span>Device risk should influence administrator access, Copilot readiness, privileged operations and incident response, not sit isolated in an endpoint console.</span>
+      <strong>엔드포인트 위험은 업무 신호입니다</strong>
+      <span>기기 위험을 엔드포인트 콘솔에만 두지 말고 관리자 접근, Copilot 준비, 권한 있는 작업과 인시던트 대응 결정에 반영하세요.</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Microsoft Defender for Endpoint provides endpoint detection and response, attack surface reduction, vulnerability management and endpoint security telemetry.
+Microsoft Defender for Endpoint는 엔드포인트 탐지 및 대응(EDR), 공격 표면 감소(ASR), 취약점 관리와 엔드포인트 보안 원격 분석 데이터를 제공합니다.
 
-EDR and automated investigation are Plan 2 capabilities; verify the [Defender plan requirements](https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-defender-service-description) and server licensing separately. The [ASR rules](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview) discussed below target Windows. Do not apply the same feature checklist to macOS or Linux without checking platform support. In enterprise Microsoft 365 programs, it becomes a control input for Defender XDR, Microsoft Intune, Microsoft Entra Conditional Access and security operations.
+EDR과 자동 조사는 Plan 2 기능입니다. [Defender 플랜 요구 사항](https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-defender-service-description)과 서버 라이선스는 따로 확인하세요. 아래에서 다루는 [ASR 규칙](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview)은 Windows용입니다. 플랫폼 지원 여부를 확인하지 않고 같은 기능 체크리스트를 macOS나 Linux에 적용하지 마세요. 엔터프라이즈 Microsoft 365 프로그램에서 Defender for Endpoint는 Defender XDR, Microsoft Intune, Microsoft Entra Conditional Access와 보안 운영의 통제 입력값이 됩니다.
 
-The strongest deployment pattern is to design Defender for Endpoint as an operating model: who owns device onboarding, who approves exceptions, how ASR rules move from audit to block, how incidents are escalated, and how endpoint risk affects access decisions.
+Defender for Endpoint는 운영 모델로 설계할 때 효과가 가장 큽니다. 기기 온보딩 담당자, 예외 승인자, ASR 규칙을 감사에서 차단으로 옮기는 방식, 인시던트 에스컬레이션 경로, 엔드포인트 위험이 접근 결정에 반영되는 방식을 정하세요.
 
 ## 한국어 요약
 
@@ -109,44 +109,44 @@ Defender 포털의 소프트웨어 목록에서 앱을 열고 **Software evidenc
 
 근거: [Defender for Endpoint 10월 변경 사항](https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint#october-2026), [Microsoft Store 앱의 취약점 평가 범위와 확인 방법](https://learn.microsoft.com/en-us/defender-vulnerability-management/tvm-software-inventory#microsoft-store-applications).
 
-## Control Model
+## 통제 모델 {/* #control-model */}
 
 <div className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-  <small>Protection</small>
-  <strong>Next-generation protection</strong>
-  <span>Cloud-delivered protection, tamper protection, antivirus policy and security intelligence updates.</span>
+  <small>보호</small>
+  <strong>차세대 보호</strong>
+  <span>클라우드 제공 보호, 변조 방지, 백신 정책과 보안 인텔리전스 업데이트.</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Reduction</small>
+  <small>감소</small>
   <strong>Attack Surface Reduction</strong>
-  <span>Use audit or pilot options supported by each protection feature and operating system before broad enforcement.</span>
+  <span>전면 적용 전에 보호 기능과 운영 체제별로 지원되는 감사·파일럿 옵션을 사용합니다.</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Detection</small>
+  <small>탐지</small>
   <strong>Endpoint Detection and Response</strong>
-  <span>Device timeline, alert evidence, investigation package, process tree and incident context.</span>
+  <span>기기 타임라인, 경고 증거, 조사 패키지, 프로세스 트리와 인시던트 정보.</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Exposure</small>
-  <strong>Vulnerability management</strong>
-  <span>Software inventory, exposure score, remediation backlog and risk-based patch prioritization.</span>
+  <small>노출</small>
+  <strong>취약점 관리</strong>
+  <span>소프트웨어 인벤토리, 노출 점수, 조치 대기 목록과 위험 기반 패치 우선순위.</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Access</small>
-  <strong>Device risk integration</strong>
-  <span>Use device risk and compliance with Conditional Access for privileged and sensitive workloads.</span>
+  <small>접근</small>
+  <strong>기기 위험 연동</strong>
+  <span>권한 있는 워크로드와 민감한 워크로드에는 기기 위험과 준수 상태를 Conditional Access와 함께 사용합니다.</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Operations</small>
-  <strong>SOC handover</strong>
-  <span>Define alert routing, escalation, isolation approval, evidence capture and incident closure.</span>
+  <small>운영</small>
+  <strong>SOC 인계</strong>
+  <span>경고 라우팅, 에스컬레이션, 격리 승인, 증거 수집과 인시던트 종료 절차를 정합니다.</span>
 </div>
 </div>
 
-### How device risk reaches Conditional Access
+### 기기 위험이 Conditional Access에 반영되는 방식 {/* #how-device-risk-reaches-conditional-access */}
 
-For device-based access control, connect Defender for Endpoint to Intune, onboard the devices and assign an Intune compliance policy with a machine-risk threshold. Conditional Access then requires the device to be marked as compliant; onboarding alone does not create that access policy. This documented risk-based compliance workflow supports Windows, Android and iOS/iPadOS. Do not assume that macOS or Linux onboarding provides the same compliance integration. See [integration and supported platforms](https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/configure-integration#create-and-assign-compliance-policy-to-set-device-risk-level).
+기기 기반 접근 통제를 하려면 Defender for Endpoint를 Intune에 연결하고 기기를 온보딩한 뒤, 컴퓨터 위험 임계값을 설정한 Intune 준수 정책을 할당합니다. 그다음 Conditional Access에서 기기가 준수 상태로 표시되어야 접근을 허용하도록 요구합니다. 온보딩만으로는 이 접근 정책이 만들어지지 않습니다. 문서화된 위험 기반 준수 절차는 Windows, Android, iOS/iPadOS를 지원합니다. macOS나 Linux를 온보딩해도 같은 준수 연동이 제공된다고 가정하지 마세요. [연동 방법과 지원 플랫폼](https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/configure-integration#create-and-assign-compliance-policy-to-set-device-risk-level) 문서를 참고하세요.
 
 ### ASR 적용 전 확인할 조건 {/* #asr-enforcement-prerequisites */}
 

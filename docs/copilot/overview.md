@@ -140,7 +140,7 @@ Microsoft는 2026년 7월 9일 Microsoft 365 Copilot에 GPT-5.6을 발표하며,
 
 ## 2026 Copilot Studio 업데이트 {/* #2026-copilot-studio-update */}
 
-Copilot Studio는 챗봇 제작 도구가 아니라 기업용 에이전트 플랫폼으로 다뤄야 합니다. 계획에는 새 에이전트 환경, Work IQ, 스킬, 메모리, 컴퓨터 사용, 에이전트 목록, Microsoft Entra 에이전트 ID, 에이전트 간 연결, Copilot Credit 예측을 포함하세요.
+Copilot Studio 도입 계획은 기업용 에이전트 운영을 기준으로 세우세요. 새 에이전트는 Microsoft Copilot harness를 기반으로 하며, 2026년 10월부터 이 harness로 만든 새 에이전트에는 Work IQ가 기본으로 추가됩니다. 계획에는 Microsoft Copilot harness와 standard harness의 차이, Work IQ, 스킬, 메모리, 컴퓨터 사용, 에이전트 목록, Microsoft Entra 에이전트 ID, 에이전트 간 연결, Copilot Credit 예측을 포함하세요.
 
 <div aria-label="Copilot Studio 계획 모델" className="kc-operating-model">
   <div className="kc-operating-stage">
@@ -308,7 +308,7 @@ Microsoft 365 Copilot을 도입하기 전에 자료의 공유 권한, 보안 정
 
 사용자 교육과 지원, 비용 관리와 성과 측정 방법을 정한 뒤 시범 적용합니다. Copilot Studio나 Cowork로 업무를 넓힐 때는 각각의 권한과 과금 조건을 다시 확인하세요.
 
-현재 모델 안내는 [최신 모델 제공 기록](./official-update-catchup-2026-10.md#model-availability)을 기준으로 확인하세요. 9월 30일 발표된 GPT-6.1 Sol·Claude Sonnet 5.5도 앱별 배포 일정·라이선스·조직 정책이 다르므로 실제 사용자 화면과 함께 검증해야 합니다. 위 7월 GPT-5.6 섹션은 당시 발표를 보존한 기록입니다.
+현재 모델 안내는 [최신 모델 제공 기록](./official-update-catchup-2026-10.md#model-availability)을 기준으로 확인하세요. 11월 20일 발표된 GPT-6.2 Sol·Astra와 11월 11일부터 Copilot Cowork·Copilot Studio의 자격 사용자에게 순차 배포 중인 Claude Fable 5.2, 9월 30일 발표된 GPT-6.1 Sol·Claude Sonnet 5.5는 앱별 배포 일정·라이선스·조직 정책이 다르므로 실제 사용자 화면과 함께 확인하세요. 자세한 조건은 [GPT-6.2 Sol·Astra](./official-update-catchup-2026-10.md#gpt-6-2-sol-astra)와 [Claude Fable 5.2](./official-update-catchup-2026-10.md#claude-fable-5-2) 항목에 있습니다. 위 7월 GPT-5.6 섹션은 당시 발표를 보존한 기록입니다.
 
 Copilot Studio와 M365 Agents를 배포할 때는 에이전트 목록과 담당자, 변경·폐기 절차, 비용과 모니터링 기준을 정합니다. Copilot Cowork처럼 장기 실행 업무로 확장될수록 승인, 책임자, 비용 통제, 품질 측정이 더 중요해집니다.
 

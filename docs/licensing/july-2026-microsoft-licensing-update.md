@@ -1,80 +1,80 @@
 ---
 id: july-2026-microsoft-licensing-update
 title: "Microsoft 라이선스 기능 변경"
-description: Microsoft licensing feature update guide for Microsoft 365, Office 365 E3, Microsoft 365 E3, Defender, Purview, Copilot Studio and service plan validation.
+description: Microsoft 365, Office 365 E3, Microsoft 365 E3, Defender, Purview, Copilot Studio의 포함 기능 변경을 서비스 플랜 기준으로 확인하고 아키텍처 결정에 반영하는 방법을 정리합니다.
 sidebar_label: "라이선스 변경 사항"
 toc_max_heading_level: 2
 ---
 
 # Microsoft 라이선스 기능 변경
 
-<section aria-label="Microsoft licensing feature update hero" className="kc-topic-hero">
+<section aria-label="Microsoft 라이선스 기능 변경 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">2026 Licensing Feature Review</span>
-    <h2>Validate included service plans before making architecture assumptions</h2>
-    <p>Feature updates should be translated into service plan validation, control mapping, security baseline decisions, Copilot readiness and operational roadmap changes.</p>
-    <div aria-label="Licensing feature update signals" className="kc-hero-signal-row">
+    <span className="kc-topic-hero__eyebrow">2026 라이선스 기능 검토</span>
+    <h2>아키텍처를 가정하기 전에 포함된 서비스 플랜을 확인하세요</h2>
+    <p>기능 변경 사항을 서비스 플랜 확인, 통제 매핑, 보안 기준선 결정, Copilot 준비도와 운영 로드맵 변경으로 옮겨 정리합니다.</p>
+    <div aria-label="라이선스 기능 변경 신호" className="kc-hero-signal-row">
       <span>SKU</span>
-      <span>Plans</span>
-      <span>Controls</span>
-      <span>Roadmap</span>
+      <span>플랜</span>
+      <span>통제</span>
+      <span>로드맵</span>
     </div>
   </div>
-  <div aria-label="Licensing feature update model" className="kc-factory-panel">
+  <div aria-label="라이선스 기능 변경 검토 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Feature Review</span>
-      <strong>Service-plan first</strong>
+      <span>기능 검토</span>
+      <strong>서비스 플랜 우선</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#feature-change-watch" className="kc-factory-card">
         <small>01</small>
-        <strong>Watch</strong>
-        <span>Office 365 E3, Microsoft 365 E3, Defender, Purview, Entra, Intune and Copilot Studio.</span>
+        <strong>확인 대상</strong>
+        <span>Office 365 E3, Microsoft 365 E3, Defender, Purview, Entra, Intune, Copilot Studio.</span>
       </a>
       <a href="#why-sku-names-are-not-enough" className="kc-factory-card">
         <small>02</small>
-        <strong>Validate</strong>
-        <span>SKU name, string ID, Graph ID and enabled service plans.</span>
+        <strong>검증</strong>
+        <span>SKU 이름, 문자열 ID, Graph ID와 활성화된 서비스 플랜.</span>
       </a>
       <a href="#e3-review-pattern" className="kc-factory-card">
         <small>03</small>
-        <strong>Review</strong>
-        <span>Confirm whether E3 means Office 365 E3 or Microsoft 365 E3.</span>
+        <strong>검토</strong>
+        <span>E3가 Office 365 E3인지 Microsoft 365 E3인지 확인합니다.</span>
       </a>
       <a href="../toolkit/license-advisor" className="kc-factory-card">
         <small>04</small>
-        <strong>Decide</strong>
-        <span>Map capability to architecture, risk and phased rollout.</span>
+        <strong>결정</strong>
+        <span>기능을 아키텍처, 위험과 단계별 배포 계획에 연결합니다.</span>
       </a>
     </div>
   </div>
 </section>
 
-<div aria-label="July 2026 licensing licensing decision cards" className="kc-outcome-grid">
+<div aria-label="2026년 7월 라이선스 결정 카드" className="kc-outcome-grid">
   <div className="kc-outcome-card">
-    <small>PERSONA</small>
-    <strong>License change impact</strong>
-    <span>Start from which user groups benefit from changed capabilities or included security features.</span>
+    <small>대상 사용자</small>
+    <strong>라이선스 변경 영향</strong>
+    <span>변경된 기능이나 포함된 보안 기능으로 어떤 사용자 그룹이 혜택을 받는지부터 확인합니다.</span>
   </div>
   <div className="kc-outcome-card">
-    <small>CAPABILITY</small>
-    <strong>Feature readiness</strong>
-    <span>Validate feature availability, prerequisites, admin controls and operational impact before messaging.</span>
+    <small>기능</small>
+    <strong>기능 준비도</strong>
+    <span>안내하기 전에 기능 제공 여부, 전제 조건, 관리자 설정과 운영 영향을 확인합니다.</span>
   </div>
   <div className="kc-outcome-card">
-    <small>DECISION</small>
-    <strong>Update roadmap</strong>
-    <span>Convert licensing updates into backlog changes, enablement plan and executive guidance.</span>
+    <small>결정</small>
+    <strong>로드맵 갱신</strong>
+    <span>라이선스 변경을 백로그 변경, 활성화 계획과 경영진 안내로 정리합니다.</span>
   </div>
 </div>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Microsoft licensing decisions should be reviewed as a feature entitlement and control-mapping exercise.
+Microsoft 라이선스 결정은 기능 사용 권한과 통제 매핑을 점검하는 작업으로 검토해야 합니다.
 
-The important question is not "how much did the SKU change?" The important question is "which capabilities are actually included, which service plans are enabled, and which security or AI controls can now be designed without an additional product assumption?"
+"SKU 가격이 얼마나 바뀌었는가?"보다 "실제로 어떤 기능이 포함되어 있고, 어떤 서비스 플랜이 활성화되어 있으며, 추가 제품을 가정하지 않고도 설계할 수 있는 보안·AI 통제는 무엇인가?"를 먼저 물어야 합니다.
 
-This is especially important when comparing Office 365 E3, Microsoft 365 E3, Microsoft 365 E5, Microsoft 365 E7, Microsoft Defender, Microsoft Purview, Microsoft Entra, Intune, Microsoft 365 Copilot and Copilot Studio.
+Office 365 E3, Microsoft 365 E3, Microsoft 365 E5, Microsoft 365 E7, Microsoft Defender, Microsoft Purview, Microsoft Entra, Intune, Microsoft 365 Copilot, Copilot Studio를 비교할 때 특히 중요합니다.
 
 ## 한국어 요약
 
@@ -147,151 +147,153 @@ Partner Center의 2026년 11월 25일 공지(Ignite recap: AI Business Solutions
 
 E7에는 E5의 기능과 Microsoft 365 Copilot·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. [Microsoft 공식 비교](https://learn.microsoft.com/en-us/microsoft-365/copilot/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요. E5+Copilot에는 Entra Suite·Agent 365 전체가 자동으로 포함되지 않습니다. 기존 구독과 겹치는 기능을 먼저 확인하고 [Copilot Credits 사용량 요금](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits)을 별도로 계산하세요.
 
-## Feature Change Watch
+## 기능 변경 확인 항목 {/* #feature-change-watch */}
 
-| Area | What To Check | Architecture Impact |
+| 영역 | 확인할 내용 | 아키텍처 영향 |
 |---|---|---|
-| Office 365 E3 vs Microsoft 365 E3 | service plans included and enabled | same "E3" label can mean different security and device control capability |
+| Office 365 E3와 Microsoft 365 E3 | 포함되어 활성화된 서비스 플랜 | 같은 "E3"라도 보안과 기기 통제 기능이 다를 수 있음 |
 | E3·E5·E7 비교 | E7의 E5·Copilot·Entra Suite·Agent 365 포함 범위 | 개별 구독과 묶음의 중복 및 총비용 비교 |
-| Defender for Office 365 Plan 1 | Safe Links, Safe Attachments, anti-phishing, real-time detections | email and collaboration security baseline may be stronger than assumed |
-| Defender for Office 365 Plan 2 | Threat Explorer, AIR, attack simulation, advanced investigation | SOC and response automation design changes |
-| Purview capability | information protection, audit, DLP, retention, eDiscovery | compliance architecture depends on enabled service plans |
-| Entra capability | P1/P2, Conditional Access, identity governance, privileged identity | identity control mapping must follow actual entitlement |
-| Intune and endpoint | MDM, app protection, compliance, Defender integration | endpoint governance depends on Microsoft 365 plan family |
-| Copilot Studio | tenant license, user license, Copilot Credits, agent capacity | agent program must include maker access and consumption governance |
+| Defender for Office 365 Plan 1 | Safe Links, Safe Attachments, 피싱 방지, 실시간 탐지 | 메일·협업 보안 기준선이 예상보다 강할 수 있음 |
+| Defender for Office 365 Plan 2 | Threat Explorer, AIR, 공격 시뮬레이션, 고급 조사 | SOC와 대응 자동화 설계가 달라짐 |
+| Purview 기능 | 정보 보호, 감사, DLP, 보존, eDiscovery | 규정 준수 아키텍처는 활성화된 서비스 플랜에 따라 달라짐 |
+| Entra 기능 | P1/P2, 조건부 액세스, ID 거버넌스, 권한 있는 ID | ID 통제 매핑은 실제 사용 권한을 따라야 함 |
+| Intune과 엔드포인트 | MDM, 앱 보호, 규정 준수, Defender 통합 | 엔드포인트 거버넌스는 Microsoft 365 플랜 계열에 따라 달라짐 |
+| Copilot Studio | 테넌트 라이선스, 사용자 라이선스, Copilot Credits, 에이전트 용량 | 에이전트 프로그램에 제작자 접근과 사용량 거버넌스를 포함해야 함 |
 
-## Why SKU Names Are Not Enough
+## SKU 이름만으로 부족한 이유 {/* #why-sku-names-are-not-enough */}
 
-The Microsoft 365 admin center, PowerShell and Microsoft Graph can show the same product using different identifiers.
+Microsoft 365 관리 센터, PowerShell과 Microsoft Graph는 같은 상품을 서로 다른 식별자로 표시할 수 있습니다.
 
-For example, Office 365 E3 can appear as a friendly product name, as the `ENTERPRISEPACK` string ID, or as a GUID in Graph. The real design work starts when the architect reviews the service plans included in that SKU and confirms whether the required service plans are enabled for the target users.
+예를 들어 Office 365 E3는 표시용 상품명, `ENTERPRISEPACK` 문자열 ID, Graph의 GUID로 각각 나타날 수 있습니다. 실제 설계는 아키텍트가 해당 SKU에 포함된 서비스 플랜을 검토하고, 필요한 서비스 플랜이 대상 사용자에게 활성화되어 있는지 확인하는 데서 시작합니다.
 
-## E3 Review Pattern
+## E3 검토 방법 {/* #e3-review-pattern */}
 
-Use this pattern when a customer says they have "E3".
+고객이 "E3를 쓴다"고 말할 때 다음 질문으로 확인하세요.
 
-| Question | Why It Matters |
+| 질문 | 중요한 이유 |
 |---|---|
-| Is it Office 365 E3 or Microsoft 365 E3? | Microsoft 365 E3 adds identity, device management and endpoint security capabilities. Office 365 E3 also includes email security, including Defender for Office 365 Plan 1 under the 2026 commercial packaging update. |
-| Which service plans are enabled? | A purchased license does not guarantee every service plan is enabled for every user. |
-| Is Defender for Office 365 Plan 1 included or separately licensed? | Email security architecture changes if Safe Links, Safe Attachments and impersonation protection are available. |
-| Is Microsoft Defender for Endpoint Plan 1 included? | Endpoint protection baseline changes if MDE P1 capability is available. |
-| Which Purview features are available? | DLP, retention, audit and information protection depend on actual plan capability. |
-| Are add-ons overlapping with bundled capability? | Some add-ons may no longer be needed if the bundled entitlement already covers the control. |
+| Office 365 E3인가, Microsoft 365 E3인가? | Microsoft 365 E3에는 ID, 기기 관리, 엔드포인트 보안 기능이 추가됩니다. Office 365 E3에도 메일 보안이 포함되며, 2026년 상용 패키지 개편으로 Defender for Office 365 Plan 1이 들어갑니다. |
+| 어떤 서비스 플랜이 활성화되어 있는가? | 라이선스를 구매했다고 해서 모든 사용자에게 모든 서비스 플랜이 활성화되는 것은 아닙니다. |
+| Defender for Office 365 Plan 1이 포함되어 있는가, 별도 라이선스인가? | Safe Links, Safe Attachments와 가장(impersonation) 보호를 쓸 수 있으면 메일 보안 아키텍처가 달라집니다. |
+| Microsoft Defender for Endpoint Plan 1이 포함되어 있는가? | MDE P1 기능을 쓸 수 있으면 엔드포인트 보호 기준선이 달라집니다. |
+| 어떤 Purview 기능을 쓸 수 있는가? | DLP, 보존, 감사와 정보 보호는 실제 플랜 기능에 따라 달라집니다. |
+| 추가 기능이 묶음에 포함된 기능과 겹치는가? | 묶음 사용 권한이 이미 해당 통제를 제공하면 일부 추가 기능은 더 이상 필요 없을 수 있습니다. |
 
-## Defender Feature Decision
+## Defender 기능 판단 {/* #defender-feature-decision */}
 
-| Capability Layer | Practical Meaning |
+| 기능 계층 | 실무상 의미 |
 |---|---|
-| Built-in security for cloud mailboxes | baseline anti-malware, anti-spam, anti-phishing, quarantine, submissions, message trace |
-| Defender for Office 365 Plan 1 | Safe Links, Safe Attachments, impersonation protection, real-time detections, user tags and Teams protection features |
-| Defender for Office 365 Plan 2 | Threat Explorer, attack simulation training, Threat Trackers, AIR and advanced hunting/investigation patterns |
+| 클라우드 사서함 기본 보안 | 기본 맬웨어 방지, 스팸 방지, 피싱 방지, 격리, 제출, 메시지 추적 |
+| Defender for Office 365 Plan 1 | Safe Links, Safe Attachments, 가장 보호, 실시간 탐지, 사용자 태그와 Teams 보호 기능 |
+| Defender for Office 365 Plan 2 | Threat Explorer, 공격 시뮬레이션 교육, Threat Trackers, AIR, 고급 헌팅·조사 |
 
-## Copilot Studio Licensing And Feature Shift
+## Copilot Studio 라이선스와 기능 변화 {/* #copilot-studio-licensing-and-feature-shift */}
 
-Copilot Studio should be reviewed across two dimensions:
+Copilot Studio는 두 가지 관점에서 검토하세요.
 
-1. Maker access: tenant license and Copilot Studio User License.
-2. Runtime and scale: Copilot Credits, agent type, orchestration, knowledge, tools and the applicable billing plan. The linked maker/tenant licensing procedure applies to the **standard harness**; verify the separate billing and access model for the new Microsoft Copilot harness experience.
+1. 제작자 접근: 테넌트 라이선스와 Copilot Studio User License.
+2. 런타임과 규모: Copilot Credits, 에이전트 유형, 오케스트레이션, 지식, 도구와 적용되는 과금 플랜. 링크한 제작자·테넌트 라이선스 절차는 **standard harness**에 적용됩니다. 새 Microsoft Copilot harness 환경은 별도의 과금·접근 모델을 확인하세요.
 
-The platform itself has also changed. New agent experience, Work IQ, reusable skills, memory, computer use, agent inventory, Entra agent identities, A2A and automated evaluations now affect governance design.
+플랫폼도 바뀌었습니다. 새 에이전트 환경, Work IQ, 재사용 가능한 스킬, 메모리, 컴퓨터 사용(computer use), 에이전트 인벤토리, Entra 에이전트 ID, A2A와 자동 평가가 이제 거버넌스 설계에 영향을 줍니다.
 
-## Recommended License Architecture
+## 권장 라이선스 아키텍처 {/* #recommended-license-architecture */}
 
-<div aria-label="Recommended license architecture" className="kc-journey-map">
+<div aria-label="권장 라이선스 아키텍처" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Recommended License Architecture</span>
-    <strong>SKU name to target architecture</strong>
+    <span>권장 라이선스 아키텍처</span>
+    <strong>SKU 이름에서 목표 아키텍처까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>SKU Name</strong>
-      <span>Friendly product name, string ID or Graph identifier.</span>
+      <strong>SKU 이름</strong>
+      <span>표시용 상품명, 문자열 ID 또는 Graph 식별자.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Service Plans</strong>
-      <span>Included service plans, prerequisites and plan-level capability.</span>
+      <strong>서비스 플랜</strong>
+      <span>포함된 서비스 플랜, 전제 조건과 플랜별 기능.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Enabled Per User</strong>
-      <span>Assigned users, disabled service plans and actual availability.</span>
+      <strong>사용자별 활성화</strong>
+      <span>할당된 사용자, 비활성화된 서비스 플랜과 실제 사용 가능 여부.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Control Mapping</strong>
-      <span>Identity, endpoint, mail, data, audit, Copilot and agent controls.</span>
+      <strong>통제 매핑</strong>
+      <span>ID, 엔드포인트, 메일, 데이터, 감사, Copilot과 에이전트 통제.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Target Architecture</strong>
-      <span>Baseline design, add-on decision, rollout plan and governance model.</span>
+      <strong>목표 아키텍처</strong>
+      <span>기준 설계, 추가 기능 결정, 배포 계획과 거버넌스 모델.</span>
     </div>
   </div>
 </div>
 
-## Review Checklist
+## 검토 체크리스트 {/* #review-checklist */}
 
-- Export subscribed SKU and service plan information from Microsoft 365 admin center, PowerShell or Microsoft Graph.
-- Confirm whether the customer means Office 365 E3, Microsoft 365 E3, Microsoft 365 E5, Microsoft 365 E7, Business Premium or add-on bundles.
-- Review service plan enabled state for representative user groups.
-- Map Defender, Purview, Entra ID, Intune and Copilot capabilities to required security controls.
-- Identify add-ons that duplicate bundled capability.
-- Identify missing features that block the target architecture.
-- Confirm Copilot Studio maker licensing, tenant licensing and consumption governance.
-- Document the final license-to-control matrix for CIO/CISO/CFO review.
+- Microsoft 365 관리 센터, PowerShell 또는 Microsoft Graph에서 구독 SKU와 서비스 플랜 정보를 내보냅니다.
+- 고객이 말하는 상품이 Office 365 E3, Microsoft 365 E3, Microsoft 365 E5, Microsoft 365 E7, Business Premium, 추가 기능 묶음 중 무엇인지 확인합니다.
+- 대표 사용자 그룹별로 서비스 플랜 활성화 상태를 검토합니다.
+- Defender, Purview, Entra ID, Intune과 Copilot 기능을 필요한 보안 통제에 매핑합니다.
+- 묶음 기능과 중복되는 추가 기능을 찾습니다.
+- 목표 아키텍처를 막는 누락 기능을 찾습니다.
+- Copilot Studio 제작자 라이선스, 테넌트 라이선스와 사용량 거버넌스를 확인합니다.
+- CIO/CISO/CFO 검토용으로 최종 라이선스·통제 매트릭스를 문서화합니다.
 
-## Customer Success Pattern
+## 고객 적용 패턴 {/* #customer-success-pattern */}
 
-| Industry | Situation | Practical Pattern |
+| 산업 | 상황 | 실무 패턴 |
 |---|---|---|
-| Finance | strong email security and audit requirement | verify Defender for Office 365 Plan 1/Plan 2, audit and Purview entitlement before recommending add-ons |
-| Manufacturing | office, plant and frontline user mix | separate Office 365 E3, Microsoft 365 E3, frontline and privileged admin groups |
-| Retail | broad user base with cost sensitivity | remove duplicate add-ons only after confirming bundled service plans are enabled |
-| SaaS | external collaboration and data protection | map Entra, Defender, Purview and DLP controls to actual service plans |
-| Enterprise AI | Copilot Studio and agent scale-out | combine maker license, tenant capacity, Copilot Credits and agent governance model |
+| 금융 | 메일 보안과 감사 요구가 높음 | 추가 기능을 권하기 전에 Defender for Office 365 Plan 1/Plan 2, 감사와 Purview 사용 권한을 확인 |
+| 제조 | 사무직, 공장, 현장 근무자가 섞여 있음 | Office 365 E3, Microsoft 365 E3, 현장 근무자와 권한 있는 관리자 그룹을 구분 |
+| 유통 | 사용자 수가 많고 비용에 민감함 | 묶음 서비스 플랜이 활성화된 것을 확인한 뒤에만 중복 추가 기능을 제거 |
+| SaaS | 외부 협업과 데이터 보호 | Entra, Defender, Purview와 DLP 통제를 실제 서비스 플랜에 매핑 |
+| 기업 AI | Copilot Studio와 에이전트 확산 | 제작자 라이선스, 테넌트 용량, Copilot Credits와 에이전트 거버넌스 모델을 함께 설계 |
 
-## Common Mistakes
+## 흔한 실수 {/* #common-mistakes */}
 
-| Mistake | Better Approach |
+| 실수 | 개선 방법 |
 |---|---|
-| Comparing only SKU names | compare service plans and enabled states |
-| Treating E3 as one universal capability set | distinguish Office 365 E3, Microsoft 365 E3 and add-on bundles |
-| Assuming purchased means enabled | verify user-level service plan enablement |
-| Recommending add-ons before entitlement review | check bundled features first |
-| Ignoring Copilot Studio runtime consumption | forecast Copilot Credits and the applicable usage-based charges before scale-out |
-| Treating Defender Plan 1 and Plan 2 as similar | separate prevention/detection from advanced investigation and automation |
+| SKU 이름만 비교 | 서비스 플랜과 활성화 상태를 비교 |
+| E3를 하나의 공통 기능 묶음으로 취급 | Office 365 E3, Microsoft 365 E3와 추가 기능 묶음을 구분 |
+| 구매하면 활성화된다고 가정 | 사용자별 서비스 플랜 활성화를 확인 |
+| 사용 권한 검토 전에 추가 기능 권고 | 묶음 기능부터 확인 |
+| Copilot Studio 런타임 사용량 무시 | 확산 전에 Copilot Credits와 적용되는 사용량 요금을 예측 |
+| Defender Plan 1과 Plan 2를 비슷하게 취급 | 예방·탐지와 고급 조사·자동화를 구분 |
 
-## Recommended Next Steps
+## 권장 다음 단계 {/* #recommended-next-steps */}
 
-1. Build a service plan inventory.
-2. Identify the customer's actual E3/E5/E7/Business Premium mix and separately purchased Copilot, Entra and Agent 365 subscriptions.
-3. Map each required control to an included or missing feature.
-4. Validate Defender, Purview, Entra and Intune entitlement before add-on recommendations.
-5. Update Copilot Studio governance for new agent experience, Work IQ, skills, memory, computer use, A2A, agent inventory and Entra agent identities.
-6. Produce an executive license-to-control matrix.
+1. 서비스 플랜 인벤토리를 만듭니다.
+2. 고객의 실제 E3/E5/E7/Business Premium 구성과 별도로 구매한 Copilot, Entra, Agent 365 구독을 파악합니다.
+3. 필요한 통제마다 포함 기능인지 누락 기능인지 매핑합니다.
+4. 추가 기능을 권하기 전에 Defender, Purview, Entra, Intune 사용 권한을 확인합니다.
+5. 새 에이전트 환경, Work IQ, 스킬, 메모리, 컴퓨터 사용, A2A, 에이전트 인벤토리와 Entra 에이전트 ID를 반영해 Copilot Studio 거버넌스를 갱신합니다.
+6. 경영진용 라이선스·통제 매트릭스를 작성합니다.
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Microsoft 365 and Office 365 plan options](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-plan-options)
 - [Product names and service plan identifiers for licensing](https://learn.microsoft.com/en-us/entra/identity/users/licensing-service-plan-reference)
 - [Microsoft Defender for Office 365 overview](https://learn.microsoft.com/en-us/defender-office-365/mdo-about)
 - [Copilot Studio licensing and access](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing)
 - [What's new in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new)
-## Related Pages
+## 관련 페이지 {/* #related-pages */}
 
-- [Licensing Overview](./overview)
-- [Microsoft 365 Licensing](../microsoft365/licensing)
+- [라이선스 개요](./overview)
+- [Microsoft 365 라이선스](../microsoft365/licensing)
 - [E3·E5·E7 비교](./e3-vs-e5)
-- [Copilot ROI Framework](../copilot/roi-framework)
-- [Copilot Studio 2026 Platform Update](../copilot/copilot-studio-2026-platform-update)
+- [Copilot ROI 프레임워크](../copilot/roi-framework)
+- [Copilot Studio 2026 플랫폼 업데이트](../copilot/copilot-studio-2026-platform-update)
 
 ## 검색 키워드
 
 - July 2026 Microsoft licensing
+- 2026년 7월 Microsoft 라이선스
 - Microsoft 365 licensing update
+- Microsoft 365 라이선스 업데이트
 - Defender Plan 1
 - M365 license feature update
 - Microsoft 라이선스 변경

@@ -1,7 +1,7 @@
 ---
 id: enterprise-ai-adoption-program
 title: "기업 AI 도입 프로그램"
-description: "Enterprise AI Adoption Program - The Enterprise AI Adoption Program turns Copilot, Copilot Studio and AI agent initiatives into a governed business..."
+description: "Copilot, Copilot Studio, AI 에이전트 과제를 업무 시나리오, 준비 상태, 파일럿, 거버넌스, 확산 단계로 나눠 관리하는 기업 AI 도입 프로그램을 설명합니다."
 sidebar_label: "AI 도입 프로그램"
 sidebar_position: 5
 toc_max_heading_level: 2
@@ -9,87 +9,87 @@ toc_max_heading_level: 2
 
 # 기업 AI 도입 프로그램
 
-<section aria-label="Enterprise AI Adoption Program hero" className="kc-topic-hero kc-topic-hero--agent kc-topic-hero--compact-agent">
+<section aria-label="기업 AI 도입 프로그램 소개" className="kc-topic-hero kc-topic-hero--agent kc-topic-hero--compact-agent">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Enterprise AI Adoption Program</span>
-    <h2>Turn Copilot and agents into a governed business transformation program</h2>
-    <p>The program connects leadership intent, business scenarios, readiness, pilot, Agent portfolio, change management and measurable scale into one operating model.</p>
-    <div aria-label="Enterprise AI adoption signals" className="kc-hero-signal-row">
-      <span>Scenario</span>
-      <span>Readiness</span>
-      <span>Agents</span>
-      <span>Scale</span>
+    <span className="kc-topic-hero__eyebrow">기업 AI 도입 프로그램</span>
+    <h2>Copilot과 에이전트 도입을 거버넌스가 있는 업무 혁신 프로그램으로 운영하세요</h2>
+    <p>경영진의 목표, 업무 시나리오, 준비 상태, 파일럿, 에이전트 포트폴리오, 변화 관리, 측정 가능한 확산을 하나의 운영 모델로 연결합니다.</p>
+    <div aria-label="기업 AI 도입 단계" className="kc-hero-signal-row">
+      <span>시나리오</span>
+      <span>준비 상태</span>
+      <span>에이전트</span>
+      <span>확산</span>
     </div>
   </div>
-  <div aria-label="Enterprise AI Adoption Program model" className="kc-factory-panel">
+  <div aria-label="기업 AI 도입 프로그램 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Program Flow</span>
-      <strong>Adoption-first</strong>
+      <span>프로그램 흐름</span>
+      <strong>도입 중심</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#target-customers" className="kc-factory-card">
         <small>01</small>
-        <strong>Demand</strong>
-        <span>Leadership asks how AI should be used in real work.</span>
+        <strong>수요</strong>
+        <span>경영진이 실제 업무에 AI를 어떻게 쓸지 묻습니다.</span>
       </a>
       <a href="#adoption-framework" className="kc-factory-card">
         <small>02</small>
-        <strong>Readiness</strong>
-        <span>Identity, data, security, licensing and support model.</span>
+        <strong>준비 상태</strong>
+        <span>ID, 데이터, 보안, 라이선스, 지원 체계</span>
       </a>
       <a href="#ai-use-case-portfolio" className="kc-factory-card">
         <small>03</small>
-        <strong>Portfolio</strong>
-        <span>Copilot, Copilot Studio, M365 Agents and human review.</span>
+        <strong>포트폴리오</strong>
+        <span>Copilot, Copilot Studio, M365 Agents, 사람의 검토</span>
       </a>
       <a href="#operating-model" className="kc-factory-card">
         <small>04</small>
-        <strong>Operate</strong>
-        <span>Champions, governance, cost control and KPI reporting.</span>
+        <strong>운영</strong>
+        <span>챔피언, 거버넌스, 비용 통제, KPI 보고</span>
       </a>
     </div>
   </div>
 </section>
 
-The Enterprise AI Adoption Program turns Copilot, Copilot Studio and AI agent initiatives into a governed business transformation program rather than a tool rollout.
+기업 AI 도입 프로그램은 Copilot, Copilot Studio, AI 에이전트 과제를 도구 배포로 끝내지 않고, 거버넌스를 갖춘 업무 혁신 프로그램으로 운영하도록 돕습니다.
 
-## Visual Program Story
+## 프로그램 흐름 한눈에 보기 {/* #visual-program-story */}
 
-<div aria-label="Enterprise AI Adoption Program story" className="kc-journey-map">
+<div aria-label="기업 AI 도입 프로그램 흐름" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Visual Program Story</span>
-    <strong>Leadership ask to governed scale</strong>
+    <span>프로그램 흐름 한눈에 보기</span>
+    <strong>경영진의 요청에서 거버넌스를 갖춘 확산까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Leadership Ask</strong>
-      <span>How should we use AI in practical enterprise work?</span>
+      <strong>경영진 요청</strong>
+      <span>기업 실무에서 AI를 어떻게 활용해야 합니까?</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Business Scenarios</strong>
-      <span>Prioritize real work patterns and measurable value.</span>
+      <strong>업무 시나리오</strong>
+      <span>실제 업무 패턴과 측정 가능한 가치를 기준으로 우선순위를 정합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Readiness</strong>
-      <span>Identity, data, security, licensing and support model.</span>
+      <strong>준비 상태</strong>
+      <span>ID, 데이터, 보안, 라이선스, 지원 체계</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Pilot</strong>
-      <span>Selected users, success metrics, VOC and support rhythm.</span>
+      <strong>파일럿</strong>
+      <span>선정한 사용자, 성공 지표, 사용자 의견(VOC), 정기 지원</span>
     </div>
     <div className="kc-journey-node">
       <small>05</small>
-      <strong>Agent Portfolio</strong>
-      <span>Copilot Studio, M365 Agents, human review and owner model.</span>
+      <strong>에이전트 포트폴리오</strong>
+      <span>Copilot Studio, M365 Agents, 사람의 검토, 담당자 지정</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>06</small>
-      <strong>Governed Scale</strong>
-      <span>Cost controls, KPI reporting, champions and continuous scenarios.</span>
+      <strong>거버넌스를 갖춘 확산</strong>
+      <span>비용 통제, KPI 보고, 챔피언, 지속적인 시나리오 발굴</span>
     </div>
   </div>
 </div>
@@ -100,83 +100,83 @@ The Enterprise AI Adoption Program turns Copilot, Copilot Studio and AI agent in
 
 도구를 선택하기 전에 담당자, 자료 접근 권한과 작업 승인 절차를 정합니다. 사용자 교육과 지원, 비용과 결과 측정도 함께 준비하세요.
 
-## Target Customers
+## 대상 고객 {/* #target-customers */}
 
-- Enterprises preparing Microsoft 365 Copilot adoption.
-- Organizations evaluating Copilot Studio or agent-based automation.
-- Business units that need measurable AI use cases, not generic prompt training.
-- Security and compliance teams that require data protection guardrails before expansion.
+- Microsoft 365 Copilot 도입을 준비하는 기업
+- Copilot Studio나 에이전트 기반 자동화를 검토하는 조직
+- 일반적인 프롬프트 교육보다 효과를 측정할 수 있는 AI 활용 사례가 필요한 사업 부서
+- 확대 전에 데이터 보호 기준을 마련해야 하는 보안·규정 준수 팀
 
-## Adoption Framework
+## 도입 프레임워크 {/* #adoption-framework */}
 
-| Phase | Objective | Key Outputs |
+| 단계 | 목표 | 주요 산출물 |
 |---|---|---|
-| Readiness | confirm identity, data, security, licensing and change readiness | readiness report, risk log, pilot criteria |
-| Use Case Design | select high-value work scenarios | use case backlog, value hypothesis, persona map |
-| Pilot | validate productivity, security and support model | pilot plan, training assets, feedback dashboard |
-| Governance | define operating rules and ownership | AI governance charter, data protection controls, usage policy |
-| Scale | expand adoption with measurable value | rollout roadmap, champions model, KPI reporting |
+| 준비 상태 점검 | ID, 데이터, 보안, 라이선스, 변화 수용 준비 상태 확인 | 준비 상태 보고서, 위험 기록, 파일럿 기준 |
+| 활용 사례 설계 | 가치가 높은 업무 시나리오 선정 | 활용 사례 백로그, 가치 가설, 페르소나 맵 |
+| 파일럿 | 생산성, 보안, 지원 체계 검증 | 파일럿 계획, 교육 자료, 피드백 대시보드 |
+| 거버넌스 | 운영 규칙과 담당자 정의 | AI 거버넌스 헌장, 데이터 보호 통제, 사용 정책 |
+| 확산 | 측정 가능한 가치를 기준으로 도입 확대 | 배포 로드맵, 챔피언 운영 모델, KPI 보고 |
 
-## AI Use Case Portfolio
+## AI 활용 사례 포트폴리오 {/* #ai-use-case-portfolio */}
 
-| Use Case Type | Example Scenario | Governance Need |
+| 활용 유형 | 예시 시나리오 | 거버넌스 요구 사항 |
 |---|---|---|
-| Knowledge search | internal policy, proposal, technical guide search | permission boundary and source freshness |
-| Document drafting | report, executive summary, SOW or meeting note drafting | human review and approval |
-| Business inquiry | HR, finance, pricing or sales support inquiry | data source ownership and audit trail |
-| Process assistance | request intake, triage, follow-up and status generation | workflow ownership and exception handling |
-| Agent automation | Copilot Studio or Agent Builder based task support | lifecycle, cost and security review |
+| 지식 검색 | 사내 정책, 제안서, 기술 가이드 검색 | 권한 경계와 원본 자료의 최신성 |
+| 문서 초안 작성 | 보고서, 핵심 요약, SOW, 회의록 초안 작성 | 사람의 검토와 승인 |
+| 업무 문의 | 인사, 재무, 가격, 영업 지원 문의 | 데이터 원본 담당자와 감사 기록 |
+| 업무 절차 지원 | 요청 접수, 분류, 후속 조치, 진행 상황 작성 | 워크플로 담당자와 예외 처리 |
+| 에이전트 자동화 | Copilot Studio나 Agent Builder 기반 작업 지원 | 수명 주기, 비용, 보안 검토 |
 
-## Operating Model
+## 운영 모델 {/* #operating-model */}
 
-An enterprise AI program should define the following roles before broad rollout:
+기업 AI 프로그램은 전사 배포 전에 다음 역할을 정해야 합니다.
 
-| Role | Responsibility |
+| 역할 | 책임 |
 |---|---|
-| Executive Sponsor | business priority, funding and expansion decision |
-| AI Program Owner | roadmap, governance, adoption and value tracking |
-| Security and Compliance Lead | data protection, DLP, Purview and risk controls |
-| Business Owner | use case value, process fit and acceptance criteria |
-| Agent Owner | agent lifecycle, content quality, approval and retirement |
-| Platform Team | Copilot Studio, Power Platform, Graph, identity and support model |
+| 경영진 후원자 | 사업 우선순위, 예산, 확대 결정 |
+| AI 프로그램 책임자 | 로드맵, 거버넌스, 도입, 가치 추적 |
+| 보안·규정 준수 책임자 | 데이터 보호, DLP, Purview, 위험 통제 |
+| 현업 책임자 | 활용 사례의 가치, 업무 절차 적합성, 인수 기준 |
+| 에이전트 담당자 | 에이전트 수명 주기, 콘텐츠 품질, 승인, 폐기 |
+| 플랫폼 팀 | Copilot Studio, Power Platform, Graph, ID, 지원 체계 |
 
-## Copilot Governance Topics
+## Copilot 거버넌스 주제 {/* #copilot-governance-topics */}
 
-- license assignment and value tracking
-- Copilot data boundary and oversharing risk
-- sensitivity labels and DLP readiness
-- prompt and response handling guidance
-- user enablement by business role
-- agent lifecycle and owner accountability
-- usage-based cost governance for agent scenarios
+- 라이선스 할당과 가치 추적
+- Copilot 데이터 경계와 과다 공유 위험
+- 민감도 레이블과 DLP 준비 상태
+- 프롬프트와 응답 처리 지침
+- 직무별 사용자 역량 강화
+- 에이전트 수명 주기와 담당자 책임
+- 에이전트 시나리오의 사용량 기반 비용 관리
 
-## Deliverables
+## 산출물 {/* #deliverables */}
 
-- Microsoft 365 Copilot readiness assessment
-- Copilot adoption operating model
-- AI use case catalog
-- executive adoption roadmap
-- user training and champion kit
-- agent governance checklist
-- Copilot cost governance guide
+- Microsoft 365 Copilot 준비 상태 진단
+- Copilot 도입 운영 모델
+- AI 활용 사례 카탈로그
+- 경영진용 도입 로드맵
+- 사용자 교육 자료와 챔피언 키트
+- 에이전트 거버넌스 체크리스트
+- Copilot 비용 관리 가이드
 
-## Customer Success Pattern
+## 고객 성공 패턴 {/* #customer-success-pattern */}
 
-For anonymized customer-facing references, position Enterprise AI adoption as a phased operating model:
+고객사를 익명으로 처리한 참고 사례에서는 기업 AI 도입을 단계별 운영 모델로 설명합니다.
 
-1. Identify high-value business scenarios.
-2. Assess data readiness and permission risk.
-3. Prioritize Copilot and Agent opportunities.
-4. Run a controlled pilot with clear success metrics.
-5. Establish governance before scaling.
-6. Convert lessons learned into reusable playbooks and templates.
+1. 가치가 높은 업무 시나리오를 찾습니다.
+2. 데이터 준비 상태와 권한 위험을 진단합니다.
+3. Copilot과 에이전트 적용 기회의 우선순위를 정합니다.
+4. 성공 지표를 명확히 정하고 통제된 파일럿을 실행합니다.
+5. 확산 전에 거버넌스를 수립합니다.
+6. 교훈을 재사용 가능한 플레이북과 양식으로 정리합니다.
 
-## Success Indicators
+## 성공 지표 {/* #success-indicators */}
 
-- Copilot adoption is tied to priority business scenarios.
-- Security requirements are addressed before broad enablement.
-- Pilot results can be used for executive expansion decisions.
-- Agent initiatives have ownership, lifecycle and cost controls.
+- Copilot 도입이 우선순위가 높은 업무 시나리오와 연결되어 있습니다.
+- 전사 활성화 전에 보안 요구 사항을 해결했습니다.
+- 경영진이 파일럿 결과를 근거로 확대 여부를 결정할 수 있습니다.
+- 에이전트 과제마다 담당자, 수명 주기, 비용 통제가 있습니다.
 
 ## 검색 키워드
 
@@ -190,32 +190,32 @@ For anonymized customer-facing references, position Enterprise AI adoption as a 
 - Copilot Studio Agent 도입
 - AI 에이전트 거버넌스
 
-## Reference Snapshot
+## 참고 사례 요약 {/* #reference-snapshot */}
 
-<div aria-label="Enterprise AI adoption program reference snapshot" className="kc-outcome-grid">
+<div aria-label="기업 AI 도입 프로그램 참고 사례 요약" className="kc-outcome-grid">
   <div className="kc-outcome-card">
-    <small>CHALLENGE</small>
-    <strong>AI enthusiasm without adoption</strong>
-    <span>Users are interested in AI, but business scenarios, governance and behavior change are not yet organized.</span>
+    <small>과제</small>
+    <strong>관심은 높지만 도입은 정체</strong>
+    <span>사용자는 AI에 관심이 있지만 업무 시나리오, 거버넌스, 사용 습관 변화가 아직 정리되지 않았습니다.</span>
   </div>
   <div className="kc-outcome-card">
-    <small>APPROACH</small>
-    <strong>Adoption program</strong>
-    <span>Connect Copilot, Copilot Studio, agents, training, champion network, KPI and value storytelling.</span>
+    <small>접근 방식</small>
+    <strong>도입 프로그램</strong>
+    <span>Copilot, Copilot Studio, 에이전트, 교육, 챔피언 네트워크, KPI, 성과 공유를 연결합니다.</span>
   </div>
   <div className="kc-outcome-card">
-    <small>OUTCOME</small>
-    <strong>Sustainable AI usage</strong>
-    <span>AI use moves from demos to repeatable work patterns with owner, measurement and governance.</span>
+    <small>결과</small>
+    <strong>지속 가능한 AI 활용</strong>
+    <span>AI 활용이 시연 단계에서 담당자, 측정, 거버넌스를 갖춘 반복 업무 패턴으로 넘어갑니다.</span>
   </div>
 </div>
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
-- [Copilot Overview](../copilot/overview)
+- [Copilot 개요](../copilot/overview)
 - [Copilot Studio](../copilot/copilot-studio)
-- [Agent Factory Operating Model](../copilot/agent-factory-operating-model)
-- [Enterprise AI Agent Factory Case Study](./case-study-enterprise-ai-agent-factory)
+- [에이전트 팩토리 운영 모델](../copilot/agent-factory-operating-model)
+- [기업 AI 에이전트 팩토리 사례](./case-study-enterprise-ai-agent-factory)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

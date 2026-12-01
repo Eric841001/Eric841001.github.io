@@ -1,106 +1,106 @@
 ---
 id: purview-information-protection
 title: "Microsoft Purview 정보 보호와 데이터 거버넌스"
-description: "Microsoft Purview Information Protection and Data Governance Guide - Microsoft Purview Information Protection and Data Governance Guide"
+description: "Microsoft Purview로 데이터를 찾고 분류·보호·관리하는 방법을 민감도 레이블, DLP, 자동 레이블, 라이선스, 단계별 배포와 Copilot 준비 관점에서 정리합니다."
 sidebar_label: "Purview 정보 보호"
 toc_max_heading_level: 2
 ---
 
 # Microsoft Purview 정보 보호와 데이터 거버넌스
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Microsoft Purview provides enterprise-wide data protection, governance and compliance capabilities across Microsoft 365, endpoints, cloud applications and AI services.
+Microsoft Purview는 Microsoft 365, 엔드포인트, 클라우드 애플리케이션과 AI 서비스 전반에 걸쳐 전사 데이터 보호, 거버넌스와 규정 준수 기능을 제공합니다.
 
-The objective is to classify, protect, monitor and govern information throughout its lifecycle.
+목표는 정보를 생성부터 폐기까지 전 생애주기에 걸쳐 분류하고, 보호하고, 모니터링하고, 관리하는 것입니다.
 
-Purview is a critical foundation for:
+Purview는 다음 영역의 핵심 기반입니다.
 
 - Zero Trust
-- Data Protection
-- Regulatory Compliance
+- 데이터 보호
+- 규정 준수
 - Insider Risk Management
 - Microsoft 365 Copilot
 - Information Barriers
 
-Review effective permissions, sensitive data and protection policies before giving AI tools access to organizational content.
+AI 도구에 조직 콘텐츠 접근을 허용하기 전에 실제 적용되는 권한, 민감한 데이터와 보호 정책을 검토하세요.
 
-<section className="kc-topic-hero" aria-label="Purview information protection hero">
+<section className="kc-topic-hero" aria-label="Purview 정보 보호 소개">
   <div className="kc-topic-hero__content">
     <span className="kc-topic-hero__eyebrow">Microsoft Purview 데이터 보안·규정 준수</span>
-    <h2>Classify, protect and govern data before AI scales it</h2>
-    <div className="kc-topic-hero__lede">Purview should connect discovery, sensitivity labels, DLP, retention, audit, eDiscovery, Information Barriers and Copilot readiness into one data control model.</div>
-    <div className="kc-hero-signal-row" aria-label="Purview information protection signals">
-      <span>Discover</span>
-      <span>Classify</span>
-      <span>Protect</span>
-      <span>Govern</span>
+    <h2>AI가 데이터를 널리 활용하기 전에 분류·보호·관리 체계를 갖추세요</h2>
+    <div className="kc-topic-hero__lede">Purview에서는 데이터 탐색, 민감도 레이블, DLP, 보존, 감사, eDiscovery, Information Barriers와 Copilot 준비를 하나의 데이터 통제 모델로 연결해야 합니다.</div>
+    <div className="kc-hero-signal-row" aria-label="Purview 정보 보호 단계">
+      <span>탐색</span>
+      <span>분류</span>
+      <span>보호</span>
+      <span>관리</span>
     </div>
   </div>
-  <div className="kc-factory-panel" aria-label="Purview information protection operating model">
+  <div className="kc-factory-panel" aria-label="Purview 정보 보호 운영 모델">
     <div className="kc-factory-panel__header">
-      <span>Data Protection Operating Model</span>
-      <strong>Information lifecycle to trusted AI readiness</strong>
+      <span>데이터 보호 운영 모델</span>
+      <strong>정보 생애주기 관리에서 신뢰할 수 있는 AI 준비까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#recommended-label-framework" className="kc-factory-card">
         <small>01</small>
-        <strong>Classify</strong>
-        <span>Define a simple label taxonomy that business users can understand and apply.</span>
+        <strong>분류</strong>
+        <span>현업 사용자가 이해하고 적용할 수 있는 간단한 레이블 체계를 정합니다.</span>
       </a>
       <a href="#dlp-architecture" className="kc-factory-card">
         <small>02</small>
-        <strong>Protect</strong>
-        <span>Use DLP across Exchange, Teams, SharePoint, OneDrive and Endpoint.</span>
+        <strong>보호</strong>
+        <span>Exchange, Teams, SharePoint, OneDrive와 Endpoint 전반에 DLP를 사용합니다.</span>
       </a>
       <a href="#copilot-readiness-perspective" className="kc-factory-card">
         <small>03</small>
-        <strong>Prepare AI</strong>
-        <span>Review access, labels, permissions and sensitive content before Copilot rollout.</span>
+        <strong>AI 준비</strong>
+        <span>Copilot 배포 전에 접근 권한, 레이블, 사용 권한과 민감한 콘텐츠를 검토합니다.</span>
       </a>
       <a href="#enterprise-deployment-approach" className="kc-factory-card">
         <small>04</small>
-        <strong>Deploy</strong>
-        <span>Run assessment, label design, pilot, production rollout and governance handover.</span>
+        <strong>배포</strong>
+        <span>진단, 레이블 설계, 파일럿, 운영 배포와 거버넌스 인계를 진행합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Data rule</strong>
-      <span>Do not expand Copilot or agents before oversharing, unlabeled data and DLP exceptions are understood.</span>
+      <strong>데이터 원칙</strong>
+      <span>과다 공유, 레이블이 없는 데이터와 DLP 예외 현황을 파악하기 전에는 Copilot이나 에이전트 사용 범위를 넓히지 마세요.</span>
     </div>
   </div>
 </section>
 
-<div className="kc-journey-map" aria-label="Purview data governance flow">
+<div className="kc-journey-map" aria-label="Purview 데이터 거버넌스 흐름">
   <div className="kc-journey-map__header">
-    <span>Data Governance Flow</span>
-    <strong>Discovery to trusted AI enablement</strong>
+    <span>데이터 거버넌스 흐름</span>
+    <strong>데이터 탐색에서 신뢰할 수 있는 AI 활성화까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Discover</strong>
-      <span>Find sensitive data across SharePoint, OneDrive, Teams, Exchange and endpoints.</span>
+      <strong>탐색</strong>
+      <span>SharePoint, OneDrive, Teams, Exchange와 엔드포인트에서 민감한 데이터를 찾습니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Classify</strong>
-      <span>Use sensitivity labels, trainable classifiers and sensitive information types.</span>
+      <strong>분류</strong>
+      <span>민감도 레이블, 학습 가능한 분류자와 민감한 정보 유형을 사용합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Protect</strong>
-      <span>Apply encryption, DLP, endpoint controls and external sharing restrictions.</span>
+      <strong>보호</strong>
+      <span>암호화, DLP, 엔드포인트 통제와 외부 공유 제한을 적용합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Govern</strong>
-      <span>Manage retention, audit, eDiscovery, evidence and exception review.</span>
+      <strong>관리</strong>
+      <span>보존, 감사, eDiscovery, 증적과 예외 검토를 관리합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Enable AI</strong>
-      <span>Reduce risk before Copilot, agents and AI-assisted knowledge work scale.</span>
+      <strong>AI 활성화</strong>
+      <span>Copilot, 에이전트와 AI 지원 지식 업무가 확대되기 전에 위험을 줄입니다.</span>
     </div>
   </div>
 </div>
@@ -120,66 +120,64 @@ Unified Catalog나 Data Map으로 데이터 자산 목록·계보를 관리하�
 
 출처: [Purview 데이터 거버넌스 개요의 종료 안내](https://learn.microsoft.com/en-us/purview/data-governance-overview), [Microsoft 공식 발표(2026년 11월 12일)](https://techcommunity.microsoft.com/blog/microsoft-security-blog/a-next-step-in-the-evolution-of-the-microsoft-data-governance-strategy/4572227), [Partner Center 11월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#update-on-the-microsoft-data-governance-strategy).
 
-## Business Scenario
+## 업무 시나리오 {/* #business-scenario */}
 
-Organizations typically deploy Purview when facing:
+조직은 보통 다음 상황에서 Purview를 도입합니다.
 
-### Scenario 1
+### 시나리오 1 {/* #scenario-1 */}
 
-Sensitive information is stored across:
+민감한 정보가 다음 위치에 분류나 보호 없이 저장되어 있습니다.
 
 - SharePoint
 - OneDrive
 - Teams
 - Exchange Online
 
-without classification or protection.
+---
+
+### 시나리오 2 {/* #scenario-2 */}
+
+사용자가 회사 데이터를 제한 없이 다운로드하고 공유할 수 있습니다.
 
 ---
 
-### Scenario 2
+### 시나리오 3 {/* #scenario-3 */}
 
-Users can freely download and share corporate data.
+규정 준수 요구 사항상 다음이 필요합니다.
 
----
-
-### Scenario 3
-
-Compliance requirements demand:
-
-- Auditability
-- Data retention
-- Legal hold
+- 감사 가능성
+- 데이터 보존
+- 법적 보존(Legal hold)
 - eDiscovery
 
 ---
 
-### Scenario 4
+### 시나리오 4 {/* #scenario-4 */}
 
-Recommended governance preparation for Microsoft Copilot (formerly Microsoft 365 Copilot):
+Microsoft Copilot(옛 Microsoft 365 Copilot)을 위한 권장 거버넌스 준비 항목입니다.
 
-- Content governance
-- Permission review
-- Data classification
+- 콘텐츠 거버넌스
+- 권한 검토
+- 데이터 분류
 
-These are governance recommendations. Product prerequisites depend on the selected experience: eligible licensing, an Entra ID account, supported apps and network access. An Exchange Online mailbox is needed for experiences that use mailbox data. See [Copilot requirements](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements).
-
----
-
-### Scenario 5
-
-When an identified business or regulatory requirement calls for separation, define the affected user groups and permitted collaboration paths before configuring Information Barriers.
-
-Examples:
-
-- investment and advisory teams requiring Chinese Wall separation
-- sensitive project groups requiring controlled Teams communication
-- SharePoint and OneDrive sites that should only be accessible by matching Segments
-- audit evidence for allowed and blocked collaboration paths
+이 항목은 거버넌스 권장 사항입니다. 제품 사전 요구 사항은 선택한 환경에 따라 다르며, 적격 라이선스, Entra ID 계정, 지원되는 앱과 네트워크 접근이 필요합니다. 사서함 데이터를 사용하는 환경에는 Exchange Online 사서함이 필요합니다. [Copilot 요구 사항](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements)을 참고하세요.
 
 ---
 
-## Information Protection Architecture
+### 시나리오 5 {/* #scenario-5 */}
+
+확인된 업무 또는 규제 요구 사항 때문에 분리가 필요하다면, Information Barriers를 구성하기 전에 영향을 받는 사용자 그룹과 허용할 협업 경로를 정의하세요.
+
+예시:
+
+- 차이니즈 월(Chinese Wall) 분리가 필요한 투자·자문 팀
+- Teams 커뮤니케이션을 통제해야 하는 민감한 프로젝트 그룹
+- 일치하는 Segment만 접근해야 하는 SharePoint·OneDrive 사이트
+- 허용·차단된 협업 경로에 대한 감사 증적
+
+---
+
+## 정보 보호 아키텍처 {/* #information-protection-architecture */}
 
 ```text
 Microsoft 365 data
@@ -193,15 +191,15 @@ Labels and DLP are configured controls, not sequential stages.
 
 ---
 
-## Core Components
+## 핵심 구성 요소 {/* #core-components */}
 
-### Sensitivity Labels
+### 민감도 레이블 {/* #sensitivity-labels */}
 
-Purpose:
+목적:
 
-Classify and protect information.
+정보를 분류하고 보호합니다.
 
-Examples:
+예시:
 
 - Public
 - Internal
@@ -216,28 +214,28 @@ Examples:
 
 출처: [레이블 게시 대상 지정](https://learn.microsoft.com/en-us/purview/create-sensitivity-labels), [민감도 레이블의 암호화와 사용자·그룹 지정](https://learn.microsoft.com/en-us/purview/encryption-sensitivity-labels).
 
-### Encryption
+### 암호화 {/* #encryption */}
 
-Encryption configured on a sensitivity label can remain with supported files when they leave their original location. A classification-only label does not encrypt a file. A label applied to a Team, group or site controls that container; it does not automatically label or encrypt every file inside it. The chosen rights, file format, client and authorized identity determine the result. See [label encryption](https://learn.microsoft.com/en-us/purview/encryption-sensitivity-labels) and [labels for groups and sites](https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites).
+민감도 레이블에 구성한 암호화는 지원되는 파일이 원래 위치를 벗어나도 파일에 유지될 수 있습니다. 분류만 하는 레이블은 파일을 암호화하지 않습니다. 팀, 그룹 또는 사이트에 적용한 레이블은 해당 컨테이너를 통제할 뿐, 그 안의 모든 파일에 자동으로 레이블을 붙이거나 암호화하지 않습니다. 결과는 선택한 권한, 파일 형식, 클라이언트와 권한을 받은 ID에 따라 달라집니다. [레이블 암호화](https://learn.microsoft.com/en-us/purview/encryption-sensitivity-labels)와 [그룹·사이트용 레이블](https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites)을 참고하세요.
 
-Capabilities:
+기능:
 
-- View Only
-- No Print
-- No Copy
-- No Forward
+- 보기 전용(View Only)
+- 인쇄 금지(No Print)
+- 복사 금지(No Copy)
+- 전달 금지(No Forward)
 
 ---
 
-### Auto Labeling
+### 자동 레이블 {/* #auto-labeling */}
 
-Automatically classify content based on:
+다음 기준으로 콘텐츠를 자동 분류합니다.
 
-- Credit Card Numbers
-- Resident Registration Numbers
-- Passport Numbers
-- Financial Data
-- Custom Keywords
+- 신용카드 번호
+- 주민등록번호
+- 여권 번호
+- 금융 데이터
+- 사용자 지정 키워드
 
 Microsoft 365의 자동 레이블 정책은 먼저 **시뮬레이션**으로 검사하고, 일치 항목과 적용 위치를 검토한 뒤 켭니다. 시뮬레이션은 레이블을 바꾸지 않으며, 일치 건수가 실제 적용 성공 건수를 뜻하지도 않습니다. SharePoint·OneDrive의 기존 파일은 저장된 분류 결과를 사용하므로 민감한 정보 유형(SIT)을 수정한 뒤 시뮬레이션만 다시 시작해도 파일이 새로 분류되지는 않습니다. 재실행 전에 필요한 결과를 내보내 보관하세요. 예약 활성화는 검토가 끝날 때까지 기다리지 않으므로 시간이 더 필요하면 예약을 취소합니다. [시뮬레이션 결과와 적용 전 확인 사항](https://learn.microsoft.com/en-us/purview/auto-label-simulation-results)을 참고하세요.
 
@@ -249,11 +247,11 @@ SharePoint·OneDrive 파일의 자동 레이블 처리 상한은 **테넌트 전
 
 ---
 
-### Data Loss Prevention
+### 데이터 손실 방지(DLP) {/* #data-loss-prevention */}
 
-Prevent unauthorized sharing of sensitive information.
+민감한 정보가 허가 없이 공유되지 않도록 막습니다.
 
-Locations:
+적용 위치:
 
 - Exchange Online
 - Teams
@@ -263,159 +261,159 @@ Locations:
 
 ---
 
-## Recommended Label Framework
+## 권장 레이블 체계 {/* #recommended-label-framework */}
 
-The names and protections below are a proposed taxonomy, not built-in behavior attached to those names. Configure file/email encryption and authorized users separately from group/site external-sharing settings. A container label does not label or encrypt every file inside it. See [container label scope](https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites).
+아래 이름과 보호 방식은 제안하는 분류 체계이며, 해당 이름에 기본으로 연결된 동작이 아닙니다. 파일·메일 암호화와 권한을 받는 사용자는 그룹·사이트의 외부 공유 설정과 별도로 구성하세요. 컨테이너 레이블은 그 안의 모든 파일에 레이블을 붙이거나 암호화하지 않습니다. [컨테이너 레이블 적용 범위](https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites)를 참고하세요.
 
-### Public
+### Public(공개) {/* #public */}
 
-Examples:
+예시:
 
-- Marketing Materials
-- Public Website Content
+- 마케팅 자료
+- 공개 웹사이트 콘텐츠
 
-Protection:
+보호:
 
-None
-
----
-
-### Internal
-
-Examples:
-
-- Internal Announcements
-- Operational Documents
-
-Protection:
-
-Internal Users Only
+없음
 
 ---
 
-### Confidential
+### Internal(내부) {/* #internal */}
 
-Examples:
+예시:
 
-- Customer Information
-- Financial Data
-- Internal Reports
+- 사내 공지
+- 운영 문서
 
-Protection:
+보호:
 
-Encryption Enabled
-
----
-
-### Highly Confidential
-
-Examples:
-
-- Executive Documents
-- M&A Information
-- Source Code
-- R&D Documents
-
-Protection:
-
-Restricted Access
-No External Sharing
+내부 사용자만 접근
 
 ---
 
-## DLP Architecture
+### Confidential(기밀) {/* #confidential */}
 
-### Exchange Online
+예시:
 
-Detect:
+- 고객 정보
+- 금융 데이터
+- 내부 보고서
 
-- Credit Card Numbers
-- Personal Information
-- Financial Data
+보호:
 
-Actions:
-
-- Block
-- Warn
-- Audit
+암호화 사용
 
 ---
 
-### SharePoint and OneDrive
+### Highly Confidential(극비) {/* #highly-confidential */}
 
-Detect:
+예시:
 
-- Sensitive Files
-- External Sharing
+- 경영진 문서
+- M&A 정보
+- 소스 코드
+- 연구개발(R&D) 문서
 
-Actions:
+보호:
 
-- Restrict Access
-- Block Sharing
-- Notify User
-
----
-
-### Endpoint DLP
-
-Detect:
-
-- USB Copy
-- Print
-- Clipboard
-- Upload to Web
-
-Actions:
-
-- Block
-- Audit
-- Warn
+접근 제한
+외부 공유 금지
 
 ---
 
-## Copilot Readiness Perspective
+## DLP 아키텍처 {/* #dlp-architecture */}
 
-### Before Copilot
+### Exchange Online {/* #exchange-online */}
 
-Questions:
+탐지 대상:
 
-- Who can access sensitive data?
-- Which documents are unclassified?
-- Are permissions governed?
-- Are labels deployed?
+- 신용카드 번호
+- 개인 정보
+- 금융 데이터
+
+조치:
+
+- 차단(Block)
+- 경고(Warn)
+- 감사(Audit)
 
 ---
 
-### Recommended Controls
+### SharePoint와 OneDrive {/* #sharepoint-and-onedrive */}
 
-- Sensitivity Labels
+탐지 대상:
+
+- 민감한 파일
+- 외부 공유
+
+조치:
+
+- 접근 제한
+- 공유 차단
+- 사용자 알림
+
+---
+
+### Endpoint DLP {/* #endpoint-dlp */}
+
+탐지 대상:
+
+- USB 복사
+- 인쇄
+- 클립보드
+- 웹 업로드
+
+조치:
+
+- 차단(Block)
+- 감사(Audit)
+- 경고(Warn)
+
+---
+
+## Copilot 준비 관점 {/* #copilot-readiness-perspective */}
+
+### Copilot 도입 전 {/* #before-copilot */}
+
+확인할 질문:
+
+- 누가 민감한 데이터에 접근할 수 있나요?
+- 어떤 문서가 분류되지 않았나요?
+- 권한이 관리되고 있나요?
+- 레이블이 배포되었나요?
+
+---
+
+### 권장 통제 {/* #recommended-controls */}
+
+- 민감도 레이블
 - DLP
-- Data Classification
-- Access Review
-- SharePoint Permission Review
+- 데이터 분류
+- 접근 검토(Access Review)
+- SharePoint 권한 검토
 
 ---
 
-## Regulatory Compliance Mapping
+## 규정 준수 매핑 {/* #regulatory-compliance-mapping */}
 
-The table suggests capabilities to evaluate for a compliance program. It does not map every regulatory requirement or establish compliance; each assessment needs the applicable controls, evidence and legal review.
+아래 표는 규정 준수 프로그램에서 평가할 만한 기능을 제안합니다. 모든 규제 요구 사항을 매핑하거나 규정 준수를 입증하지는 않으며, 평가마다 해당 통제, 증적과 법률 검토가 필요합니다.
 
-| Requirement | Purview Capability |
+| 요구 사항 | Purview 기능 |
 |------------|------------|
-| GDPR | Data Classification, DLP |
-| ISO27001 | Information Protection |
-| SOX | Audit and Retention |
-| PCI-DSS | Sensitive Data Detection |
-| Financial Regulation | DLP and eDiscovery |
+| GDPR | 데이터 분류, DLP |
+| ISO27001 | 정보 보호 |
+| SOX | 감사와 보존 |
+| PCI-DSS | 민감한 데이터 탐지 |
+| 금융 규제 | DLP와 eDiscovery |
 
 ---
 
-## Licensing Requirements
+## 라이선스 요구 사항 {/* #licensing-requirements */}
 
-| Capability | License |
+| 기능 | 라이선스 |
 |------------|------------|
-| Manual Labeling | Microsoft 365 E3·E5·E7 등 적격 구독 |
-| Auto Labeling | Microsoft 365 E5·E7 또는 기능별 적격 추가 구독 |
+| 수동 레이블 | Microsoft 365 E3·E5·E7 등 적격 구독 |
+| 자동 레이블 | Microsoft 365 E5·E7 또는 기능별 적격 추가 구독 |
 | Endpoint DLP | Microsoft 365 E5·E7 또는 기능별 적격 추가 구독 |
 | Insider Risk | Microsoft 365 E5·E7 또는 기능별 적격 추가 구독 |
 | Communication Compliance | Microsoft 365 E5·E7 또는 기능별 적격 추가 구독 |
@@ -425,161 +423,162 @@ The table suggests capabilities to evaluate for a compliance program. It does no
 
 E7은 E5의 고급 Purview 기능을 포함합니다. 표의 플랜명만으로 모든 적용 위치나 보존 기간을 확정하지 말고, [공식 E3·E5·E7 비교](https://learn.microsoft.com/en-us/microsoft-365/copilot/compare-copilot-e3-e5-e7)와 [민감도 레이블 안내](https://learn.microsoft.com/en-us/purview/sensitivity-labels)에서 기능 조건을 확인하세요. Copilot·에이전트 관련 보호도 사용자 권한과 정책 설정을 검토해야 합니다.
 
-## Enterprise Deployment Approach
+## 전사 배포 방식 {/* #enterprise-deployment-approach */}
 
-### Phase 1
+### 1단계 {/* #phase-1 */}
 
-Assessment
+진단
 
-Activities:
+활동:
 
-- Data Discovery
-- Classification Workshop
-- Regulatory Review
+- 데이터 탐색
+- 분류 워크숍
+- 규제 요구 사항 검토
 
-Deliverables:
+산출물:
 
-- Data Classification Matrix
-- Governance Strategy
-
----
-
-### Phase 2
-
-Label Design
-
-Activities:
-
-- Label Taxonomy Design
-- Protection Policy Design
-
-Deliverables:
-
-- Label Architecture
-- Protection Model
+- 데이터 분류 매트릭스
+- 거버넌스 전략
 
 ---
 
-### Phase 3
+### 2단계 {/* #phase-2 */}
 
-Pilot
+레이블 설계
 
-Activities:
+활동:
 
-- Department Pilot
-- User Feedback
+- 레이블 분류 체계 설계
+- 보호 정책 설계
 
-Deliverables:
+산출물:
 
-- Pilot Report
-- Optimized Policy
-
----
-
-### Phase 4
-
-Production Rollout
-
-Activities:
-
-- Organization-wide Deployment
-- User Communication
-
-Deliverables:
-
-- Production Labels
-- Governance Procedures
+- 레이블 아키텍처
+- 보호 모델
 
 ---
 
-## Security Integration
+### 3단계 {/* #phase-3 */}
 
-Purview should integrate with:
+파일럿
 
-### Entra ID
+활동:
+
+- 부서 단위 파일럿
+- 사용자 피드백 수집
+
+산출물:
+
+- 파일럿 보고서
+- 조정된 정책
+
+---
+
+### 4단계 {/* #phase-4 */}
+
+운영 배포
+
+활동:
+
+- 전사 배포
+- 사용자 커뮤니케이션
+
+산출물:
+
+- 운영 레이블
+- 거버넌스 절차
+
+---
+
+## 보안 연계 {/* #security-integration */}
+
+Purview는 다음 서비스와 연계해야 합니다.
+
+### Entra ID {/* #entra-id */}
 
 - Conditional Access
 - Identity Protection
 
 ---
 
-### Intune
+### Intune {/* #intune */}
 
-- Device Compliance
+- 기기 준수(Device Compliance)
 - MAM
 
 ---
 
-### Defender XDR
+### Defender XDR {/* #defender-xdr */}
 
-- Incident Correlation
-- Insider Risk Investigation
-
----
-
-### Copilot
-
-- Content Protection
-- Access Governance
+- 인시던트 상관 분석
+- 내부자 위험 조사
 
 ---
 
-## KPI Framework
+### Copilot {/* #copilot */}
 
-| KPI | Example planning target |
+- 콘텐츠 보호
+- 접근 거버넌스
+
+---
+
+## KPI 체계 {/* #kpi-framework */}
+
+| KPI | 계획 목표 예시 |
 |------|------|
-| Labeled Documents | > 90% |
-| Sensitive Data Coverage | > 95% |
-| DLP Incidents Reviewed | 100% |
-| External Sharing Review | Monthly |
-| Permission Review Completion | > 95% |
+| 레이블이 적용된 문서 | > 90% |
+| 민감한 데이터 적용 범위 | > 95% |
+| 검토한 DLP 인시던트 | 100% |
+| 외부 공유 검토 | 매월 |
+| 권한 검토 완료율 | > 95% |
 
 ---
 
-## Best Practice
+## 모범 사례 {/* #best-practice */}
 
-- Keep label taxonomy simple
-- Choose a small classification set based on business needs; four levels are an example, not a Microsoft requirement
-- Use manual labeling before auto-labeling
-- Pilot DLP in simulation mode; distinguish it from an endpoint activity configured as Audit only
-- Review SharePoint permissions before Copilot rollout
-- Align labels with business processes
-- Establish governance ownership
+- 레이블 분류 체계를 단순하게 유지합니다.
+- 업무 요구에 맞춰 분류 단계를 적게 정합니다. 4단계는 예시이며 Microsoft 요구 사항이 아닙니다.
+- 자동 레이블보다 수동 레이블을 먼저 사용합니다.
+- DLP는 시뮬레이션 모드로 파일럿하고, 엔드포인트 활동을 Audit only로 구성한 경우와 구분합니다.
+- Copilot 배포 전에 SharePoint 권한을 검토합니다.
+- 레이블을 업무 프로세스에 맞춥니다.
+- 거버넌스 담당자를 지정합니다.
 
 ---
 
-## Troubleshooting
+## 문제 해결 {/* #troubleshooting */}
 
-| Issue | Cause | Resolution |
+| 문제 | 원인 | 해결 방법 |
 |---------|---------|---------|
-| Users ignore labels | Complex taxonomy | Simplify labels |
-| Excessive DLP alerts | Overly broad conditions | Tune policies |
-| Copilot exposes sensitive content | Excessive permissions or sharing; protection policies may also be missing | Review effective access and sharing, then apply the required label, encryption and DLP controls |
-| External sharing bypass | Governance gap | Review sharing policies |
-| Label adoption low | Lack of user education | Conduct awareness training |
+| 사용자가 레이블을 무시함 | 분류 체계가 복잡함 | 레이블을 단순화 |
+| DLP 경고가 과도함 | 조건이 지나치게 넓음 | 정책 조정 |
+| Copilot이 민감한 콘텐츠를 노출함 | 권한이나 공유가 과도함. 보호 정책이 없을 수도 있음 | 실제 접근 권한과 공유를 검토한 뒤 필요한 레이블, 암호화, DLP 통제를 적용 |
+| 외부 공유 우회 | 거버넌스 공백 | 공유 정책 검토 |
+| 레이블 사용률이 낮음 | 사용자 교육 부족 | 인식 제고 교육 실시 |
 
 ---
 
-## Lessons Learned
+## 교훈 {/* #lessons-learned */}
 
-- Agree on data ownership, policy approval and operating responsibilities alongside technical settings
-- Classification must be owned by business stakeholders
-- Assess excessive permissions and missing protection separately; prioritize them by exposure and business impact
-- Copilot readiness depends heavily on information governance maturity
-- Test whether employees can distinguish the proposed labels and apply them consistently
-- DLP success requires phased rollout and user education
+- 기술 설정과 함께 데이터 소유권, 정책 승인과 운영 책임을 합의합니다.
+- 분류 기준은 현업 이해관계자가 책임져야 합니다.
+- 과도한 권한과 보호 누락은 따로 평가하고, 노출 정도와 업무 영향에 따라 우선순위를 정합니다.
+- Copilot 준비 수준은 정보 거버넌스 성숙도에 크게 좌우됩니다.
+- 직원들이 제안한 레이블을 구분하고 일관되게 적용할 수 있는지 시험합니다.
+- DLP를 정착시키려면 단계적 배포와 사용자 교육이 필요합니다.
 
 ---
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Sensitivity labels](https://learn.microsoft.com/en-us/purview/sensitivity-labels)
-- Microsoft Purview Documentation
+- Microsoft Purview 문서
 - [Microsoft Purview Information Barriers](./information-barriers)
-- Microsoft Information Protection Documentation
-- Microsoft Compliance Center Guidance
-- Microsoft Copilot Readiness Guidance
-- Microsoft Zero Trust Framework
+- Microsoft Information Protection 문서
+- Microsoft Compliance Center 안내
+- Microsoft Copilot 준비 안내
+- Microsoft Zero Trust 프레임워크
+
 ## 검색 키워드
 
 - Microsoft security architecture
@@ -589,6 +588,9 @@ Purview should integrate with:
 - Conditional Access
 - Microsoft 365 보안
 - 보안 아키텍처
+- 민감도 레이블
+- 데이터 손실 방지
+- 정보 보호
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
