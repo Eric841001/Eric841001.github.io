@@ -36,7 +36,7 @@ sidebar_label: "라이선스 개요"
 
 이 영역은 Microsoft 365, 보안, 규정 준수, Entra, Intune, Defender, Purview, Copilot 라이선스 결정을 업무 가치 관점에서 비교합니다.
 라이선스 판단은 비용을 아키텍처, 보안 통제, 도입 준비도, 운영 가치와 연결해야 합니다. 제품 이름만 비교한 결정은 근거가 약합니다.
-<div aria-label="licensing overview licensing decision cards" className="kc-outcome-grid">
+<div aria-label="라이선스 판단 카드" className="kc-outcome-grid">
   <div className="kc-outcome-card">
     <small>사용자 유형</small>
     <strong>사용자 유형부터 나누기</strong>
@@ -56,21 +56,21 @@ sidebar_label: "라이선스 개요"
 
 ## 라이선스 구성 비교 {/* #licensing-verification--2026-10-25 */}
 
-[Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)에 따르면 Microsoft 365 E7은 E5에 Microsoft 365 Copilot·Microsoft Entra Suite·Agent 365를 묶은 구성입니다. [E3·E5·E7 비교](./e3-vs-e5)에서 포함 기능, E5+Copilot과의 차이, Teams 구성과 비용을 함께 확인하세요.
+[Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)에 따르면 Microsoft 365 E7은 E5 기능에 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)·Microsoft Entra Suite·Microsoft Agent 365를 더한 단일 라이선스입니다. E3·E5에서 Microsoft Copilot은 추가 구독으로 구매하고, Agent 365는 E7에만 포함됩니다. [E3·E5·E7 비교](./e3-vs-e5)에서 포함 기능, E5+Copilot과의 차이, Teams 구성과 비용을 함께 확인하세요.
 
 - E3·E5·E7 모두 Teams 포함·미포함 상품과 이용 지역, 구매 경로와 계약 조건을 확인합니다.
-- 웹 기반 Copilot Chat과 회사 자료를 참조하는 Microsoft 365 Copilot을 구분합니다. E3·E5에서는 업무용 Copilot 추가 구독을, E7에서는 포함된 구독과 별도 사용량 요금을 확인합니다.
+- 웹 기반 Copilot Chat과 회사 자료를 참조하는 Microsoft Copilot을 구분합니다. E3·E5에서는 업무용 Copilot 추가 구독을, E7에서는 포함된 구독과 별도 사용량 요금을 확인합니다.
 - 조건부 액세스에는 일반적으로 Entra ID P1이 필요하고, 사용자·로그인 위험 정책에는 P2가 필요합니다. 에이전트 정책은 라이선스와 미리 보기 조건이 따로 있습니다. [조건부 액세스 안내](../security/conditional-access)를 참고하세요.
 - 미국 가격 페이지는 국내 견적이 아닙니다. 실제 제안의 통화, 세금, 약정, 지역, 갱신 조건을 확인하세요.
 ### 해외 지사의 데이터를 별도 지역에 보관하려면
 
 Microsoft 365 Multi-Geo는 하나의 테넌트에서 대상 서비스의 데이터를 여러 지역에 보관하는 사용자별 추가 라이선스입니다. 먼저 계약에서 Multi-Geo 구매 자격이 있는 사용자 수를 확인하고, 위성 지역에 데이터를 보관할 사용자를 셉니다. 최소 구매량은 구매 자격이 있는 사용자의 5%이며, 위성 지역에 배치할 사용자마다 라이선스가 필요합니다.
 
-예를 들어 구매 자격이 있는 사용자가 2,000명이면 최소 구매량은 100개입니다. 위성 지역에 배치할 사용자가 150명이면 150개가 필요합니다. 공유 사서함이나 SharePoint 사이트에는 별도의 Multi-Geo 라이선스를 구매하지 않습니다. 배치할 때는 서비스별 지원 범위와 대상 지역 코드를 확인하세요. [Microsoft 365 Multi-Geo 구매 및 배치 요건](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-multi-geo?view=o365-worldwide)
+예를 들어 구매 자격이 있는 사용자가 2,000명이면 최소 구매량은 100개입니다. 위성 지역에 배치할 사용자가 150명이면 150개가 필요합니다. 공유 사서함이나 SharePoint 사이트에는 별도의 Multi-Geo 라이선스를 구매하지 않습니다. Multi-Geo를 구매하거나 사용한 테넌트는 EU Data Boundary 적용 대상에서 제외되므로, EU 지사 데이터의 보관 조건도 함께 검토하세요. 배치할 때는 서비스별 지원 범위와 대상 지역 코드를 확인하세요. [Microsoft 365 Multi-Geo 구매 및 배치 요건](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-multi-geo?view=o365-worldwide)
 
 ## 라이선스 결정 흐름 {/* #visual-license-decision-map */}
 
-<div aria-label="Visual license decision map" className="kc-journey-map">
+<div aria-label="라이선스 결정 흐름도" className="kc-journey-map">
   <div className="kc-journey-map__header">
     <span>라이선스 결정 흐름</span>
     <strong>사업 동인에서 최적화 주기까지</strong>
@@ -109,9 +109,7 @@ Microsoft 365 Multi-Geo는 하나의 테넌트에서 대상 서비스의 데이�
   </div>
 </div>
 
-## 한국어 요약
-
-Microsoft 365와 보안·Copilot 기능의 라이선스 조건을 확인하는 자료입니다.
+## 구매 전 확인 순서 {/* #한국어-요약 */}
 
 사용자 업무와 필요한 기능, 기기 관리와 보안 요구사항을 정한 뒤 기존 구독과 추가 기능을 비교하세요. 실제 서비스 플랜과 계약 조건을 확인한 뒤 구매안을 결정합니다.
 
@@ -156,7 +154,7 @@ Microsoft 365 갱신이나 Copilot 확대를 논의할 때는 포함 기능 검�
 | Business Premium | 강한 기본 보안과 기기 관리가 필요한 소규모 조직 | 고급 규정 준수·분석 요구는 충족하지 못할 수 있습니다 |
 | Copilot 단계적 할당 | 전면 확대 전에 효과를 측정하려는 조직 | 활용 사례, 교육, 데이터 준비를 먼저 갖춰야 합니다 |
 | 보안 중심 E5 도입 | 보안 현대화, XDR, DLP, 감사, 내부자 위험이 핵심 동인인 조직 | 재무 담당에게 가치와 위험 근거를 설명해야 합니다 |
-| E7과 개별 구독 비교 | E5·Copilot·Entra Suite·Agent 365를 함께 사용 | 중복 구독, 실제 이용 대상과 사용량 비용 확인 |
+| E7과 개별 구독 비교 | E5·Microsoft Copilot·Entra Suite·Microsoft Agent 365를 함께 사용 | 중복 구독, 실제 이용 대상과 사용량 비용 확인 |
 
 ## 함께 읽을 문서 {/* #recommended-reading */}
 

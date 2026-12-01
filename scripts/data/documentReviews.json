@@ -987,15 +987,15 @@
   },
   "/knowledge/copilot/customer-conversation-harness": {
     "file": "docs/copilot/customer-conversation-harness.md",
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조: 2026-11-24 갱신된 배포 문서의 Teams Phone 절에 추가된 관리자 채널 차단 안내를 확인하고, Power Platform 관리 센터 Agent access channels(미리 보기)의 경로·환경 그룹 우선·기존 게시 채널 오류 조건을 문장으로 추가했습니다. 데모 사이트·Teams Phone 라이선스·환경 이동 문장은 갱신본과 일치해 유지했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번 대조: 11월 18일 Microsoft 공식 발표의 Customer Conversation Harness 일반 공급 안내와 10월 Preview 기록을 구분했습니다. 기존 채널별 제약은 유지하며 GA를 모든 개별 기능의 제공으로 확대하지 않았습니다.",
+    "scope": "이번 대조·정리(2026-12-01): 11월 18일 Customer Conversation harness GA 발표와 10월 21일 공개 미리 보기 발표의 상태·날짜를 대조했습니다. Speech 채널의 최종 사용자 로그인 미지원, 사용량 기반 과금과 제작·테스트·평가 중 Copilot Credits 소비, Teams Phone 채널 게시 제어 경로(Security > Identity and access > Agent access channels, 미리 보기)와 환경 그룹 우선 규칙을 확인했습니다. Agent 365 관리 항목을 발표 원문대로 소유자·채널·Entra 에이전트 ID·지식·도구·권한·사용량으로 고쳤고, Microsoft Agent 365 정식 이름과 harness 세 종류(Microsoft Copilot/Customer Conversation/Standard), Customer Assist Agent 명칭, CCI 통합 설명을 본문에 더했습니다. 이번 대조: 2026-11-24 갱신된 배포 문서의 Teams Phone 절에 추가된 관리자 채널 차단 안내를 확인하고, Power Platform 관리 센터 Agent access channels(미리 보기)의 경로·환경 그룹 우선·기존 게시 채널 오류 조건을 문장으로 추가했습니다. 데모 사이트·Teams Phone 라이선스·환경 이동 문장은 갱신본과 일치해 유지했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번 대조: 11월 18일 Microsoft 공식 발표의 Customer Conversation Harness 일반 공급 안내와 10월 Preview 기록을 구분했습니다. 기존 채널별 제약은 유지하며 GA를 모든 개별 기능의 제공으로 확대하지 않았습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
         "title": "Configure channel publishing and connected agent access (preview)",
         "url": "https://learn.microsoft.com/en-us/power-platform/admin/security/configure-channel-connected-agent-publishing",
-        "checkedFor": "Security > Identity and access > Agent access channels 경로, 환경 그룹 정책 우선, 제한 채널의 게시 불가와 기존 게시 채널 오류 표시, 미리 보기 상태를 확인했습니다."
+        "checkedFor": "Agent access channels 경로가 미리 보기이고 환경 그룹 정책이 환경 정책보다 우선하며, 이미 게시된 채널은 차단 시 오류가 표시된다는 점을 확인했습니다."
       },
       {
         "title": "copilot-models",
@@ -1005,7 +1005,7 @@
       {
         "title": "customer-harness",
         "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/introducing-the-customer-conversation-harness-in-microsoft-copilot-studio/4563954",
-        "checkedFor": "Public preview, chat/voice and specialist tools; per-agent model choice planned at GA and direct Teams chat transfer upcoming. Agent365 inventory and credit billing."
+        "checkedFor": "10월 21일 공개 미리 보기 발표, Agent 365에 표시되는 관리 항목(소유자·채널·에이전트 ID·권한·사용량)과 CCI 통합 설명을 확인했습니다."
       },
       {
         "title": "agent-scale",
@@ -1020,7 +1020,7 @@
       {
         "title": "Customer Conversation overview",
         "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation",
-        "checkedFor": "Speech는 최종 사용자 로그인을 지원하지 않으며 사용자 자격 증명이 필요한 지식은 Chat에서만 사용합니다. 제작·시험·평가도 크레딧을 소비할 수 있습니다."
+        "checkedFor": "Speech 채널은 최종 사용자 로그인을 지원하지 않아 사용자 자격 증명이 필요한 지식은 Chat에서만 작동한다는 점과 제작·테스트·평가 중 Copilot Credits 소비를 확인했습니다."
       },
       {
         "title": "Customer Conversation deployment",
@@ -1035,11 +1035,11 @@
       {
         "title": "Copilot Studio Ignite announcement",
         "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
-        "checkedFor": "11월 18일 제품 책임자 발표는 Customer Conversation Harness를 now generally available로 명시합니다. 10월 변경 목록의 Preview는 과거 출시 기록으로 구분했습니다."
+        "checkedFor": "11월 18일 발표에서 customer conversation harness가 일반 공급(GA)으로 안내되고 Microsoft Copilot harness 명칭이 쓰이는 것을 확인했습니다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "이번 범위는 고객 응대용 Harness의 출시 상태입니다. 다른 모든 기술 문장의 오늘 기준 개별 대조나 실제 고객 테넌트에서의 채널 연결 시험을 의미하지 않습니다. 채널 차단 문장은 관리 문서 문구로 확인했으며 실제 관리 센터에서 설정하지 않았습니다."
+    "notChecked": "실제 테넌트의 Copilot Studio 화면, 지역별 제공 여부, Teams Phone 라이선스 조합과 Dynamics 365 Contact Center 음성 작업 스트림 설정 절차는 직접 시험하지 않았습니다. Copilot Credits 단가와 9월·10월 설계·운영 지침 블로그는 다시 열지 않았습니다. 이번 범위는 고객 응대용 Harness의 출시 상태입니다. 다른 모든 기술 문장의 오늘 기준 개별 대조나 실제 고객 테넌트에서의 채널 연결 시험을 의미하지 않습니다. 채널 차단 문장은 관리 문서 문구로 확인했으며 실제 관리 센터에서 설정하지 않았습니다."
   },
   "/knowledge/copilot/excel-copilot-skills": {
     "file": "docs/copilot/excel-copilot-skills.md",
@@ -1735,25 +1735,25 @@
   },
   "/knowledge/knowledge-center/entra-api-driven-ad-provisioning": {
     "file": "docs/knowledge-center/entra-api-driven-ad-provisioning.md",
-    "checkedOn": "2026-11-22",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "2026-11-22: Graph bulkUpload와 표준 SCIM의 차이, POST 기반 처리, Restart의 실행 상태별 설명, PowerShell 요청 문자 인코딩을 대조했습니다. 호출 속도·로그 권한의 기존 공식 문서 불일치는 남아 있습니다.",
+    "scope": "이번 대조·정리(2026-12-01): bulkUpload 요청당 50개 작업, 5초당 40회와 Graph 참조의 초당 40회 표기 차이, 24시간 P1/P2 2,000회·ID Governance 6,000회 한도, 애플리케이션 최소 권한 SynchronizationData-User.Upload.OwnedBy, POST 전용·비표준 SCIM, 202 Accepted, Restart provisioning 동작, Provision on demand 미지원, Notification Email 미입력 시 격리, 빈 값 지우기(미리 보기), Cloud Sync의 Entra→AD 사용자 프로비저닝 미리 보기·그룹 GA·암호 쓰기 저장 미지원을 공식 문서와 대조했습니다. 모두 현재 문서와 일치했고, 이 앱이 하이브리드 ID(AD 생성 후 Entra로 재동기화)를 전제로 한다는 점과 Forest B 동기화 시 중복 주의를 출처와 함께 더했습니다. 참고 자료 제목을 한국어로 바꾸고 목록 서식을 정리했습니다. 2026-11-22: Graph bulkUpload와 표준 SCIM의 차이, POST 기반 처리, Restart의 실행 상태별 설명, PowerShell 요청 문자 인코딩을 대조했습니다. 호출 속도·로그 권한의 기존 공식 문서 불일치는 남아 있습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
         "title": "api-concepts",
         "url": "https://learn.microsoft.com/en-us/entra/identity/app-provisioning/inbound-provisioning-api-concepts",
-        "checkedFor": "Inbound API uploads SCIM records, service maps and writes AD or Entra, asynchronous result logs; 40 per 5 seconds, tenant daily 2000/6000; complete record and null clearing."
+        "checkedFor": "5초당 40회, 테넌트 24시간 2,000회(P1/P2)·6,000회(ID Governance), 50개 작업 권장, 전체 레코드 전송과 빈 값 지우기 미리 보기 주의를 확인했습니다."
       },
       {
         "title": "api-config",
         "url": "https://learn.microsoft.com/en-us/entra/identity/app-provisioning/inbound-provisioning-api-configure-app",
-        "checkedFor": "App Administrator plus Hybrid Identity Administrator; domain and OU selection, connection test, mandatory notification email; Start provisioning starts listening. Restart provisioning purges pending payloads; Provision on demand is not supported for API-driven apps."
+        "checkedFor": "Application Administrator와 Hybrid Identity Administrator 역할, Notification Email 미입력 시 격리, Provision on demand 미지원, AD 앱이 하이브리드 ID용이라는 설명을 확인했습니다."
       },
       {
         "title": "api-bulk",
         "url": "https://learn.microsoft.com/en-us/graph/api/synchronization-synchronizationjob-post-bulkupload?view=graph-rest-1.0",
-        "checkedFor": "OwnedBy least privilege, higher Upload; SCIM content type, employeeNumber and mapping, max50, 202 staged not completed; API reference conflicts with overview on 40/sec."
+        "checkedFor": "초당 40회 표기, 요청당 최대 50개 사용자 작업, 애플리케이션 최소 권한 Upload.OwnedBy, application/scim+json 헤더와 202 Accepted 응답을 확인했습니다."
       },
       {
         "title": "cloud-agent",
@@ -1768,7 +1768,7 @@
       {
         "title": "Cloud Sync user provisioning preview",
         "url": "https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/overview-provision-entra-id-to-active-directory",
-        "checkedFor": "User provisioning preview versus group GA; cloud-managed users have no AD password, Kerberos passwordless rather than LDAP password authentication."
+        "checkedFor": "Entra→AD 사용자 프로비저닝은 미리 보기, 그룹은 GA이며 클라우드 네이티브·SOA 전환·B2B 사용자가 대상이고 암호 쓰기 저장과 LDAP 암호 바인딩을 지원하지 않음을 확인했습니다."
       },
       {
         "title": "Provisioning log API permissions",
@@ -1778,7 +1778,7 @@
       {
         "title": "API-driven provisioning FAQ",
         "url": "https://learn.microsoft.com/en-us/entra/identity/app-provisioning/inbound-provisioning-api-faqs",
-        "checkedFor": "bulkUpload는 표준 SCIM 엔드포인트가 아니며 POST만 지원합니다. Restart는 실행 중인 주기를 중단하지 않으며 작업이 실행 중이 아니면 기존 업로드 데이터를 지운다고 설명합니다."
+        "checkedFor": "bulkUpload가 표준 SCIM 엔드포인트가 아니고 POST만 지원하며, Restart provisioning이 실행 중 주기는 중단하지 않고 비실행 시 이전 업로드 데이터를 삭제함을 확인했습니다."
       },
       {
         "title": "PowerShell request encoding",
@@ -1787,7 +1787,7 @@
       }
     ],
     "reviewLevel": "설정·적용 조건 확인",
-    "notChecked": "위에 명시한 문장과 조건을 대조했습니다. 전체 문서의 모든 기술 문장을 오늘 기준으로 재검증한 것은 아니며, 실제 고객 테넌트의 API 호출·정책 차단·과금 결과는 시험하지 않았습니다."
+    "notChecked": "실제 Provisioning Agent 설치·gMSA 생성, 방화벽 요구사항 페이지, 로그 권한(ProvisioningLog.Read.All과 AuditLog.Read.All) 실제 동작, PowerShell 예제 실행과 Notion 원문 링크 내용은 이번에 다시 확인하지 않았습니다. 위에 명시한 문장과 조건을 대조했습니다. 전체 문서의 모든 기술 문장을 오늘 기준으로 재검증한 것은 아니며, 실제 고객 테넌트의 API 호출·정책 차단·과금 결과는 시험하지 않았습니다."
   },
   "/knowledge/knowledge-center/entra-connect-pta-egress-validation": {
     "file": "docs/knowledge-center/entra-connect-pta-egress-validation.md",
@@ -1817,15 +1817,15 @@
   },
   "/knowledge/knowledge-center/exchange-online-download-restriction": {
     "file": "docs/knowledge-center/exchange-online-download-restriction.md",
-    "checkedOn": "2026-11-22",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조 범위: 비준수 기기 OWA의 ReadOnly 범위, 정책 할당·보고 전용과 최대 60분 반영 시간 비준수 기기에서 ReadOnly와 ReadOnlyPlusAttachmentsBlocked의 다운로드·미리보기 범위와 인라인 이미지 예외를 대조했습니다.",
+    "scope": "이번 대조·정리(2026-12-01): Set-OwaMailboxPolicy의 ConditionalAccessPolicy 값(Off, ReadOnly, ReadOnlyPlusAttachmentsBlocked)과 비준수 기기 다운로드·오프라인 모드 제한, 본문 삽입 이미지 예외, OWA 정책 반영 최대 60분, 조건부 액세스 앱 적용 제한과 보고 전용 동작을 현재 Microsoft Learn과 대조했습니다. 본문 내용은 모두 일치했고, 이 값을 켜면 Outlook on the web 라이트 버전을 쓸 수 없다는 공식 설명을 1단계에 추가했습니다. 참고 자료 링크의 앵커(exchange-online-recommendations-for-zero-trust)가 살아 있는지도 확인했습니다. 링크 없는 참고 항목은 없었습니다. 이번 대조 범위: 비준수 기기 OWA의 ReadOnly 범위, 정책 할당·보고 전용과 최대 60분 반영 시간 비준수 기기에서 ReadOnly와 ReadOnlyPlusAttachmentsBlocked의 다운로드·미리보기 범위와 인라인 이미지 예외를 대조했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
         "title": "owa-policy",
         "url": "https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/set-owamailboxpolicy?view=exchange-ps",
-        "checkedFor": "비준수 기기의 ReadOnly는 다운로드·오프라인을 제한하고 인라인 이미지를 제외한다. Plus는 첨부 미리보기도 제한한다."
+        "checkedFor": "ReadOnly는 비준수 기기의 첨부파일 다운로드와 오프라인 모드를 막고 브라우저 열람은 허용하며, ReadOnlyPlusAttachmentsBlocked는 열람도 막고 둘 다 인라인 이미지에는 적용되지 않으며 라이트 버전이 차단됨을 확인"
       },
       {
         "title": "owa-assignment",
@@ -1835,7 +1835,7 @@
       {
         "title": "owa-ca",
         "url": "https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-identity-device-access-policies-workloads",
-        "checkedFor": "Exchange Online 앱 적용 제한과 OWA 정책을 함께 구성한다."
+        "checkedFor": "참고 자료 링크가 정상 응답하고 Exchange Online 권장 정책 섹션 앵커가 존재함을 확인"
       },
       {
         "title": "ca-report-only",
@@ -1845,7 +1845,7 @@
       {
         "title": "new-owa",
         "url": "https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/new-owamailboxpolicy?view=exchange-ps",
-        "checkedFor": "New-OwaMailboxPolicy -Name으로 정책을 생성한다."
+        "checkedFor": "Outlook on the web 사서함 정책 변경이 반영되기까지 최대 60분이 걸릴 수 있다는 설명을 확인"
       },
       {
         "title": "get-owa",
@@ -1861,10 +1861,15 @@
         "title": "Set-OwaMailboxPolicy",
         "url": "https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/set-owamailboxpolicy?view=exchange-ps#-conditionalaccesspolicy",
         "checkedFor": "비준수 기기에서 ReadOnly와 ReadOnlyPlusAttachmentsBlocked의 다운로드·미리보기 범위와 인라인 이미지 예외를 대조했습니다."
+      },
+      {
+        "title": "ca-session-controls",
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-session",
+        "checkedFor": "앱 적용 제한이 기기 정보를 Exchange Online·SharePoint Online에 전달해 비관리·비준수 기기에 제한된 환경을 제공한다는 설명을 확인"
       }
     ],
     "reviewLevel": "설정·적용 조건 확인",
-    "notChecked": "위 항목의 공식 설명과 원문을 대조했습니다. 실제 고객 테넌트·기기에서 실행하지 않았고 고객 성과·비용 절감·규정 충족을 독립 인증하지 않았습니다. 전체 블로그의 문장별 대조는 별도 비공개 기록에서 진행 중입니다."
+    "notChecked": "실제 테넌트에서 OWA 정책 반영 시간, 인쇄·모바일 앱·Outlook 데스크톱 동작, 조건부 액세스 로그인 기록 화면은 시험하지 않았습니다. 라이선스 요구 사항과 원문 Notion 페이지 내용은 다시 확인하지 않았습니다. 위 항목의 공식 설명과 원문을 대조했습니다. 실제 고객 테넌트·기기에서 실행하지 않았고 고객 성과·비용 절감·규정 충족을 독립 인증하지 않았습니다. 전체 블로그의 문장별 대조는 별도 비공개 기록에서 진행 중입니다."
   },
   "/knowledge/knowledge-center/exchange-online-message-recall-purge": {
     "file": "docs/knowledge-center/exchange-online-message-recall-purge.md",
@@ -2191,24 +2196,29 @@
   },
   "/knowledge/knowledge-center/m365-cloud-only-save-as": {
     "file": "docs/knowledge-center/m365-cloud-only-save-as.md",
-    "checkedOn": "2026-11-05",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "개별 대조한 항목: Cloud Policy 구독·사용자 범위, 기본 Office 로그인 계정, 90분 확인 간격과 앱 재시작, GPO 우선순위. 현재 공식 다운로드 버전과 기존 추출 ADMX의 L_CloudOnlySaving 정의도 대조했습니다.",
+    "scope": "이번 대조·정리(2026-12-01): Cloud Policy의 라이선스 조건(Apps for business는 개인정보 보호 정책만, 볼륨 라이선스 미적용), GPO 대비 우선순위, 그룹 안 장치 개체 무시, Windows 기본 계정 기준 적용, 90분 확인 간격과 앱 재시작 필요, 클라우드 정책 레지스트리 경로를 Microsoft Learn과 대조해 모두 일치함을 확인했습니다. 메시지 센터 MC1137593 내용으로 앱 버전 2506(빌드 19029.20000)·ADMX 5516.1000 이상 요구 조건과 2025년 9월 일반 공급 일정을 적용 조건에 추가했고, OneDrive로 리디렉션된 알려진 폴더는 클라우드 위치로 취급된다는 점을 검증 단계와 체크리스트에 반영했습니다. 체크리스트의 'Save As'를 한국어 UI 이름으로 바꾸고 참고 목록의 빈 줄을 정리했습니다. 개별 대조한 항목: Cloud Policy 구독·사용자 범위, 기본 Office 로그인 계정, 90분 확인 간격과 앱 재시작, GPO 우선순위. 현재 공식 다운로드 버전과 기존 추출 ADMX의 L_CloudOnlySaving 정의도 대조했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
         "title": "Cloud Policy scope and precedence",
         "url": "https://learn.microsoft.com/en-us/microsoft-365-apps/admin-center/overview-cloud-policy",
-        "checkedFor": "Apps for business는 개인정보 보호 정책만 지원하고 볼륨 라이선스는 제외됩니다. 사용자 개체·기본 Office 계정 기준, 대상 사용자의 90분 확인 간격, 재시작과 GPO 대비 우선순위를 확인했습니다."
+        "checkedFor": "Apps for business 개인정보 보호 정책 한정, LTSC 미적용, 장치 개체 무시, Cloud Policy 우선, 90분/24시간 확인 간격, 앱 재시작 필요, 기본 계정 정책 적용, Cloud 레지스트리 경로를 확인"
       },
       {
         "title": "Official Office Administrative Templates 5568.1000",
         "url": "https://www.microsoft.com/en-us/download/details.aspx?id=49030",
         "checkedFor": "Microsoft 서명이 유효한 5568.1000 배포 파일을 실행 없이 추출했습니다. L_CloudOnlySaving 정책의 User 범위·FileIO 경로·enablecloudonlysaveasmode·활성 값 1·새 파일 및 Save As 제한 설명을 확인했습니다."
+      },
+      {
+        "title": "cloud-save-experience-support",
+        "url": "https://support.microsoft.com/en-us/office/collab-files/what-administrators-need-to-know-about-the-cloud-focused-save-experience-in-office",
+        "checkedFor": "클라우드 중심 저장 화면 관련 정책 설명만 있고 이 정책의 버전 조건은 다루지 않아 본문 근거로는 사용하지 않았음을 확인"
       }
     ],
     "reviewLevel": "설정·적용 조건 확인",
-    "notChecked": "공식 문서와 정책 정의·게시 예제를 대조했습니다. 실제 고객 테넌트·기기에서 정책이나 API를 실행하지 않았으며 계약별 사용 권한·한국 견적·실제 과금·운영 효과를 확인하지 않았습니다. Cloud Policy 카탈로그의 실제 테넌트 제공 여부와 Office 빌드별 UI는 시험하지 않았습니다."
+    "notChecked": "MC1137593은 공식 메시지 센터 원문 대신 공개 미러(mc.merill.net)로 읽었습니다. Cloud Policy 카탈로그에 이 정책이 실제로 노출되는지, ADMX 표시 이름과 Excel 저장 문제 사례, 테넌트 저장 화면은 직접 시험하지 않았습니다. 공식 문서와 정책 정의·게시 예제를 대조했습니다. 실제 고객 테넌트·기기에서 정책이나 API를 실행하지 않았으며 계약별 사용 권한·한국 견적·실제 과금·운영 효과를 확인하지 않았습니다. Cloud Policy 카탈로그의 실제 테넌트 제공 여부와 Office 빌드별 UI는 시험하지 않았습니다."
   },
   "/knowledge/knowledge-center/mde-atomic-red-team": {
     "file": "docs/knowledge-center/mde-atomic-red-team.md",
@@ -2467,20 +2477,20 @@
   },
   "/knowledge/knowledge-center/onedrive-limited-access-read-only": {
     "file": "docs/knowledge-center/onedrive-limited-access-read-only.md",
-    "checkedOn": "2026-11-22",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "공식 문서의 OneDrive 매개 변수 목록과 일반 사이트 제한 설명의 차이를 대조했습니다. OneDrive 예제에서 ReadOnlyForUnmanagedDevices를 제외하고 AllowEditing의 Office 파일 편집 제한으로 범위를 바로잡았습니다. 파일 형식별 제한과 별도로 브라우저 기기 ID 전달 조건을 확인했습니다. 긴급 계정 제외는 로그인 차단·제한 정책에 적용하며 보고 전용은 제외할 필요가 없습니다.",
+    "scope": "이번 대조·정리(2026-12-01): Limited Access의 웹 전용 동작(다운로드·인쇄·동기화·데스크톱 앱 차단), AllowEditing·LimitedAccessFileType 값과 기본값, PDF·이미지 접근 거부 경고, ReadOnlyForUnmanagedDevices가 OneDrive 유효 매개 변수 목록에 없다는 점, 24시간 반영·기존 로그인 사용자 예외, Anyone 링크와 app-only 예외, 사이트 설정이 조직 설정보다 느슨할 수 없다는 조건, 조건부 액세스 클라이언트 앱 '모두 선택' 절차, Get-SPOSite 기본 200개와 -Limit/-Filter 시 속성 미채움을 현재 공식 문서와 대조했습니다. 모두 일치해 본문은 바꾸지 않았고, 링크 없는 참고 항목이나 영어 문단도 없었습니다. 공식 문서의 OneDrive 매개 변수 목록과 일반 사이트 제한 설명의 차이를 대조했습니다. OneDrive 예제에서 ReadOnlyForUnmanagedDevices를 제외하고 AllowEditing의 Office 파일 편집 제한으로 범위를 바로잡았습니다. 파일 형식별 제한과 별도로 브라우저 기기 ID 전달 조건을 확인했습니다. 긴급 계정 제외는 로그인 차단·제한 정책에 적용하며 보고 전용은 제외할 필요가 없습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
         "title": "spo-unmanaged",
         "url": "https://learn.microsoft.com/en-us/sharepoint/control-access-from-unmanaged-devices",
-        "checkedFor": "LimitedweballowseditingunlessAllowEditingfalseorReadOnlytrue;filemodes;PDFimageerrors;OtherFilesdownload;24hblock/fullrestore existingloginblockexception;Anyonesharing/app-onlyexceptions;site>=tenant."
+        "checkedFor": "웹 전용 제한 동작, AllowEditing·ReadOnlyForUnmanagedDevices·LimitedAccessFileType 세 값과 PDF·이미지 경고, 24시간 반영, Anyone 링크와 app-only 예외, 사이트 설정 제한 조건을 확인"
       },
       {
         "title": "spo-app-restrict",
         "url": "https://learn.microsoft.com/en-us/sharepoint/app-enforced-restrictions",
-        "checkedFor": "SharePointresource,allclientsselected,sessionUseappenforcedrestrictions."
+        "checkedFor": "Office 365 SharePoint Online 선택, 클라이언트 앱 구성을 켜고 모든 클라이언트를 유지, 세션에서 앱 적용 제한 선택 절차를 확인"
       },
       {
         "title": "get-sposite",
@@ -2500,17 +2510,17 @@
       {
         "title": "Get-SPOSite enumeration and property limits",
         "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.online.sharepoint.powershell/get-sposite?view=sharepoint-ps",
-        "checkedFor": "IncludePersonalSite와 Limit All의 목록 조회, 기본 200개 한도와 Limit/Filter의 정책 속성 미수집, Identity 단건 조회를 확인했습니다."
+        "checkedFor": "-Limit 기본값 200과 -Limit/-Filter 사용 시 ConditionalAccessPolicy·AllowEditing·LimitedAccessFileType이 채워지지 않을 수 있다는 설명을 확인"
       },
       {
         "title": "Set-SPOSite OneDrive parameters",
         "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.online.sharepoint.powershell/set-sposite?view=sharepoint-ps",
-        "checkedFor": "OneDrive 허용 목록에 AllowEditing·ConditionalAccessPolicy·LimitedAccessFileType은 있지만 ReadOnlyForUnmanagedDevices는 빠져 있음을 확인했습니다. 예제는 공통으로 명시된 매개 변수만 사용합니다."
+        "checkedFor": "OneDrive 사이트 유효 매개 변수에 AllowEditing·LimitedAccessFileType·ConditionalAccessPolicy는 있고 ReadOnlyForUnmanagedDevices는 없음을 확인"
       },
       {
         "title": "Conditional Access conditions",
         "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions",
-        "checkedFor": "파일 형식별 제한과 별도로 브라우저 기기 ID 전달 조건을 확인했습니다."
+        "checkedFor": "본문에서 링크한 supported-browsers 앵커가 존재하고 페이지가 정상 응답함을 확인"
       },
       {
         "title": "Emergency access accounts",
@@ -2519,7 +2529,7 @@
       }
     ],
     "reviewLevel": "설정·적용 조건 확인",
-    "notChecked": "ReadOnlyForUnmanagedDevices의 OneDrive 런타임 지원 여부는 공식 공개 문서만으로 확정하지 못했습니다. 해당 옵션을 예제에서 제외했으며 실제 테넌트의 정책 실행·파일 차단은 시험하지 않았습니다. 전체 문장 검증은 진행 중입니다."
+    "notChecked": "실제 OneDrive에서 파일 형식별 미리보기·다운로드 결과, Edge 프로필 로그인과 비공개 창의 기기 확인 동작, 조건부 액세스 로그인 기록 화면은 시험하지 않았습니다. Entra ID P1 라이선스 조건도 따로 확인하지 않았습니다. ReadOnlyForUnmanagedDevices의 OneDrive 런타임 지원 여부는 공식 공개 문서만으로 확정하지 못했습니다. 해당 옵션을 예제에서 제외했으며 실제 테넌트의 정책 실행·파일 차단은 시험하지 않았습니다. 전체 문장 검증은 진행 중입니다."
   },
   "/knowledge/knowledge-center/overview": {
     "file": "docs/knowledge-center/overview.md",
@@ -2823,9 +2833,9 @@
   },
   "/knowledge/licensing/overview": {
     "file": "docs/licensing/overview.md",
-    "checkedOn": "2026-11-22",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "목록·혼합 구성·구매 조건·검색어에 E7을 반영하고 오래된 날짜형 공개 검증 제목을 일반 구성 안내로 바꿨습니다. Multi-Geo 최소 구매량과 위성 지역 사용자별 구매, 공유 리소스 처리 기준을 확인했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
+    "scope": "이번 대조·정리(2026-12-01): '한국어 요약' 제목을 '구매 전 확인 순서'로 바꾸고 기존 ID(#한국어-요약)를 명시했으며 중복된 소개 문장을 삭제했습니다. E7 구성(E5 기능+Microsoft Copilot+Entra Suite+Agent 365)과 E3·E5의 Copilot 추가 구독, Agent 365의 E7 전용 포함을 공식 비교표와 대조하고 제품명을 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)·Microsoft Agent 365로 고쳤습니다. Multi-Geo 최소 5% 구매·사용자별 라이선스·공유 리소스 무라이선스를 확인하고 EU Data Boundary 제외 조건을 더했습니다. 영어 aria-label 두 개를 한국어로 바꿨습니다. 목록·혼합 구성·구매 조건·검색어에 E7을 반영하고 오래된 날짜형 공개 검증 제목을 일반 구성 안내로 바꿨습니다. Multi-Geo 최소 구매량과 위성 지역 사용자별 구매, 공유 리소스 처리 기준을 확인했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2836,7 +2846,7 @@
       {
         "title": "Microsoft Entra licensing",
         "url": "https://learn.microsoft.com/en-us/entra/fundamentals/licensing",
-        "checkedFor": "Entra 기능은 라이선스별로 다르며 Conditional Access P1과 사용자·로그인 위험 정책 P2를 구분합니다."
+        "checkedFor": "조건부 액세스 P1, 위험 기반 정책 P2, 에이전트 정책의 Agent 365 라이선스 요건을 확인해 본문의 Entra 라이선스 설명과 일치함을 확인했습니다."
       },
       {
         "title": "Compare Microsoft 365 E3, E5 and E7",
@@ -2846,11 +2856,16 @@
       {
         "title": "Microsoft 365 Multi-Geo",
         "url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-multi-geo?view=o365-worldwide",
-        "checkedFor": "Multi-Geo 최소 구매량과 위성 지역 사용자별 구매, 공유 리소스 처리 기준을 확인했습니다."
+        "checkedFor": "적격 사용자의 5% 이상 최소 구매, 위성 지역 사용자별 라이선스, 공유 리소스 별도 라이선스 없음, Multi-Geo 고객의 EU Data Boundary 제외를 확인했습니다."
+      },
+      {
+        "title": "learn-compare-e3-e5-e7",
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7",
+        "checkedFor": "E7이 E5 기능에 Microsoft Copilot·Entra Suite·Agent 365를 더한 단일 라이선스이고, E3·E5에서 Copilot은 추가 구독, Agent 365는 미포함임을 확인했습니다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "이번에는 E7 관련 비교·추천·연결 문구를 대조했습니다. 문서의 다른 기술 주제 전체를 재검증하거나 고객 계약·한국 견적·할인·테넌트 활성화·실제 사용량을 시험하지 않았습니다."
+    "notChecked": "국내 가격·통화·약정 조건, E7 사용량 기반 추가 요금, CSP·EA별 Multi-Geo 구매 절차와 실제 테넌트 서비스 플랜 표시는 확인하지 않았습니다. 하위 문서(e3-vs-e5, business-premium 등)의 내용은 이 검토 범위가 아닙니다. 이번에는 E7 관련 비교·추천·연결 문구를 대조했습니다. 문서의 다른 기술 주제 전체를 재검증하거나 고객 계약·한국 견적·할인·테넌트 활성화·실제 사용량을 시험하지 않았습니다."
   },
   "/knowledge/microsoft365/e3-vs-e5": {
     "file": "docs/microsoft365/e3-vs-e5.md",
@@ -4577,9 +4592,9 @@
   },
   "/knowledge/security/conditional-access": {
     "file": "docs/security/conditional-access.md",
-    "checkedOn": "2026-11-23",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "긴급 접근 계정의 도메인, 인증 방법과 정책 제외 조건을 Microsoft 지침과 대조했습니다.",
+    "scope": "이번 대조·정리(2026-12-01): 중복된 '한국어 요약'을 핵심 요약에 합치고 기존 앵커(#한국어-요약)를 span으로 유지했습니다. 조건부 액세스 P1·위험 정책 P2·Business Premium 포함, 에이전트용 조건부 액세스 라이선스(E7 또는 Agent 365+P1/E3)와 에이전트 대상 지정 미리 보기 표시, Require approved client app의 2026-06-30 읽기 전용 전환, Microsoft 관리형 정책의 30일 자동 활성화·고위험 사용자 위험 해결 정책 조건, 보고 전용 모드 제한, 긴급 접근 계정 지침, memberOf 미리 보기 종료(2026-11-03)와 MemberOf Next 요건을 확인했습니다. MemberOf Next가 미리 보기임과 미전환 그룹이 마지막 상태로 남는다는 점을 출처와 함께 보강했습니다. 긴급 접근 계정의 도메인, 인증 방법과 정책 제외 조건을 Microsoft 지침과 대조했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -4590,21 +4605,46 @@
       {
         "title": "Earlier memberOf preview retirement",
         "url": "https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-member-of",
-        "checkedFor": "2026년 11월 3일 기존 미리 보기 종료와 마지막 구성원 상태 유지, 후속 기능 전환 안내를 확인했습니다."
+        "checkedFor": "이전 memberOf 미리 보기가 2026-11-03에 종료되어 그룹이 마지막 상태로 남고, MemberOf Next는 하루 두 번 처리·ID Governance·Standard 우선순위가 필요함을 확인했습니다."
       },
       {
         "title": "Emergency access accounts",
         "url": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access",
-        "checkedFor": "긴급 계정 수와 영구 활성 역할, 피싱 방지 인증 및 정책 제외 범위, 90일 이내 로그인·관리 작업·알림 시험과 담당자·구독 변경 시 점검 조건을 확인했습니다."
+        "checkedFor": "긴급 접근 계정 2개 이상, onmicrosoft.com 클라우드 전용, Global Administrator 영구 활성, FIDO2 패스키 권장·CBA 대안, 최소 90일 점검 주기를 확인했습니다."
       },
       {
         "title": "Conditional Access report-only mode",
         "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-report-only",
-        "checkedFor": "사용자 작업 제외와 기기 준수 정책의 인증서 선택 창 조건을 확인했습니다."
+        "checkedFor": "User Actions 범위는 보고 전용 평가에서 제외되고 준수 기기 정책이 macOS·iOS·Android에서 인증서 선택 창을 띄울 수 있음을 확인했습니다."
+      },
+      {
+        "title": "learn-ca-overview",
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "checkedFor": "조건부 액세스에 P1이 필요하고 Business Premium에서도 사용 가능하며 위험 기반 정책은 P2 기능이고, 에이전트 대상 지정이 Preview로 표시된 것을 확인했습니다."
+      },
+      {
+        "title": "learn-ca-agent-id",
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id",
+        "checkedFor": "에이전트용 조건부 액세스 라이선스가 E7 또는 Agent 365와 최소 Entra P1/E3 조합이며, 에이전트 ID 대상 정책이 위임 접근·에이전트 사용자 계정에 적용되지 않음을 확인했습니다."
+      },
+      {
+        "title": "learn-ca-migrate-approved-app",
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/migrate-approved-client-app",
+        "checkedFor": "Require approved client app가 2026-06-30에 읽기 전용이 되며 기존 정책은 켜져 있는 동안 계속 적용되고 새로 만들거나 수정할 수 없음을 확인했습니다."
+      },
+      {
+        "title": "learn-ca-managed-policies",
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/managed-policies",
+        "checkedFor": "보고 전용 생성 후 최소 30일 뒤 활성화, 고위험 사용자 위험 해결 정책의 P2·그룹명·우선순위·게스트 미지원·생성 제외 조건을 확인했습니다."
+      },
+      {
+        "title": "learn-entra-licensing",
+        "url": "https://learn.microsoft.com/en-us/entra/fundamentals/licensing",
+        "checkedFor": "위험 기반 조건부 액세스가 P2 기능이며 에이전트용 조건부 액세스 라이선스 조합이 에이전트 문서와 같음을 확인했습니다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "실제 계정 생성·로그인·역할 활성화·정책 적용은 시험하지 않았습니다. 다른 모든 문장의 오늘 기준 개별 검증 완료를 뜻하지 않습니다. 2026-11-24에 영어 단락과 카드 문구를 한국어로 옮겼습니다. 날짜·라이선스·제공 상태·조건 문구는 원문 의미를 그대로 유지했고, 이 번역 작업에서는 출처를 다시 대조하지 않았습니다."
+    "notChecked": "테넌트에서 관리형 정책이 실제로 생성·활성화되는 일정, Governance 라이선스 테넌트에 대한 memberOf 연장 여부(제3자 자료에만 언급), Defender 기기 위험 연동 화면과 Copilot 접근 정책의 실제 로그인 결과는 직접 확인하지 않았습니다. 실제 계정 생성·로그인·역할 활성화·정책 적용은 시험하지 않았습니다. 다른 모든 문장의 오늘 기준 개별 검증 완료를 뜻하지 않습니다. 2026-11-24에 영어 단락과 카드 문구를 한국어로 옮겼습니다. 날짜·라이선스·제공 상태·조건 문구는 원문 의미를 그대로 유지했고, 이 번역 작업에서는 출처를 다시 대조하지 않았습니다."
   },
   "/knowledge/security/data-lifecycle": {
     "file": "docs/security/data-lifecycle.md",
@@ -5577,9 +5617,9 @@
   },
   "/knowledge/downloads/m365-security-project-portal": {
     "file": "docs/downloads/m365-security-project-portal.md",
-    "checkedOn": "2026-11-24",
+    "checkedOn": "2026-12-01",
     "kind": "템플릿·실무 예시",
-    "scope": "확인한 항목: 포털이 다루는 프로젝트 범위와 브리핑 안내 내용, 공개 다운로드 제공 중단",
+    "scope": "이번 대조·정리(2026-12-01): '한국어 요약' 섹션이 상단 요약과 '포털이 다루는 범위'를 반복해 삭제하고, 고유 표현(환경 조사·정책 설계·WBS·보고서)을 범위 섹션 첫 문단에 합쳤습니다. 옛 앵커 #한국어-요약은 범위 섹션 앞 span으로 유지했습니다. 시간에 민감한 주장은 플랜 비교 범위의 'E7'뿐이며, Microsoft 365 E7이 2026년 5월 1일 일반 공급된 것을 공식 블로그로 확인했습니다. 나머지는 브리핑 안내와 운영 설명이라 출처 확인이 필요 없습니다. 확인한 항목: 포털이 다루는 프로젝트 범위와 브리핑 안내 내용, 공개 다운로드 제공 중단",
     "note": "적용 전 최신 공식 자료와 라이선스·계약 조건을 확인하세요. 포털과 설계서 원본은 브리핑으로만 안내합니다.",
     "sources": [
       {
@@ -5591,10 +5631,15 @@
         "title": "Data, Privacy, and Security for Microsoft 365 Copilot",
         "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
         "checkedFor": "Copilot 도입 판단표의 데이터 처리 조건은 이 문서와 계약 조건으로 다시 확인해야 합니다."
+      },
+      {
+        "title": "m365-e7-ga",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-e7-and-agent-365-are-now-generally-available/4516295",
+        "checkedFor": "Microsoft 365 E7(Frontier Suite)과 Microsoft Agent 365가 2026년 5월 1일 일반 공급되어 플랜 비교 범위에 E7을 넣는 것이 현재 기준과 맞음을 확인"
       }
     ],
     "reviewLevel": "작성자 예시·참고자료",
-    "notChecked": "포털의 판단표와 정책 초안은 작성자의 정리이며 특정 고객 환경에서의 적합성이나 기능 제공 상태를 보증하지 않습니다."
+    "notChecked": "포털 파일 자체, 플랜별 보안 기능 비교표의 세부 내용, E7 가격과 구성 상품의 국가별 판매 조건은 확인하지 않았습니다. LinkedIn과 문의 페이지 링크의 동작도 시험하지 않았습니다. 포털의 판단표와 정책 초안은 작성자의 정리이며 특정 고객 환경에서의 적합성이나 기능 제공 상태를 보증하지 않습니다."
   },
   "/knowledge/book": {
     "file": "docs/book.md",

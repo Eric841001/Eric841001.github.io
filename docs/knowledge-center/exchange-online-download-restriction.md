@@ -28,7 +28,7 @@ Exchange Online PowerShell에 연결한 뒤 별도의 테스트 정책을 만듭
 New-OwaMailboxPolicy -Name '<Test Policy Name>'
 ```
 
-조건부 액세스의 앱 적용 제한을 받는 비준수 기기의 Outlook on the web 세션에서 첨부파일 다운로드와 오프라인 모드를 제한합니다. 준수 기기와 비준수 기기로 각각 시험하세요. `ReadOnly`는 사서함 전체의 쓰기 권한을 없애는 설정이 아닙니다.
+조건부 액세스의 앱 적용 제한을 받는 비준수 기기의 Outlook on the web 세션에서 첨부파일 다운로드와 오프라인 모드를 제한합니다. 준수 기기와 비준수 기기로 각각 시험하세요. `ReadOnly`는 사서함 전체의 쓰기 권한을 없애는 설정이 아닙니다. 이 값을 적용한 사용자는 Outlook on the web 라이트 버전을 쓸 수 없고, 기본 환경을 사용하라는 오류 메시지를 보게 됩니다.
 
 ```powershell
 Set-OwaMailboxPolicy -Identity '<Test Policy Name>' `

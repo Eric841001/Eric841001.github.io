@@ -224,7 +224,6 @@ Invoke-RestMethod `
 - 429 및 일시적 오류에 대한 지수 백오프 재시도
 - 동일 사용자의 중복 생성 방지를 위한 안정적인 `externalId`
 - 실패 배치 재처리 및 감사 가능한 상관관계 ID
-
 - 비밀 마스킹과 최소 권한 실행 계정
 
 로그 권한은 공식 문서의 표기가 다릅니다. [API 기반 프로비저닝 권한 가이드](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/inbound-provisioning-api-grant-access)는 `ProvisioningLog.Read.All`을 안내하지만, [GET /auditLogs/provisioning 참조](https://learn.microsoft.com/en-us/graph/api/provisioningobjectsummary-list?view=graph-rest-1.0)의 권한 표에는 `AuditLog.Read.All`과 `Directory.Read.All`이 함께 기재되어 있습니다. 선택한 인증 방식과 실제 호출에서 필요한 권한을 확인하고, 오류가 난다는 이유만으로 더 넓은 권한을 일괄 부여하지 마세요. 문서 표기만으로 두 권한 구성이 같은 범위라고 단정할 수 없습니다.
@@ -251,10 +250,10 @@ Invoke-RestMethod `
 | 범위 | 대상 OU와 프로비저닝 범위를 파일럿 계정으로 제한 |
 | 감사 | API 호출 로그, Entra 프로비저닝 로그, AD 변경 로그를 연결해 보관 |
 
-이 구성에서는 API로 전달한 사용자 데이터를 Entra 프로비저닝 엔진이 Forest B에 적용합니다. 일반 디렉터리 동기화를 거꾸로 실행하는 방식은 아닙니다. 따라서 운영 전 소유권, 오류 처리, 중복 판정과 계정 수명 주기까지 함께 설계해야 합니다.
+이 구성에서는 API로 전달한 사용자 데이터를 Entra 프로비저닝 엔진이 Forest B에 적용합니다. 일반 디렉터리 동기화를 거꾸로 실행하는 방식은 아닙니다. [Microsoft의 앱 구성 안내](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/inbound-provisioning-api-configure-app#create-your-api-driven-provisioning-app)는 이 앱으로 AD에 만든 계정이 Connect Sync나 Cloud Sync로 Entra 테넌트에 다시 동기화되는 하이브리드 ID를 전제로 합니다. Forest B도 같은 테넌트에 동기화한다면 Forest A에서 온 기존 Entra 사용자와 새 Forest B 계정이 중복되거나 충돌하지 않도록 동기화 범위와 일치 규칙을 먼저 정하세요. 따라서 운영 전 소유권, 오류 처리, 중복 판정과 계정 수명 주기까지 함께 설계해야 합니다.
 
 ## 원문 및 참고자료
 
 - [Entra ID > on-premises AD API 기반 프로비저닝 검증](https://fetilonia.notion.site/EntraID-onPrem-AD-Outbound-Provisioning-3b9dbd591ead80549021ec259475d043)
-- [Microsoft Learn: API-driven inbound provisioning concepts](https://learn.microsoft.com/entra/identity/app-provisioning/inbound-provisioning-api-concepts)
-- [Microsoft Learn: Cloud Sync prerequisites](https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/how-to-prerequisites)
+- [Microsoft Learn: API 기반 인바운드 프로비저닝 개념](https://learn.microsoft.com/entra/identity/app-provisioning/inbound-provisioning-api-concepts)
+- [Microsoft Learn: Cloud Sync 사전 요구사항](https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/how-to-prerequisites)

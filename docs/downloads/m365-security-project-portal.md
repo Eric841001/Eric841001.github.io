@@ -17,9 +17,11 @@ toc_max_heading_level: 2
   ]}
 />
 
+<span id="한국어-요약" />
+
 ## 포털이 다루는 범위
 
-실제 Microsoft 365 보안 프로젝트를 진행하며 만든 작업 도구입니다. 조사에서 보고까지 흩어지기 쉬운 산출물을 한 화면에서 이어 갑니다.
+실제 Microsoft 365 보안 프로젝트를 진행하며 만든 작업 도구입니다. 환경 조사, 정책 설계, WBS, 보고서처럼 흩어지기 쉬운 산출물을 한 화면에서 이어 갑니다.
 
 | 영역 | 내용 |
 | --- | --- |
@@ -56,10 +58,6 @@ toc_max_heading_level: 2
   <a className="button button--primary button--lg" href="https://www.linkedin.com/in/young-sun-kang-a51b26356">LinkedIn으로 브리핑 요청</a>{' '}
   <a className="button button--secondary button--lg" href="/knowledge/contact">문의 방법 보기</a>
 </p>
-
-## 한국어 요약
-
-M365 보안 프로젝트 포털은 환경 조사부터 정책 설계, WBS, 보고서까지 한 흐름으로 관리하는 작업 도구입니다. 파일은 공개하지 않으며, 설계 내용과 적용 방법은 브리핑으로 안내합니다.
 
 ## 검색 키워드
 

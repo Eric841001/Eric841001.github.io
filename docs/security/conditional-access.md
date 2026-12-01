@@ -63,7 +63,7 @@ description: "Microsoft Entra 조건부 액세스 설계 가이드. Zero Trust, 
 
 ## memberOf 그룹을 정책 대상으로 사용하는 경우 {/* #memberof-policy-targeting */}
 
-종료된 기존 `memberOf` 미리 보기 방식의 그룹은 2026년 11월 3일 이후 구성원이 갱신되지 않습니다. 후속 **MemberOf Next**로 전환하려면 Entra ID Governance와 Standard 우선순위가 필요합니다. 전환 후에도 하루 두 번 갱신되므로, 즉시 접근을 차단해야 하는 용도로 의존하지 마세요. [ID 설계 문서의 전환 안내](../azure/identity#memberof-retirement-2026)에 따라 처리 상태와 정책의 포함·제외 대상, 실제 로그인 결과를 확인합니다. 긴급 접근 계정의 제외 설정도 함께 확인하세요.
+종료된 기존 `memberOf` 미리 보기 방식의 그룹은 2026년 11월 3일 이후 구성원이 갱신되지 않습니다. 후속 **MemberOf Next**(미리 보기)로 전환하려면 Entra ID Governance와 Standard 우선순위가 필요합니다. [Microsoft의 memberOf 종료 안내](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-member-of)에 따르면 전환하지 않은 그룹은 마지막 상태로 남습니다. 전환 후에도 하루 두 번 갱신되므로, 즉시 접근을 차단해야 하는 용도로 의존하지 마세요. [ID 설계 문서의 전환 안내](../azure/identity#memberof-retirement-2026)에 따라 처리 상태와 정책의 포함·제외 대상, 실제 로그인 결과를 확인합니다. 긴급 접근 계정의 제외 설정도 함께 확인하세요.
 
 ## 라이선스와 제공 상태 확인 — 2026-10-25 {/* #license-and-rollout-verification--2026-10-25 */}
 
@@ -86,19 +86,17 @@ Microsoft가 만든 정책도 직접 만든 정책과 함께 점검해야 합니
 
 출처: [Microsoft 관리형 정책](https://learn.microsoft.com/en-us/entra/identity/conditional-access/managed-policies), [위험 해결과 사용자 차단 해제](https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-remediate-unblock).
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 Microsoft Entra 조건부 액세스는 Microsoft Zero Trust 아키텍처에서 정책을 집행하는 엔진입니다. 회사 리소스에 대한 접근을 허용하기 전에 사용자 ID, 기기 상태, 위치, 애플리케이션, 위험 신호, 세션 맥락을 평가합니다.
 
 이 문서는 Microsoft 365, Azure, 보안, Copilot 도입에 쓰는 기업용 설계 방법을 정리합니다.
 
-## 한국어 요약
+새 정책은 먼저 보고 전용 모드로 실행하고, 로그인 기록으로 적용 결과를 확인한 뒤 범위를 넓히세요. 사용자 작업(User actions)을 대상으로 하는 정책은 이 모드로 평가할 수 없고, 준수 기기를 요구하는 정책은 macOS·iOS·Android에서 인증서 선택 창을 띄울 수 있습니다. 자세한 제한은 [배포 단계](#deployment-journey)와 [Microsoft의 보고 전용 모드 안내](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-report-only)를 참고하세요.
 
-Conditional Access는 사용자, 접속 기기·위치·앱과 위험 신호를 확인해 접근 조건을 적용하는 Entra ID 기능입니다.
-
-먼저 보고 전용 모드에서 로그인 기록을 살펴보세요. 사용자 작업(User actions)을 대상으로 하는 정책은 이 모드로 평가할 수 없습니다. 기기 준수 여부를 검사하면 macOS·iOS·Android에서는 인증서 선택 창이 뜰 수 있습니다. [Microsoft의 보고 전용 모드 안내](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-report-only) 로그인 기록으로 정책 적용 결과를 확인한 뒤 범위를 넓히세요.
-
-Copilot은 사용자의 Microsoft 365 자료 접근 권한을 따릅니다. 계정과 기기, 세션과 데이터 보호 정책을 함께 검토하세요.
+Copilot은 사용자의 Microsoft 365 자료 접근 권한을 그대로 따릅니다. 계정과 기기, 세션과 데이터 보호 정책을 함께 검토하세요.
 
 ## 조건부 액세스가 필요한 이유 {/* #why-conditional-access-matters */}
 

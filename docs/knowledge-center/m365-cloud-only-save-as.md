@@ -14,6 +14,7 @@ Microsoft 365 Apps의 Word·Excel·PowerPoint에서 새 파일 저장과 **다�
 [Cloud Policy 공식 문서](https://learn.microsoft.com/en-us/microsoft-365-apps/admin-center/overview-cloud-policy)는 사용자 기반 정책 배포와 GPO 대비 우선순위를 설명합니다. 배포 전 대상 Office 빌드의 ADMX 또는 Cloud Policy 카탈로그에서 아래 정책과 레지스트리 값의 지원 여부를 확인하세요. GPO와 Cloud Policy의 일반적인 우선순위만으로 개별 설정의 지원 여부를 판단할 수는 없습니다.
 
 - Windows용 Microsoft 365 Apps for enterprise 구독. Cloud Policy에서 Apps for business는 개인정보 보호 관련 정책만 지원하며, Office LTSC 같은 볼륨 라이선스 제품에는 적용되지 않습니다.
+- Windows용 Word, Excel, PowerPoint 버전 2506(빌드 19029.20000) 이상. GPO로 배포할 때는 Office 관리 템플릿(ADMX/ADML) 5516.1000 이상이 필요합니다. Microsoft 365 메시지 센터 공지(MC1137593)에 나온 조건이며, 이 공지는 2025년 9월 일반 공급을 시작해 2025년 12월 말까지 배포를 마칠 예정이라고 안내했습니다.
 - 최신 Office ADMX/ADML 템플릿을 사용하는 Active Directory 환경 또는 Microsoft 365 Apps 관리 센터
 - Windows와 Office의 실제 버전을 기록하고 시험용 사용자에게 먼저 적용합니다. 저장 화면과 기존 파일 편집·저장 동작을 각각 확인하세요.
 
@@ -36,7 +37,7 @@ HKEY_CURRENT_USER\Software\Policies\Microsoft\Office\16.0\Common\FileIO
 gpupdate /force
 ```
 
-Word, Excel 또는 PowerPoint에서 **다른 이름으로 저장**을 열었을 때 로컬 디스크가 제외되고 클라우드 저장소만 표시되는지 확인합니다.
+Word, Excel 또는 PowerPoint에서 **다른 이름으로 저장**을 열었을 때 로컬 디스크가 제외되고 클라우드 저장소만 표시되는지 확인합니다. OneDrive 알려진 폴더 이동(KFM)으로 OneDrive에 리디렉션된 바탕 화면·문서 폴더는 클라우드 위치로 취급되므로 계속 표시될 수 있습니다.
 
 ## 방법 2: Microsoft 365 Apps 관리 센터
 
@@ -61,8 +62,8 @@ Cloud Policy와 AD GPO가 충돌하면 Cloud Policy가 우선합니다. Windows�
 
 - 정책 대상 사용자 또는 그룹이 정확한지 확인
 - 정책 레지스트리 `enablecloudonlysaveasmode=1` 확인
-- Office 앱 재시작 후 Save As 화면 확인
-- 로컬 디스크·바탕 화면·문서 폴더·네트워크 공유가 새 파일의 저장 대상으로 제공되지 않는지 확인
+- Office 앱 재시작 후 **다른 이름으로 저장** 화면 확인
+- 로컬 디스크·네트워크 공유와 OneDrive로 리디렉션되지 않은 바탕 화면·문서 폴더가 새 파일의 저장 대상으로 제공되지 않는지 확인
 - OneDrive 및 SharePoint 위치가 정상적으로 표시되는지 확인
 - 오프라인, 동기화 장애, 클라우드 로그인 만료 시 사용자 경험 확인
 - Cloud Policy와 GPO를 함께 사용할 경우 우선순위 확인
@@ -74,6 +75,4 @@ Cloud Policy와 AD GPO가 충돌하면 Cloud Policy가 우선합니다. Windows�
 ## 원문
 
 - [로컬 저장소를 제한하고 클라우드 저장소 강제](https://fetilonia.notion.site/3b5dbd591ead80e3bf67ce86e397801c)
-
-
 - [Microsoft Learn: Cloud Policy service overview](https://learn.microsoft.com/en-us/microsoft-365-apps/admin-center/overview-cloud-policy)
