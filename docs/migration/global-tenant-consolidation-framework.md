@@ -361,7 +361,7 @@ Internal relay 도메인에는 다른 메일 시스템에 있는 수신자를 �
 
 </ReadingSummary>
 
-기본 제공 마이그레이션 도구를 쓸 때 [Microsoft Migration Orchestrator](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview?view=o365-worldwide)는 사서함, OneDrive, Teams 채팅과 모임을 지원합니다. ID나 Teams·SharePoint 콘텐츠 전체를 옮기지는 않습니다. 도구를 선택하기 전에 [워크로드별 지원 요약](./tenant-to-tenant#migration-methods)을 확인하세요.
+기본 제공 마이그레이션 도구를 쓸 때 [Microsoft Migration Orchestrator](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview?view=o365-worldwide)는 사서함, OneDrive, Teams 채팅과 모임을 지원합니다. ID는 옮기지 않으며, 팀·채널·SharePoint 사이트 같은 공유 데이터도 원본 테넌트에 남습니다. 보존(hold)이 걸린 사서함은 이동이 차단되므로 사전에 목록을 만들어 두세요. 도구를 선택하기 전에 [워크로드별 지원 요약](./tenant-to-tenant#migration-methods)을 확인하세요.
 
 테넌트 통합은 Teams 공동 작업에 영향을 줄 수 있습니다.
 
@@ -397,7 +397,7 @@ Internal relay 도메인에는 다른 메일 시스템에 있는 수신자를 �
 - 보호된 파일은 마이그레이션 전에 암호 해제나 레이블 재지정이 필요할 수 있습니다.
 - 대상 테넌트에서 DLP와 보존 정책을 검토해야 합니다.
 
-기본 제공 SharePoint 테넌트 간 이동에서는 사용자 정의 권한(user-defined permissions)이 설정된 민감도 레이블 파일이 있는 사이트는 해당 레이블을 제거해야 이동할 수 있습니다. 보호 설정 변경은 데이터 소유자와 함께 계획하고, 이동 후에는 승인된 대상 테넌트의 보호 설정을 다시 적용하세요. [SharePoint 마이그레이션 사전 요구 사항과 레이블 제한](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-sharepoint-migration)을 참고하세요.
+기본 제공 SharePoint 테넌트 간 이동에서는 사용자 정의 권한(user-defined permissions)이 설정된 민감도 레이블 파일이 있는 사이트는 해당 레이블을 제거해야 이동할 수 있습니다. 보호 설정 변경은 데이터 소유자와 함께 계획하고, 이동 후에는 승인된 대상 테넌트의 보호 설정을 다시 적용하세요. Microsoft는 다른 레이블이 적용된 파일도 이동 후 원래 레이블의 보호와 정책이 유지되지 않으므로, 이동 전에 레이블을 제거하고 이동 후 새 레이블을 적용하도록 권장합니다. 원본 테넌트에서 Customer Key 서비스 암호화를 사용하면 SharePoint 테넌트 간 이동이 실패합니다. [SharePoint 마이그레이션 사전 요구 사항과 레이블 제한](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-sharepoint-migration)을 참고하세요.
 
 ### 권장 방식 {/* #recommended-approach-1 */}
 
@@ -634,12 +634,12 @@ SharePoint와 OneDrive 콘텐츠에는 Conditional Access와 SharePoint의 비�
 
 </ReadingSummary>
 
-- Microsoft 365 테넌트 마이그레이션 안내(Tenant Migration Guidance)
-- Microsoft Entra Cross-Tenant Synchronization
-- Microsoft Entra Administrative Units
-- Microsoft Exchange Online 메일 흐름(Mail Flow)
-- Microsoft Purview Information Protection
-- Microsoft Conditional Access
+- [Microsoft 365 테넌트 간 마이그레이션 계획](https://learn.microsoft.com/en-us/microsoft-365/migration/microsoft-365-tenant-to-tenant-migrations)
+- [Microsoft Entra 테넌트 간 동기화(Cross-Tenant Synchronization)](https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview)
+- [Microsoft Entra Administrative Units](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/administrative-units)
+- [Exchange Online 메일 흐름 모범 사례](https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/mail-flow-best-practices)
+- [Microsoft Purview Information Protection](https://learn.microsoft.com/en-us/purview/information-protection)
+- [Microsoft Entra Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview)
 
 </ReadingSection>
 

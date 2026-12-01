@@ -13,11 +13,11 @@ toc_max_heading_level: 2
 <ReadingSection open>
 <ReadingSummary>
 
-## 현재 명칭과 제공 상태 — 2026-10-25 {/* #current-name-and-availability--2026-10-25 */}
+## 현재 명칭과 제공 상태 — 2026년 12월 기준 {/* #current-name-and-availability--2026-10-25 */}
 
 </ReadingSummary>
 
-Microsoft는 2026-09-25에 **Autopilot**(이전 명칭 Scout)을 비공개 미리 보기(private preview)로 발표했고([공식 발표](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)), 2026년 11월부터 Frontier에 등록한 자격 고객에게 순차 배포하고 있습니다([Autopilot 배포 발표](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611)). 일반 공급(GA)은 아니며, Copilot 라이선스와 사용량 기반 과금이 필요하고 GA 일정은 발표되지 않았습니다. 예전 링크가 계속 동작하도록 기존 Scout URL과 섹션 앵커는 그대로 둡니다. 이 가이드는 현재 명칭을 쓰되 이전 Scout URL을 유지합니다. 아래 아키텍처 패턴은 나열한 모든 작업을 운영 테넌트에서 사용할 수 있다는 뜻이 아닙니다.
+Microsoft는 2026-09-25에 **Autopilot**(이전 명칭 Scout)을 비공개 미리 보기(private preview)로 발표했고([공식 발표](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)), 2026년 11월 13일부터 Frontier에 등록한 자격 고객에게 순차 배포하고 있습니다([Autopilot 배포 발표](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611)). 일반 공급(GA)은 아니며, Copilot 라이선스와 사용량 기반 과금이 필요하고 GA 일정은 발표되지 않았습니다. 예전 링크가 계속 동작하도록 기존 Scout URL과 섹션 앵커는 그대로 둡니다. 아래 아키텍처 패턴은 나열한 모든 작업을 운영 테넌트에서 사용할 수 있다는 뜻이 아닙니다.
 
 파일럿을 진행할 때는 자격 요건, ID, 권한, 승인 범위, 감사 기록 확인 가능 여부와 현재 상업·사용량 조건을 확인하세요. 제안한 조정 에이전트·전문 에이전트 연동은 실제 커넥터와 런타임을 검증하기 전까지 설계 예시로만 봐야 합니다.
 
@@ -1051,7 +1051,7 @@ Model Context Protocol을 사용하면 에이전트가 도구를 공유할 수 �
 
 | 계층 | 기술 |
 |---------|-----------|
-| 사용자 환경 | Microsoft 365 Copilot |
+| 사용자 환경 | Microsoft Copilot(이전 이름 Microsoft 365 Copilot) |
 | 개인 에이전트 | Autopilot — Frontier 순차 배포(GA 아님) |
 | 팀 에이전트 | Agent Builder |
 | 업무 에이전트 | Copilot Studio |
@@ -1134,6 +1134,7 @@ Microsoft의 10월 설계 지침을 참고해 한 에이전트의 책임을 명�
 
 </ReadingSummary>
 
+- Microsoft Copilot
 - Microsoft 365 Copilot
 - Copilot Studio
 - AI Agent governance

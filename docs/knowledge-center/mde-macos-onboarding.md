@@ -39,6 +39,10 @@ sidebar_label: "macOS 온보딩"
 
 목표는 macOS 장치에 대해 중앙에서 엔드포인트를 파악하고, 위협을 탐지하고, 취약성을 관리하고, 인시던트에 대응할 수 있게 하는 것입니다.
 
+<span id="한국어-요약" />
+
+배포 전에 지원 OS와 Defender 앱 버전을 확인하고, 배포 후에는 시스템 확장 승인, 전체 디스크 접근 권한, 조직 등록(온보딩) 상태와 정책 적용 결과를 시험 기기에서 확인합니다. 앱 설치가 끝났다는 사실만으로 보호와 등록이 완료됐다고 판단하지 마세요.
+
 ---
 
 ## 비즈니스 시나리오 {/* #business-scenario */}
@@ -76,7 +80,7 @@ sidebar_label: "macOS 온보딩"
 | Intel Mac | 예 |
 
 
-[Defender 배포 요구 사항](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-mac-prerequisites)은 최근 세 가지 정식 macOS 버전인 15·26·27을 지원 대상으로 명시합니다. 릴리스 기록에는 여전히 14 이상이라는 문구가 남아 있으므로, 이 안내만으로 Sonoma 14를 지원 대상으로 판단하지 마세요. 신규 배포는 요구 사항에 명시된 버전을 기준으로 준비합니다. Intune 관리 지원 OS는 [Intune 지원 플랫폼](https://learn.microsoft.com/en-us/intune/fundamentals/ref-supported-platforms)에서 별도로 확인하세요. 두 제품을 함께 사용할 때에는 양쪽 조건을 모두 만족해야 하며, CPU 아키텍처 지원이 모든 OS 버전 지원을 뜻하지는 않습니다.
+[Defender 배포 요구 사항](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-mac-prerequisites)은 최근 세 가지 정식 macOS 버전인 15·26·27을 지원 대상으로 명시합니다. 릴리스 기록에는 여전히 14 이상이라는 문구가 남아 있으므로, 이 안내만으로 Sonoma 14를 지원 대상으로 판단하지 마세요. 신규 배포는 요구 사항에 명시된 버전을 기준으로 준비합니다. Intune 관리 지원 OS는 [Intune 지원 플랫폼](https://learn.microsoft.com/en-us/intune/fundamentals/ref-supported-platforms)에서 별도로 확인하세요. 이 문서는 macOS 15 이상을 지원 버전으로, macOS 13 이상을 등록 허용 버전으로 구분합니다. 등록 허용 버전에서는 Intune 기능이 예상대로 동작한다는 보장이 없습니다. 두 제품을 함께 사용할 때에는 양쪽 조건을 모두 만족해야 하며, CPU 아키텍처 지원이 모든 OS 버전 지원을 뜻하지는 않습니다.
 
 ---
 
@@ -89,6 +93,7 @@ sidebar_label: "macOS 온보딩"
 - **Device Control v1 종료:** v1 정책을 쓰는 기기는 v2 전환이 필요합니다. [macOS USB 제어 문서](./intune-macos-usb-control#device-control-v1-retirement)에서 v2 구성과 실제 동작을 확인하는 순서를 설명합니다.
 - **보호 상태와 안정성:** 보호 엔진 연결과 시스템 확장 구성의 상태 보고, 서비스 안정성과 대량 파일 작업 시 CPU 사용을 개선했습니다. 업데이트 후 설치 버전과 보호 엔진·시스템 확장 상태를 점검하세요.
 - **EDR:** 시작·절전 해제 후 인증과 macOS 기기 격리를 개선했습니다.
+- **Device Control·TVM·앱:** 장치 상태 보고에 Bluetooth 권한 상태가 표시되고, 표준 표시 이름 메타데이터가 없는 macOS 앱의 소프트웨어 인벤토리 보고가 개선됐습니다. Defender 앱에서 최근 성능 프로필 제안을 검토해 적용하거나 제거할 수도 있습니다.
 
 `101.26082.0012`에는 Bluetooth 권한 상태 보고, 키보드 접근성 개선과 AI 에이전트 런타임 보호 설정 지원이 기록돼 있습니다. 런타임 보호 설정 지원을 `101.26092.0009`의 신규 항목으로 구분하지 마세요. 빌드 설치만으로 보호가 활성화되거나 별도 사용 권한이 부여되지는 않습니다. 권한 상태가 표시되더라도 필요한 접근 권한은 기기에서 별도로 점검해야 합니다.
 
@@ -236,15 +241,9 @@ Defender 온보딩만으로 Intune 규정 준수가 성립하거나 Conditional 
 - 보안 기본 기준
 - 운영 런북
 
-## 한국어 요약
-
-macOS에 Defender for Endpoint를 설치하고 필요한 권한과 조직 등록을 설정하는 절차입니다.
-
-지원 OS와 앱 버전을 확인하고 시스템 확장, 디스크 접근 권한과 정책 적용 결과를 시험하세요. 설치 완료만으로 보호와 등록이 끝났다고 판단하지 않습니다.
-
 ## 요청 가능한 자료 {/* #requestable-assets */}
 
-편집 가능한 버전이나 고객용 버전은 [Contact and Asset Request](../contact)에서 요청할 수 있습니다.
+편집 가능한 버전이나 고객용 버전은 [문의와 자료 요청](../contact)에서 요청할 수 있습니다.
 
 - macOS 온보딩 체크리스트
 - Intune 구성 프로필 검토 시트

@@ -1,7 +1,7 @@
 ---
 id: readiness
 title: "Copilot 도입 준비도 평가"
-description: "Microsoft 365 Copilot 라이선스를 할당하기 전에 ID, 보안, 데이터, 규정 준수, 사용 정착, 거버넌스 준비 상태를 점수로 평가하고 파일럿 범위를 정하는 방법을 정리했습니다."
+description: "Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 라이선스를 할당하기 전에 ID, 보안, 데이터, 규정 준수, 사용 정착, 거버넌스 준비 상태를 점수로 평가하고 파일럿 범위를 정하는 방법을 정리했습니다."
 sidebar_label: "도입 준비도 평가"
 toc_max_heading_level: 2
 ---
@@ -14,7 +14,7 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 <section aria-label="Copilot 도입 준비도 평가 소개" className="kc-topic-hero kc-topic-hero--agent">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Microsoft 365 Copilot 도입 준비</span>
+    <span className="kc-topic-hero__eyebrow">Microsoft Copilot 도입 준비</span>
     <h2>라이선스를 할당하기 전에 준비 상태를 확인합니다</h2>
     <p>Copilot 준비도 평가는 사람, 데이터, 통제가 AI 지원 업무에 대비되어 있는지 확인하는 과정입니다. 라이선스 할당은 ID, 보안, 데이터 거버넌스, 규정 준수, 사용 정착, 운영 지원 전반의 근거를 확인한 뒤에 진행해야 합니다.</p>
     <div aria-label="Copilot 준비도 핵심 영역" className="kc-hero-signal-row">
@@ -65,9 +65,9 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 ## 핵심 요약 {/* #executive-summary */}
 
-Microsoft 365 Copilot 도입을 라이선스 할당부터 시작하지 마세요.
+Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 도입을 라이선스 할당부터 시작하지 마세요.
 
-이 평가는 ID, 보안, 데이터 거버넌스, SharePoint 권한, 정보 아키텍처, 사용자 정착, 운영 지원 전반의 준비를 권장합니다. 이 권장 사항은 [제품 사전 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)과 별개입니다. 제품 사전 요구 사항은 적격 라이선스, Entra ID 계정, 지원되는 앱, 네트워크 접근입니다. 사서함 데이터를 근거로 쓰는 기능에는 Exchange Online 사서함도 필요합니다.
+이 평가는 ID, 보안, 데이터 거버넌스, SharePoint 권한, 정보 아키텍처, 사용자 정착, 운영 지원 전반의 준비를 권장합니다. 이 권장 사항은 [제품 사전 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)과 별개입니다. 2026-12-01 기준 제품 사전 요구 사항은 적격 Microsoft 365 기본 구독과 Microsoft Copilot 라이선스, Entra ID 회사·학교 계정, 지원되는 앱과 운영 체제·브라우저, `*.cloud.microsoft`를 포함한 네트워크 접근입니다. 메일·일정·회의 데이터를 근거로 쓰는 기능에는 Exchange Online 사서함이, 일부 기능에는 OneDrive 계정이 필요합니다. Microsoft Copilot Chat(이전 이름 Microsoft 365 Copilot Chat)은 적격 구독 사용자에게 별도 Copilot 라이선스 없이 제공됩니다. Microsoft는 SharePoint Advanced Management와 Purview로 과다 공유를 정리하는 [보안·거버넌스 기반 구성](https://learn.microsoft.com/en-us/copilot/plan/secure-govern-copilot-foundational-deployment-guidance)을 필수는 아니지만 강하게 권장합니다.
 
 이 프레임워크는 Copilot 파일럿이나 전사 배포 전에 조직의 준비 상태를 평가하는 표준 평가 모델을 제공합니다.
 
@@ -491,16 +491,17 @@ Copilot 배포 전에 경영진은 다음을 확정해야 합니다.
 
 ---
 
-긴급 액세스 계정은 일반 사용자의 차단·제한 조건부 액세스 정책에서 제외합니다. MFA를 없애는 대신 평소 관리자와 다른 피싱 방지 인증 수단을 준비하고 로그인 경보와 정기 접속 시험을 운영하세요. [Microsoft 긴급 액세스 계정 지침](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)을 따릅니다.
+긴급 액세스 계정은 일반 사용자의 차단·제한 조건부 액세스 정책에서 제외합니다. MFA를 없애는 대신 평소 관리자와 다른 피싱 방지 인증 수단(FIDO2 패스키나 인증서 기반 인증)을 준비하고, 모든 로그인에 경보를 걸고, 최소 90일마다 접속과 관리 작업을 시험하세요. [Microsoft 긴급 액세스 계정 지침](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)을 따릅니다.
 
 ## 참고 자료 {/* #references */}
 
 - [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - [Microsoft Copilot release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
-- Microsoft 365 Copilot 문서
-- Microsoft Purview 문서
-- Microsoft Entra 문서
-- Microsoft Zero Trust 가이드
+- [Microsoft Copilot requirements](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)
+- [Microsoft Copilot 문서](https://learn.microsoft.com/en-us/copilot/)
+- [Microsoft Purview 문서](https://learn.microsoft.com/en-us/purview/)
+- [Microsoft Entra 문서](https://learn.microsoft.com/en-us/entra/)
+- [Zero Trust를 Microsoft Copilot에 적용하는 방법](https://learn.microsoft.com/en-us/security/zero-trust/copilots/zero-trust-microsoft-365-copilot)
 
 ## 검색 키워드
 

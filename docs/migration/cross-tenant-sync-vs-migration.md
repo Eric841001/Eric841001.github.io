@@ -196,7 +196,7 @@ toc_max_heading_level: 2
 
 테넌트 간 동기화는 B2B 공동 작업 사용자와 지원되는 보안 그룹을 대상 테넌트에 프로비저닝합니다. 단방향 프로비저닝이며 인증은 계속 원본 ID가 담당합니다. 사서함, 파일, Teams 콘텐츠는 이전하지 않습니다. [지원 개체와 그룹 제한 사항](https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview#object-types)을 참고하세요.
 
-같은 클라우드 안에서 사용자를 동기화하려면 동기화되는 사용자마다 원본 테넌트에 Entra ID P1이 필요합니다. 그룹 동기화와 클라우드 간 동기화에는 Entra ID Governance 또는 Entra Suite가 필요합니다. 대상 테넌트의 기능에는 별도 라이선스가 필요할 수 있습니다. 기기와 연락처는 동기화 대상 개체가 아닙니다. [현재 라이선스와 개체 표](https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview)를 확인하세요.
+같은 클라우드 안에서 사용자를 동기화하려면 동기화되는 사용자마다 원본 테넌트에 Entra ID P1이 필요합니다. 그룹 자체를 동기화하거나 클라우드 간 동기화를 쓰면 동기화되는 사용자마다 원본 테넌트에 Entra ID Governance 또는 Entra Suite가 필요합니다. 그룹을 동기화하지 않고 동기화 대상 사용자를 고르는 데만 쓰면 Entra ID P1으로 충분합니다. 대상 테넌트의 기능에는 별도 라이선스가 필요할 수 있습니다. 기기와 연락처는 동기화 대상 개체가 아닙니다. [현재 라이선스와 개체 표](https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview)를 확인하세요.
 
 원본 테넌트의 내부 멤버 사용자만 동기화할 수 있으며, 원본의 외부 사용자와 내부 게스트는 제외됩니다. 동기화는 대상 테넌트의 기존 B2B 사용자와 일치시킬 수 있지만, 그 ID를 대상 테넌트의 내부 계정과 병합하지는 못합니다. [원본 사용자 유형과 기존 사용자 일치](https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview#existing-b2b-users)를 참고하세요.
 
@@ -204,7 +204,7 @@ toc_max_heading_level: 2
 
 대상 테넌트에서만 설정한 로그인 차단은 이후 원본 사용자의 변경 사항이 동기화될 때 해제될 수 있습니다. 이 차단을 지속적인 테넌트 간 접근 제한으로 사용하지 마세요. 원본 계정, 동기화 범위, 테넌트 간 접근 정책을 함께 검토해야 하며, 사용자를 동기화 범위에서 제외하면 대상 사용자는 일시 삭제(soft delete)됩니다. [대상 테넌트 변경과 동기화 범위](https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview#attributes)를 참고하세요.
 
-사용자는 원래 테넌트에 그대로 남습니다.
+사용자는 원래 테넌트에 그대로 남습니다. 동기화된 사용자는 원본 테넌트로 인증하므로 Microsoft는 이 기능을 테넌트 이전 도구로 쓰지 말라고 안내합니다. 동기화 주기는 현재 40분 간격으로 고정되어 있으며, 첫 동기화는 이후 증분 동기화보다 훨씬 오래 걸릴 수 있습니다.
 
 워크로드 콘텐츠도 원래 테넌트에 남고, 선택한 ID 특성만 대상 테넌트에 프로비저닝됩니다.
 
@@ -335,6 +335,8 @@ Teams도 분리된 상태로 유지됩니다.
 사용자와 워크로드를 대상 테넌트로 이전합니다.
 
 보존할 데이터, ID 의존 관계, 청구, 마이그레이션 예외 사항을 모두 해결한 뒤에만 원본 서비스를 폐기하세요.
+
+Microsoft 기본 도구로 옮길 때는 워크로드별 조건을 따로 확인합니다. [Migration Orchestrator](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview)는 Exchange 사서함, OneDrive, Teams 채팅과 모임을 옮기며 사용자당 1회 비용의 Cross-Tenant User Data Migration 추가 기능이 필요합니다. ID는 옮기지 않으므로 대상 사용자를 먼저 만들어야 하고, 팀·채널·SharePoint 사이트 같은 공유 데이터는 원본에 남습니다. [SharePoint 사이트 테넌트 간 이동](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-sharepoint-migration)은 Cross-Tenant Shared Data Migration 라이선스(이동 데이터 100GB 단위)가 필요하며, 현재 Enterprise Agreement 고객에게만 제공됩니다.
 
 ---
 
@@ -788,11 +790,13 @@ Teams도 분리된 상태로 유지됩니다.
 
 </ReadingSummary>
 
-- 마이그레이션 아키텍처
-- Microsoft 365 아키텍처
-- 보안 아키텍처
-- Copilot 준비
-- Global Secure Access
+- [마이그레이션 아키텍처](../architecture/migration-architecture)
+- [Microsoft 365 참조 아키텍처](../architecture/m365-reference-architecture)
+- [보안 참조 아키텍처](../architecture/security-reference-architecture)
+- [Copilot 준비](../copilot/readiness)
+- [Global Secure Access 허용 목록 설계](../knowledge-center/gsa-whitelist-design)
+- [테넌트 간 마이그레이션](./tenant-to-tenant)
+- [글로벌 테넌트 통합 프레임워크](./global-tenant-consolidation-framework)
 
 </ReadingSection>
 

@@ -581,7 +581,7 @@ Microsoft 365 접근
 
 ---
 
-긴급 액세스 계정은 일반 사용자의 차단·제한 조건부 액세스 정책에서 제외합니다. MFA를 없애는 대신 평소 관리자와 다른 피싱 방지 인증 수단을 준비하고 로그인 경보와 정기 접속 시험을 운영하세요. [Microsoft 긴급 액세스 계정 지침](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)을 따릅니다.
+긴급 액세스 계정은 일반 사용자의 차단·제한 조건부 액세스 정책에서 제외합니다. MFA를 없애는 대신 평소 관리자와 다른 피싱 방지 인증 수단을 준비하고 로그인 경보를 설정하고 최소 90일마다 접속 시험을 하세요. [Microsoft 긴급 액세스 계정 지침](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)을 따릅니다.
 
 ## 참고 자료 {/* #references */}
 
@@ -590,14 +590,14 @@ Microsoft 365 접근
 
 ## 관련 문서 {/* #related-documents */}
 
-- Zero Trust 프레임워크
-- Conditional Access
-- Defender for Endpoint
-- Defender XDR
-- Purview
-- DLP
-- Insider Risk
-- Copilot 준비 상태
+- [Zero Trust 프레임워크](./zero-trust-framework)
+- [Conditional Access](./conditional-access)
+- [Defender for Endpoint](./defender-for-endpoint)
+- [Defender XDR](./defender-xdr)
+- [Purview](./purview)
+- [DLP](./dlp)
+- [Insider Risk](./insider-risk)
+- [Copilot 준비 상태](../copilot/readiness)
 
 ## 검색 키워드
 

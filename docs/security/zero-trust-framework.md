@@ -19,9 +19,7 @@ toc_max_heading_level: 2
 
 ## 핵심 요약 {/* #executive-summary */}
 
-Zero Trust는 제품 하나를 설치해서 끝나는 작업이 아닙니다.
-
-지속적인 검증, 최소 권한 접근, 기기 신뢰, 데이터 보호와 보안 모니터링을 바탕으로 한 전사 보안 아키텍처입니다.
+Zero Trust는 지속적인 검증, 최소 권한 접근, 기기 신뢰, 데이터 보호와 보안 모니터링을 바탕으로 한 전사 보안 아키텍처입니다. 제품 하나를 설치한다고 완성되지 않으며, 여러 통제를 단계적으로 갖춰 나가야 합니다.
 
 Microsoft 클라우드 환경에서는 Microsoft Entra ID, Conditional Access, Intune, Defender, Purview와 Microsoft 365 워크로드 전반에 걸쳐 Zero Trust를 설계해야 합니다.
 
@@ -340,7 +338,7 @@ ID와 기기 신뢰부터 시작하세요. MFA, 레거시 인증 차단, Conditi
 
 ### Zero Trust는 Copilot과 AI 도입에 어떻게 도움이 되나요? {/* #how-does-zero-trust-support-copilot-and-ai-adoption */}
 
-Microsoft 365 Copilot은 조직 데이터에 접근할 때 현재 사용자의 권한을 따릅니다. 개별 에이전트는 인증 방식, 연결된 리소스와 권한을 따로 검토해야 합니다. 모든 에이전트가 같은 Microsoft 365 접근 범위를 물려받지는 않습니다. Copilot Studio는 인증을 구성한 에이전트뿐 아니라 인증 없는 에이전트도 지원합니다. [Copilot 데이터 접근](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy)과 [에이전트 인증 옵션](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configuration-end-user-authentication)을 참고하세요.
+Microsoft Copilot(이전 이름 Microsoft 365 Copilot)은 사용자에게 최소한 보기 권한이 있는 조직 데이터만 응답에 사용합니다. 개별 에이전트는 인증 방식, 연결된 리소스와 권한을 따로 검토해야 합니다. 모든 에이전트가 같은 Microsoft 365 접근 범위를 물려받지는 않습니다. Copilot Studio는 인증을 구성한 에이전트뿐 아니라 인증 없는 에이전트도 지원합니다. [Copilot 데이터 접근](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy)과 [에이전트 인증 옵션](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configuration-end-user-authentication)을 참고하세요.
 
 ### 경영진은 무엇을 승인해야 하나요? {/* #what-should-executives-approve */}
 
@@ -359,17 +357,17 @@ Microsoft 365 Copilot은 조직 데이터에 접근할 때 현재 사용자의 �
 
 ---
 
-긴급 액세스 계정은 일반 사용자의 차단·제한 조건부 액세스 정책에서 제외합니다. MFA를 없애는 대신 평소 관리자와 다른 피싱 방지 인증 수단을 준비하고 로그인 경보와 정기 접속 시험을 운영하세요. [Microsoft 긴급 액세스 계정 지침](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)을 따릅니다.
+긴급 액세스 계정은 일반 사용자의 차단·제한 조건부 액세스 정책에서 제외합니다. MFA를 없애는 대신 평소 관리자 계정과 다른 피싱 방지 인증 수단(권장: 패스키(FIDO2), PKI가 있으면 인증서 기반 인증)을 등록하고, 모든 로그인에 경보를 걸고 최소 90일마다 접속 시험을 하세요. [Microsoft 긴급 액세스 계정 지침](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)을 따릅니다.
 
 ## 참고 자료 {/* #references */}
 
 - [Microsoft Zero Trust 가이드](https://learn.microsoft.com/en-us/security/zero-trust/)
 - [Microsoft Entra Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview)
-- Microsoft Zero Trust 가이드
-- Microsoft Entra 문서
-- Microsoft Intune 문서
-- Microsoft Defender 문서
-- Microsoft Purview 문서
+- [Microsoft Entra 문서](https://learn.microsoft.com/en-us/entra/)
+- [Microsoft Intune 문서](https://learn.microsoft.com/en-us/intune/)
+- [Microsoft Defender 문서](https://learn.microsoft.com/en-us/defender/)
+- [Microsoft Purview 문서](https://learn.microsoft.com/en-us/purview/)
+
 ## 검색 키워드
 
 - Microsoft security architecture

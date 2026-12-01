@@ -355,7 +355,7 @@ companyB.com
 
 ---
 
-Microsoft Migration Orchestrator는 **Exchange 사서함, OneDrive, Teams 채팅과 Teams 모임**의 이전을 조정합니다. 콘텐츠를 옮길 뿐 ID는 옮기지 않으므로, ID 매핑과 필요한 사용자 구성은 따로 준비하세요. Teams 모임을 옮기려면 같은 배치에 채팅과 사서함 이전이 모두 포함되어야 합니다. SharePoint 사이트, Teams 채널, 앱과 장치 정책은 별도의 이전 계획이 필요합니다. 사용자별 Cross Tenant User Data Migration 추가 기능과 워크로드 제외 항목은 [Orchestrator 문서](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview?view=o365-worldwide)에서 확인하세요.
+Microsoft Migration Orchestrator는 **Exchange 사서함, OneDrive, Teams 채팅과 Teams 모임**의 이전을 조정합니다. 콘텐츠를 옮길 뿐 ID는 옮기지 않으므로, ID 매핑과 필요한 사용자 구성은 따로 준비하세요. Teams 모임을 옮기려면 같은 배치에 채팅과 사서함 이전이 모두 포함되어야 합니다. 보존(hold)이 걸린 사서함은 이전이 차단되므로 보존 해제 여부를 법무·규정 준수 담당자와 먼저 정하세요. SharePoint 사이트, Teams 채널, 앱과 장치 정책은 별도의 이전 계획이 필요합니다. 사용자별 Cross Tenant User Data Migration 추가 기능과 워크로드 제외 항목은 [Orchestrator 문서](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview?view=o365-worldwide)에서 확인하세요.
 
 ## 보안 아키텍처 {/* #security-architecture */}
 
@@ -557,7 +557,7 @@ Microsoft의 일정 안내(2026-01-29 개정 3.0)에 따르면 **2026년 12월 �
 
 - **사용처 찾기:** 메일 발송 계정과 장치 목록을 담당 부서별로 정리하고, 메일 흐름 보고서와 로그인 로그에서 기본 인증으로 SMTP에 접속한 기록을 찾습니다.
 - **전환:** 앱은 OAuth로 바꾸고, OAuth를 지원하지 않는 장치는 커넥터를 이용한 직접 전송이나 사내 릴레이 같은 다른 발송 방식을 검토합니다. 이때 [Reject Direct Send](#reject-direct-send)를 켜거나 켤 예정이라면, 새 발송 경로의 메일이 커넥터에 귀속되는지 먼저 시험하세요. 그렇지 않으면 장치가 보낸 메일이 거부될 수 있습니다.
-- **임시 재활성화:** 관리자가 다시 켤 수 있습니다. 일정 안내 본문에는 설정 절차가 없고, 게시글 댓글에서 Microsoft 담당자가 절차를 따로 안내하겠다고 답했습니다. 다시 켜는 것은 전환이 끝날 때까지의 임시 조치로만 쓰고, 담당자와 종료 시점을 정해 두세요.
+- **임시 재활성화:** 관리자가 다시 켤 수 있습니다. 일정 안내 본문에는 설정 절차가 없습니다. 2026년 11월 19일 게시글 댓글에서 Microsoft 담당자는 미리 제외(opt-out)하는 방법은 현재 계획이 없고, 다시 켜는 절차와 날짜는 곧 안내하겠다고 답했습니다. 실제 적용 일정은 Message center에서 확인하세요. 다시 켜는 것은 전환이 끝날 때까지의 임시 조치로만 쓰고, 담당자와 종료 시점을 정해 두세요.
 
 출처: [Updated Exchange Online SMTP AUTH Basic Authentication deprecation timeline](https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835).
 
@@ -599,6 +599,7 @@ Microsoft는 2026년 11월 16일 Exchange Online 전 세계 테넌트에 **Rejec
 
 - [Exchange Online 문서](https://learn.microsoft.com/en-us/exchange/exchange-online)
 - [마이그레이션 경로 선택](https://learn.microsoft.com/en-us/exchange/mailbox-migration/decide-on-a-migration-path)
+
 ## 검색 키워드
 
 - Microsoft 365 architecture

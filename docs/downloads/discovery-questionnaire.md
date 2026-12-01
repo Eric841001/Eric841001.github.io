@@ -190,7 +190,7 @@ toc_max_heading_level: 2
 
 ## 9. Copilot 준비도 {/* #9-copilot-readiness */}
 
-- Microsoft 365 Copilot 도입을 계획하고 있습니까?
+- Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 도입을 계획하고 있습니까?
 - 대상 사용자는 누구입니까?
 - SharePoint 권한을 검토했습니까?
 - 민감한 문서가 분류되어 있습니까?

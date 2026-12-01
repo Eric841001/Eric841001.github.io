@@ -32,23 +32,19 @@ sidebar_label: "파일 서버"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 파일 서버 마이그레이션은 기존 공유 폴더를 SharePoint, OneDrive, Azure Files 같은 최신 협업 플랫폼으로 옮기는 작업입니다.
 
-관리되지 않는 폴더, 오래된 권한, 불명확한 소유권과 함께 복사 충실도와 서비스 중단 위험도 평가하세요. 이 위험들의 우선순위는 원본 현황 조사와 파일럿 결과를 바탕으로 정합니다.
-
-## 한국어 요약
-
-파일 서버의 자료를 SharePoint나 OneDrive로 옮기기 전에 확인할 항목을 정리했습니다.
-
-파일 소유자와 공유 권한을 정리하고 대상 저장 위치를 정합니다. 시험 이전에서 파일 수, 접근 권한과 사용자 업무를 확인한 뒤 전환하세요.
+관리되지 않는 폴더, 오래된 권한, 불명확한 소유권과 함께 복사 충실도와 서비스 중단 위험도 평가하세요. 이 위험들의 우선순위는 원본 현황 조사와 파일럿 결과를 바탕으로 정합니다. 이전 전에 파일 소유자와 공유 권한을 정리하고 대상 저장 위치를 정한 뒤, 시험 이전에서 파일 수, 접근 권한, 사용자 업무를 확인하고 전환하세요.
 
 ## 업무 시나리오 {/* #business-scenario */}
 
 - 온프레미스 파일 서버 폐기
 - 원격 근무와 협업 개선
-- Microsoft 365 Copilot에 대비한 콘텐츠 준비
+- Microsoft Copilot(이전 이름 Microsoft 365 Copilot)에 대비한 콘텐츠 준비
 - 저장소와 백업 구조 단순화
 - 권한과 수명 주기 관리 표준화
 
@@ -79,7 +75,7 @@ sidebar_label: "파일 서버"
 
 SharePoint와 OneDrive는 Microsoft 365 콘텐츠 협업을 제공합니다. Azure Files는 관리형 SMB/NFS 파일 공유를 제공하며 접근, 백업, 데이터 보호 모델이 다릅니다. SPMT는 지원되는 파일 공유를 Microsoft 365로 옮기는 도구이며 Azure Files 마이그레이션 도구가 아닙니다. 기존 SMB 공유를 Azure Files로 옮길 때는 해당 대상의 [Azure Files 마이그레이션 경로](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-migration-overview)를 선택하고 프로토콜, ID, ACL, 메타데이터 지원 여부를 검증하세요. 파일을 Azure로 옮겼다는 이유만으로 SharePoint 보존, 컨테이너 레이블, Copilot 인덱싱이 Azure 파일 공유에도 적용된다고 가정하지 마세요.
 
-Azure Files로 옮길 때 파일 내용과 메타데이터를 나누어 검사하세요. [Azure Files FAQ](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-faq)에 따르면 대체 데이터 스트림(ADS)은 Azure 파일 공유에 저장되지 않으며, Azure File Sync를 사용할 때 온프레미스에 남습니다. 또한 대상의 `LastAccessTime`은 읽기 작업으로 갱신되지 않고 `CreationTime`과 같습니다. ADS나 최종 접근 시각을 사용하는 업무는 파일 수만 맞는지 확인해서는 이전 성공을 판단할 수 없습니다. [Azure Files 메타데이터 지원 범위](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-migration-overview#supported-metadata)를 기준으로 시험하세요.
+Azure Files로 옮길 때 파일 내용과 메타데이터를 나누어 검사하세요. [Azure Files FAQ](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-faq)에 따르면 대체 데이터 스트림(ADS)은 Azure 파일 공유에 저장되지 않으며, SMB로 복사할 때 ADS가 있으면 "file already exists" 오류가 날 수 있습니다. Azure File Sync를 사용하면 ADS는 온프레미스에 남습니다. 또한 [마이그레이션 개요](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-migration-overview#supported-metadata)에 따르면 대상 공유는 `LastAccessTime`을 지원하지 않아 읽기 작업으로 갱신되지 않고 항상 `CreationTime`과 같은 값을 돌려줍니다. ADS나 최종 접근 시각을 사용하는 업무는 파일 수만 맞는지 확인해서는 이전 성공을 판단할 수 없습니다. [Azure Files 메타데이터 지원 범위](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-migration-overview#supported-metadata)를 기준으로 시험하세요.
 
 ## SharePoint로 옮기기 전에 확인할 파일
 

@@ -59,6 +59,8 @@ toc_max_heading_level: 2
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 Microsoft 365는 생산성 도구만 따로 배포해서는 안 됩니다.
@@ -69,13 +71,7 @@ Microsoft 365는 생산성 도구만 따로 배포해서는 안 됩니다.
 
 목표는 업무 목표에 맞으면서 운영 복잡성과 보안 위험을 줄이는, 확장 가능하고 안전하며 지속적으로 운영할 수 있는 디지털 업무 환경 플랫폼을 만드는 것입니다.
 
----
-
-## 한국어 요약
-
-Exchange, Teams, SharePoint와 OneDrive를 도입할 때 Entra ID, Intune, Defender와 Purview를 함께 검토하는 참조 설계입니다.
-
-사용자 권한, 기기 관리, 데이터 보호와 지원 업무를 누가 맡을지 정하고, 이 구성이 실제 업무에서 작동하는지 확인합니다.
+Exchange, Teams, SharePoint, OneDrive를 도입할 때는 Entra ID, Intune, Defender, Purview를 함께 검토합니다. 사용자 권한, 기기 관리, 데이터 보호, 지원 업무를 누가 맡을지 정하고, 이 구성이 실제 업무에서 작동하는지 확인합니다.
 
 ---
 
@@ -91,7 +87,7 @@ Exchange, Teams, SharePoint와 OneDrive를 도입할 때 Entra ID, Intune, Defen
 - 파일 서버 현대화
 - 보안 및 규정 준수 혁신
 - Zero Trust 구현
-- Microsoft 365 Copilot 준비
+- Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 준비
 - 글로벌 거버넌스 표준화
 - 라이선스 최적화
 
@@ -467,6 +463,7 @@ Copilot 준비 모델:
 - Teams SharePoint governance
 - Microsoft Purview DLP
 - Microsoft 365 Copilot readiness
+- Microsoft Copilot readiness
 - Microsoft 365 보안 아키텍처
 - Microsoft 365 거버넌스
 - Microsoft 365 참조 아키텍처
@@ -474,7 +471,7 @@ Copilot 준비 모델:
 
 ---
 
-긴급 액세스 계정은 일반 사용자의 차단·제한 조건부 액세스 정책에서 제외합니다. MFA를 없애는 대신 평소 관리자와 다른 피싱 방지 인증 수단을 준비하고 로그인 경보와 정기 접속 시험을 운영하세요. [Microsoft 긴급 액세스 계정 지침](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)을 따릅니다.
+긴급 액세스 계정은 일반 사용자의 차단·제한 조건부 액세스 정책에서 제외합니다. MFA를 없애는 대신 평소 관리자와 다른 피싱 방지 인증 수단을 준비하고 로그인 경보를 설정하고 최소 90일마다 접속 시험을 하세요. [Microsoft 긴급 액세스 계정 지침](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)을 따릅니다.
 
 ## 참고 자료 {/* #references */}
 

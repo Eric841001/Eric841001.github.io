@@ -7,9 +7,11 @@ toc_max_heading_level: 2
 
 # 경영진용 아키텍처 청사진
 
-이 청사진은 지식센터의 주요 영역이 하나의 기업용 Microsoft 플랫폼 아키텍처로 어떻게 연결되는지 설명합니다.
+<span id="한국어-요약" />
 
-경영진 검토, 프리세일즈 설명, 아키텍처 워크숍과 프로젝트 착수 논의에서 사용합니다. 경영진, 보안 책임자, IT 팀과 수행팀이 목표 플랫폼을 같은 관점으로 볼 수 있게 하는 것이 목적입니다.
+이 청사진은 지식센터의 주요 영역이 하나의 기업용 Microsoft 플랫폼 아키텍처로 어떻게 연결되는지 설명합니다. Microsoft 365, Azure, 보안과 Copilot 도입 계획을 경영진에게 설명할 때 쓰는 구성 예시입니다.
+
+경영진 검토, 프리세일즈 설명, 아키텍처 워크숍과 프로젝트 착수 논의에서 사용합니다. 도입 목적, 먼저 준비할 사항, 투자 범위와 담당자별 결정 사항을 한눈에 보여 주고, 경영진, 보안 책임자, IT 팀과 수행팀이 목표 플랫폼을 같은 관점으로 볼 수 있게 하는 것이 목적입니다.
 
 <section aria-label="경영진용 아키텍처 청사진 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
@@ -62,12 +64,6 @@ toc_max_heading_level: 2
   </div>
 </section>
 
-## 한국어 요약
-
-이 문서는 Microsoft 365, Azure, 보안과 Copilot 도입 계획을 경영진에게 설명할 때 사용하는 구성 예시입니다.
-
-도입 목적, 먼저 준비할 사항, 투자 범위와 담당자의 결정을 한눈에 볼 수 있도록 정리했습니다.
-
 ## 경영진 플랫폼 관점 {/* #executive-platform-view */}
 
 <div aria-label="경영진 플랫폼 관점" className="kc-journey-map">
@@ -114,7 +110,7 @@ toc_max_heading_level: 2
 | 기기 | 엔드포인트 신뢰 통제 | Intune, Defender for Endpoint | 기기 준수 정책 매트릭스 |
 | 데이터 | 민감한 정보 보호 | Purview, DLP, 보존, 감사 | 데이터 보호 준비 보고서 |
 | 협업 | 업무 공간과 커뮤니케이션 표준화 | Exchange Online, Teams, SharePoint, OneDrive | 협업 거버넌스 가이드 |
-| AI | Copilot과 에이전트 관리 | Microsoft 365 Copilot, Copilot Studio | Copilot 준비와 에이전트 거버넌스 |
+| AI | Copilot과 에이전트 관리 | Microsoft Copilot(이전 이름 Microsoft 365 Copilot), Copilot Studio | Copilot 준비와 에이전트 거버넌스 |
 | 클라우드 | 플랫폼 기반 제공 | Azure Landing Zone, Policy, Monitor | 랜딩 존 설계 |
 | 수행 | 재사용 가능한 자료로 실행 | SOW, WBS, 위험 관리 대장, 플레이북 | 수행 패키지와 인계 가이드 |
 

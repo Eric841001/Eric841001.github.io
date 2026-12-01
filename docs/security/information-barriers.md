@@ -263,7 +263,7 @@ Get-SPOInformationBarriersPolicyComplianceReport
 1. 영향 사용자와 업무 시스템을 확인합니다.
 2. 정책을 비활성화할지, 예외 세그먼트를 추가할지 결정합니다.
 3. 변경 승인자를 기록합니다.
-4. 정책 변경 후 `Start-InformationBarrierPoliciesApplication`을 다시 실행합니다.
+4. 정책 변경 후 `Start-InformationBarrierPoliciesApplication`을 다시 실행합니다. 적용은 실행 후 약 30분 뒤 시작되며 사용자별로 시간당 약 5,000명씩 처리되므로, 사용자 수에 맞춰 재검증 시각을 정합니다. [정책 적용 절차](https://learn.microsoft.com/en-us/purview/information-barriers-policies)를 참고하세요.
 5. Teams, SharePoint, OneDrive 검증을 반복합니다.
 6. 최종 변경 사항과 잔여 리스크를 증거 자료에 반영합니다.
 

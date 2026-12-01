@@ -33,11 +33,15 @@ sidebar_label: "메일 검색·삭제"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
-이 가이드는 Microsoft Purview 콘텐츠 검색(Compliance Search)과 PowerShell을 사용해 Exchange Online 사서함에서 잘못 발송되었거나 위험한 메일을 검색하고 삭제하는 방법을 설명합니다.
+이 가이드는 Microsoft Purview 콘텐츠 검색(Compliance Search)과 PowerShell을 사용해 Exchange Online 사서함에서 잘못 발송되었거나 위험한 메일을 검색하고 삭제하는 방법을 설명합니다. 사용자가 Outlook에서 실행하는 메시지 회수와 관리자가 실행하는 검색·삭제는 서로 다른 작업입니다.
 
-이 절차는 사용자 사서함의 메일을 영구 삭제할 수 있으므로 통제된 사고 대응 작업으로 다뤄야 합니다.
+이 절차는 사용자 사서함의 메일을 영구 삭제할 수 있으므로 통제된 사고 대응 작업으로 다뤄야 합니다. 실행 전에 검색 조건과 대상, 승인 기록, 보존 정책과 법적 보존 여부를 확인하고, 다른 담당자가 검색 결과를 검토하게 하세요.
+
+이 절차는 소수 메일을 빠르게 제거하는 데이터 유출 사고 대응용이며, 사서함 용량 정리나 보존 정책 대체 수단이 아닙니다. Defender for Office 365 Plan 2를 사용하는 조직은 Microsoft 안내에 따라 악성 메일 조치 기능을 먼저 검토하세요. [Microsoft의 사용 범위 안내](https://learn.microsoft.com/en-us/purview/edisc-search-mailbox-data)
 
 ---
 
@@ -94,7 +98,7 @@ sidebar_label: "메일 검색·삭제"
 
 ## 필요 권한 {/* #required-permissions */}
 
-검색 권한만으로는 삭제 권한이 생기지 않습니다. Microsoft Purview에서 **Compliance Search** / eDiscovery 검색 권한과 별도의 **Search And Purge** 역할을 확인하세요. Exchange Administrator 역할만으로는 삭제 역할을 대신할 수 없습니다. 역할 그룹 이름과 할당된 권한은 실제 테넌트에서 확인해야 합니다.
+검색 권한만으로는 삭제 권한이 생기지 않습니다. 검색에는 Microsoft Purview의 eDiscovery Manager 역할 그룹 또는 **Compliance Search** 역할이 필요하고, 삭제에는 Purview 포털의 Organization Management 역할 그룹 또는 **Search And Purge** 역할이 필요합니다. Exchange Online의 Organization Management 역할 그룹은 Purview 역할 그룹과 별개이므로 이 그룹에 속해도 삭제 권한은 생기지 않습니다. 역할 그룹 이름과 할당된 권한은 실제 테넌트에서 확인해야 합니다.
 
 ### 현재 연결 요구 사항 {/* #current-connection-requirements */}
 
@@ -105,7 +109,7 @@ Import-Module ExchangeOnlineManagement
 Connect-IPPSSession -UserPrincipalName '<authorized-admin-UPN>' -EnableSearchOnlySession
 ```
 
-이 예제는 연결만 하며 검색이나 삭제를 실행하지 않습니다. Security & Compliance PowerShell의 eDiscovery cmdlet에 대한 앱 전용(App-only) 인증은 **지원되지 않습니다**. 기존 인증서 기반 예제가 있어도 이 상태는 바뀌지 않습니다. 무인 자동화에는 가능한 경우 지원되는 Microsoft Graph API를 사용하고, API가 어떤 작업을 지원하는지 확인하세요. [eDiscovery 앱 전용 인증 지원 상태](https://learn.microsoft.com/en-us/purview/edisc-permissions#configure-app-only-authentication-for-ediscovery-powershell)와 [현재 연결 요구 사항](https://learn.microsoft.com/en-us/powershell/exchange/connect-to-scc-powershell)을 참고하세요.
+이 예제는 연결만 하며 검색이나 삭제를 실행하지 않습니다. Security & Compliance PowerShell의 eDiscovery cmdlet에 대한 앱 전용(App-only) 인증은 **지원되지 않습니다**. 기존 인증서 기반 예제가 있어도 이 상태는 바뀌지 않습니다. Microsoft는 이미 운영 중인 앱 전용 자동화에 대해서만 모듈 3.10.1 이상과 `-EnableSearchOnlySession`을 사용하는 최선 노력(best-effort) 안내를 제공합니다. 무인 자동화에는 가능한 경우 지원되는 Microsoft Graph API를 사용하고, API가 어떤 작업을 지원하는지 확인하세요. [eDiscovery 앱 전용 인증 지원 상태](https://learn.microsoft.com/en-us/purview/edisc-permissions#configure-app-only-authentication-for-ediscovery-powershell)와 [현재 연결 요구 사항](https://learn.microsoft.com/en-us/powershell/exchange/connect-to-scc-powershell)을 참고하세요.
 
 ### 지원되는 삭제 방법 선택 {/* #choose-the-supported-purge-method */}
 
@@ -242,12 +246,6 @@ HardDelete는 승인을 받은 경우에만 사용합니다.
 
 - [Find and delete messages in eDiscovery](https://learn.microsoft.com/en-us/purview/edisc-search-mailbox-data)
 - [Connect to Security & Compliance PowerShell](https://learn.microsoft.com/en-us/powershell/exchange/connect-to-scc-powershell)
-
-## 한국어 요약
-
-Exchange Online에서 잘못 발송했거나 보안 사고와 관련된 메일을 검색하고 삭제할 때 확인할 절차입니다. 메시지 회수와 관리자 삭제는 서로 다른 작업입니다.
-
-검색 조건과 대상, 승인 기록, 보존 정책과 법적 보류 여부를 확인하세요. 실제 삭제 전에 다른 담당자가 검색 결과를 검토하고 시험해야 합니다.
 
 ## 검색 키워드
 

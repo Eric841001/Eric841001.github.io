@@ -249,12 +249,11 @@ toc_max_heading_level: 2
 
 ## 참고 자료 {/* #references */}
 
-- Microsoft 365 admin center
-- Microsoft Entra admin center
-- Microsoft Intune admin center
-- Microsoft Defender portal
-- Microsoft Purview portal
-- Microsoft Learn
+- [Microsoft 365 admin center 개요](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/admin-center-overview)
+- [Microsoft Entra admin center](https://learn.microsoft.com/en-us/entra/fundamentals/entra-admin-center)
+- [Microsoft Intune admin center 둘러보기](https://learn.microsoft.com/en-us/intune/fundamentals/tutorial-admin-center-walkthrough)
+- [Microsoft Defender portal](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender-portal)
+- [Microsoft Purview portal](https://learn.microsoft.com/en-us/purview/purview-portal)
 
 ## 검색 키워드
 

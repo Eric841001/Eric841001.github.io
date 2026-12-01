@@ -500,6 +500,8 @@ ID, 도메인, 메일 흐름, Teams, SharePoint, OneDrive, 보안, 규정 준수
 
 </ReadingSummary>
 
+Microsoft의 [테넌트 간 SharePoint 사이트 마이그레이션](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-sharepoint-migration)은 2026년 12월 현재 Cross-Tenant Shared Data Migration 라이선스를 구매한 Enterprise Agreement 고객만 사용할 수 있습니다. 콘텐츠를 한 번에 옮기고 원본에는 리디렉션 링크를 남기며, 증분·델타 이전은 지원하지 않습니다. 대상 테넌트에 같은 사이트를 미리 만들면 이전이 실패하고, Teams에 연결된 사이트를 옮겨도 Teams 채널 구조는 함께 옮겨지지 않습니다. 원본 테넌트에 Microsoft Purview Customer Key 서비스 암호화가 켜져 있어도 이전이 실패하므로 설계 단계에서 확인하세요.
+
 ### 범위 항목 {/* #scope-items-2 */}
 
 - 사이트 모음
@@ -949,11 +951,11 @@ SharePoint와 OneDrive 콘텐츠는 Conditional Access와 SharePoint 비관리 �
 
 </ReadingSummary>
 
-- Microsoft Learn
-- Microsoft Exchange Online 마이그레이션 가이드
-- Microsoft SharePoint 마이그레이션 가이드
-- Microsoft Teams 마이그레이션 고려 사항
-- Microsoft Entra 설명서
+- [테넌트 간 사서함 마이그레이션](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-mailbox-migration)
+- [테넌트 간 OneDrive 마이그레이션](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-onedrive-migration)
+- [테넌트 간 SharePoint 사이트 마이그레이션](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-sharepoint-migration)
+- [Migration Orchestrator 개요(Teams 채팅·모임 포함)](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview)
+- [Microsoft Entra 설명서](https://learn.microsoft.com/en-us/entra/)
 
 </ReadingSection>
 
@@ -1038,7 +1040,7 @@ user@company.com
 
 ### 민감도 레이블 이전 {/* #sensitivity-label-migration */}
 
-Microsoft Migration Orchestrator는 메일, OneDrive, Teams 채팅·모임을 함께 옮길 수 있습니다. 계정 자체와 SharePoint 사이트·Teams 채널은 별도로 준비해야 합니다. [지원 범위와 선행 조건](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview?view=o365-worldwide)을 확인하세요.
+Microsoft Migration Orchestrator는 메일, OneDrive, Teams 채팅·모임을 함께 옮길 수 있습니다. 계정 자체와 SharePoint 사이트·Teams 채널은 별도로 준비해야 합니다. 배치 하나에는 최대 100명까지 넣을 수 있고, 보존(hold)이 걸린 사서함은 이동이 차단됩니다. [지원 범위와 선행 조건](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview?view=o365-worldwide)과 [배치 권장 사항](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-8-faq)을 확인하세요.
 
 Purview Information Protection으로 보호된 자료는 이전 전에 레이블과 암호화 정책을 검토합니다.
 
@@ -1051,7 +1053,7 @@ Purview Information Protection으로 보호된 자료는 이전 전에 레이블
 
 #### 위험 {/* #risk */}
 
-암호화된 문서의 이전 가능 여부는 도구와 암호화 방식에 따라 다릅니다. 파일을 옮긴 뒤에도 대상 계정이 열 수 있는지, 원본 테넌트의 키와 권한에 계속 의존하는지 시험하세요. 암호화 해제나 레이블 변경이 필요하다면 자료 소유자와 보안 담당자의 승인을 먼저 받습니다.
+암호화된 문서의 이전 가능 여부는 도구와 암호화 방식에 따라 다릅니다. Microsoft의 테넌트 간 SharePoint 이전에서는 파일에 붙은 레이블이 대상에서 제대로 표시되지 않을 수 있고 원래 레이블의 보호와 정책이 유지되지 않으므로, Microsoft는 이전 전에 레이블을 제거하고 이전 후 대상 레이블을 다시 적용하도록 권장합니다. 사용자 정의 권한(user-defined permissions) 레이블이 적용된 파일이 있는 사이트는 레이블을 먼저 제거하기 전에는 이전할 수 없습니다. 파일을 옮긴 뒤에도 대상 계정이 열 수 있는지, 원본 테넌트의 키와 권한에 계속 의존하는지 시험하세요. 암호화 해제나 레이블 변경이 필요하다면 자료 소유자와 보안 담당자의 승인을 먼저 받습니다.
 
 ---
 
@@ -1135,16 +1137,17 @@ Conditional Access와 SharePoint의 제한된 웹 접근 설정으로 비관리 
 
 </ReadingSummary>
 
-- Microsoft 365 playbook
-- Copilot readiness playbook
-- security modernization playbook
 - tenant migration playbook
-- change management playbook
-- Microsoft 365 구축 방법론
-- Copilot 도입 방법론
-- 보안 현대화 플레이북
+- Microsoft 365 tenant-to-tenant migration
+- cross-tenant mailbox migration
+- cross-tenant OneDrive SharePoint migration
+- Migration Orchestrator
+- tenant consolidation domain cutover
 - 테넌트 이전 플레이북
-- 변화 관리 플레이북
+- 테넌트 간 마이그레이션
+- 테넌트 통합
+- 도메인 전환
+- 사서함 이전
 
 </ReadingSection>
 

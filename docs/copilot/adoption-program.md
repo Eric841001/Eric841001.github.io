@@ -1,7 +1,7 @@
 ---
 id: adoption-program
 title: "기업용 Copilot 도입 프로그램"
-description: "Microsoft 365 Copilot을 기업 전체에 정착시키는 운영 모델을 정리했습니다. 교육, 챔피언, 사용자 지원, VOC, 거버넌스, KPI와 12개월 로드맵을 다룹니다."
+description: "Microsoft Copilot(이전 이름 Microsoft 365 Copilot)을 기업 전체에 정착시키는 운영 모델을 정리했습니다. 교육, 챔피언, 사용자 지원, VOC, 거버넌스, KPI와 12개월 로드맵을 다룹니다."
 sidebar_label: "Copilot 도입 프로그램"
 toc_max_heading_level: 2
 ---
@@ -21,7 +21,7 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 </ReadingSummary>
 
-Microsoft 365 Copilot 도입은 한 번의 교육으로 끝나지 않습니다.
+Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 도입은 한 번의 교육으로 끝나지 않습니다.
 
 이 문서에서 제안하는 운영 모델은 교육, 챔피언, 사용자 지원, 피드백, 거버넌스, 측정을 함께 운영합니다. 인력 규모와 검토 주기는 배포 범위에 맞춰 조정하세요.
 
@@ -98,9 +98,9 @@ Microsoft 365 Copilot 도입은 한 번의 교육으로 끝나지 않습니다.
 
 </ReadingSummary>
 
-사용할 수 있는 추론 모델이 생기면서 도입 논의의 질문이 "사용자가 Copilot에 프롬프트를 입력할 수 있는가?"에서 "사용자가 적절한 모델, 데이터 경계, 검토 습관을 갖추고 실제 업무에 더 깊은 추론을 적용할 수 있는가?"로 바뀝니다.
+Copilot에서 추론 모델을 골라 쓸 수 있게 되면서 도입 논의의 질문도 바뀝니다. "사용자가 Copilot에 프롬프트를 입력할 수 있는가?"보다 "사용자가 적절한 모델을 고르고, 데이터 경계와 검토 습관을 지키면서 실제 업무에 더 깊은 추론을 적용할 수 있는가?"를 확인해야 합니다. 어떤 모델을 어느 앱에서 쓸 수 있는지는 조직과 배포 단계에 따라 다르므로 [최신 공식 업데이트 정리](./official-update-catchup-2026-10)와 테넌트 화면에서 확인하세요.
 
-전사 배포에서는 추론 모델 도입을 변화 관리가 필요한 시점으로 다루세요.
+전사 배포에서는 새 추론 모델이 열리는 시점을 변화 관리가 필요한 시점으로 다루세요.
 
 | 도입 영역 | 갱신할 내용 |
 |---|---|
@@ -717,6 +717,8 @@ VOC는 도입을 개선하는 핵심 동력으로 다뤄야 합니다.
 
 도입 성과는 측정할 수 있어야 합니다.
 
+사용량 지표는 Viva Insights의 [Microsoft Copilot Dashboard](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/copilot-dashboard)에서 준비도, 사용, 영향, 사용자 의견 영역으로 확인할 수 있습니다. 대시보드를 보는 사용자에게 유료 Viva Insights 라이선스가 꼭 필요하지는 않지만, 제공되는 기능과 집계 수준은 테넌트의 Copilot·Viva Insights 라이선스 수에 따라 다릅니다. 라이선스를 할당한 뒤 데이터가 처리되기까지 최대 7일이 걸리므로 기준값 측정 일정에 이 기간을 반영하세요.
+
 ### 사용량 KPI {/* #usage-kpis */}
 
 | KPI | 설명 |
@@ -934,6 +936,8 @@ VOC는 도입을 개선하는 핵심 동력으로 다뤄야 합니다.
 
 - [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - [Microsoft Copilot release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
+- [Microsoft Adoption: Microsoft Copilot](https://adoption.microsoft.com/en-us/copilot/)
+- [Microsoft Copilot Dashboard(Viva Insights)](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/copilot-dashboard)
 
 </ReadingSection>
 

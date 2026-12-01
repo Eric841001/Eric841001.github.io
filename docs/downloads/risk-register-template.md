@@ -302,10 +302,10 @@ toc_max_heading_level: 2
 
 ## 참고 자료 {/* #references */}
 
-- PMBOK Risk Management
-- Microsoft Cloud Adoption Framework
-- Microsoft Security Adoption Framework
-- Microsoft Well-Architected Framework
+- [PMBOK Guide(PMI)](https://www.pmi.org/standards/pmbok): 위험 관리를 포함한 프로젝트 관리 표준
+- [Microsoft Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
+- [Microsoft Security Adoption Framework](https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-model)
+- [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
 
 ## 검색 키워드
 

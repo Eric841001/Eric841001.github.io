@@ -71,7 +71,7 @@ Copilot Studio의 역할은 챗봇 제작보다 넓어졌습니다. 2026년에�
 
 설계 관점도 바뀝니다. 에이전트는 대화형 인터페이스이면서 ID, 담당자, 지식 범위, 도구, 비용 예측, 모니터링, 폐기 규칙이 필요한 운영 대상입니다. 구축 전에 에이전트 담당자, 접근할 자료, 실행할 도구, 승인 절차와 비용 한도를 정하세요.
 
-기능마다 정식 제공 여부와 적용 조건이 다르므로 본문의 발표일과 공식 자료를 함께 확인합니다. Microsoft Copilot, Copilot Studio, Microsoft 365 Agents와 Copilot Cowork는 맡길 업무에 맞춰 고릅니다. 모델의 추론 성능과 함께 자료 접근 권한, 작업 승인 절차, 비용과 결과 평가 기준을 확인하세요.
+기능마다 정식 제공 여부와 적용 조건이 다르므로 본문의 발표일과 공식 자료를 함께 확인합니다. Microsoft Copilot(이전 이름 Microsoft 365 Copilot), Copilot Studio, M365 Agents와 Copilot Cowork는 맡길 업무에 맞춰 고릅니다. 모델의 추론 성능과 함께 자료 접근 권한, 작업 승인 절차, 비용과 결과 평가 기준을 확인하세요.
 
 </ReadingSection>
 
@@ -176,7 +176,7 @@ Microsoft는 2026년 8월 3일 복잡한 다단계 업무 프로세스용 Micros
 | Customer Conversation | 음성·채팅 고객 응대와 상담원 연결 |
 | Standard | 토픽 기반 대화 프로세스 |
 
-워크플로 디자이너는 시각적 캔버스와 평가 기능을 제공합니다. 8월 발표 당시 자연어 워크플로 작성은 출시 예정이었고, [11월 18일 발표](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/)에서는 Cowork·Code를 통한 에이전트·워크플로 생성이 공개 미리 보기로 안내됐습니다. 고객에게 약속하기 전에 현재 테넌트에서 사용할 수 있는지 확인하세요. Microsoft Copilot harness 사용량은 Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 라이선스 여부와 관계없이 사용량 기반으로 과금되며, 관련 제작자 활동도 포함됩니다.
+워크플로 디자이너는 시각적 캔버스와 평가 기능을 제공합니다. 8월 발표 당시 자연어 워크플로 작성은 출시 예정이었고, [11월 18일 발표](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/)에서는 Cowork·Code를 통한 에이전트·워크플로 생성이 공개 미리 보기로 안내됐습니다. 고객에게 약속하기 전에 현재 테넌트에서 사용할 수 있는지 확인하세요. Microsoft Copilot harness 사용량은 Microsoft Copilot 라이선스 여부와 관계없이 사용량 기반으로 과금되며, 관련 제작자 활동도 포함됩니다.
 
 배포 전에 대표 작업으로 완료 품질, 지연 시간, 비용을 비교하세요. 도구 권한, 승인 지점, 멱등성, 재시도, 시간 제한, 복구 방식을 정의하고, 선택한 harness와 과금 가정을 에이전트 카탈로그에 기록하세요.
 

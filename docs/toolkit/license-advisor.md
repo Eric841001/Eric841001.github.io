@@ -12,7 +12,7 @@ toc_max_heading_level: 2
 
 Microsoft 라이선스는 업무 요구, 보안 목표, 규정 준수 의무와 운영 성숙도에 맞춰 결정해야 합니다.
 
-이 문서는 Microsoft 365 라이선스 구성을 추천할 때 따를 수 있는 단계별 기준을 제공합니다.
+이 문서는 Microsoft 365 라이선스 구성을 추천할 때 따를 수 있는 단계별 기준을 제공합니다. 기존 구독과 서비스 플랜, 보안·기기 관리 조건, Copilot 사용 계획과 예상 사용량을 먼저 확인하고, E3·E5에 필요한 기능을 추가한 구성과 E7을 같은 사용자 수와 사용량 조건으로 비교하세요.
 
 ---
 
@@ -109,10 +109,10 @@ Microsoft 라이선스는 업무 요구, 보안 목표, 규정 준수 의무와 
 | Business Premium | 중소기업 보안과 기기 관리 |
 | Microsoft 365 E3 | 기업 생산성과 규정 준수 |
 | Microsoft 365 E5 | 고급 보안·규정 준수, 업무용 Copilot은 별도 추가 |
-| Microsoft 365 E7 | E5 + Microsoft 365 Copilot + Entra Suite + Agent 365 |
+| Microsoft 365 E7 | E5 + Microsoft Copilot + Entra Suite + Agent 365 |
 | Microsoft 365 F3 | 현장 근무자 |
 
-E7에는 E5의 기능과 Microsoft 365 Copilot·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요. Teams는 포함·미포함 상품이 있으므로 상품명과 계약을 확인합니다.
+E7에는 E5의 기능과 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. E3·E5에서 Copilot은 추가 구독으로 구매합니다. [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요. Teams는 포함·미포함 상품이 있으므로 상품명과 계약을 확인합니다.
 
 ---
 
@@ -249,7 +249,7 @@ E7에는 E5의 기능과 Microsoft 365 Copilot·Microsoft Entra Suite·Microsoft
 
 ## Microsoft 365 E7
 
-E5의 고급 보호와 업무용 Copilot에 더해 Entra Suite·Agent 365를 함께 사용할 때 비교합니다. E5에 Copilot만 추가한 구성과 Entra Suite·Agent 365를 각각 구매한 구성도 같은 사용자 수로 산정하세요.
+E5의 고급 보호와 업무용 Copilot에 더해 Entra Suite·Agent 365를 함께 사용할 때 비교합니다. E5에 Copilot만 추가한 구성과 Entra Suite·Agent 365를 각각 구매한 구성도 같은 사용자 수와 사용량 조건으로 산정하세요.
 
 - Entra ID P2와 Entra Suite 전체의 포함 범위를 구분합니다.
 - Agent 365는 에이전트의 접근·보안·수명주기 관리를 담당합니다. 모든 개발·실행 비용이 포함되는 것으로 계산하지 않습니다.
@@ -373,7 +373,9 @@ Copilot 배포 전에 다음을 검토해야 합니다.
 
 ---
 
----
+<span id="한국어-요약" />
+
+<span id="라이선스-산정-방법" />
 
 ## 라이선스 산정 방법 {/* #license-estimation-method */}
 
@@ -389,30 +391,14 @@ Copilot 배포 전에 다음을 검토해야 합니다.
 
 결과는 사용자 유형별로 권장 기본 구독, 추가 기능, 사용량 범위, 유지할 사용 권리, 공백, 대안, 가정, 출처 날짜와 신뢰도를 정리해 보고합니다. 산정 방법에는 정가를 넣지 말고, 구매 전에 최신 상업 견적을 받으세요.
 
-공식 출처: [Microsoft Product Terms](https://www.microsoft.com/licensing/terms/en-US/product/ForOnlineServices/all), [Microsoft 365 service descriptions](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-platform-service-description), [Microsoft 365 Copilot license options](https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options), [Copilot Studio billing rates and management](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management), [Copilot Studio credits and capacity](https://learn.microsoft.com/en-us/power-platform/admin/manage-copilot-studio-copilot-credits-capacity).
+공식 출처: [Microsoft Product Terms](https://www.microsoft.com/licensing/terms/en-US/product/ForOnlineServices/all), [Microsoft 365 service descriptions](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-platform-service-description), [License options for Microsoft Copilot](https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options), [Copilot Studio billing rates and management](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management), [Copilot Studio credits and capacity](https://learn.microsoft.com/en-us/power-platform/admin/manage-copilot-studio-copilot-credits-capacity).
 
 ## 참고 자료 {/* #references */}
 
-- Microsoft Licensing Guide
-- Microsoft Product Terms
-- Microsoft Learn
-- Microsoft 365 Service Descriptions
-
-## 한국어 요약
-
-사용자별 업무와 필요한 기능을 Microsoft 365 라이선스에 맞춰 비교하는 자료입니다.
-
-기존 구독과 서비스 플랜, 보안·기기 관리 조건, Copilot 사용 계획과 예상 사용량을 확인하세요. E3·E5에 필요한 기능을 추가한 구성과 E7을 같은 사용자 수와 사용량 조건으로 비교합니다.
-
-### 라이선스 산정 방법
-
-사용자 유형별로 업무, 기기, 보안·규정 준수 요구와 Copilot 사용 계획을 정리합니다. 현재 구독과 서비스 플랜을 필요한 기능에 맞춰 비교하고, 추가 기능에 필요한 기본 라이선스와 외부 서비스·커넥터도 기록하세요. 포함된 기능, 별도 구매할 기능, 쓰지 않는 기능과 부족한 기능을 구분해 같은 사용 권리를 두 번 계산하지 않습니다.
-
-산정표에는 확인 날짜, 이용 지역과 클라우드, 구매 경로와 계약 기간을 적습니다. 기능의 제공 상태, 사용자 증가율과 월간·최대 사용량을 가정하고, 도입 대상에서 제외한 미리 보기 기능도 표시하세요. 구매 권리와 가격은 실제 계약 조건과 최신 견적서로 확인합니다.
-
-비용은 사용자·기기의 기본 구독, 추가 기능, 사용량·용량, Azure와 타사 서비스로 나눠 계산합니다. 시범 도입에서 실제 사용 기록을 모아 예상값을 고치고, 운영 전환 전에는 환경 분리, 커넥터, 모니터링, 지원, 장애 대비와 초과 사용 비용을 다시 계산하세요. 사용자 수에 비례해 비용이 늘어난다고 가정하지 않습니다.
-
-결과에는 사용자 유형별 기본 구독과 추가 기능, 예상 사용량, 유지할 구독, 부족한 기능과 대안을 정리합니다. 계산에 쓴 가정과 출처의 확인 날짜, 근거가 얼마나 확실한지도 함께 남기세요. 가격은 고정된 정가표 대신 구매 시점의 견적을 적용합니다.
+- [Microsoft 365 guidance for security & compliance](https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-365-security-compliance-licensing-guidance)
+- [Microsoft Product Terms](https://www.microsoft.com/licensing/terms/en-US/product/ForOnlineServices/all)
+- [Compare Copilot in E3, E5, and E7](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)
+- [Microsoft 365 and Office 365 service descriptions](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-service-descriptions-technet-library)
 
 ## 검색 키워드
 

@@ -48,11 +48,9 @@ Azure ID 설계는 사용자, 관리자, 워크로드, 애플리케이션이 클
 
 현재 Microsoft 아키텍처에서 ID는 Azure, Microsoft 365, 보안 운영, Copilot 액세스를 통제하는 기준입니다. ID 설계가 약하면 모든 워크로드에 위험이 생깁니다.
 
-## 한국어 요약
+<span id="한국어-요약" />
 
-Azure 리소스에 접근하는 사용자와 애플리케이션의 권한을 정리합니다.
-
-Entra ID, Azure RBAC, PIM, Conditional Access, 관리 ID와 서비스 주체의 용도를 구분하고 필요한 권한만 부여합니다.
+설계할 때는 Entra ID, Azure RBAC, PIM, Conditional Access, 관리 ID와 서비스 주체의 용도를 구분하고, 사용자와 애플리케이션에 필요한 권한만 부여합니다.
 
 ## 기존 memberOf 종료와 MemberOf Next 전환 {/* #memberof-retirement-2026 */}
 
@@ -167,6 +165,7 @@ Azure를 넓게 확장하기 전에 ID를 정리해야 합니다. 워크로드�
 
 - [Azure identity and access architecture](https://learn.microsoft.com/en-us/azure/architecture/identity/identity-get-started)
 - [Microsoft Entra licensing](https://learn.microsoft.com/en-us/entra/fundamentals/licensing)
+
 ## 검색 키워드
 
 - Azure identity architecture
@@ -192,7 +191,7 @@ Azure를 넓게 확장하기 전에 ID를 정리해야 합니다. 워크로드�
 - [Azure Landing Zone](./landing-zone)
 - [Azure Landing Zone Architecture](../architecture/azure-landing-zone-architecture)
 - [Conditional Access](../security/conditional-access)
-- [Contact and Asset Request](../contact)
+- [문의와 자료 요청](../contact)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

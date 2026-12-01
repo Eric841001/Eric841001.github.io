@@ -199,7 +199,7 @@ toc_max_heading_level: 2
 | I.3 | 규정 준수 정책 설계 | 규정 준수 정책 |
 | I.4 | 구성 프로필 설계 | 구성 프로필 |
 | I.5 | 앱 배포 설계 | 앱 카탈로그 |
-| I.6 | Autopilot 설계 | Autopilot 청사진 |
+| I.6 | Windows Autopilot 설계 | Windows Autopilot 청사진 |
 
 ---
 

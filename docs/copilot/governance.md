@@ -1,6 +1,6 @@
 ---
 title: "Copilot 거버넌스"
-description: "Microsoft 365 Copilot 도입 전후에 데이터 접근, 과다 공유 검토, Purview, DLP, 에이전트, 감사, 활용 운영을 어떻게 관리할지 정리한 거버넌스 가이드입니다."
+description: "Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 도입 전후에 데이터 접근, 과다 공유 검토, Purview, DLP, 에이전트, 감사, 활용 운영을 어떻게 관리할지 정리한 거버넌스 가이드입니다."
 sidebar_label: "Copilot 거버넌스"
 ---
 
@@ -32,11 +32,13 @@ sidebar_label: "Copilot 거버넌스"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
-Microsoft 365 Copilot 거버넌스는 조직이 데이터 접근, 사용자 준비, 프롬프트 사용 방식, 확장 기능, 감사 가능성, 활용 확산을 어떻게 관리할지 정합니다.
+Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 거버넌스는 조직이 데이터 접근, 사용자 준비, 프롬프트 사용 방식, 확장 기능, 감사 가능성, 활용 확산을 어떻게 관리할지 정합니다.
 
-Copilot 도입은 라이선스 할당으로 끝내지 마세요. IT, 보안, 법무, 컴플라이언스, 현업 팀이 각자 맡을 책임을 분명히 정하고, 관리 체계를 갖춘 업무 기능으로 도입해야 합니다.
+Copilot 도입은 라이선스 할당으로 끝내지 마세요. IT, 보안, 법무, 컴플라이언스, 현업 팀이 각자 맡을 책임을 분명히 정하고, 관리 체계를 갖춘 업무 기능으로 도입해야 합니다. 시범 적용 대상과 업무, 지원 담당자, 성과 측정 방법을 먼저 정하고, 에이전트와 커넥터를 추가할 때는 승인 절차와 비용 기준을 확인하세요.
 
 ## 비즈니스 시나리오 {/* #business-scenario */}
 
@@ -89,12 +91,6 @@ Copilot 거버넌스는 Microsoft 365 라이선스, Copilot 라이선스, 컴플
 
 범위를 제한한 파일럿과 명확한 인수 기준으로 시작하세요. 배포를 확대하기 전에 데이터 접근, 부정확한 답변, 지원 요청을 확인하세요.
 
-## 한국어 요약
-
-Copilot 사용자의 자료 접근 권한, 데이터 보호 정책과 에이전트 운영 책임을 정리한 문서입니다.
-
-도입 전에 SharePoint, Teams와 OneDrive의 과도한 공유를 점검합니다. 시범 적용 대상과 업무, 지원 담당자, 성과 측정 방법을 정하고, 에이전트와 커넥터를 추가할 때 승인 절차와 비용 기준을 확인합니다.
-
 ## 거버넌스 통제 매트릭스 {/* #governance-control-matrix */}
 
 | 점검 영역 | 확인할 사항 |
@@ -124,7 +120,7 @@ Copilot을 도입하기 전에 자료 접근 권한과 운영 절차를 정합�
 - SharePoint, Teams와 OneDrive의 과도한 공유를 점검하고 필요한 권한을 정리합니다.
 - Copilot 사용 대상과 접근할 자료를 정합니다. 시범 적용 그룹과 자료 소유자의 검토 범위를 기록하세요.
 - 전체 배포 전에 민감도 레이블, DLP, 보존과 감사 설정을 확인합니다.
-- Copilot 에이전트, Graph 커넥터와 타사 확장 기능의 승인 기준을 정합니다.
+- Copilot 에이전트, [Copilot 커넥터](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/overview)(Microsoft Graph 커넥터 API 기반)와 타사 확장 기능의 승인 기준을 정합니다.
 - 부정확한 답변, 예상하지 못한 자료 노출과 사용자 의견을 접수·처리할 담당자를 정합니다.
 - 사용량과 업무 결과를 확인할 때 수집할 항목과 용도를 사용자에게 안내하고 개인정보 보호 기준을 지킵니다.
 
@@ -147,7 +143,7 @@ Copilot을 도입하기 전에 자료 접근 권한과 운영 절차를 정합�
 ## 커뮤니티 및 공식 참고 자료
 
 - [Microsoft 365 for IT Pros](https://office365itpros.com/)
-- [Microsoft 365 Copilot의 데이터, 개인정보, 보안](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy)
+- [Microsoft Copilot의 데이터, 개인정보, 보안](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy)
 - [MVP·커뮤니티 리서치 지도](../knowledge-center/mvp-community-research-map)
 
 ## 검색 키워드 {/* #search-keywords */}

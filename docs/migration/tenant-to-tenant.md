@@ -418,6 +418,8 @@ Identity Mapping에는 배치에서 메일함을 옮기지 않더라도 원본 �
 - 권한
 - 메타데이터
 
+Microsoft 기본 제공 [테넌트 간 SharePoint 사이트 마이그레이션](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-sharepoint-migration)은 2026년 12월 1일 확인 기준으로 Enterprise Agreement 고객에게만 Cross-Tenant Shared Data Migration 라이선스(이동 데이터 100GB 단위)로 제공됩니다. 원본에는 리디렉션 링크가 남고 증분(델타) 패스는 지원되지 않으므로, 타사 도구와 비교해 전환 일정을 정하세요.
+
 ---
 
 ### 핵심 검증 항목 {/* #key-validation */}
@@ -477,7 +479,7 @@ Identity Mapping에는 배치에서 메일함을 옮기지 않더라도 원본 �
 
 ---
 
-보존 정책(hold)이 걸린 메일함은 기본 제공 테넌트 간 메일함 이동이 차단됩니다. 이동에 성공하면 원본 메일함은 삭제되며, 원본 테넌트에서 조사용으로 사용할 수 없습니다. 이 작업은 되돌릴 수 있는 복사가 아니라 이동이므로, 일반적인 원본 측 롤백 계획만으로는 부족합니다. 마이그레이션 전에 보존 설정, 보존 의무, 사용자에게 보이는 콘텐츠 범위, 이동 후 라우팅을 검토하세요. [현재 메일함 이동 조건](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-mailbox-migration)을 참고하세요.
+유형과 관계없이 보존(hold)이 걸린 메일함은 기본 제공 테넌트 간 메일함 이동이 차단됩니다. 이동에 성공하면 원본 메일함은 삭제되며, 원본 테넌트에서 조사용으로 사용할 수 없습니다. 이 작업은 되돌릴 수 있는 복사가 아니라 이동이므로, 일반적인 원본 측 롤백 계획만으로는 부족합니다. 마이그레이션 전에 보존 설정, 보존 의무, 사용자에게 보이는 콘텐츠 범위, 이동 후 라우팅을 검토하세요. [현재 메일함 이동 조건](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-mailbox-migration)을 참고하세요.
 
 ## 공존 전략 {/* #coexistence-strategy */}
 
@@ -662,12 +664,12 @@ IT 부서
 
 ## 참고 자료 {/* #references */}
 
-- Microsoft Learn
-- Microsoft 테넌트 간 마이그레이션 문서
-- Microsoft Entra 테넌트 간 액세스 문서
-- Exchange Online 마이그레이션 지침
-- SharePoint 마이그레이션 지침
-- Microsoft Cloud Adoption Framework
+- [Migration orchestrator 개요](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview)
+- [테넌트 간 메일함 마이그레이션](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-mailbox-migration)
+- [테넌트 간 OneDrive 마이그레이션](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-onedrive-migration)
+- [테넌트 간 SharePoint 사이트 마이그레이션](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-sharepoint-migration)
+- [Microsoft Entra 테넌트 간 액세스 개요](https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-overview)
+- [Cloud Adoption Framework for Microsoft](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
 
 ## 검색 키워드
 

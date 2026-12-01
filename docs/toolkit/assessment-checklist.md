@@ -50,11 +50,13 @@ toc_max_heading_level: 2
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 이 점검표는 Microsoft 365, Azure, 보안, Copilot, 마이그레이션 프로젝트에서 같은 구조로 진단을 진행하도록 돕습니다.
 
-탐색 워크숍, 현재 상태 검토, 제안서 준비, 컨설팅 수행 계획에 사용합니다.
+탐색 워크숍, 현재 상태 검토, 제안서 준비, 컨설팅 수행 계획에 사용합니다. 사용자·기기·협업·보안과 운영 현황을 확인하면서 본 설정과 증거를 기록하고, 문제의 영향, 개선 순서, 필요한 라이선스를 정리하세요.
 
 <div aria-label="진단 점검표 흐름" className="kc-journey-map">
   <div className="kc-journey-map__header">
@@ -230,18 +232,11 @@ toc_max_heading_level: 2
 
 ## 참고 자료 {/* #references */}
 
-- Microsoft Cloud Adoption Framework
-- Microsoft Well-Architected Framework
-- Microsoft Security Adoption Framework
-- Microsoft Learn
+- [Microsoft Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
+- [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
+- [Microsoft Security Adoption Framework(SAF)](https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-model)
 
 ---
-
-## 한국어 요약
-
-Microsoft 365의 사용자·기기·협업·보안과 운영 현황을 조사할 때 쓰는 점검표입니다.
-
-확인한 설정과 증거를 기록한 뒤 문제의 영향, 개선 순서와 필요한 라이선스를 정리합니다.
 
 ## 진단 결과물 구성 {/* #assessment-output-model */}
 

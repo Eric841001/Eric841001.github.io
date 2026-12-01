@@ -29,9 +29,11 @@ hide_title: true
   ]}
 />
 
-이 Azure 섹션은 Microsoft 365, 보안, Copilot, 마이그레이션 프로그램을 받쳐 주는 엔터프라이즈 클라우드 아키텍처 패턴을 다룹니다.
+<span id="한국어-요약" />
 
-엔터프라이즈 컨설팅에서 Azure 작업은 따로 진행되는 경우가 드뭅니다. ID, 네트워크, 랜딩 존, 보안 접근, 모니터링, 마이그레이션 스테이징, 애플리케이션 현대화, 비용 거버넌스에 관한 결정을 함께 다루는 경우가 많습니다.
+이 Azure 섹션은 Microsoft 365, 보안, Copilot, 마이그레이션 프로그램을 받쳐 주는 엔터프라이즈 클라우드 아키텍처 패턴과 랜딩 존, ID, 네트워크, 보안, 비용 관리 자료를 다룹니다.
+
+엔터프라이즈 컨설팅에서 Azure 작업은 따로 진행되는 경우가 드뭅니다. ID, 네트워크, 랜딩 존, 보안 접근, 모니터링, 마이그레이션 스테이징, 애플리케이션 현대화, 비용 거버넌스에 관한 결정을 함께 다루는 경우가 많습니다. 업무 시스템을 배포하기 전에 접근 권한, 모니터링 방식, 운영 담당자를 정해 두면 운영 중 변경과 장애에 대응하기 쉽습니다.
 
 ## Azure 기반 구성도 {/* #visual-azure-foundation-map */}
 
@@ -55,12 +57,6 @@ hide_title: true
   <strong>워크로드 배치</strong>
   <span>VM, 마이그레이션 스테이징, 애플리케이션, AI 서비스, FinOps 책임 체계</span>
 </div></div></div>
-
-## 한국어 요약
-
-Azure 도입에 필요한 랜딩 존, ID, 네트워크, 보안과 비용 관리 자료를 모았습니다.
-
-업무 시스템을 배포하기 전에 접근 권한, 모니터링과 운영 담당자를 정해 두면 운영 중 발생하는 변경과 장애에 대응하기 쉽습니다.
 
 ## 범위 {/* #scope */}
 
@@ -118,7 +114,9 @@ Azure 도입에 필요한 랜딩 존, ID, 네트워크, 보안과 비용 관리 
 
 ## 캐나다 시간대 변경과 예약 실행 {/* #canada-automation-time-zone */}
 
-2026년 11월 2일 개정 안내는 Azure Automation 일정에 한 시간 오차가 생길 수 있다며 임시 시간대 매핑(Alberta → `Canada Central Standard Time`, British Columbia → `Yukon Standard Time`, Manitoba → `SA Pacific Standard Time`)을 제시했습니다. 11월 24일 기준 공식 안내는 Azure 제품 전체를 큰 영향이 예상되지 않는 항목으로 분류하고 Automation 항목을 따로 두지 않습니다. 임시 매핑을 적용한 일정이 있다면 현재 시간대 설정과 예약 실행 시각을 다시 확인하세요.
+<strong>지난 안내(2026-11-02 개정):</strong> 이때 Azure Automation이 영향 제품 목록에 추가되었고, 일정에 한 시간 오차가 생길 수 있다며 임시 시간대 매핑(Alberta → `Canada Central Standard Time`, British Columbia → `Yukon Standard Time`, Manitoba → `SA Pacific Standard Time`)이 제시되었습니다.
+
+<strong>현재 안내(2026-11-24 최종 수정):</strong> Azure 제품 전체를 영향이 완화된(Impact mitigated) 항목으로 분류하고 Automation 항목과 Azure용 임시 매핑을 따로 두지 않습니다. 임시 매핑을 적용한 일정이 있다면 현재 시간대 설정과 예약 실행 시각을 다시 확인하세요.
 
 출처: [Microsoft의 제품별 시간대 변경 안내](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes). 현재 안내는 Azure Products를 "No significant impact anticipated"로 표시합니다.
 

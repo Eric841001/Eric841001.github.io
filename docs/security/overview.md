@@ -70,11 +70,9 @@ hide_title: true
   <span>AI 배포 전에 예외, 승인, 정기 검토 주기를 정하고 권한을 정리합니다.</span>
 </div></div></div>
 
-## 한국어 요약
+## 문서 선택과 적용 기준 {/* #한국어-요약 */}
 
-Microsoft 365의 계정·기기·메일 보안과 데이터 보호 문서를 모았습니다.
-
-접근 제어, Defender 운영, Purview 정책과 사고 대응 중 필요한 주제를 선택해 적용 조건과 점검 항목을 확인하세요.
+이 영역에는 Microsoft 365의 계정·기기·메일 보안과 데이터 보호 문서가 있습니다. 접근 제어, Defender 운영, Purview 정책과 사고 대응 중 필요한 주제를 골라 적용 조건과 점검 항목을 확인하세요.
 
 보안 프로젝트에서는 설정 외에 승인 절차, 예외 관리, 관리자 역할과 감사 자료, 사용자 영향을 확인합니다. 특히 금융, SaaS, 제조, 유통, 글로벌 조직처럼 규제와 운영 안정성이 중요한 환경에서는 보안 정책을 단계적으로 적용해야 합니다.
 
@@ -125,6 +123,7 @@ Microsoft 365의 계정·기기·메일 보안과 데이터 보호 문서를 모
 
 - [Microsoft Zero Trust 가이드](https://learn.microsoft.com/en-us/security/zero-trust/)
 - [Microsoft Purview 문서](https://learn.microsoft.com/en-us/purview/)
+
 ## 검색 키워드
 
 이 문서는 다음과 같은 검색어와 관련됩니다.

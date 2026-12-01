@@ -1,7 +1,7 @@
 ---
 id: business-use-cases
 title: "Copilot 업무 활용 사례"
-description: "재무, 인사, 영업, 법무, IT 운영 등 부서별 업무에 Microsoft 365 Copilot을 적용하는 예시와, 기준 작업 시간과 검토한 결과물 품질로 효과를 평가하는 방법을 정리했습니다."
+description: "재무, 인사, 영업, 법무, IT 운영 등 부서별 업무에 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)을 적용하는 예시와, 기준 작업 시간과 검토한 결과물 품질로 효과를 평가하는 방법을 정리했습니다."
 sidebar_label: "업무 활용 사례"
 toc_max_heading_level: 2
 ---
@@ -10,7 +10,7 @@ toc_max_heading_level: 2
 
 ## 핵심 요약 {/* #executive-summary */}
 
-Microsoft 365 Copilot은 구체적인 업무, 기준 작업량, 검토를 거친 결과물 품질을 기준으로 평가하세요.
+Microsoft Copilot(이전 이름 Microsoft 365 Copilot)은 구체적인 업무, 기준 작업량, 검토를 거친 결과물 품질을 기준으로 평가하세요.
 
 이 문서는 주요 부서별 엔터프라이즈 활용 사례를 정리합니다. 아래 업무 흐름과 절감 수치는 이 문서가 계획 수립용으로 제시한 예시이며, Microsoft 벤치마크나 실제 측정한 고객 결과가 아닙니다. 기록해 둔 기준값, 업무량, 검토에 드는 시간, 파일럿 결과와 대조해 절감 효과를 검증하세요.
 
@@ -442,10 +442,11 @@ Microsoft 365 Copilot은 구체적인 업무, 기준 작업량, 검토를 거친
 
 - [Microsoft Copilot 도입과 온보딩](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - [Microsoft Copilot 릴리스 정보](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
-- Microsoft Work Trend Index
+- [Microsoft Work Trend Index](https://www.microsoft.com/en-us/worklab/work-trend-index)
 
 ## 검색 키워드
 
+- Microsoft Copilot
 - Microsoft 365 Copilot
 - Copilot Studio
 - AI Agent governance

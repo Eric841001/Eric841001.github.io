@@ -74,7 +74,7 @@ SharePoint를 제대로 도입하려면 정보 구조, 거버넌스 모델, 권�
 
 이 프레임워크는 SharePoint Online을 전사 콘텐츠·지식 플랫폼으로 설계하는 실무 방법을 정리합니다.
 
-> **경영진 관점:** SharePoint 설계는 사이트 생성이 아니라 정보 구조와 거버넌스에서 시작해야 합니다. 허브 구조, 권한, 레이블, 수명 주기, Copilot 준비를 함께 설계하세요.
+> **경영진 관점:** SharePoint 설계는 사이트를 만들기 전에 정보 구조와 거버넌스부터 정해야 합니다. 허브 구조, 권한, 레이블, 수명 주기, Copilot 준비를 함께 설계하세요.
 
 ---
 
@@ -94,7 +94,7 @@ SharePoint 도입 과제는 보통 다음과 같습니다.
 - 인트라넷 구축
 - 프로젝트 협업
 - 전사 지식 관리
-- Microsoft 365 Copilot 준비
+- Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 준비
 - 정보 보호와 DLP 적용
 - 규제 대상 협업 경계를 위한 Information Barriers
 - 글로벌 협업 표준화
@@ -524,7 +524,7 @@ SharePoint는 다음 기능을 위해 Microsoft Purview와 연동해야 합니�
 
 </ReadingSummary>
 
-SharePoint는 Microsoft 365 Copilot 준비에서 가장 중요한 영역 중 하나입니다.
+SharePoint는 Microsoft Copilot 준비에서 가장 중요한 영역 중 하나입니다.
 
 Copilot을 활성화하기 전에 다음을 검토하세요.
 
@@ -765,11 +765,12 @@ SharePoint 관리자는 선택한 사이트를 권위 있는 사이트(authorita
 
 </ReadingSummary>
 
-- SharePoint Online 문서
-- Microsoft Purview 문서
-- Microsoft 365 Copilot 문서
-- [Copilot Search의 SharePoint 권위 있는 사이트](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-11-2026)
-- Microsoft Cloud Adoption Framework
+- [SharePoint 문서](https://learn.microsoft.com/en-us/sharepoint/)
+- [Microsoft Purview 문서](https://learn.microsoft.com/en-us/purview/)
+- [Microsoft Copilot 문서 허브](https://learn.microsoft.com/en-us/copilot/)
+- [Copilot Search의 SharePoint 권위 있는 사이트 구성](https://learn.microsoft.com/en-us/sharepoint/sharepoint-authoritative-sites)
+- [Copilot 릴리스 노트: 2026년 11월 4일 Authoritative content 관리 화면](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#november-4-2026)
+- [Cloud Adoption Framework for Microsoft](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
 
 </ReadingSection>
 

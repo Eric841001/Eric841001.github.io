@@ -354,7 +354,7 @@ toc_max_heading_level: 2
 | 준수 정책 | | |
 | 구성 프로필 | | |
 | 앱 배포 | | |
-| Windows Update for Business | | |
+| Windows 업데이트 정책(업데이트 링, Autopatch) | | |
 
 ---
 
@@ -500,11 +500,11 @@ Copilot 준비
 
 ## 참고 자료 {/* #references */}
 
-- Microsoft Cloud Adoption Framework
-- Microsoft Well-Architected Framework
-- Microsoft Security Adoption Framework
-- Microsoft 365 문서
-- Microsoft Learn
+- [Microsoft Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
+- [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
+- [Microsoft Security Adoption Framework](https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-model)
+- [Microsoft 365 문서(Microsoft Learn)](https://learn.microsoft.com/en-us/microsoft-365/)
+- [Intune Windows 업데이트 링 정책](https://learn.microsoft.com/en-us/intune/device-updates/windows/manage-update-rings)
 
 ## 검색 키워드
 

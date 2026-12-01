@@ -20,7 +20,7 @@ Purview는 다음 영역의 핵심 기반입니다.
 - 데이터 보호
 - 규정 준수
 - Insider Risk Management
-- Microsoft 365 Copilot
+- Microsoft Copilot(이전 이름 Microsoft 365 Copilot)
 - Information Barriers
 
 AI 도구에 조직 콘텐츠 접근을 허용하기 전에 실제 적용되는 권한, 민감한 데이터와 보호 정책을 검토하세요.
@@ -572,12 +572,14 @@ Purview는 다음 서비스와 연계해야 합니다.
 ## 참고 자료 {/* #references */}
 
 - [Sensitivity labels](https://learn.microsoft.com/en-us/purview/sensitivity-labels)
-- Microsoft Purview 문서
+- [Microsoft Purview 문서](https://learn.microsoft.com/en-us/purview/)
 - [Microsoft Purview Information Barriers](./information-barriers)
-- Microsoft Information Protection 문서
+- [Microsoft Purview Information Protection](https://learn.microsoft.com/en-us/purview/information-protection)
 - [Microsoft Purview 포털](https://learn.microsoft.com/en-us/purview/purview-portal)(이전 Microsoft Compliance Center)
-- Microsoft Copilot 준비 안내
-- Microsoft Zero Trust 프레임워크
+- [Copilot과 생성형 AI 앱을 위한 Purview 데이터 보안·규정 준수 보호](https://learn.microsoft.com/en-us/purview/ai-microsoft-purview)
+- [Microsoft Copilot 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)
+- [Zero Trust 개요](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview)
+- [Purview 데이터 거버넌스 개요와 종료 안내](https://learn.microsoft.com/en-us/purview/data-governance-overview)
 
 ## 검색 키워드
 

@@ -1,7 +1,7 @@
 ---
 id: copilot-cowork-cost-governance
 title: "Copilot Cowork 비용과 거버넌스"
-description: Microsoft 365 Copilot Cowork에 장시간 업무를 맡기기 전에 정할 접근 범위, Copilot Credits 예산, 승인 절차, 비용 관리와 가치 측정 기준을 정리합니다.
+description: Microsoft Copilot(이전 이름 Microsoft 365 Copilot)의 Copilot Cowork에 장시간 업무를 맡기기 전에 정할 접근 범위, Copilot Credits 예산, 승인 절차, 비용 관리와 가치 측정 기준을 정리합니다.
 sidebar_label: "Cowork 비용·거버넌스"
 ---
 
@@ -65,34 +65,28 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 </ReadingSummary>
 
-Microsoft 365 Copilot Cowork는 Microsoft 365 맥락과 업무 흐름에 걸쳐 복잡하고 오래 걸리며 여러 도구를 사용하는 작업을 실행하는 에이전트형 업무 실행 기능입니다. 기존 채팅 화면과 같은 방식으로 다루면 안 됩니다.
+Microsoft Copilot(이전 이름 Microsoft 365 Copilot)의 Copilot Cowork는 Microsoft 365 맥락과 업무 흐름에 걸쳐 복잡하고 오래 걸리며 여러 도구를 사용하는 작업을 실행하는 에이전트형 업무 실행 기능입니다. 기존 채팅 화면과 같은 방식으로 다루면 안 됩니다.
 
-따라서 도입 계획은 기능 기대감보다 운영 통제부터 정해야 합니다. 전사 배포 전에 접근 범위, 사용량 기반 과금, Copilot Credits, 지출 한도, 예산 알림, 보안 거버넌스, 승인 절차와 담당자를 준비하세요.
+따라서 도입 계획은 기능 기대감보다 운영 통제부터 정해야 합니다. 전사 배포 전에 접근 범위, 사용량 기반 과금, Copilot Credits, 지출 한도, 예산 알림, 보안 거버넌스, 승인 절차와 담당자를 준비하세요. 사용 대상, 위임할 업무, 비용 승인자와 결과 검토자를 정하고, 시범 적용에서 사용량과 오류를 확인한 뒤 적용 범위를 넓힙니다.
 
-Microsoft의 6월 30일 업데이트는 Copilot Cowork 플러그인을 반복 사용할 스킬과 업무 시스템용 보안 커넥터를 묶어 Microsoft Marketplace로 배포할 수 있는 패키지로 설명합니다. 6월 16일 GA 발표에 따르면 Cowork는 전 세계에 일반 공급되었고 Microsoft 365 Copilot User Subscription License가 필요하며, 사용량은 Copilot Credits로 청구됩니다. 개별 플러그인의 제공 여부는 여전히 다르며, 출시 예정(coming soon)으로 표시된 기능은 사용할 수 있는 기능으로 취급하지 마세요. 플러그인을 켜기 전에 제공자, 요청하는 데이터와 작업, 커넥터 권한, 쓰기·외부 작업의 승인 지점, 그리고 프롬프트·응답·생성 결과물에 현재 적용할 수 있는 Microsoft 365와 Purview 통제를 검토합니다. 6월 발표에서는 DLP를 출시 예정으로 안내했습니다. [현재 Purview 지원표](https://learn.microsoft.com/en-us/purview/ai-copilot-cowork)는 이제 Cowork에 대해 데이터 손실 방지(DLP)를 지원 기능으로 표시합니다. 배포 전에 적용할 정책 조건을 확인하고 대상 콘텐츠와 작업 경로를 시험하세요.
+장시간 업무를 맡길 때는 완료 조건, 중간 승인 지점, 예산과 결과 검토자를 미리 정합니다. 작업 기록을 확인하고 오류가 생겼을 때 작업을 중단하거나 다시 실행할 담당자도 지정하세요.
+
+Microsoft의 6월 30일 업데이트는 Copilot Cowork 플러그인을 반복 사용할 스킬과 업무 시스템용 보안 커넥터를 묶어 Microsoft Marketplace로 배포할 수 있는 패키지로 설명합니다. 6월 16일 GA 발표에 따르면 Cowork는 전 세계에 일반 공급되었고 당시 명칭 기준 Microsoft 365 Copilot User Subscription License가 필요하며, 사용량은 Copilot Credits로 청구됩니다. 현재 [Cowork 관리 문서](https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance)는 Cowork를 포함한 지출 정책이 있어야 사용자가 Cowork에 접근할 수 있고, 낮은 Credits 한도는 접근을 막지 않는다고 설명합니다. 개별 플러그인의 제공 여부는 여전히 다르며, 출시 예정(coming soon)으로 표시된 기능은 사용할 수 있는 기능으로 취급하지 마세요. 플러그인을 켜기 전에 제공자, 요청하는 데이터와 작업, 커넥터 권한, 쓰기·외부 작업의 승인 지점, 그리고 프롬프트·응답·생성 결과물에 현재 적용할 수 있는 Microsoft 365와 Purview 통제를 검토합니다. 6월 발표에서는 DLP를 출시 예정으로 안내했습니다. [현재 Purview 지원표](https://learn.microsoft.com/en-us/purview/ai-copilot-cowork)는 이제 Cowork에 대해 데이터 손실 방지(DLP)를 지원 기능으로 표시합니다. 배포 전에 적용할 정책 조건을 확인하고 대상 콘텐츠와 작업 경로를 시험하세요.
 
 </ReadingSection>
 
 <ReadingSection>
 <ReadingSummary>
 
-## 한국어 요약
+## 최신 기능·배포 상태 점검 {/* #한국어-요약 */}
 
 </ReadingSummary>
 
-Copilot Cowork에 여러 단계의 업무를 맡기려면 사용할 도구와 자료, 작업 권한을 먼저 정해야 합니다.
-
-사용 대상, 위임할 업무, 비용 승인자와 결과 검토자를 정하고, 시범 적용에서 사용량과 오류를 확인한 뒤 적용 범위를 넓힙니다.
-
-장시간 걸리는 업무를 맡길 때는 완료 조건과 중간 승인 지점, 예산과 결과 검토자를 정하세요. 작업 기록을 확인하고 오류가 생겼을 때 중단·재시도할 담당자도 필요합니다.
-
-Microsoft의 6월 16일 발표에 따르면 Copilot Cowork는 일반 공급(GA)되었으며 Microsoft 365 Copilot User Subscription License가 필요합니다. 사용량은 Copilot Credits로 청구됩니다. 6월 30일 발표된 플러그인은 반복해서 사용할 스킬과 업무 시스템 연결용 커넥터를 묶어 Microsoft Marketplace로 배포하는 방식입니다.
-
-플러그인을 켜기 전에 제공자, 요청하는 자료와 권한, 실행할 작업을 확인하세요. 파일 변경이나 외부 시스템 작업에는 승인 절차를 정하고, 프롬프트·응답·생성 파일에 적용되는 Microsoft 365와 Purview 보호 기능을 확인합니다. 6월 발표에서는 DLP를 출시 예정으로 안내했지만, 현재 Purview 지원표에는 Cowork의 지원 기능으로 표시되어 있습니다. 적용할 정책과 자료 유형을 확인하고 실제 차단 동작을 시험하세요. 플러그인의 제공 여부는 해당 제공자의 현재 안내를 따릅니다. 관련 공식 발표는 아래 참고 자료에서 확인할 수 있습니다.
+아래 항목은 2026년 10~11월 Microsoft 발표와 Learn 문서를 기준으로 정리한 배포 상태입니다. 발표일과 현재 관리 문서의 설명이 다를 수 있으므로, 대상 테넌트의 관리 화면과 사용자 화면에서 실제 제공 여부를 확인하세요.
 
 ### GPT-6.2 Sol·Astra 모델 점검 {/* #gpt-6-2-sol-astra */}
 
-11월 20일 Microsoft는 GPT-6.2 Sol과 GPT-6.2 Astra의 전 세계 순차 배포를 발표했습니다. **Sol은 eligible users의 Copilot Cowork와 Copilot Studio를 포함한 대상 앱에 배포되며, Astra는 Cowork·Studio에는 eligible users, Chat·Excel·PowerPoint·Word에는 Frontier 사용자로 제공됩니다.** 조직·지역별 실제 표시 시점은 다를 수 있습니다.
+11월 20일 Microsoft는 GPT-6.2 Sol과 GPT-6.2 Astra의 전 세계 순차 배포를 발표했습니다. <strong>Sol은 자격을 갖춘 사용자의 Copilot Chat, Cowork, Copilot Studio와 Excel·PowerPoint·Word의 Copilot에 배포됩니다. Astra는 자격을 갖춘 사용자의 Cowork와 Copilot Studio에 배포되며, Chat과 Excel·PowerPoint·Word에서는 Frontier 사용자에게만 제공됩니다.</strong> 조직·지역별 실제 표시 시점은 다를 수 있습니다.
 
 - Cowork와 Studio의 모델 선택 화면, 조직 자격, 라이선스와 Copilot Credits 조건을 각각 확인합니다. Frontier 사용 결과를 일반 공급이나 전사 배포 완료로 간주하지 않습니다.
 - Work IQ는 기존 사용자 권한 안의 업무 문맥을 제공하지만 모델 결과의 정확성이나 작업 승인을 대신하지 않습니다. 같은 대표 과제로 품질, 근거, 도구 선택, 확인 절차, 지연과 소비량을 기존 모델과 비교합니다.
@@ -102,7 +96,7 @@ Microsoft의 6월 16일 발표에 따르면 Copilot Cowork는 일반 공급(GA)�
 
 ### Claude Fable 5.2 모델 점검 {/* #claude-fable-5-2 */}
 
-11월 11일 Microsoft는 Claude Fable 5.2를 Copilot Cowork와 Copilot Studio의 eligible users에게 순차 배포한다고 발표했습니다. 전면 GA나 모든 지역 제공으로 해석하지 말고 모델 선택 화면, 조직 자격과 관리자 설정을 함께 확인하세요.
+11월 11일 Microsoft는 Claude Fable 5.2를 Copilot Cowork와 Copilot Studio에서 자격을 갖춘 사용자에게 순차 배포한다고 발표했습니다. 전면 GA나 모든 지역 제공으로 해석하지 말고 모델 선택 화면, 조직 자격과 관리자 설정을 함께 확인하세요.
 
 - Microsoft 365 관리 센터의 Anthropic 하위처리자 설정과 허용 사용자·그룹을 확인합니다. EU·EFTA·영국은 기본 꺼짐이며 정부·소버린 클라우드는 별도 제한이 있습니다.
 - Fable 계열은 조직 자격에 따라 Microsoft 하위처리자 조건 또는 `Anthropic models with Data Retention` 조건으로 제공될 수 있습니다. 후자는 별도 opt-in·Anthropic 약관이 적용되고 입력·출력 보존 조건이 다르므로 법무·보안 검토 없이 활성화하지 않습니다.
@@ -175,7 +169,7 @@ Copilot Studio 에이전트의 통제는 한 포털에서 끝나지 않습니다
 
 ### Copilot 커넥터 쓰기 작업 통제 {/* #connector-write-actions */}
 
-11월 9일 Microsoft는 Copilot Chat과 Cowork에서 지원되는 federated connector의 **생성·수정·삭제 작업을 GA**로 발표했습니다. 연결 시스템의 사용자 권한으로 실행되며, 현재 Learn 문서는 사용자가 Microsoft 365 Copilot 라이선스를 보유하고 관리자 범위·커넥터 활성화·staged rollout에 포함되어야 한다고 안내합니다.
+11월 9일 Microsoft는 Copilot Chat과 Cowork에서 지원되는 federated connector의 **생성·수정·삭제 작업을 GA**로 발표했습니다. 연결 시스템의 사용자 권한으로 실행되며, 현재 Learn 문서는 사용자가 Microsoft Copilot 라이선스를 보유하고 관리자 범위·커넥터 활성화·staged rollout에 포함되어야 한다고 안내합니다.
 
 - **기본 승인:** 새 쓰기·수정·삭제 도구는 `Needs approval`로 시작합니다. 사용자는 매개변수를 검토하고 한 번, 현재 대화 동안 또는 이후에도 허용할 수 있습니다. 지속 허용은 커넥터 전체가 아닌 개별 도구에 적용됩니다.
 - **관리 한계:** 쓰기 도구는 커넥터에 포함되며 읽기 도구와 별도로 관리자 활성화할 수 없습니다. 게시자 유형, 전체 사용자 범위, 개별 커넥터와 staged rollout으로 노출을 제한하고, 필요한 변경 작업을 제공하지 않는 커넥터를 선택하는 방식까지 검토하세요.
@@ -188,7 +182,7 @@ Copilot Studio 에이전트의 통제는 한 포털에서 끝나지 않습니다
 
 11월 10일 Microsoft는 Moody's·LSEG·FactSet 등 전문 금융 데이터를 Work IQ의 조직 맥락과 결합하는 Chat·Cowork·Excel 예시를 공개했습니다. 이는 측정된 생산성 결과나 모든 테넌트에 동일하게 제공되는 기능 목록이 아니라, 공급자별 계정과 커넥터 기능을 전제로 한 예시입니다.
 
-- **이중 권한 확인:** Microsoft 365 Copilot 라이선스뿐 아니라 데이터 제공자 계정·구독 권한이 필요합니다. 커넥터 연결은 사용자의 원본 데이터 권한을 확대하지 않습니다.
+- **이중 권한 확인:** Microsoft Copilot 라이선스뿐 아니라 데이터 제공자 계정·구독 권한이 필요합니다. 커넥터 연결은 사용자의 원본 데이터 권한을 확대하지 않습니다.
 - **경험별 기능 확인:** Chat·Cowork와 Excel에서 연결 경로와 지원 도구가 다를 수 있습니다. 대상 공급자, 앱, 읽기·쓰기 도구와 실제 사용자 표시 여부를 파일럿에서 확인합니다.
 - **근거 보존:** 결과물에 공급자, 출처 날짜, 보고 기간, 통화·단위, 계산식과 누락값을 남겨 검토자가 원본으로 되짚을 수 있게 합니다.
 - **전문가 책임:** 신용·투자·고객 조언의 가정과 결론은 담당자가 검토합니다. 공급자 약관, 조직의 기밀·보존·공유 정책과 관리자 staged rollout을 계속 적용합니다.
@@ -224,7 +218,7 @@ Microsoft는 11월 17일 Ignite 개막에 맞춰 공개 Plugin Catalog를 시작
 
 Work IQ의 사람·조직 맥락은 Cowork가 조직의 공식 데이터와 회사별 용어를 바탕으로 인원수·비율·평균·분포를 분석하도록 돕습니다. 2026년 11월 16일 발표 기준으로 분석 추론, 조직 스킬 인사이트, 표준·사용자 지정 사람 데이터는 GA이며, 회사 정의와 가이드라인을 반영하는 조직 맥락은 Frontier입니다. 기능은 12월까지 순차 배포되므로 같은 테넌트에서도 대상 사용자별 화면을 확인하세요.
 
-- **자격과 데이터:** Workforce Insights Agent의 조직 맥락 구성은 유료 Microsoft 365 Copilot 라이선스와 Frontier 등록이 필요합니다. People Skills는 별도 활성화·라이선스 조건이 있으며, Microsoft 365 Organizational Data Service의 앱별 배포와 특성 접근 정책을 먼저 확인합니다.
+- **자격과 데이터:** Workforce Insights Agent의 조직 맥락 구성은 유료 Microsoft Copilot 라이선스와 Frontier 등록이 필요합니다. People Skills는 별도 활성화·라이선스 조건이 있으며, Microsoft 365 Organizational Data Service의 앱별 배포와 특성 접근 정책을 먼저 확인합니다.
 - **역할 분리:** `Organizational Data Source Administrator`는 조직 데이터·특성 설명·조직 맥락을, `AI Administrator`는 Copilot과 에이전트 배포를 담당합니다. Global Administrator는 다른 역할로 처리할 수 없는 초기 작업에만 제한합니다.
 - **검증과 보호:** 대표 조직 질문의 기준일, 분모, 제외 조건과 원본 HR 보고서를 대조합니다. 사용자 지정·기밀 특성은 시험 그룹과 최소 범위 정책으로 검증하고, 결과를 직원 감시·성과 평가·고용 의사결정의 단독 근거로 사용하지 않습니다.
 
@@ -539,7 +533,7 @@ Microsoft 365 관리 센터는 Cowork와 Work IQ API 같은 지원 서비스를 
   <a href="/knowledge/licensing/overview">
     <small>라이선스</small>
     <strong>누가 사용 대상인가요?</strong>
-    <span>어떤 사용자에게 Microsoft 365 Copilot 라이선스가 있고, 어떤 그룹에 Cowork를 먼저 보여줄까요?</span>
+    <span>어떤 사용자에게 Microsoft Copilot 라이선스가 있고, 어떤 그룹에 Cowork를 먼저 보여줄까요?</span>
   </a>
   <a href="/knowledge/copilot/roi-framework">
     <small>비용</small>
@@ -596,7 +590,9 @@ Microsoft 365 관리 센터는 Cowork와 Work IQ API 같은 지원 서비스를 
 
 </ReadingSummary>
 
-- [Copilot Cowork is now generally available](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/16/copilot-cowork-is-now-generally-available/)
+- [Copilot Cowork is now generally available](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/16/copilot-cowork-is-now-generally-available/) — 2026년 6월 16일 GA 발표. 당시 DLP는 출시 예정으로 안내됐습니다.
+- [Manage Copilot Cowork for your organization](https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance)
+- [Use Microsoft Purview to manage data security & compliance for Copilot Cowork](https://learn.microsoft.com/en-us/purview/ai-copilot-cowork)
 - [The workflow is the product: Copilot Cowork plugins change what AI can do for businesses](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/the-workflow-is-the-product-copilot-cowork-plugins-change-what-ai-can-do-for-bus/4531933) — Microsoft 365 Copilot Blog, 2026년 6월 30일. 과거 발표이며, 현재 통제는 링크된 Learn 안내에서 설명합니다.
 - [Understand usage-based billing and cost management for Copilot Credits](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits)
 - [Power Platform Admin in Cowork (preview)](https://learn.microsoft.com/en-us/power-platform/admin/power-platform-admin-cowork)
@@ -613,6 +609,7 @@ Microsoft 365 관리 센터는 Cowork와 Work IQ API 같은 지원 서비스를 
 
 </ReadingSummary>
 
+- Microsoft Copilot
 - Microsoft 365 Copilot
 - Copilot Cowork
 - Copilot Credits
