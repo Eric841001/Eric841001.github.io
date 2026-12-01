@@ -231,4 +231,4 @@ Microsoft 365의 접근 제어, 기기·메일 보안과 데이터 보호를 점
 - [Zero Trust 프레임워크](../security/zero-trust-framework)
 - [보안 현대화 플레이북](../playbooks/security-modernization-playbook)
 - [Microsoft 365 보안](../search/microsoft-365-security)
-- [문의와 자료 요청](../contact)
+- [문의와 자료 요청(Contact and Asset Request)](../contact)

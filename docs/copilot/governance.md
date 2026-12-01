@@ -1,6 +1,6 @@
 ---
 title: "Copilot 거버넌스"
-description: Microsoft 365 Copilot governance guide for data access, oversharing review, Purview, DLP, agents, audit and adoption operations.
+description: "Microsoft 365 Copilot 도입 전후에 데이터 접근, 과다 공유 검토, Purview, DLP, 에이전트, 감사, 활용 운영을 어떻게 관리할지 정리한 거버넌스 가이드입니다."
 sidebar_label: "Copilot 거버넌스"
 ---
 
@@ -8,49 +8,49 @@ sidebar_label: "Copilot 거버넌스"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">COPILOT GOVERNANCE MODEL</span>
-    <h2>Launch Copilot as a governed business capability</h2>
-    <p>Copilot governance connects data access, identity, security, adoption, agent extensibility, audit and business value into one operating model.</p>
+    <span className="kc-eyebrow">COPILOT 거버넌스 모델</span>
+    <h2>Copilot을 관리 체계를 갖춘 업무 기능으로 도입하기</h2>
+    <p>Copilot 거버넌스는 데이터 접근, ID, 보안, 활용, 에이전트 확장, 감사, 비즈니스 가치를 하나의 운영 모델로 연결합니다.</p>
   </div>
-  <div aria-label="Copilot governance focus" className="kc-hero-metrics">
+  <div aria-label="Copilot 거버넌스 중점 영역" className="kc-hero-metrics">
     <div>
-      <strong>Data</strong>
-      <span>Access</span>
+      <strong>데이터</strong>
+      <span>접근</span>
     </div>
     <div>
-      <strong>Risk</strong>
-      <span>Policy</span>
+      <strong>위험</strong>
+      <span>정책</span>
     </div>
     <div>
-      <strong>Agent</strong>
-      <span>Control</span>
+      <strong>에이전트</strong>
+      <span>통제</span>
     </div>
     <div>
-      <strong>Value</strong>
+      <strong>가치</strong>
       <span>KPI</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Microsoft 365 Copilot governance defines how organizations control data access, user readiness, prompt behavior, extensibility, auditability and adoption.
+Microsoft 365 Copilot 거버넌스는 조직이 데이터 접근, 사용자 준비, 프롬프트 사용 방식, 확장 기능, 감사 가능성, 활용 확산을 어떻게 관리할지 정합니다.
 
-Copilot should not be launched as a license assignment project. It should be launched as a governed business capability with clear ownership across IT, security, legal, compliance and business teams.
+Copilot 도입은 라이선스 할당으로 끝내지 마세요. IT, 보안, 법무, 컴플라이언스, 현업 팀이 각자 맡을 책임을 분명히 정하고, 관리 체계를 갖춘 업무 기능으로 도입해야 합니다.
 
-## Business Scenario
+## 비즈니스 시나리오 {/* #business-scenario */}
 
-- Prepare Microsoft 365 data before Copilot rollout
-- Reduce oversharing risk in SharePoint and Teams
-- Define acceptable use and prompt guidance
-- Govern Copilot Studio and agent creation
-- Measure adoption and business value
+- Copilot 배포 전에 Microsoft 365 데이터 정비
+- SharePoint와 Teams의 과다 공유 위험 감소
+- 허용되는 사용 범위와 프롬프트 지침 정의
+- Copilot Studio와 에이전트 생성 관리
+- 활용도와 비즈니스 가치 측정
 
-## Architecture
+## 아키텍처 {/* #architecture */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>Governance architecture</span>
-  <strong>Controls around Copilot usage</strong>
+  <span>거버넌스 아키텍처</span>
+  <strong>Copilot 사용을 둘러싼 통제</strong>
 </div><ArchitectureFigure
   id="copilot-governance-architecture"
   title="Copilot 운영 구조"
@@ -63,31 +63,31 @@ Copilot should not be launched as a license assignment project. It should be lau
   ]}
 /></div>
 
-## Implementation
+## 구현 {/* #implementation */}
 
-1. Define Copilot ownership and steering committee.
-2. Review SharePoint, Teams and OneDrive permissions.
-3. Validate Purview labels, DLP and retention controls.
-4. Select pilot users and business scenarios.
-5. Publish prompt and responsible AI guidance.
-6. Establish agent approval and lifecycle process.
-7. Track adoption, feedback and measurable outcomes.
+1. Copilot 소유 조직과 운영위원회를 정합니다.
+2. SharePoint, Teams, OneDrive 권한을 검토합니다.
+3. Purview 레이블, DLP, 보존 통제를 검증합니다.
+4. 파일럿 사용자와 업무 시나리오를 선정합니다.
+5. 프롬프트 지침과 책임 있는 AI 지침을 배포합니다.
+6. 에이전트 승인과 수명 주기 절차를 마련합니다.
+7. 활용도, 피드백, 측정 가능한 결과를 추적합니다.
 
-## Licensing
+## 라이선스 {/* #licensing */}
 
-Copilot governance depends on Microsoft 365 licensing, Copilot licensing and compliance/security capabilities. Confirm whether Purview, Defender, audit and advanced governance features are included before rollout.
+Copilot 거버넌스는 Microsoft 365 라이선스, Copilot 라이선스, 컴플라이언스·보안 기능에 따라 달라집니다. 배포 전에 Purview, Defender, 감사, 고급 거버넌스 기능이 포함되어 있는지 확인하세요.
 
-## Security
+## 보안 {/* #security */}
 
-- Review overshared sites before pilot.
-- Use least privilege and group-based access.
-- Monitor sensitive data exposure.
-- Define rules for connectors, plugins and agents.
-- Keep audit and investigation workflow ready.
+- 파일럿 전에 과다 공유된 사이트를 검토합니다.
+- 최소 권한과 그룹 기반 접근을 사용합니다.
+- 민감한 데이터 노출을 모니터링합니다.
+- 커넥터, 플러그인, 에이전트에 대한 규칙을 정합니다.
+- 감사와 조사 절차를 바로 쓸 수 있게 준비합니다.
 
-## Lessons Learned
+## 교훈 {/* #lessons-learned */}
 
-Start with a limited pilot and explicit acceptance criteria. Check data access, incorrect answers and support requests before expanding the rollout.
+범위를 제한한 파일럿과 명확한 인수 기준으로 시작하세요. 배포를 확대하기 전에 데이터 접근, 부정확한 답변, 지원 요청을 확인하세요.
 
 ## 한국어 요약
 
@@ -95,7 +95,7 @@ Copilot 사용자의 자료 접근 권한, 데이터 보호 정책과 에이전�
 
 도입 전에 SharePoint, Teams와 OneDrive의 과도한 공유를 점검합니다. 시범 적용 대상과 업무, 지원 담당자, 성과 측정 방법을 정하고, 에이전트와 커넥터를 추가할 때 승인 절차와 비용 기준을 확인합니다.
 
-## Governance Control Matrix
+## 거버넌스 통제 매트릭스 {/* #governance-control-matrix */}
 
 | 점검 영역 | 확인할 사항 |
 |---|---|
@@ -106,14 +106,14 @@ Copilot 사용자의 자료 접근 권한, 데이터 보호 정책과 에이전�
 | 사용자 지원 | 부서별 지원자와 교육, 사용 안내와 의견 수렴을 누가 담당할 것인가? |
 | 효과 측정 | 사용 인원 외에 업무 결과와 검토 시간을 어떻게 측정할 것인가? |
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
-- [Copilot Overview](./overview)
-- [Copilot Readiness](./readiness)
-- [Copilot Adoption Program](./adoption-program)
-- [Copilot Studio 2026 Platform Update](./copilot-studio-2026-platform-update)
-- [Agent Factory Operating Model](./agent-factory-operating-model)
-- [Contact and Asset Request](../contact)
+- [Copilot 개요](./overview)
+- [Copilot 준비도](./readiness)
+- [Copilot 도입 프로그램](./adoption-program)
+- [Copilot Studio 2026 플랫폼 업데이트](./copilot-studio-2026-platform-update)
+- [Agent Factory 운영 모델](./agent-factory-operating-model)
+- [문의·자료 요청(Contact and Asset Request)](../contact)
 
 ## MVP 커뮤니티 기반 설계 메모
 
@@ -138,16 +138,21 @@ Copilot을 도입하기 전에 자료 접근 권한과 운영 절차를 정합�
 - Copilot 도입 전 SharePoint 접근 권한 검토
 - Copilot security readiness
 - Copilot Agent governance
+- Microsoft 365 Copilot 거버넌스
+- Copilot 데이터 접근 통제
+- Copilot 과다 공유 검토
+- Copilot 보안 준비
+- Copilot 에이전트 거버넌스
 
 ## 커뮤니티 및 공식 참고 자료
 
 - [Microsoft 365 for IT Pros](https://office365itpros.com/)
 - [Microsoft 365 Copilot data, privacy and security](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy)
-- [MVP and Community Research Map](../knowledge-center/mvp-community-research-map)
+- [MVP·커뮤니티 리서치 지도](../knowledge-center/mvp-community-research-map)
 
-## Search Keywords
+## 검색 키워드 {/* #search-keywords */}
 
-This page is designed for the following search intents:
+이 페이지는 다음과 같은 검색 의도를 염두에 두고 구성했습니다.
 
 - Microsoft 365 Copilot governance
 - Copilot data access control
@@ -157,3 +162,7 @@ This page is designed for the following search intents:
 - Microsoft 365 Copilot 보안
 - Copilot 도입 전 SharePoint 접근 권한 검토
 - Copilot Agent 거버넌스
+- Copilot 데이터 접근 통제
+- Copilot 과다 공유 검토
+- Copilot 보안 준비
+- Copilot Studio 에이전트 거버넌스

@@ -657,49 +657,49 @@ Copilot 커뮤니티는 상시 운영되는 도입 허브로 운영해야 합니
 
 VOC는 도입을 개선하는 핵심 동력으로 다뤄야 합니다.
 
-### Feedback Sources
+### 피드백 출처 {/* #feedback-sources */}
 
-| Source | Example |
+| 출처 | 예시 |
 |---|---|
-| Helpdesk Ticket | Usage issues, prompt difficulties, access issues |
-| Training Q&A | Common user questions |
-| Champion Feedback | Department-level adoption blockers |
-| Survey | Satisfaction and readiness |
-| Business Review | Executive and business unit feedback |
-| Adoption Analytics | Usage and behavior signals |
+| 헬프데스크 요청 | 사용 문제, 프롬프트 작성의 어려움, 접근 문제 |
+| 교육 Q&A | 사용자가 자주 하는 질문 |
+| 챔피언 피드백 | 부서 단위의 도입 장애 요인 |
+| 설문 | 만족도와 준비 상태 |
+| 업무 검토 회의 | 경영진과 사업부의 피드백 |
+| 도입 분석 | 사용량과 행동 신호 |
 
-### VOC Closed Loop
+### VOC 순환 관리 {/* #voc-closed-loop */}
 
-<div aria-label="Copilot VOC closed loop" className="kc-journey-map">
+<div aria-label="Copilot VOC 순환 관리" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>VOC Closed Loop</span>
-    <strong>Feedback must create visible improvement</strong>
+    <span>VOC 순환 관리</span>
+    <strong>피드백은 눈에 보이는 개선으로 이어져야 합니다</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Collect</strong>
-      <span>Tickets, Q&amp;A, champion feedback, surveys, business reviews and analytics.</span>
+      <strong>수집</strong>
+      <span>지원 요청, Q&amp;A, 챔피언 피드백, 설문, 업무 검토 회의, 분석 결과</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Analyze</strong>
-      <span>Group issues by role, app, scenario, permission, data quality and confidence.</span>
+      <strong>분석</strong>
+      <span>역할, 앱, 시나리오, 권한, 데이터 품질, 활용 자신감별로 문제를 묶습니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Prioritize</strong>
-      <span>Separate training gaps, governance blockers, product issues and adoption opportunities.</span>
+      <strong>우선순위 지정</strong>
+      <span>교육 공백, 거버넌스 장애 요인, 제품 문제, 도입 기회를 구분합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Improve</strong>
-      <span>Update training, prompts, FAQ, policy guidance and support scripts.</span>
+      <strong>개선</strong>
+      <span>교육, 프롬프트, FAQ, 정책 안내, 지원 스크립트를 갱신합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Re-deliver</strong>
-      <span>Publish updates through champions, community, office hours and manager routines.</span>
+      <strong>재전달</strong>
+      <span>챔피언, 커뮤니티, 오피스 아워, 관리자 정례 활동으로 갱신 내용을 알립니다.</span>
     </div>
   </div>
 </div>
@@ -711,32 +711,32 @@ VOC는 도입을 개선하는 핵심 동력으로 다뤄야 합니다.
 <ReadingSection>
 <ReadingSummary>
 
-## Adoption Analytics and KPI Framework
+## 도입 분석과 KPI 프레임워크 {/* #adoption-analytics-and-kpi-framework */}
 
 </ReadingSummary>
 
-Adoption must be measurable.
+도입 성과는 측정할 수 있어야 합니다.
 
-### Usage KPIs
+### 사용량 KPI {/* #usage-kpis */}
 
-| KPI | Description |
+| KPI | 설명 |
 |---|---|
-| Monthly Active Users | Active Copilot users by month |
-| Feature Usage Rate | Usage by Copilot capability |
-| App Adoption Rate | Usage across Word, Excel, PowerPoint, Outlook, Teams |
-| Training Completion Rate | Training completion vs target |
-| User Satisfaction Score | Survey-based satisfaction |
-| Retention Rate | Continued usage over time |
+| 월간 활성 사용자 | 월별 Copilot 활성 사용자 수 |
+| 기능 사용률 | Copilot 기능별 사용량 |
+| 앱별 사용률 | Word, Excel, PowerPoint, Outlook, Teams에서의 사용량 |
+| 교육 이수율 | 목표 대비 교육 이수 비율 |
+| 사용자 만족도 점수 | 설문 기반 만족도 |
+| 지속 사용률 | 시간이 지나도 계속 사용하는 비율 |
 
-### Business KPIs
+### 업무 KPI {/* #business-kpis */}
 
-| KPI | Description |
+| KPI | 설명 |
 |---|---|
-| Time Saving | Estimated time saved per user |
-| Meeting Efficiency | Reduction in meeting follow-up effort |
-| Document Creation Time | Reduction in document drafting time |
-| Business Use Case Expansion | Number of validated business scenarios |
-| ROI | Productivity value compared to investment |
+| 시간 절약 | 사용자당 추정 절약 시간 |
+| 회의 효율 | 회의 후속 조치에 드는 노력 감소 |
+| 문서 작성 시간 | 문서 초안 작성 시간 단축 |
+| 업무 사용 사례 확대 | 검증된 업무 시나리오 수 |
+| ROI | 투자 대비 생산성 가치 |
 
 ---
 
@@ -745,35 +745,35 @@ Adoption must be measurable.
 <ReadingSection>
 <ReadingSummary>
 
-## 12-Month Adoption Roadmap
+## 12개월 도입 로드맵 {/* #12-month-adoption-roadmap */}
 
 </ReadingSummary>
 
-<div aria-label="12-month Copilot adoption roadmap" className="kc-journey-map">
+<div aria-label="12개월 Copilot 도입 로드맵" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>12-Month Roadmap</span>
-    <strong>Foundation, pilot, scale and sustain</strong>
+    <span>12개월 로드맵</span>
+    <strong>기반 구축, 파일럿, 확대, 정착</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>Q1</small>
-      <strong>Foundation</strong>
-      <span>PMO, governance, scenario discovery, champion selection and baseline communications.</span>
+      <strong>기반 구축</strong>
+      <span>PMO, 거버넌스, 시나리오 발굴, 챔피언 선정, 기본 커뮤니케이션</span>
     </div>
     <div className="kc-journey-node">
       <small>Q2</small>
-      <strong>Pilot</strong>
-      <span>Pilot users, champion training, helpdesk launch, VOC capture and early value stories.</span>
+      <strong>파일럿</strong>
+      <span>파일럿 사용자, 챔피언 교육, 헬프데스크 개시, VOC 수집, 초기 성과 사례</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>Q3</small>
-      <strong>Scale</strong>
-      <span>Wave rollout, end-user training, community operations and analytics review.</span>
+      <strong>확대</strong>
+      <span>단계별 배포, 최종 사용자 교육, 커뮤니티 운영, 분석 결과 검토</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>Q4</small>
-      <strong>Sustain</strong>
-      <span>KPI review, use case expansion, low-adoption remediation and value realization review.</span>
+      <strong>정착</strong>
+      <span>KPI 검토, 사용 사례 확대, 사용률이 낮은 영역 개선, 가치 실현 검토</span>
     </div>
   </div>
 </div>
@@ -785,16 +785,16 @@ Adoption must be measurable.
 <ReadingSection>
 <ReadingSummary>
 
-## Governance and Operating Cadence
+## 거버넌스와 운영 주기 {/* #governance-and-operating-cadence */}
 
 </ReadingSummary>
 
-| Cadence | Participants | Agenda |
+| 주기 | 참석자 | 안건 |
 |---|---|---|
-| Weekly | PMO and operational stakeholders | Training, helpdesk, VOC and issue review |
-| Bi-weekly | PMO and Microsoft stakeholders | Adoption progress and joint action alignment |
-| Monthly | Executive stakeholders | KPI review, risk escalation and decisions |
-| Quarterly | Business leadership | Business value, ROI and roadmap adjustment |
+| 매주 | PMO와 운영 관계자 | 교육, 헬프데스크, VOC, 이슈 검토 |
+| 격주 | PMO와 Microsoft 측 관계자 | 도입 진행 상황과 공동 조치 조율 |
+| 매월 | 경영진 관계자 | KPI 검토, 위험 에스컬레이션, 의사 결정 |
+| 분기 | 사업 리더십 | 업무 가치, ROI, 로드맵 조정 |
 
 ---
 
@@ -803,16 +803,16 @@ Adoption must be measurable.
 <ReadingSection>
 <ReadingSummary>
 
-## Communication Governance
+## 커뮤니케이션 거버넌스 {/* #communication-governance */}
 
 </ReadingSummary>
 
-| Layer | Stakeholder | Responsibility |
+| 계층 | 이해관계자 | 책임 |
 |---|---|---|
-| Strategic Leadership | Executive sponsors and Microsoft stakeholders | Direction, investment and customer success |
-| PMO | Dedicated adoption PMO | Operating execution and coordination |
-| Business TFT | Business, IT and security representatives | Scenario ownership and business alignment |
-| Business Units | End users and champions | Adoption execution and feedback |
+| 전략 리더십 | 경영진 후원자와 Microsoft 측 관계자 | 방향, 투자, 고객 성공 |
+| PMO | 전담 도입 PMO | 운영 실행과 조율 |
+| 현업 TFT | 현업, IT, 보안 대표 | 시나리오 책임과 업무 방향 정렬 |
+| 사업부 | 최종 사용자와 챔피언 | 도입 실행과 피드백 |
 
 ---
 
@@ -821,59 +821,59 @@ Adoption must be measurable.
 <ReadingSection>
 <ReadingSummary>
 
-## Recommended Curriculum
+## 권장 교육 과정 {/* #recommended-curriculum */}
 
 </ReadingSummary>
 
-### 1. Copilot Fundamentals
+### 1. Copilot 기초 {/* #1-copilot-fundamentals */}
 
-| Item | Description |
+| 항목 | 내용 |
 |---|---|
-| Audience | General users and new Copilot users |
-| Objective | Understand Copilot fundamentals and daily usage |
-| Format | Online, offline or hybrid |
-| Duration | Approximately 2-3 hours |
-| Focus | Copilot Chat, prompt basics, M365 app usage, daily productivity |
+| 대상 | 일반 사용자와 Copilot을 처음 쓰는 사용자 |
+| 목표 | Copilot 기본 개념과 일상 업무 활용법 이해 |
+| 방식 | 온라인, 오프라인, 하이브리드 |
+| 시간 | 약 2-3시간 |
+| 중점 | Copilot Chat, 프롬프트 기초, M365 앱 활용, 일상 업무 생산성 |
 
-### 2. Advanced Copilot Usage
+### 2. Copilot 고급 활용 {/* #2-advanced-copilot-usage */}
 
-| Item | Description |
+| 항목 | 내용 |
 |---|---|
-| Audience | Knowledge workers and power users |
-| Objective | Improve scenario-based usage and prompt engineering |
-| Format | Hands-on workshop |
-| Duration | Half-day |
-| Focus | Prompt engineering, document creation, data analysis, meeting productivity |
+| 대상 | 지식 근로자와 파워 유저 |
+| 목표 | 시나리오 기반 활용과 프롬프트 엔지니어링 역량 향상 |
+| 방식 | 실습 워크숍 |
+| 시간 | 반일 |
+| 중점 | 프롬프트 엔지니어링, 문서 작성, 데이터 분석, 회의 생산성 |
 
-### 3. Champion Enablement
+### 3. 챔피언 역량 강화 {/* #3-champion-enablement */}
 
-| Item | Description |
+| 항목 | 내용 |
 |---|---|
-| Audience | Department champions and power users |
-| Objective | Build peer coaching and use case discovery capability |
-| Format | Workshop and community operation |
-| Duration | 3 hours to 1 day |
-| Focus | Peer coaching, use case discovery, community leadership, VOC collection |
+| 대상 | 부서 챔피언과 파워 유저 |
+| 목표 | 동료 코칭과 사용 사례 발굴 역량 확보 |
+| 방식 | 워크숍과 커뮤니티 운영 |
+| 시간 | 3시간~1일 |
+| 중점 | 동료 코칭, 사용 사례 발굴, 커뮤니티 운영, VOC 수집 |
 
-### 4. Executive and Manager Briefing
+### 4. 경영진·관리자 브리핑 {/* #4-executive-and-manager-briefing */}
 
-| Item | Description |
+| 항목 | 내용 |
 |---|---|
-| Audience | Executives and managers |
-| Objective | Align AI vision, leadership behavior and business value |
-| Format | Executive briefing |
-| Duration | 1-2 hours |
-| Focus | Business value, decision support, team productivity, change leadership |
+| 대상 | 경영진과 관리자 |
+| 목표 | AI 비전, 리더십의 역할, 업무 가치에 대한 합의 |
+| 방식 | 경영진 브리핑 |
+| 시간 | 1-2시간 |
+| 중점 | 업무 가치, 의사 결정 지원, 팀 생산성, 변화 리더십 |
 
-### 5. Copilot Studio Agent Workshop
+### 5. Copilot Studio 에이전트 워크숍 {/* #5-copilot-studio-agent-workshop */}
 
-| Item | Description |
+| 항목 | 내용 |
 |---|---|
-| Audience | Power users, automation owners and IT developers |
-| Objective | Design and build custom agents |
-| Format | Hands-on workshop |
-| Duration | 1-2 days |
-| Focus | Agent design, Copilot Studio, Power Platform integration, publishing and governance |
+| 대상 | 파워 유저, 자동화 담당자, IT 개발자 |
+| 목표 | 맞춤형 에이전트 설계와 구축 |
+| 방식 | 실습 워크숍 |
+| 시간 | 1-2일 |
+| 중점 | 에이전트 설계, Copilot Studio, Power Platform 연동, 게시와 거버넌스 |
 
 ---
 
@@ -882,22 +882,22 @@ Adoption must be measurable.
 <ReadingSection>
 <ReadingSummary>
 
-## Deliverables
+## 산출물 {/* #deliverables */}
 
 </ReadingSummary>
 
-An enterprise Copilot adoption program should produce:
+기업용 Copilot 도입 프로그램은 다음을 산출해야 합니다.
 
-- Adoption Strategy
-- PMO Operating Model
-- Education Curriculum
-- Champion Program Framework
-- Managed Service Model
-- VOC and Feedback Management Process
-- KPI Dashboard
-- Community Operating Model
-- 12-Month Adoption Roadmap
-- Executive Adoption Report
+- 도입 전략
+- PMO 운영 모델
+- 교육 과정
+- 챔피언 프로그램 프레임워크
+- 관리형 서비스 모델
+- VOC·피드백 관리 절차
+- KPI 대시보드
+- 커뮤니티 운영 모델
+- 12개월 도입 로드맵
+- 경영진 도입 보고서
 
 ---
 
@@ -906,20 +906,20 @@ An enterprise Copilot adoption program should produce:
 <ReadingSection>
 <ReadingSummary>
 
-## Success Factors
+## 성공 요인 {/* #success-factors */}
 
 </ReadingSummary>
 
-Include these responsibilities in the adoption plan:
+도입 계획에 다음 책임을 포함하세요.
 
-1. Strong executive sponsorship
-2. Scenario-driven education
-3. Business-led champion network
-4. Managed support and prompt coaching
-5. Closed-loop VOC management
-6. Adoption analytics and KPI tracking
-7. Continuous improvement cadence
-8. Business value measurement
+1. 강력한 경영진 후원
+2. 시나리오 중심 교육
+3. 현업이 이끄는 챔피언 네트워크
+4. 관리형 지원과 프롬프트 코칭
+5. VOC 순환 관리
+6. 도입 분석과 KPI 추적
+7. 지속적인 개선 주기
+8. 업무 가치 측정
 
 ---
 
@@ -928,7 +928,7 @@ Include these responsibilities in the adoption plan:
 <ReadingSection>
 <ReadingSummary>
 
-## References
+## 참고 자료 {/* #references */}
 
 </ReadingSummary>
 
@@ -951,6 +951,10 @@ Include these responsibilities in the adoption plan:
 - Copilot readiness
 - Copilot 도입
 - AI 에이전트 운영 모델
+- Copilot 도입 프로그램
+- Copilot 챔피언 프로그램
+- Copilot 교육 과정
+- Copilot adoption program
 
 </ReadingSection>
 

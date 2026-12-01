@@ -260,4 +260,4 @@ Copilot 준비는 Purview와 접근 권한 정리를 함께 진행해야 합니�
 - [민감도 레이블 알아보기](https://learn.microsoft.com/en-us/purview/sensitivity-labels)
 - [데이터 손실 방지 알아보기](https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp)
 - [Microsoft 365 Copilot 데이터 보안과 규정 준수](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy)
-- [문의와 자료 요청](../contact)
+- [문의와 자료 요청(Contact and Asset Request)](../contact)
