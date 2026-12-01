@@ -403,9 +403,7 @@ Microsoft 생태계에서는 Microsoft Copilot(이전 이름 Microsoft 365 Copil
 
 ### Agent Builder 배포와 업데이트 {/* #agent-builder-distribution */}
 
-> **Agent Builder 배포:** 관리자가 Agent Builder 제출 내용을 검토하고, 승인한 에이전트를 **Built by your org**에 게시합니다. 관리자의 사용 가능 범위 설정에 따라 Agent Store 버전을 찾고 추가할 수 있는 사용자가 정해집니다. **Update**를 선택하면 직접 공유한 버전은 즉시 바뀌지만, Agent Store 버전은 다시 제출하고 관리자가 승인한 뒤에만 바뀝니다. 대상 사용자는 기반 지식 원본에 대한 액세스 권한도 있어야 합니다. [제출과 업데이트 안내](https://learn.microsoft.com/en-us/plugins/agent-builder-submit-to-org-catalog)를 참고하세요.
->
-> **한국어 요약:** 직접 공유한 버전과 조직 Agent Store 게시본은 따로 관리됩니다. **Update**를 누르면 공유받은 사용자에게는 변경 내용이 바로 적용됩니다. 조직 게시본에 반영하려면 다시 제출하고 관리자 승인을 받아야 하며, 승인 전에는 기존 게시본이 유지됩니다. 게시 대상은 관리자의 사용 가능 범위 설정을 따릅니다. 게시 승인과 자료 접근 권한은 별개이므로, 사용할 계정으로 지식 원본을 열 수 있는지도 확인하세요.
+> **Agent Builder 배포:** 직접 공유한 버전과 조직 Agent Store 게시본은 별개 항목으로 관리됩니다. 관리자가 Microsoft 365 admin center에서 Agent Builder 제출 내용을 검토하고, 승인한 에이전트를 Agent Store의 **Built by your org**에 게시합니다. 게시본을 찾고 추가할 수 있는 사용자는 관리자의 사용 가능 범위 설정으로 정해집니다. **Update**를 선택하면 직접 공유한 버전은 공유받은 사용자에게 바로 바뀌지만, Agent Store 게시본은 다시 제출해 관리자가 승인한 뒤에만 바뀌며 그 전까지는 기존 게시본이 유지됩니다. 게시 승인과 자료 접근 권한은 별개이므로, 대상 사용자 계정으로 기반 지식 원본을 열 수 있는지도 확인하세요. [제출과 업데이트 안내](https://learn.microsoft.com/en-us/plugins/agent-builder-submit-to-org-catalog)를 참고하세요.
 
 ---
 
