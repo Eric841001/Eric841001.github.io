@@ -3639,11 +3639,16 @@
   },
   "/knowledge/playbooks/intune-deployment-playbook": {
     "file": "docs/playbooks/intune-deployment-playbook.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-02",
     "kind": "설계·실행 프레임워크",
-    "scope": "이번 대조·수정(2026-12-01 오후): Intune 11월 30일 주간 DDM 회사 포털 항목, 유지 관리 기간 Intune 구성, Autopatch .NET 보고서 추가. 이번 대조·정리(2026-12-01): 오늘 추가된 Exchange·Windows·iOS 부분은 이미 확인됐다는 지시에 따라 제외하고, 2026년 10월 변경(26H2 보안 기준, VPP 무제한 라이선스 앱, Remote Help 5.2.1210.0)과 Android eSIM 일괄 활성화·초기화(Android 15 이상, 최대 100대, COBO·COSU·COPE, 하루 500회 Wipe 한도, MAA)를 Intune 변경 기록과 Wipe 문서로 다시 대조했습니다. Apple Business Manager를 'Apple Business(이전 이름 Apple Business Manager)'로 고쳤습니다. 'Windows Update for Business' 제목 문구를 'Windows 업데이트 정책'으로 바꾸고(ID 유지) 업데이트 링·Autopatch 관계를 설명하는 문장과 출처를 넣었습니다. 링크가 없던 참고 자료 5개 중 4개를 공식 문서에 연결하고, 막연한 'Microsoft Learn' 항목을 업데이트 링 문서로 바꿨습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Windows 11 23H2 Enterprise·Education 업데이트 종료, Windows 10 Enterprise LTSC 2021·IoT Enterprise LTSC 2021·Windows Server 2016의 2027년 1월 종료 일정과 날짜 표기 차이. 이전 검토: 이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
+    "scope": "2026-12-02 추가 대조: Intune 11월 30일 주간 변경: 회사 포털의 DDM 사용 가능 VPP·LOB 앱 설치와 회사 포털 DDM 구성 요건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조·수정(2026-12-01 오후): Intune 11월 30일 주간 DDM 회사 포털 항목, 유지 관리 기간 Intune 구성, Autopatch .NET 보고서 추가. 이번 대조·정리(2026-12-01): 오늘 추가된 Exchange·Windows·iOS 부분은 이미 확인됐다는 지시에 따라 제외하고, 2026년 10월 변경(26H2 보안 기준, VPP 무제한 라이선스 앱, Remote Help 5.2.1210.0)과 Android eSIM 일괄 활성화·초기화(Android 15 이상, 최대 100대, COBO·COSU·COPE, 하루 500회 Wipe 한도, MAA)를 Intune 변경 기록과 Wipe 문서로 다시 대조했습니다. Apple Business Manager를 'Apple Business(이전 이름 Apple Business Manager)'로 고쳤습니다. 'Windows Update for Business' 제목 문구를 'Windows 업데이트 정책'으로 바꾸고(ID 유지) 업데이트 링·Autopatch 관계를 설명하는 문장과 출처를 넣었습니다. 링크가 없던 참고 자료 5개 중 4개를 공식 문서에 연결하고, 막연한 'Microsoft Learn' 항목을 업데이트 링 문서로 바꿨습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Windows 11 23H2 Enterprise·Education 업데이트 종료, Windows 10 Enterprise LTSC 2021·IoT Enterprise LTSC 2021·Windows Server 2016의 2027년 1월 종료 일정과 날짜 표기 차이. 이전 검토: 이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Intune what's new — week of November 30, 2026",
+        "url": "https://learn.microsoft.com/en-us/intune/whats-new/#install-available-declarative-vpp-and-lob-apps-in-company-portal",
+        "checkedFor": "iOS/iPadOS 회사 포털이 DDM으로 관리하고 사용 가능으로 할당한 VPP·LOB 앱을 Apps 탭에서 설치하도록 지원하며, 회사 포털 자체도 DDM 관리 앱이어야 합니다."
+      },
       {
         "title": "What's new in Microsoft Intune — Week of November 16, 2026 (Service release 2611)",
         "url": "https://learn.microsoft.com/en-us/intune/whats-new/#week-of-november-16-2026-service-release-2611",
@@ -5142,9 +5147,9 @@
   },
   "/knowledge/security/purview-information-protection": {
     "file": "docs/security/purview-information-protection.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-02",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·정리(2026-12-01): 별도 한국어 요약은 없었습니다. 참고 자료의 링크 없는 항목(Purview 문서, Information Protection 문서, Copilot 준비 안내, Zero Trust 프레임워크)을 현재 Learn 페이지로 연결하고 데이터 거버넌스 개요를 추가했습니다. 데이터 거버넌스 기능 종료(신규 계정 생성 불가, 2027년 11월 12일까지 유지 관리 모드, 데이터 보안·규정 준수 영향 없음, Data Map·Workflows 포함)와 E3·E5·E7 Purview 기능 구분을 현재 문서와 대조했습니다. 핵심 요약 목록에 Microsoft Copilot 명칭을 적용했습니다. 이번 대조·수정(2026-12-01): 참고 자료의 Microsoft Compliance Center를 Microsoft Purview 포털로 수정. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조: Purview 데이터 거버넌스(Unified Catalog·옛 Azure Purview) 종료 절을 추가하고, 종료 대상 제품명을 쓰던 머리 라벨과 Data Map 신호 표현을 데이터 보안·규정 준수 범위로 바로잡았습니다. 신규 계정 중단, 2027-11-12까지 유지 관리 모드·지원 종료, Fabric OneLake 카탈로그 전환, 데이터 보안·규정 준수 기능 영향 없음을 확인했습니다. 자동 레이블 지원 형식(.docx·.xlsx·.pptx·PDF)은 2026-11-23 갱신본과 다시 대조해 유지했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 2026-11-16 개별 대조: Copilot 명칭·사서함 요구 조건, 레이블 게시와 암호화 권한 분리, 자동 레이블의 Exchange 송수신 범위·파일 형식·PDF 활성화·첨부 파일 처리·일일 상한, 시뮬레이션과 재분류·예약 활성화의 차이, Box·Google Workspace 미리 보기 제한.",
+    "scope": "2026-12-02 추가 대조: SharePoint·OneDrive 자동 레이블의 레거시 Office 형식(.doc·.ppt·.xls) 지원과 기존 정책 재저장 조건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -5165,7 +5170,7 @@
       {
         "title": "Automatically apply a sensitivity label in Microsoft 365",
         "url": "https://learn.microsoft.com/en-us/purview/apply-sensitivity-label-automatically",
-        "checkedFor": "2026-11-23 갱신본에서도 SharePoint·OneDrive 자동 레이블 지원 형식이 .docx·.pptx·.xlsx와 PDF로 표기돼 기존 문장을 유지했습니다."
+        "checkedFor": "PDF와 .doc/.docx·.ppt/.pptx·.xls/.xlsx를 지원하며, 지원 전에 만든 정책은 새·수정 레거시 파일에만 적용되고 기존 파일은 정책 편집·저장으로 재검사합니다(2026-12-01 갱신본)."
       },
       {
         "title": "purview-overview",

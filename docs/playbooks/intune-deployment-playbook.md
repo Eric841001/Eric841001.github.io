@@ -84,7 +84,7 @@ toc_max_heading_level: 2
 
 ### 11월 30일 주간 변경과 Windows 업데이트 관리 {/* #intune-week-of-november-30-2026 */}
 
-- **회사 포털에서 DDM 앱 설치(iOS·iPadOS):** 선언적 기기 관리(DDM)로 관리하고 `Available for enrolled devices`로 할당한 Apple VPP 앱과 LOB 앱을 iOS·iPadOS 회사 포털에서 설치할 수 있습니다. 회사 포털 앱 자체를 DDM 관리 앱으로 구성해야 이 할당이 표시되므로, 기존 회사 포털 배포 방식을 먼저 확인하세요. [Intune 11월 30일 주간 변경](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-november-30-2026)
+- **회사 포털에서 DDM 앱 설치(iOS·iPadOS):** 선언적 기기 관리(DDM)로 관리하고 `Available for enrolled devices`로 할당한 Apple VPP 앱과 LOB 앱을 iOS·iPadOS 회사 포털에서 설치할 수 있습니다. 사용자는 등록된 iPhone·iPad의 회사 포털 Apps 탭에서 직접 골라 설치합니다. 회사 포털 앱 자체를 DDM 관리 앱으로 구성해야 이 할당이 표시되므로, 기존 회사 포털 배포 방식을 먼저 확인하세요. [Intune 11월 30일 주간 변경](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-november-30-2026)
 - **유지 관리 기간 구성:** Windows 메시지 센터(2026-11-30)는 그룹 정책으로만 가능하던 유지 관리 기간 구성을 Intune에서도 개선된 화면으로 할 수 있다고 안내합니다. 사용자가 없는 기기나 상시 사용 기기는 정해진 시간대에만 업데이트를 받게 해 가용성을 지킬 수 있습니다. 위 2611의 유지 관리 기간 항목과 함께 확인하세요.
 - **Autopatch .NET Framework 업데이트 보고서:** 2026년 12월 1일 공개된 새 보고서로, 선택한 .NET Framework 릴리스의 배포 상태를 기기별로 보여 줍니다. Windows 품질 업데이트 정책이 할당된 Windows 11 기기가 대상입니다. [.NET Framework 업데이트 보고서](https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/monitor/net-framework-updates-report)
 
