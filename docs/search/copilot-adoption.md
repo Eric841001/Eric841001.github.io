@@ -2,7 +2,7 @@
 id: copilot-adoption
 title: "Copilot 도입"
 sidebar_label: "Copilot 도입"
-description: Microsoft 365 Copilot 도입 안내 페이지입니다. 준비 상태, 사용 가능한 추론 모델, 거버넌스, 파일럿 계획, ROI, 변화 관리, Copilot Studio, 배포 전략을 연결해 안내합니다.
+description: Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 도입 안내 페이지입니다. 준비 상태, 사용 가능한 추론 모델, 거버넌스, 파일럿 계획, ROI, 변화 관리, Copilot Studio, 배포 전략을 연결해 안내합니다.
 keywords:
   - Microsoft Copilot adoption
   - Copilot 도입
@@ -93,12 +93,9 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
   </div>
 </div>
 
-## 한국어 요약
+## 도입 시작 순서 {/* #한국어-요약 */}
 
-Copilot을 도입할 때 필요한 자료 준비, 접근 권한 점검, 사용자 교육과 지원 자료를 안내합니다.
-
-시범 업무와 대상을 정하고 업무 시간, 결과물 품질과 비용을 확인한 뒤 적용 범위를 넓히세요.
-
+Copilot을 도입할 때는 데이터를 정리하고 접근 권한을 점검한 뒤, 사용자 교육과 지원 자료를 준비합니다. 파일럿 업무와 대상 사용자를 먼저 정하고, 업무 시간, 결과물 품질, 비용을 확인한 뒤 적용 범위를 넓히세요.
 
 ## AI 도입 흐름 {/* #ai-adoption-storyline */}
 
@@ -288,6 +285,7 @@ Copilot을 도입할 때 필요한 자료 준비, 접근 권한 점검, 사용�
 
 - Copilot 도입
 - Microsoft 365 Copilot adoption
+- Microsoft Copilot adoption
 - available reasoning models Microsoft 365 Copilot
 - Copilot model selector
 - Copilot readiness

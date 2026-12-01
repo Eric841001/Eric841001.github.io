@@ -33,6 +33,8 @@ description: Intune으로 Windows 기기를 Microsoft Defender for Endpoint에�
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 이 가이드는 Intune 배포를 이용해 Windows 엔드포인트를 Microsoft Defender for Endpoint에서 제거(오프보딩)하는 방법을 설명합니다.
@@ -41,11 +43,7 @@ description: Intune으로 Windows 기기를 Microsoft Defender for Endpoint에�
 
 이 절차는 기기 폐기, 테넌트 마이그레이션, 보안 도구 전환, 자산 목록 갱신과 연결해야 합니다. 통제 없이 오프보딩하면 관리되지 않는 엔드포인트 위험이 생길 수 있습니다.
 
-## 한국어 요약
-
-Windows 기기를 Defender for Endpoint에서 오프보딩할 때 확인할 승인·배포·검증 절차입니다.
-
-오프보딩은 앱 제거와 다릅니다. 기기 상태와 마지막 통신, 대체 보호 수단을 확인하고 포털에 남는 기록은 보존 기간과 구분해 판단하세요.
+오프보딩은 소프트웨어 제거와 다릅니다. 변경을 종료하기 전에 기기 상태, 마지막 통신 시각, 대체 보호 수단을 확인하고, 포털에 남은 기록은 보존 기간에 따른 것인지 구분해 판단하세요.
 
 ---
 

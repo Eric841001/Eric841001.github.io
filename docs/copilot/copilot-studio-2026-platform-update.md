@@ -58,6 +58,8 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 <ReadingSection open>
 <ReadingSummary>
 
@@ -67,22 +69,9 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 Copilot Studio의 역할은 챗봇 제작보다 넓어졌습니다. 2026년에는 로우코드 에이전트 설계, 워크플로 자동화, Microsoft 365 그라운딩, 재사용 가능한 스킬, 컴퓨터 사용, 에이전트 간 연결, 거버넌스 원격 분석을 결합한 기업용 에이전트 플랫폼으로 보아야 합니다.
 
-설계 관점도 바뀝니다. 에이전트는 대화형 인터페이스이면서 ID, 담당자, 지식 범위, 도구, 비용 예측, 모니터링, 폐기 규칙이 필요한 운영 대상입니다.
+설계 관점도 바뀝니다. 에이전트는 대화형 인터페이스이면서 ID, 담당자, 지식 범위, 도구, 비용 예측, 모니터링, 폐기 규칙이 필요한 운영 대상입니다. 구축 전에 에이전트 담당자, 접근할 자료, 실행할 도구, 승인 절차와 비용 한도를 정하세요.
 
-</ReadingSection>
-
-<ReadingSection>
-<ReadingSummary>
-
-## 한국어 요약
-
-</ReadingSummary>
-
-2026년 Copilot Studio의 에이전트, 워크플로와 실행 환경 변경을 정리했습니다. 기능마다 정식 제공 여부와 적용 조건이 다르므로 본문의 발표일과 공식 자료를 함께 확인하세요.
-
-구축 전에 에이전트 담당자, 접근할 자료, 실행할 도구, 승인 절차와 비용 한도를 정합니다.
-
-Copilot, Copilot Studio, M365 Agents와 Copilot Cowork는 맡길 업무에 맞춰 선택합니다. 모델의 추론 성능과 함께 자료 접근 권한, 작업 승인 절차, 비용과 결과 평가 기준을 확인하세요.
+기능마다 정식 제공 여부와 적용 조건이 다르므로 본문의 발표일과 공식 자료를 함께 확인합니다. Microsoft Copilot, Copilot Studio, Microsoft 365 Agents와 Copilot Cowork는 맡길 업무에 맞춰 고릅니다. 모델의 추론 성능과 함께 자료 접근 권한, 작업 승인 절차, 비용과 결과 평가 기준을 확인하세요.
 
 </ReadingSection>
 
@@ -187,7 +176,7 @@ Microsoft는 2026년 8월 3일 복잡한 다단계 업무 프로세스용 Micros
 | Customer Conversation | 음성·채팅 고객 응대와 상담원 연결 |
 | Standard | 토픽 기반 대화 프로세스 |
 
-워크플로 디자이너는 시각적 캔버스와 평가 기능을 제공합니다. 자연어 워크플로 작성은 출시 예정으로 발표되었으므로, 고객에게 약속하기 전에 현재 테넌트에서 사용할 수 있는지 확인하세요. Microsoft Copilot harness 사용량은 Microsoft 365 Copilot 라이선스 여부와 관계없이 사용량 기반으로 과금되며, 관련 제작자 활동도 포함됩니다.
+워크플로 디자이너는 시각적 캔버스와 평가 기능을 제공합니다. 8월 발표 당시 자연어 워크플로 작성은 출시 예정이었고, [11월 18일 발표](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/)에서는 Cowork·Code를 통한 에이전트·워크플로 생성이 공개 미리 보기로 안내됐습니다. 고객에게 약속하기 전에 현재 테넌트에서 사용할 수 있는지 확인하세요. Microsoft Copilot harness 사용량은 Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 라이선스 여부와 관계없이 사용량 기반으로 과금되며, 관련 제작자 활동도 포함됩니다.
 
 배포 전에 대표 작업으로 완료 품질, 지연 시간, 비용을 비교하세요. 도구 권한, 승인 지점, 멱등성, 재시도, 시간 제한, 복구 방식을 정의하고, 선택한 harness와 과금 가정을 에이전트 카탈로그에 기록하세요.
 
@@ -217,7 +206,7 @@ Microsoft의 11월 지침은 **Microsoft Copilot harness**로 동작하는 에�
 
 Microsoft의 11월 7일 평가는 정량적인 참고 자료를 더합니다. 같은 작업과 모델에서 Microsoft Copilot harness는 모델 호출을 약 2배 더 했지만, 캐시 효율이 평균 40%포인트 높아 비용 가중 토큰을 15–21% 덜 사용했습니다. 통과율은 GPT-5.5 Chat에서 10.8포인트, Opus 4.8에서 22.1포인트 높아졌습니다. 도구 호출이 실패한 뒤 운영 에이전트가 작업을 계속한 비율은 84–91%였고, Standard harness는 7% 미만이었습니다. 이 수치는 Microsoft의 벤치마크와 운영 관찰 결과이며, 테넌트별 보장이나 SLA가 아닙니다. 호출 횟수만 줄이려 하지 말고 완료율, 캐시 효율, 실패 복구, 총 토큰 비용을 함께 평가하세요.
 
-한국어 적용 요약: 각 단계의 입력·출력 계약, 최대 시도 횟수, 부분 성공 상태와 완료 증거를 배포 기준에 포함하세요. 결과가 불명확하거나 원본 입력을 검증할 수 없으면 추정·변환·재실행하지 말고 중단 후 보고합니다. 삭제·덮어쓰기·전송 같은 작업은 복구 과정에서도 승인 경계를 유지해야 합니다.
+배포 기준으로 정리하면, 각 단계의 입력·출력 계약, 최대 시도 횟수, 부분 성공 상태와 완료 증거를 배포 기준에 포함하세요. 결과가 불명확하거나 원본 입력을 검증할 수 없으면 추정·변환·재실행하지 말고 중단 후 보고합니다. 삭제·덮어쓰기·전송 같은 작업은 복구 과정에서도 승인 경계를 유지해야 합니다.
 
 출처: [신뢰할 수 있는 에이전트 루프 설계](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/agentic-loops-in-practice), 2026년 11월 6일 업데이트; [Copilot Studio 지침 허브 업데이트](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/whats-new#november-2026); [Microsoft Copilot harness 평가 논문 발표](https://techcommunity.microsoft.com/blog/copilot-studio-blog/paper-how-utilizing-the-microsoft-copilot-harness-in-copilot-studio-enabled-comp/4571157), 2026년 11월 7일.
 
@@ -657,6 +646,7 @@ MCP 연결 마법사는 `Add a tool > New tool > Create new > Model Context Prot
 
 </ReadingSummary>
 
+- Microsoft Copilot
 - Microsoft 365 Copilot
 - Copilot Studio
 - Copilot Studio 2026

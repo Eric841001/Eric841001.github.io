@@ -92,11 +92,9 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
   </div>
 </div>
 
-## 한국어 요약
+## 먼저 점검할 범위 {/* #한국어-요약 */}
 
-Entra ID, Conditional Access, Intune, Defender와 Purview의 보안 설계 자료를 안내합니다.
-
-계정과 기기 상태, 자료 공유 권한, 데이터 보호와 사고 대응 절차를 점검하세요. Copilot과 에이전트에 맡기는 업무도 같은 접근 권한 검토가 필요합니다.
+계정과 기기 상태, 자료 공유 권한, 데이터 보호, 사고 대응 절차를 차례로 점검하세요. Copilot과 에이전트에 맡기는 업무도 사람 사용자와 같은 기준으로 접근 권한을 검토해야 합니다.
 
 ## 보안 통제 지도 {/* #security-control-map */}
 

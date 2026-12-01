@@ -32,17 +32,15 @@ sidebar_label: "라이선스 구성"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 Microsoft 365 라이선스는 업무 요구 사항을 생산성, 보안, 규정 준수, 기기 관리와 AI 기능의 알맞은 조합으로 바꾸는 작업입니다.
 
 목표는 쓰지 않는 기능에 비용을 내지 않으면서, 필요한 통제에는 실제로 라이선스가 있는지 확인하는 것입니다. 비용을 최소화하는 것만으로는 이 목표를 달성할 수 없습니다.
 
-## 한국어 요약
-
-필요한 업무 기능과 보안 정책을 Microsoft 365의 실제 서비스 플랜에 맞춰 확인하는 문서입니다.
-
-사용자별 업무와 기기, 기존 구독과 추가 기능을 비교하세요. 구매한 상품명과 실제 사용 권한, 기능 활성화 상태는 각각 확인해야 합니다.
+사용자별 업무와 기기, 기존 구독과 추가 기능을 비교한 뒤 필요한 기능과 보안 정책을 실제 서비스 플랜에 맞춰 확인하세요. 구매한 상품명과 실제 사용 권한, 기능 활성화 상태는 각각 따로 확인해야 합니다.
 
 ## 기능 사용 권한 검토 {/* #feature-entitlement-review */}
 
@@ -52,9 +50,9 @@ Microsoft 365 라이선스를 논의할 때는 기능 사용 권한(entitlement)
 
 ## E7과 추가 구독 비교
 
-E7에는 E5의 기능과 Microsoft 365 Copilot·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요. E5+Copilot과 E7의 차이는 Entra Suite·Agent 365 사용 계획까지 포함해 판단합니다. [AI 사용량 요금](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits)은 구독료와 별도로 산정하세요.
+E7에는 E5의 기능과 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요. E5+Copilot과 E7의 차이는 Entra Suite·Agent 365 사용 계획까지 포함해 판단합니다. [AI 사용량 요금](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits)은 구독료와 별도로 산정하세요.
 
-기본 구독 없이 살 수 있는 새 Copilot·Copilot Business 상품은 공지대로 **2026년 12월 1일**부터 신규 구매에 적용되고, CSP 신규 Copilot Business의 사용량 과금 기본 활성화는 **2027년 1~3월**에 시작될 예정입니다. 서로 다른 일정이므로 [구매·과금 변경 안내](../licensing/july-2026-microsoft-licensing-update#copilot-december-2026-purchase-changes)에서 대상 상품과 적용 조건을 확인하세요.
+기본 구독 없이 살 수 있는 새 Copilot·Copilot Business 상품은 Partner Center 10월 공지대로 **2026년 12월 1일**부터 신규 구매에 적용됩니다. CSP 신규 Copilot Business의 사용량 과금 기본 활성화는 처음에 12월 1일로 공지됐지만, 2026년 11월 3일 정정 공지에 따라 Microsoft FY27 Q3(**2027년 1~3월**)에 시작될 예정입니다([Partner Center 11월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#availability-update-updates-to-usage-based-billing-for-new-microsoft-365-copilot-business-licenses-and-partner-center-sandbox-environments)). 서로 다른 일정이므로 [구매·과금 변경 안내](../licensing/july-2026-microsoft-licensing-update#copilot-december-2026-purchase-changes)에서 대상 상품과 적용 조건을 확인하세요.
 
 ## 업무 시나리오 {/* #business-scenario */}
 
@@ -135,6 +133,9 @@ Defender, Purview, Conditional Access, Intune, 감사, eDiscovery처럼 필요�
 ## 참고 자료 {/* #references */}
 
 - [Microsoft Entra 라이선스](https://learn.microsoft.com/en-us/entra/fundamentals/licensing)
+- [Compare Copilot in E3, E5, and E7](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)
+- [Usage-based billing for Copilot Credits](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits)
+
 ## 검색 키워드
 
 - Microsoft 365 licensing

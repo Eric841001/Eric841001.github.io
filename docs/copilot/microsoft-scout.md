@@ -8,11 +8,13 @@ toc_max_heading_level: 2
 
 # Microsoft Autopilot (구 Scout)
 
+<span id="한국어-요약" />
+
 ## 현재 이름과 제공 상태 — 2026-11-18 {/* #current-name-and-availability--2026-10-25 */}
 
-Microsoft는 2026-09-25에 **Autopilot**(이전 이름 Scout)을 확대된 비공개 미리 보기로 처음 발표했고, 현재는 Frontier 자격 고객에게 순차 배포 중입니다. [10월 30일 월간 업데이트](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528)에서 11월 Frontier 배포를 예고했고, [11월 17일 업데이트](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611)에서 자격을 갖춘 Frontier 고객에게 배포가 시작되었다고 확인했습니다. 일반 공급(GA)이 아니며, 우리 테넌트에서 사용 설정된다는 보장도 아닙니다. 자격 조건은 Frontier 등록, Copilot 라이선스, 사용량 기반 과금, 필수 관리·보안 기능입니다. 기존 링크를 위해 Scout URL과 섹션 앵커는 그대로 유지합니다. 이 가이드는 현재 이름을 사용하되 이전 Scout URL을 유지합니다. 아래 아키텍처 패턴은 나열된 모든 동작을 운영 테넌트에서 사용할 수 있다는 약속이 아닙니다.
+Microsoft는 2026-09-25에 **Autopilot**(이전 이름 Scout)을 확대된 비공개 미리 보기로 처음 발표했고, 현재는 Frontier 자격 고객에게 순차 배포 중입니다. [10월 30일 월간 업데이트](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528)에서 11월 Frontier 배포를 예고했고, [11월 17일 업데이트](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611)에서 자격을 갖춘 Frontier 고객에게 배포가 시작되었다고 확인했습니다. 일반 공급(GA)이 아니며, 우리 테넌트에서 사용 설정된다는 보장도 아닙니다. 자격 조건은 Frontier 등록, Copilot 라이선스, 사용량 기반 과금 사용 설정, 필수 관리·보안 기능입니다. Microsoft는 미리 보기 기간에 요구 사항을 검증하고 다듬은 뒤 더 넓게 제공하겠다고 밝혔습니다. 이 가이드는 현재 이름을 사용하되, 기존 링크를 위해 이전 Scout URL과 섹션 앵커는 그대로 유지합니다. 아래 아키텍처 패턴은 나열된 모든 동작을 운영 테넌트에서 사용할 수 있다는 약속이 아닙니다.
 
-시범 도입 전에 자격, ID, 권한, 승인 경계, 감사 가시성, 현재 상업·사용량 조건을 확인하세요. 제안한 코디네이터/전문가 연동은 실제 커넥터와 실행 환경을 검증하기 전까지 설계 예시로만 봐야 합니다.
+시범 도입 전에 자격, ID, 권한, 승인 경계, 감사 가시성, 현재 상업·사용량 조건을 확인하세요. 에이전트가 읽을 자료와 실행할 작업, 담당자 승인 방식, 기록 보관 방법도 미리 정합니다. 거버넌스가 필요하면 Microsoft Agent 365와 보안 기능을 함께 검토합니다. 제안한 코디네이터/전문가 연동은 실제 커넥터와 실행 환경을 검증하기 전까지 설계 예시로만 봐야 합니다.
 
 ## 핵심 요약 {/* #executive-summary */}
 
@@ -123,11 +125,11 @@ Microsoft Autopilot은 자율적으로 동작하는 개인 업무 에이전트�
 | 지속성 | Chat, Cowork 등 기능에 따라 다름 | 발표에서 설명한 자체 ID, 메모리, 컴퓨터, 작업 공간 |
 | 제공 범위와 비용 | 라이선스, 기능 배포, 사용 조건이 다름 | 자격을 갖춘 고객 대상 Frontier 배포. Copilot 라이선스, 사용량 기반 과금, 필수 관리·보안 기능이 적용됨 |
 
-**예약 작업과 기존(레거시) 예약 프롬프트는 통제 방식이 다릅니다.** 새 예약 작업에는 Microsoft Copilot 라이선스가 필요하고, 사용자당 활성 일정 10개, 전체 일정 50개까지 지원하며, 작업 데이터를 Microsoft 365 규정 준수 경계 안에 보관합니다. Power Platform을 사용하지 않으며 Office 연결된 환경(connected experiences) 정책의 통제를 받지 않습니다. [현재 관리자 안내](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts)를 참고하세요.
+**예약 작업과 기존(레거시) 예약 프롬프트는 통제 방식이 다릅니다.** 2026-12-01 기준 [관리자 안내](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts)에 따르면 새 예약 작업에는 Microsoft Copilot 라이선스가 필요하고, 사용자당 활성 일정 10개, 전체 일정 50개까지 지원하며, 작업 데이터를 Microsoft 365 규정 준수 경계 안에서 처리·보관합니다. Power Platform 환경을 사용하지 않고, 별도 정책 설정이 없으며, **Allow the use of connected experiences in Office** 정책의 통제도 받지 않습니다.
 
-[현재 사용자 가이드](https://support.microsoft.com/en-us/microsoft-365-copilot/schedule-your-most-used-copilot-prompts)는 관리 위치를 **Task Hub → Scheduled**로 안내하고, 초기 릴리스를 웹과 데스크톱용 Copilot으로 제한합니다. Teams, Outlook, 모바일은 포함되지 않습니다. Home은 아직 배포 중이므로 화면 구성이 다를 수 있습니다. 새 Task Hub 경험에서는 예전 Work IQ 탭 기준의 안내를 메뉴 경로로 사용하지 마세요.
+[현재 사용자 가이드](https://support.microsoft.com/en-us/microsoft-365-copilot/schedule-your-most-used-copilot-prompts)는 예약 작업을 Task Hub에서 관리한다고 설명하고, Copilot 앱 왼쪽 사이드바 머리글의 작업(Task) 아이콘을 선택한 뒤 **Scheduled** 탭으로 이동하도록 안내합니다. 초기 릴리스는 Copilot Chat과 웹·데스크톱용 Microsoft Copilot에서만 제공되며 Teams, Outlook, 모바일은 포함되지 않습니다. Chat과 Cowork를 합친 Home은 아직 배포 중이므로 화면 구성이 다를 수 있습니다. 관리자 안내에는 아직 Work IQ 탭에서만 사용할 수 있다는 메모가 남아 있으므로, 사용자 교육 자료의 메뉴 경로는 실제 테넌트 화면으로 확인한 뒤 확정하세요.
 
-**기존 Power Platform 예약 프롬프트는 2026년 12월 31일에 사용 중지됩니다.** 계속 실행해야 하는 일정은 그 전에 새 예약 작업으로 다시 만드세요. 이전 응답은 채팅 기록에 남습니다. 사용 중지 전까지 연결된 환경 설정은 기존 프롬프트에 계속 적용됩니다. 이 설정을 끄면 관리 화면은 숨겨지지만 기존 일정이 즉시 멈추지는 않습니다. 새 예약 작업은 이 설정으로 꺼지지 않습니다.
+**기존 Power Platform 예약 프롬프트는 2026년 12월 31일에 사용 중지되며, 그 뒤에는 실행되지 않습니다.** 계속 실행해야 하는 일정은 그 전에 새 예약 작업으로 다시 만드세요. 자동으로 옮겨지지 않습니다. 이전 실행 결과는 사용자의 Copilot 채팅 기록에 남습니다. 공개 미리 보기 때 만든 프롬프트는 Copilot의 예약 화면에 보이지 않고 Power Automate에서 계속 실행되므로, [Power Automate](https://make.powerautomate.com/)에서 확인합니다. 관리자가 기존 프롬프트 목록을 파악하려면 Power Platform 관리자 역할로 [인벤토리 스크립트](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts-inventory)를 사용할 수 있습니다. 사용 중지 전까지 연결된 환경 설정은 기존 프롬프트에 계속 적용됩니다. 이 설정을 끄면 관리 화면은 숨겨지지만 기존 일정이 즉시 멈추지는 않습니다. 새 예약 작업은 이 설정으로 꺼지지 않습니다.
 
 ---
 
@@ -313,18 +315,12 @@ AI -> User
 
 ## 관련 글 {/* #related-articles */}
 
-- Copilot 도입 준비도 평가
-- Copilot 도입 프로그램
-- Excel Copilot 스킬
-- Microsoft 365 Copilot 거버넌스
+- [Copilot 도입 준비도 평가](./readiness)
+- [Copilot 도입 프로그램](./adoption-program)
+- [Excel Copilot 스킬](./excel-copilot-skills)
+- [Copilot 거버넌스](./governance)
 
 ---
-
-## 한국어 요약
-
-Microsoft는 Scout의 이름을 Autopilot으로 바꾸고, 2026년 11월 17일부터 자격을 갖춘 Frontier 고객에게 순차 배포하기 시작했습니다. 일반 공급 단계는 아닙니다. Frontier 등록, Copilot 라이선스, 사용량 기반 과금과 필수 관리·보안 기능이 필요합니다. [11월 17일 공식 발표](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611)를 확인하고, 문서의 업무 예시는 실제로 사용할 수 있는 도구와 권한 범위 안에서 시험하세요.
-
-시범 도입 자격과 비용을 확인하고, 에이전트가 읽을 자료와 실행할 작업, 담당자 승인과 기록 보관 방법을 정합니다.
 
 ## 엔터프라이즈 준비 체크리스트 {/* #enterprise-readiness-checklist */}
 

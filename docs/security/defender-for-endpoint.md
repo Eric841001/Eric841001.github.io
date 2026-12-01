@@ -60,19 +60,15 @@ sidebar_label: "Defender for Endpoint"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 Microsoft Defender for Endpoint는 엔드포인트 탐지 및 대응(EDR), 공격 표면 감소(ASR), 취약점 관리와 엔드포인트 보안 원격 분석 데이터를 제공합니다.
 
 EDR과 자동 조사는 Plan 2 기능입니다. [Defender 플랜 요구 사항](https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-defender-service-description)과 서버 라이선스는 따로 확인하세요. 아래에서 다루는 [ASR 규칙](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview)은 Windows용입니다. 플랫폼 지원 여부를 확인하지 않고 같은 기능 체크리스트를 macOS나 Linux에 적용하지 마세요. 엔터프라이즈 Microsoft 365 프로그램에서 Defender for Endpoint는 Defender XDR, Microsoft Intune, Microsoft Entra Conditional Access와 보안 운영의 통제 입력값이 됩니다.
 
-Defender for Endpoint는 운영 모델로 설계할 때 효과가 가장 큽니다. 기기 온보딩 담당자, 예외 승인자, ASR 규칙을 감사에서 차단으로 옮기는 방식, 인시던트 에스컬레이션 경로, 엔드포인트 위험이 접근 결정에 반영되는 방식을 정하세요.
-
-## 한국어 요약
-
-Defender for Endpoint로 기기의 위협과 취약점을 확인하고 대응하는 절차를 정리했습니다.
-
-Defender XDR, Intune과 Conditional Access를 연결할 때는 기기별 지원 기능과 위험 신호, 정책 적용 결과를 확인하세요.
+Defender for Endpoint는 운영 모델로 설계할 때 효과가 가장 큽니다. 기기 온보딩 담당자, 예외 승인자, ASR 규칙을 감사에서 차단으로 옮기는 방식, 인시던트 에스컬레이션 경로, 엔드포인트 위험이 접근 결정에 반영되는 방식을 정하세요. Defender XDR, Intune, Conditional Access를 연결할 때는 운영 체제별 지원 기능, 위험 신호가 실제로 전달되는지, 정책 적용 결과를 함께 확인하세요.
 
 ## 11월 운영 변경 {/* #november-2026-updates */}
 
@@ -99,7 +95,7 @@ Microsoft는 2026년 11월 17일 Ignite 엔드포인트 보안 발표에서 아�
 
 Amazon Linux 2 **ARM64**의 Defender 지원은 2026년 10월 31일 종료됐습니다. Linux 데스크톱 지원은 Public Preview이며, 데스크톱용 P2 권한과 서버용 라이선스를 구분해야 합니다. [Linux 온보딩 가이드](../knowledge-center/mde-linux-onboarding#october-2026-support)에서 종료 대상과 10월 빌드의 순차 적용 조건을 확인하세요.
 
-macOS의 10월 추가 GA 빌드 `101.26092.0009`에는 Device Control v1 종료, 보호·시스템 확장 상태 보고와 EDR 개선이 포함됩니다. [USB 제어 전환 안내](../knowledge-center/intune-macos-usb-control#device-control-v1-retirement)에서 v2 구성과 권한·실제 적용 결과를 확인하세요. [macOS 온보딩 가이드](../knowledge-center/mde-macos-onboarding#october-2026-agent-update)에서 설치 버전과 권한 점검 방법을 확인하세요. 근거는 [Microsoft 릴리스](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases)와 [Linux 지원·라이선스 조건](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites)입니다.
+macOS의 10월 추가 GA 빌드 `101.26092.0009`에는 Device Control v1 종료, 보호·시스템 확장 상태 보고와 EDR 개선이 포함됩니다. [USB 제어 전환 안내](../knowledge-center/intune-macos-usb-control#device-control-v1-retirement)에서 v2 구성과 권한·실제 적용 결과를 확인하세요. [macOS 온보딩 가이드](../knowledge-center/mde-macos-onboarding#october-2026-agent-update)에서 설치 버전과 권한 점검 방법을 확인하세요. 2026년 11월에는 macOS GA 빌드 `101.26092.0012`가 추가로 나왔으므로 배포 기준 버전을 정할 때 최신 릴리스 노트를 다시 확인하세요. 근거는 [Microsoft 릴리스](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases)와 [Linux 지원·라이선스 조건](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites)입니다.
 
 ## Microsoft Store 앱의 취약점 확인 {/* #microsoft-store-vulnerability-assessment */}
 
@@ -319,7 +315,7 @@ Windows·macOS의 지원 대상 로컬 AI 에이전트와 구성된 MCP 서버 �
 
 상용 클라우드, Defender for Endpoint P2, 기기 온보딩이 필요합니다. 최소 버전은 Windows 백신 플랫폼 `4.18.26090.9`, macOS `101.26072.0017`입니다. 원칙적으로 백신 활성 모드와 실시간 보호가 필요하며, 지원 표에 명시된 VS Code 확장 목록 수집에는 예외가 있습니다. 이 예외가 MCP 구성 검색이나 런타임 보호까지 허용한다는 뜻은 아닙니다.
 
-P2로 목록과 Advanced Hunting을 조회할 수 있지만, 위험 수준·위험 지표·보안 권고에는 **Microsoft 365 E7 또는 Agent 365와 P2의 조합**이 필요합니다. 프로세스가 실행된 사실만으로 발견될 수 있으므로 목록에 있다는 이유만으로 실제 서비스 사용이나 접근 성공을 단정하지 마세요.
+P2로 목록과 Advanced Hunting을 조회할 수 있지만, 위험 수준·위험 지표·보안 권고에는 <strong>Microsoft 365 E7, 또는 Microsoft Agent 365와 P2의 조합</strong>이 필요합니다. 프로세스가 실행된 사실만으로 발견될 수 있으므로 목록에 있다는 이유만으로 실제 서비스 사용이나 접근 성공을 단정하지 마세요.
 
 출처: [Microsoft 공식 안내](https://learn.microsoft.com/en-us/defender-endpoint/discover-local-ai-agents).
 

@@ -161,7 +161,7 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
   <a href="/knowledge/copilot/readiness">
     <small>준비</small>
     <strong>Copilot 준비도</strong>
-    <span>Microsoft 365 Copilot을 위한 테넌트, 데이터, 보안, 활용 준비.</span>
+    <span>Microsoft Copilot(이전 이름 Microsoft 365 Copilot)을 위한 테넌트, 데이터, 보안, 활용 준비.</span>
   </a>
   <a href="/knowledge/copilot/adoption-program">
     <small>도입</small>

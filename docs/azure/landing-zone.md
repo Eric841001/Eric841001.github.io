@@ -37,15 +37,13 @@ sidebar_label: "랜딩 존"
 
 Azure Landing Zone은 확장 가능하고, 거버넌스가 적용되고, 안전한 클라우드 도입을 위한 기반을 제공합니다.
 
-엔터프라이즈 고객의 랜딩 존 설계에서는 네트워크와 구독 구조와 함께, 워크로드를 배포하기 전에 ID, 정책, 관리 그룹, 네트워킹, 보안 모니터링, 비용 통제, 운영 책임을 어떻게 함께 운영할지 정합니다.
+엔터프라이즈 고객의 랜딩 존 설계에서는 네트워크와 구독 구조와 함께, 워크로드를 배포하기 전에 ID, 정책, 관리 그룹, 네트워킹, 보안 모니터링, 비용 통제, 운영 책임을 어떻게 함께 운영할지 정합니다. 이름과 태그 규칙, 모니터링 담당자와 비용 담당자도 이 단계에서 정합니다.
 
-## 한국어 요약
+Cloud Adoption Framework는 랜딩 존을 공통 거버넌스·보안·공유 리소스를 담는 플랫폼 랜딩 존(platform landing zone)과, 워크로드 팀이 그 통제 안에서 리소스를 배포·운영하는 워크로드 랜딩 존(workload landing zones)으로 나눕니다. 모든 구성은 플랫폼 랜딩 존에서 시작합니다([What is an Azure landing zone?](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)).
 
-Azure Landing Zone을 설계할 때는 관리 그룹, 구독 구조, 이름과 태그 규칙, 네트워크, 보안 정책, 모니터링과 비용 담당자를 정합니다.
+<span id="한국어-요약" />
 
-여러 부서가 같은 Azure 환경을 사용한다면 공통 운영 기준과 부서별 책임을 먼저 합의하세요. 시스템 이전이나 신규 서비스 구축 전에 이 기준을 적용할 수 있는지 확인합니다.
-
-AI나 데이터 서비스를 구축하거나 기존 앱·서버를 이전한다면 필요한 보안 정책과 운영 기준을 Landing Zone에 먼저 반영하세요.
+여러 부서가 같은 Azure 환경을 사용한다면 공통 운영 기준과 부서별 책임을 먼저 합의하세요. 시스템을 이전하거나 AI·데이터 서비스, 새 애플리케이션을 구축하기 전에 필요한 보안 정책과 운영 기준을 랜딩 존에 먼저 반영하고, 그 기준을 실제로 적용할 수 있는지 확인합니다.
 
 ## 비즈니스 시나리오 {/* #business-scenario */}
 
@@ -169,6 +167,6 @@ Azure Landing Zone 자체는 아키텍처 모델이지만, 구현에는 Azure Po
 
 ## 참고 자료 {/* #references */}
 
-
 - [Azure landing zones](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)
+- [Azure landing zone design areas](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-areas)
 - [Azure Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)

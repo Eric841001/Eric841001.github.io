@@ -7,6 +7,8 @@ description: Intune과 Microsoft Defender for Endpoint로 macOS USB 장치를 �
 
 # Intune macOS USB 장치 제어
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 macOS 엔드포인트에는 Windows와 다른 장치 제어 모델이 필요합니다.
@@ -15,19 +17,15 @@ Defender for Endpoint와 Intune으로 USB 사용을 관리하고 이동식 미�
 
 차단을 적용하기 전에 감사 모드, 승인 장치 요건과 사용자 예외 처리부터 설계하세요. 사용자 생산성, 디자인·영상 등 창작 작업 흐름, 기기 소유 형태가 조직마다 크게 다르므로 macOS 통제는 충분히 시험해야 합니다.
 
+먼저 감사 모드로 USB 사용 기록을 수집하고, 승인 장치 목록·읽기 전용·차단 정책을 시험 기기에서 차례로 확인하세요. macOS와 Defender 버전별 지원 범위는 아래 [지원 플랫폼](#supported-platforms)과 연결된 공식 자료에서 확인합니다.
+
 ## macOS 27과 연결 방식별 제한 {/* #macos-device-control-limits */}
 
-macOS 27에서는 MDM이 Bluetooth 권한을 허용해도 사용자가 Defender의 Bluetooth 접근을 끌 수 있습니다. 이때 Bluetooth 파일 전송 제한은 작동하지 않지만 MDM에는 계속 허용 상태로 표시될 수 있습니다. 프로필 설치 상태만 보지 말고 실제 전송 차단을 시험하세요. Purview의 보호 모드도 이 권한 변경을 막지는 않습니다.
+macOS 27에서는 MDM이 Bluetooth 권한을 허용해도 사용자가 Defender의 Bluetooth 접근을 끌 수 있습니다. 이때 Bluetooth 파일 전송 제한은 작동하지 않지만 MDM에는 계속 허용 상태로 표시될 수 있습니다. 프로필 설치 상태만 보지 말고 실제 전송 차단을 시험하고, 사용자에게 **시스템 설정 > 개인정보 보호 및 보안 > Bluetooth**에서 Microsoft Defender 권한을 바꾸지 않도록 안내하세요. Purview의 보호 모드도 이 권한 변경을 막지는 않습니다.
 
 Android 기기는 **PTP 모드에서만** Device Control의 제한을 받습니다. File Transfer·USB Tethering·MIDI 모드와 Xcode로 개발한 소프트웨어의 외부 기기 전송을 차단한다고 설명해서는 안 됩니다. 모든 주변기기 전송을 차단하는 기능으로 간주하지 마세요.
 
 출처: [macOS Device Control의 알려진 제한](https://learn.microsoft.com/en-us/defender-endpoint/mac-device-control-overview#known-issues).
-
-## 한국어 요약
-
-macOS에서 USB 저장장치의 사용을 제한할 때 확인할 Defender for Endpoint와 Intune 설정을 정리했습니다.
-
-사용 기록을 먼저 수집하고 승인 장치 목록, 읽기 전용과 차단 정책을 시험합니다. macOS와 Defender 버전별 지원 범위는 본문에 연결된 공식 자료에서 확인하세요.
 
 ---
 
@@ -35,7 +33,7 @@ macOS에서 USB 저장장치의 사용을 제한할 때 확인할 Defender for E
 
 | 플랫폼 | 지원 여부 |
 |----------|----------|
-| macOS 13 Ventura | 미지원 — 현재 Defender 지원 범위 밖 |
+| macOS 14 Sonoma 이하 | 미지원 — 현재 Defender 지원 범위(최근 세 주요 릴리스) 밖 |
 | macOS 15 Sequoia, 26 Tahoe, 27 Golden Gate | 현재 Defender 전제 조건에 명시된 지원 주요 릴리스, 베타 OS 버전은 제외 |
 | Apple Silicon | 지원 |
 | Intel Mac | 지원 |

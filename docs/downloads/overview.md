@@ -215,6 +215,8 @@ hide_title: true
   </div>
 </div>
 
+<span id="한국어-요약" />
+
 ## 요청 절차 {/* #request-flow */}
 
 <div aria-label="자료실 요청 절차" className="kc-operating-model">
@@ -240,7 +242,7 @@ hide_title: true
   </div>
 </div>
 
-시작하기: [문의 및 자료 요청](/knowledge/contact)
+편집 가능한 파일은 사용 목적과 공개할 수 있는 정보의 범위를 확인한 뒤 공유합니다. 시작하기: [문의 및 자료 요청](/knowledge/contact)
 
 ## 품질 기준 {/* #quality-standard */}
 
@@ -311,12 +313,6 @@ hide_title: true
     <span>경영진 현황 보고, 의사 결정 기록, 이슈 상위 보고, 효과 추적, 위험 검토.</span>
   </a>
 </div>
-
-## 한국어 요약
-
-Microsoft 365, 보안, Copilot, 이전 작업과 프로젝트 관리에 쓰는 문서 양식을 소개합니다.
-
-공개 페이지에서는 양식의 구성과 용도를 확인할 수 있습니다. 편집 가능한 파일은 사용 목적과 공개 가능한 정보의 범위를 확인한 뒤 요청하세요.
 
 ## 검색 키워드
 

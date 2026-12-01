@@ -68,21 +68,17 @@ toc_max_heading_level: 2
   </div>
 </div>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 Microsoft 라이선스 결정은 기능 사용 권한과 통제 매핑을 점검하는 작업으로 검토해야 합니다.
 
 "SKU 가격이 얼마나 바뀌었는가?"보다 "실제로 어떤 기능이 포함되어 있고, 어떤 서비스 플랜이 활성화되어 있으며, 추가 제품을 가정하지 않고도 설계할 수 있는 보안·AI 통제는 무엇인가?"를 먼저 물어야 합니다.
 
-Office 365 E3, Microsoft 365 E3, Microsoft 365 E5, Microsoft 365 E7, Microsoft Defender, Microsoft Purview, Microsoft Entra, Intune, Microsoft 365 Copilot, Copilot Studio를 비교할 때 특히 중요합니다.
+Office 365 E3, Microsoft 365 E3, Microsoft 365 E5, Microsoft 365 E7, Microsoft Defender, Microsoft Purview, Microsoft Entra, Intune, Microsoft Copilot(이전 이름 Microsoft 365 Copilot), Copilot Studio를 비교할 때 특히 중요합니다. Partner Center 공지와 가격 목록의 상품명에는 아직 `Microsoft 365 Copilot`이 남아 있으므로 견적과 주문에서는 표시된 상품명과 SKU를 그대로 확인하세요.
 
-## 한국어 요약
-
-Microsoft 라이선스를 검토할 때는 가격과 함께 포함 기능이 어떻게 달라졌는지 확인해야 합니다.
-
-예를 들어 고객이 "E3를 사용 중"이라고 말하더라도 그것이 Office 365 E3인지, Microsoft 365 E3인지에 따라 포함되는 보안, 기기 관리, ID, 규정 준수 기능이 달라질 수 있습니다. 2026년 상용 구독 개편에는 Office 365 E3와 Microsoft 365 E3의 Defender for Office 365 Plan 1 추가가 포함됩니다. 과거 비교표만 보고 이 기능을 별도 구매하지 마세요.
-
-따라서 라이선스를 검토할 때는 상품명과 서비스 플랜 식별자를 확인하고, 포함 기능이 대상 사용자에게 활성화돼 있는지 살펴보세요.
+예를 들어 고객이 "E3를 사용 중"이라고 말하더라도 그것이 Office 365 E3인지, Microsoft 365 E3인지에 따라 포함되는 보안, 기기 관리, ID, 규정 준수 기능이 달라집니다. 2026년 상용 구독 개편에는 Office 365 E3와 Microsoft 365 E3의 Defender for Office 365 Plan 1 추가가 포함되므로, 과거 비교표만 보고 이 기능을 별도로 구매하지 마세요. 상품명과 서비스 플랜 식별자를 확인하고, 포함 기능이 대상 사용자에게 활성화돼 있는지 살펴보세요.
 
 ### 2026년 상용 구독에 추가된 기능 {/* #commercial-packaging-2026 */}
 
@@ -280,6 +276,7 @@ Copilot Studio는 두 가지 관점에서 검토하세요.
 - [Microsoft Defender for Office 365 overview](https://learn.microsoft.com/en-us/defender-office-365/mdo-about)
 - [Copilot Studio licensing and access](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing)
 - [What's new in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new)
+
 ## 관련 페이지 {/* #related-pages */}
 
 - [라이선스 개요](./overview)

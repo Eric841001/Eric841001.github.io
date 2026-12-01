@@ -285,7 +285,7 @@ Copilot 준비
 
 ---
 
----
+<span id="한국어-요약" />
 
 ## 현재→목표 의사 결정 매트릭스 {/* #current-to-target-decision-matrix */}
 
@@ -295,26 +295,18 @@ Copilot 준비
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 요구 사항 또는 통제 결과 | 기존 도구, 프로세스 또는 공백 | 측정 가능한 목표 결과 | Retain / Replace / Integrate / Remediate / Defer | E1 / E2 / E3 / E4 / To validate | 책임자 한 명 | 기술 또는 운영 선행 조건 | None / Existing entitlement / Add-on / Consumption / Third-party / To validate | Critical / High / Medium / Low |
 
-프로젝트 근거 수준은 다음과 같이 구분합니다. **E1 Interview**는 이해관계자 진술, **E2 Document**는 승인된 정책이나 설계 근거, **E3 Configuration**은 직접 확인한 테넌트 설정과 할당된 서비스 플랜, **E4 Operational**은 범위가 정해진 로그, 사용량, 인시던트 근거입니다. 출처, 범위, 확인일을 기록하고, 근거가 없거나 서로 충돌하는 주장은 **To validate**로 남겨 두세요. Secure Score 권장 조치나 타사·대체 완화 상태는 유용한 근거이지만, Microsoft는 이것이 타사 구현의 완전성을 확인하지는 않는다고 설명합니다.
+프로젝트 근거 수준은 다음과 같이 구분합니다. **E1 Interview**는 이해관계자 진술, **E2 Document**는 승인된 정책이나 설계 근거, **E3 Configuration**은 직접 확인한 테넌트 설정과 할당된 서비스 플랜, **E4 Operational**은 범위가 정해진 로그, 사용량, 인시던트 근거입니다. 출처, 범위, 확인일을 기록하고, 근거가 없거나 서로 충돌하는 주장은 **To validate**(확인 필요)로 남겨 두세요. Secure Score 권장 조치나 타사·대체 완화 상태는 유용한 근거이지만, Microsoft는 이것이 타사 구현의 완전성을 확인하지는 않는다고 설명합니다.
 
 비즈니스, 보안, 컴플라이언스, IT 운영, 플랫폼, 재무·구매 중에서 책임자 한 명을 지정하세요. 해당되는 경우 ID, 엔드포인트, 데이터 분류, 네트워크, 마이그레이션, 운영 모델 의존성을 기록하세요. 라이선스 영향은 현재 서비스 설명과 고객 계약으로 검증해야 합니다. 제품 이름이나 Secure Score만 보고 사용 권한을 추정하지 마세요.
 
 공식 출처: [Microsoft 보안 도입 모델](https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-model), [Secure Score 권장 조치](https://learn.microsoft.com/en-us/defender-xdr/microsoft-secure-score-improvement-actions), [클라우드 마이그레이션 처리 전략](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migration/rationalization-strategies), [마이그레이션 소유자와 의존성](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migration/readiness-discovery-inventory), [Microsoft 365 요금제 옵션](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-plan-options).
 
-### 한국어 요약
-
-이 표로 제품 기능·운영 상태를 점검하고 다음 조치를 정합니다. 각 업무 요구사항에 현재 기능·설정과 근거, 목표 결과를 기록하고 **유지**, **교체**, **통합**, **개선** 또는 **보류**를 선택합니다. 교체에는 확인된 공백, 전환 위험과 의존성 검토가 필요하며, 통합할 때는 기준으로 삼을 보안 정책과 담당 범위를 정합니다.
-
-프로젝트 증거 수준은 **E1 인터뷰**, **E2 승인된 정책·설계 문서**, **E3 확인된 테넌트 설정·할당 서비스 플랜**, **E4 범위가 명확한 로그·사용량·사고 운영 증거**로 기록합니다. 출처, 범위와 확인일을 남기고 근거가 없거나 충돌하는 주장은 **확인 필요**로 유지합니다. Secure Score와 타사 또는 대체 완화 상태는 참고 증거이며, Microsoft는 타사 구현의 완전성을 확인하지 않는다고 안내합니다.
-
-각 항목에는 책임자 한 명, 기술·운영 선행조건, 우선순위와 라이선스 영향을 기록합니다. 라이선스 영향은 없음, 기존 권리, 추가 기능, 사용량, 타사 또는 확인 필요로 구분하고 현재 서비스 설명과 고객 계약으로 확인합니다.
-
 ## 참고 자료 {/* #references */}
 
-- Microsoft Cloud Adoption Framework
-- Microsoft 365 Enterprise 문서
-- Microsoft Security Adoption Framework
-- Microsoft Well-Architected Framework
+- [Cloud Adoption Framework for Microsoft](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
+- [Microsoft 365 for enterprise 문서](https://learn.microsoft.com/en-us/microsoft-365/enterprise/)
+- [Microsoft Security Adoption Framework (SAF)](https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-model)
+- [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
 
 ## 검색 키워드
 

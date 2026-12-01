@@ -50,19 +50,15 @@ sidebar_label: "Business Premium"
   </div>
 </div>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
-Microsoft 365 Business Premium은 업무 생산성, ID 보호, 엔드포인트 관리, 기본 보안을 하나의 상품으로 갖추려는 중소·중견 조직에 적합한 선택지입니다.
+Microsoft 365 Business Premium은 업무 생산성, ID 보호, 엔드포인트 관리, 기본 보안을 하나의 상품으로 갖추려는 중소·중견 조직에 적합한 선택지입니다. Microsoft는 이 상품을 사용자 300명 이하 조직용으로 안내합니다.
 
-엔터프라이즈용 E3, E5, E7 라이선스로 바로 옮기지 않고 Microsoft 365, Intune, Defender for Business, Entra ID 기능을 사용하려는 조직에 잘 맞는 경우가 많습니다.
+Business Premium에는 Business Standard의 업무 앱과 메일·파일 공유 기능에 더해 Entra ID P1, Intune, Defender for Business, Defender for Office 365 Plan 1이 포함됩니다. 구매하려는 상품에 Teams가 포함되는지는 따로 확인하세요.
 
-## 한국어 요약
-
-Microsoft 365 Business Premium에는 업무 앱과 메일·파일 공유, Entra ID P1, Intune, Defender for Business가 포함됩니다. Teams는 구매한 상품의 포함 여부를 확인하세요.
-
-메일과 Office 외에 MFA, Conditional Access, 기기 관리와 엔드포인트 보호가 필요한 조직에서 검토할 수 있습니다. 포함 기능과 구매할 상품의 Teams 제공 여부는 별도로 확인하세요.
-
-필요한 보안·관리·규정 준수 기능이 Business Premium에 포함되는지 확인하고 부족한 기능은 추가 구독과 비교하세요.
+메일과 Office 외에 MFA, Conditional Access, 기기 관리, 엔드포인트 보호가 필요하지만 엔터프라이즈용 E3, E5, E7로 바로 옮기기는 부담스러운 조직에 잘 맞는 경우가 많습니다. 필요한 보안·관리·규정 준수 기능이 Business Premium에 포함되는지 먼저 확인하고, 부족한 기능은 추가 구독과 상위 플랜을 비교합니다.
 
 ## 업무 시나리오 {/* #business-scenario */}
 
@@ -121,7 +117,7 @@ Microsoft는 Business Basic, Business Standard, Business Premium을 합쳐 프�
 
 ## E3·E5·E7과 비교할 때 {/* #when-to-compare-against-e3-or-e5 */}
 
-인원수만으로 상위 플랜을 정하지 말고, Business Premium과 추가 구독으로 필요한 기능을 충족할 수 있는지 확인하세요. E7에는 E5의 기능과 Microsoft 365 Copilot·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요.
+인원수만으로 상위 플랜을 정하지 말고, Business Premium과 추가 구독으로 필요한 기능을 충족할 수 있는지 확인하세요. E7에는 E5의 기능과 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요.
 
 | 요구 사항 | 확인해야 하는 이유 |
 |---|---|

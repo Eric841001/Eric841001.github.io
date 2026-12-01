@@ -92,7 +92,7 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
   </div>
 </div>
 
-## 한국어 요약
+## 컨설팅 범위 요약 {/* #한국어-요약 */}
 
 Microsoft 365 컨설팅은 협업 서비스, 사용자·기기 관리, 데이터 보호와 운영 절차를 함께 검토합니다.
 

@@ -29,11 +29,13 @@ sidebar_label: "Defender XDR"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 Microsoft Defender XDR는 침해 전 방어와 침해 후 대응을 통합한 Microsoft의 보안 제품군입니다. 기업 컨설팅에서는 도구 통합과 함께 반복 가능한 운영 모델을 설계해야 실제 효과가 납니다. 신호를 상관 분석하고, 인시던트에 담당자를 지정하고, 신뢰도가 높은 조치를 자동화하고, 사고에서 얻은 교훈을 탐지와 예방 개선으로 연결하는 구조입니다.
 
-이 가이드는 Defender XDR를 Microsoft 365, Copilot 도입 준비, Zero Trust 운영을 위한 SOC 계층으로 배치하는 방법을 설명합니다.
+이 가이드는 Defender XDR로 계정, 기기, 메일과 클라우드 앱의 보안 신호를 연결해 조사하고, Defender XDR를 Microsoft 365, Copilot 도입 준비, Zero Trust 운영을 위한 SOC 계층으로 배치하는 방법을 설명합니다. SOC 담당자가 경고를 분류하고 원인을 조사한 뒤 격리·복구·보고할 수 있도록 권한과 절차를 미리 정하세요.
 
 <div className="kc-factory-panel">
   <div className="kc-factory-panel__header">
@@ -63,12 +65,6 @@ Microsoft Defender XDR는 침해 전 방어와 침해 후 대응을 통합한 Mi
     </a>
   </div>
 </div>
-
-## 한국어 요약
-
-Defender XDR로 계정, 기기, 메일과 클라우드 앱의 보안 신호를 연결해 조사하는 방법입니다.
-
-SOC 담당자가 경고를 분류하고 원인을 조사한 뒤 격리·복구·보고할 수 있도록 권한과 절차를 정합니다.
 
 ## 참조 아키텍처 보기 {/* #reference-architecture-view */}
 

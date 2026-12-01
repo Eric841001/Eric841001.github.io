@@ -2,7 +2,7 @@
 id: copilot-architecture
 title: "Microsoft Copilot 아키텍처"
 sidebar_label: "Copilot 아키텍처"
-description: Microsoft 365 Copilot 도입 전에 확인할 Graph 데이터 접근, 권한 정리, Purview와 DLP, Copilot Studio 에이전트 관리, 사용 확산 운영 모델을 정리했습니다.
+description: Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 도입 전에 확인할 Graph 데이터 접근, 권한 정리, Purview와 DLP, Copilot Studio 에이전트 관리, 사용 확산 운영 모델을 정리했습니다.
 toc_max_heading_level: 2
 ---
 
@@ -62,19 +62,19 @@ Copilot을 성공적으로 도입하려면 ID, 권한, 정보 아키텍처, 관�
 
 이 참조 아키텍처는 기업의 Copilot 도입 준비와 장기적인 AI 도입을 위한 기준을 제공합니다.
 
-## 한국어 요약
+## 도입 전 확인 사항 {/* #한국어-요약 */}
 
 Copilot을 도입할 때는 사용자가 어떤 Microsoft 365 자료에 접근할 수 있는지 먼저 확인해야 합니다. Microsoft Graph를 통해 참조하는 자료의 권한과 공유 상태를 점검하고, Purview와 DLP 등 필요한 보호 정책을 적용합니다.
 
 그다음 사용자 교육, 에이전트 승인 절차, 비용과 운영 담당자를 정합니다.
 
-업무 자료를 참조하는 범위는 Copilot 라이선스와 설정에 따라 다릅니다. Copilot 채팅에서 **Work IQ를 끄면 Microsoft Graph와 Work IQ를 통한 업무 자료 참조도 꺼집니다**. 첨부한 파일이나 앱에서 열어 둔 자료를 사용하는 방식은 별도로 구분해야 합니다. [Copilot의 라이선스별 기능과 Work IQ 설정](https://learn.microsoft.com/en-us/copilot/plan/copilot-overview)을 확인하세요.
+업무 자료를 참조하는 범위는 Copilot 라이선스와 설정에 따라 다릅니다. Copilot Chat(Basic)과 Microsoft 365 Copilot(Basic) 사용자는 Microsoft Graph로 업무 자료를 자동 참조하지 않으므로, 파일을 직접 올리거나 Outlook·Teams에서 열어 둔 자료를 쓰거나 종량제 에이전트를 사용해야 합니다. Premium 라이선스 사용자의 Copilot 채팅에서 **Work IQ를 끄면 Microsoft Graph와 Work IQ를 통한 업무 자료 참조도 꺼집니다**. 첨부한 파일이나 앱에서 열어 둔 자료를 사용하는 방식은 별도로 구분해야 합니다. [Copilot의 라이선스별 기능과 Work IQ 설정](https://learn.microsoft.com/en-us/copilot/plan/copilot-overview)을 확인하세요.
 
 ## 업무 시나리오 {/* #business-scenario */}
 
 대표적인 Copilot 도입 과제:
 
-- Microsoft 365 Copilot 배포
+- Microsoft Copilot 배포
 - AI 전환 프로그램
 - 경영진 업무 생산성 향상
 - 지식 관리 현대화
@@ -87,7 +87,7 @@ Copilot을 도입할 때는 사용자가 어떤 Microsoft 365 자료에 접근�
 
 <ArchitectureFigure
   id="copilot-architecture-overview"
-  title="Microsoft 365 Copilot"
+  title="Microsoft Copilot"
   edges={[["business-users", "security-boundary", "요청"], ["security-boundary", "microsoft-graph", "권한 범위 안의 자료"], ["security-boundary", "agents", "도구 실행"], ["business-users", "adoption-value", "사용 기록"]]}
   nodes={[
     ["business-users","업무 사용자","회의 정리, 문서 작성, 메일 처리, 자료 분석 중 어떤 업무에 Copilot을 쓸지 정합니다."],
@@ -162,6 +162,7 @@ Copilot을 도입할 때는 사용자가 어떤 Microsoft 365 자료에 접근�
 
 ## 검색 키워드
 
+- Microsoft Copilot architecture
 - Microsoft 365 Copilot architecture
 - Copilot readiness architecture
 - Copilot governance
@@ -175,12 +176,14 @@ Copilot을 도입할 때는 사용자가 어떤 Microsoft 365 자료에 접근�
 
 ## 참고 자료 {/* #references */}
 
+- [What is Microsoft Copilot?](https://learn.microsoft.com/en-us/copilot/plan/copilot-overview)
 - [Microsoft Copilot 도입과 온보딩](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - [Copilot Studio 최신 업데이트](https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new)
 - [Copilot 개요](../copilot/overview)
 - [Copilot 거버넌스](../copilot/governance)
 - [에이전트 팩토리와 AI 운영 모델](../copilot/agent-factory-operating-model)
 - [경영진용 아키텍처 청사진](./executive-architecture-blueprint)
+
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
 <BriefingCTA />

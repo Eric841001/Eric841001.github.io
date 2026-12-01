@@ -36,13 +36,11 @@ sidebar_label: "Compliance Manager"
 
 Microsoft Purview Compliance Manager는 조직이 규정 준수 상태를 평가하고, 개선 작업을 추적하고, 보안·개인정보·규제 프로그램에 필요한 증거를 관리하도록 돕습니다.
 
-엔터프라이즈 아키텍처에서는 Compliance Manager를 점수 대시보드로만 보지 말고, 위험을 파악하고 증거를 관리하는 운영 도구로 배치해야 합니다.
+엔터프라이즈 아키텍처에서는 Compliance Manager를 점수 대시보드로만 보지 말고, 위험을 파악하고 증거를 관리하는 운영 도구로 배치해야 합니다. 개선 작업마다 담당자를 지정하고, 작업 안의 증거 탭에 파일과 링크를 보관하며, 구현·테스트 상태를 기록합니다.
 
-## 한국어 요약
+<span id="한국어-요약" />
 
-Compliance Manager에서 평가 항목과 개선 작업, 담당자와 증거 자료를 관리하는 방법입니다.
-
-점수와 함께 실제로 개선한 설정과 남은 위험을 확인하세요. 도구의 점수가 규정 준수 인증을 뜻하지는 않습니다.
+점수와 함께 실제로 개선한 설정과 남은 위험을 확인하세요. Microsoft는 Compliance Manager의 권장 사항을 규정 준수 보장으로 해석하지 말고, 고객 통제의 효과는 조직의 규제 환경에 맞춰 직접 평가·검증해야 한다고 안내합니다([Compliance Manager scoring](https://learn.microsoft.com/en-us/purview/compliance-manager-scoring)). 점수가 높다고 해서 규정 준수 인증을 받은 것은 아닙니다.
 
 ## 비즈니스 시나리오 {/* #business-scenario */}
 
@@ -125,6 +123,9 @@ Compliance Manager에서 평가 항목과 개선 작업, 담당자와 증거 자
 ## 참고 자료 {/* #references */}
 
 - [Microsoft Purview Compliance Manager](https://learn.microsoft.com/en-us/purview/compliance-manager)
+- [Compliance Manager scoring](https://learn.microsoft.com/en-us/purview/compliance-manager-scoring)
+- [Working with improvement actions](https://learn.microsoft.com/en-us/purview/compliance-manager-improvement-actions)
+
 ## 검색 키워드
 
 - Microsoft Purview Compliance Manager

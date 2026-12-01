@@ -51,17 +51,13 @@ sidebar_label: "Defender for Office 365"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 Microsoft Defender for Office 365는 Microsoft 365 협업 워크로드를 피싱, 맬웨어, 악성 링크, 안전하지 않은 첨부 파일로부터 보호합니다. 기업 환경에서는 정책을 켜는 것과 함께 메일 보안 운영 모델을 설계해야 효과를 얻을 수 있습니다.
 
-실무 설계에서는 다음을 정해야 합니다. 어떤 메시지를 차단하고 어떤 메시지를 검토용으로 보류할지, 누가 메시지를 해제할 수 있는지, 사용자가 신고한 피싱을 어떻게 분류할지, 확인된 캠페인을 어떻게 Defender XDR 인시던트와 조치로 연결할지입니다.
-
-## 한국어 요약
-
-Defender for Office 365로 메일과 협업 자료의 피싱, 악성 링크와 첨부파일 위험을 줄이는 방법입니다.
-
-Safe Links, Safe Attachments와 피싱 방지 정책을 설정하고, 사용자 신고·격리 검토·오탐 처리와 사고 대응 담당자를 정합니다.
+실무 설계에서는 다음을 정해야 합니다. 어떤 메시지를 차단하고 어떤 메시지를 검토용으로 보류할지, 누가 메시지를 해제할 수 있는지, 사용자가 신고한 피싱을 어떻게 분류할지, 확인된 캠페인을 어떻게 Defender XDR 인시던트와 조치로 연결할지입니다. Safe Links, Safe Attachments와 피싱 방지 정책을 설정한 뒤 사용자 신고, 격리 검토, 오탐 처리, 사고 대응을 맡을 담당자를 정하세요.
 
 ## 핵심 통제 모델 {/* #core-control-model */}
 
@@ -182,7 +178,7 @@ Safe Links는 지원되는 메일 클라이언트, Teams, Office 앱에서 클�
 
 별도의 Safe Attachments **Block** 설정을 사용하면 검사할 수 없는 암호 보호 첨부 파일이 있는 메시지를 격리할 수 있습니다. 이 처리는 맬웨어 판정과 다르며, Purview Message Encryption이나 S/MIME 암호화와도 다릅니다. 할당된 격리 정책에서 직접 해제를 허용하면 수신자가 Defender 포털에 첨부 파일 암호를 입력해 다시 검사하게 할 수 있으며, 검사 결과 첨부 파일이 안전할 때만 해제됩니다. 관리자는 암호 없이 메시지를 해제할 수 있습니다.
 
-현재는 격리된 메시지 하나당 암호를 한 번만 제출할 수 있습니다. 첨부 파일이 여러 개이면 모두 같은 암호를 사용해야 하며, 서로 다른 암호가 필요한 메시지나 압축 파일은 이 직접 해제 절차를 사용할 수 없습니다. [암호 보호 첨부 파일 처리](https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-about#encrypted-password-protected-attachments-in-safe-attachments-policies)를 참고하세요.
+현재는 격리된 메시지 하나당 암호를 한 번만 제출할 수 있습니다. 다른 암호로 다시 시도할 수 없습니다. 첨부 파일이 여러 개이면 모두 같은 암호를 사용해야 합니다. 첨부 파일마다 암호가 다르거나, 압축 파일 하나에 서로 다른 암호로 보호된 항목이 들어 있으면 이 설정의 격리·직접 해제 대상이 아니며 기존 방식대로 처리됩니다. [암호 보호 첨부 파일 처리](https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-about#encrypted-password-protected-attachments-in-safe-attachments-policies)를 참고하세요.
 
 ## 의사결정 체크리스트 {/* #decision-checklist */}
 

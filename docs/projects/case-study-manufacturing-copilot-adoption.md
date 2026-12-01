@@ -99,15 +99,13 @@ toc_max_heading_level: 2
   </div>
 </div>
 
-## 한국어 요약
+## 도입 계획 개요 {/* #한국어-요약 */}
 
-제조 조직에서 Copilot의 사용 준비, 자료 보호, 사용자 교육과 효과 측정을 함께 계획한 사례입니다.
-
-본사와 생산·운영 부서의 업무 차이를 확인하고 직무별 사용 예시와 시범 적용 대상을 정합니다. 결과는 업무별로 측정해 보고합니다.
+이 사례는 Copilot 사용 준비, 데이터 보호, 사용자 교육, 효과 측정을 하나의 계획으로 묶었습니다. 먼저 본사와 생산·운영 부서의 업무 차이를 확인하고, 직무별 활용 예시와 파일럿 대상을 정합니다. 결과는 업무별로 측정해 경영진에게 보고합니다.
 
 ## 비즈니스 배경 {/* #business-context */}
 
-한 대형 제조 기업은 데이터 노출, 라이선스 투자 효과, 사용자 준비 상태, 경영진 기대치를 관리하면서 Microsoft 365 Copilot을 도입하려 했습니다.
+한 대형 제조 기업은 데이터 노출, 라이선스 투자 효과, 사용자 준비 상태, 경영진 기대치를 관리하면서 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)을 도입하려 했습니다.
 
 사무직 직원과 여러 지역에 흩어진 사업 팀이 있었고, 거버넌스 요구 수준이 높았으며, 도입 계획을 보안 준비 상태와 연결해야 했습니다.
 
@@ -121,7 +119,7 @@ toc_max_heading_level: 2
 
 ## Microsoft 워크로드 {/* #microsoft-workloads */}
 
-- Microsoft 365 Copilot
+- Microsoft Copilot(이전 이름 Microsoft 365 Copilot)
 - Microsoft Teams
 - SharePoint Online
 - OneDrive for Business
@@ -163,6 +161,7 @@ Copilot 도입은 담당자, 파일럿 과제, 측정 가능한 인수 기준을
 
 - Manufacturing Copilot adoption
 - Microsoft 365 Copilot case study
+- Microsoft Copilot case study
 - Copilot readiness
 - Copilot adoption WBS
 - Copilot governance

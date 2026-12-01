@@ -32,15 +32,11 @@ hide_title: true
 
 Microsoft 365는 기업의 생산성, 협업, 보안, 규정 준수를 담당하는 핵심 플랫폼입니다. 이 영역에서는 Microsoft 365 컨설팅, 사전 영업, 아키텍처 설계, 마이그레이션 계획, 운영 거버넌스에 필요한 실무 지침을 제공합니다.
 
-기업의 Microsoft 365 작업은 안전한 협업, 위험 감소, 생산성, 거버넌스 성숙도, 마이그레이션 중 업무 연속성, AI 준비 상태 같은 비즈니스 성과를 기준으로 계획해야 합니다.
+기업의 Microsoft 365 작업은 안전한 협업, 위험 감소, 생산성, 거버넌스 성숙도, 마이그레이션 중 업무 연속성, AI 준비 상태 같은 비즈니스 성과를 기준으로 계획해야 합니다. 도입 목적에 따라 필요한 서비스를 고르고, 사용자 권한과 운영 담당자, 지원 절차를 함께 정합니다.
 
-## 한국어 요약
+<span id="한국어-요약" />
 
-Microsoft 365의 협업 서비스, 사용자·기기 관리와 데이터 보호를 설계할 때 참고할 문서입니다.
-
-도입 목적에 따라 필요한 서비스를 고르고 사용자 권한, 운영 담당자와 지원 절차를 함께 정합니다.
-
-특히 Microsoft 365 Copilot을 도입하려는 조직은 라이선스를 배정하기 전에 데이터 접근 권한, 외부 공유, 민감도 레이블, DLP, 사용자 교육과 지원 절차를 먼저 정리해야 합니다.
+Microsoft Copilot(이전 이름 Microsoft 365 Copilot)을 도입하려는 조직은 라이선스를 배정하기 전에 데이터 접근 권한, 외부 공유, 민감도 레이블, DLP, 사용자 교육과 지원 절차를 먼저 정리해야 합니다.
 
 ## Microsoft To Do 앱 종료 일정 {/* #to-do-retirement-2027 */}
 
@@ -50,7 +46,7 @@ Microsoft는 2026년 11월 18일 To Do 앱 종료를 발표했습니다. **To Do
 - **기존 작업:** To Do의 작업과 목록은 Planner로 자동 이전되지 않습니다. 기존 To Do 작업은 2027년 6월 30일까지 Planner에서 볼 수 있지만, 그 뒤에는 Planner에서 보거나 관리할 수 없습니다. 앱 종료 자체가 기존 작업 데이터의 삭제 일정을 뜻하지는 않습니다.
 - **개인 계정:** 개인 계정에서는 Planner를 쓸 수 없으므로 다른 앱을 정해야 합니다.
 - **내보내기:** Microsoft는 앱 종료 전에 내보내기 방법을 제공하겠다고 안내했지만 방법과 지원 범위는 아직 발표되지 않았습니다. 내보낸 데이터를 Planner로 가져올 수 있다는 뜻은 아닙니다.
-- **연동과 API:** To Do 서비스·API·동기화 지원은 앱보다 늦은 별도 일정으로 종료되며 날짜는 따로 안내됩니다. 다른 앱이 To Do 작업에 접근하는 연결은 2027년 6월 30일 이후에도 유지됩니다.
+- **연동과 API:** To Do 서비스·API·동기화 지원은 앱보다 늦은 별도 일정으로 종료되며 날짜는 따로 안내됩니다. 다른 앱이 To Do 작업에 접근하는 연결은 2027년 6월 30일 이후에도 한동안 유지되고, 종료 전에 별도로 공지됩니다. 다만 Microsoft는 연동 방식에 변경이 필요할 수 있다고 안내하므로 To Do API를 쓰는 앱과 흐름을 미리 목록으로 만들어 두세요.
 
 관리자는 To Do를 쓰는 부서와 공유 목록을 파악하세요. 보존·규정 준수 요구가 있다면 사용자가 작업을 지우거나 옮기기 전에 기준을 정해 두어야 합니다. To Do 데스크톱 앱을 대신할 Planner의 Windows·Mac 전용 앱은 계획돼 있지 않고, 웹·Teams 화면은 같은 수준의 데스크톱 오프라인 기능을 제공하지 않습니다. 공유 목록의 구성원·할당·권한도 옮겨지지 않습니다. 이 차이를 사용자 안내에 넣으세요.
 
@@ -393,13 +389,14 @@ Microsoft 365 라이선스는 기능 비교와 함께 비즈니스 요구사항�
 ## 참고 자료 {/* #references */}
 
 - [Microsoft 365 service descriptions](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-service-descriptions-technet-library)
-- Microsoft 365 admin center
-- Microsoft Entra admin center
-- Microsoft Intune admin center
-- Microsoft Purview portal
-- Microsoft Defender portal
-- Microsoft Cloud Adoption Framework
-- Microsoft Zero Trust guidance
+- [Microsoft 365 admin center 개요](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/admin-center-overview)
+- [Microsoft Entra admin center](https://learn.microsoft.com/en-us/entra/fundamentals/entra-admin-center)
+- [Microsoft Intune admin center 둘러보기](https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/tutorial-walkthrough-endpoint-manager)
+- [Microsoft Purview portal](https://learn.microsoft.com/en-us/purview/purview-portal)
+- [Microsoft Defender portal](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender-portal)
+- [Microsoft Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
+- [Zero Trust Guidance Center](https://learn.microsoft.com/en-us/security/zero-trust/)
+
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
 <BriefingCTA />

@@ -41,17 +41,15 @@ sidebar_label: "내부자 위험 관리"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 Microsoft Purview Insider Risk Management는 데이터 유출, 정책 위반, 보안 부주의 또는 업무상 민감한 행동을 나타낼 수 있는 사용자 활동을 찾아냅니다.
 
 내부자 위험은 직원 개인정보, 인사, 법무, 규정 준수 문제와 얽힐 수 있습니다. 따라서 정책을 켜기 전에 거버넌스, 사례 처리, 권한, 증거 취급 규칙을 설계에 포함해야 합니다.
 
-## 한국어 요약
-
-Purview Insider Risk Management는 조직 내부의 위험 행위를 탐지하고 조사하는 기능입니다.
-
-정책을 켜기 전에 개인정보 보호, 인사·법무 검토, 조사 권한과 증거 취급 절차를 정하세요.
+Microsoft는 이 기능이 기본적으로 사용자 이름을 가명으로 표시하고 역할 기반 접근 제어와 감사 로그를 제공한다고 안내합니다. 퇴사 예정 사용자의 데이터 도용 정책 템플릿을 쓰려면 Microsoft 365 HR 커넥터를 먼저 구성해야 합니다. 정책 템플릿과 사전 요구 사항은 [Insider Risk Management 개요](https://learn.microsoft.com/en-us/purview/insider-risk-management)에서 확인하세요.
 
 ## 업무 시나리오 {/* #business-scenario */}
 
@@ -134,6 +132,7 @@ Purview Insider Risk Management는 조직 내부의 위험 행위를 탐지하�
 ## 참고 자료 {/* #references */}
 
 - [Insider Risk Management](https://learn.microsoft.com/en-us/purview/insider-risk-management)
+
 ## 검색 키워드
 
 - Microsoft Purview Insider Risk Management

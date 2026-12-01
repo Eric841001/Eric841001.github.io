@@ -33,11 +33,13 @@ sidebar_label: "Linux 온보딩"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
-이 가이드는 Microsoft Defender for Endpoint의 Linux 온보딩 절차를 설명합니다.
+이 가이드는 Linux 서버에 Microsoft Defender for Endpoint를 설치하고 조직 테넌트에 온보딩하는 절차를 설명합니다.
 
-Linux를 온보딩하면 Linux 서버와 워크로드에서 엔드포인트 가시성, 위협 탐지, 취약점 관리를 사용할 수 있습니다.
+Linux를 온보딩하면 Linux 서버와 워크로드에서 엔드포인트 가시성, 위협 탐지, 취약점 관리를 사용할 수 있습니다. 설치 전에 배포판과 버전, 패키지 저장소, 네트워크 경로, 라이선스 조건을 확인하고, 완료 후에는 기기의 보호 상태와 Defender 포털 등록 결과를 함께 확인하세요.
 
 ---
 
@@ -49,8 +51,8 @@ Linux를 온보딩하면 Linux 서버와 워크로드에서 엔드포인트 가�
 
 ## 10~11월 지원 변경과 업데이트 {/* #october-2026-support */}
 
-- **Amazon Linux 2 ARM64:** Defender의 공식 지원 종료일은 **2026년 10월 31일**입니다. 해당 서버의 이전 완료 여부를 확인하고, 남은 서버는 지원되는 배포판으로 전환하세요. 이 공지를 Amazon Linux 2의 모든 아키텍처가 같은 날 종료된다는 뜻으로 해석하지 마세요.
-- **Linux 데스크톱:** 지원 범위가 **Public Preview**로 확대됐습니다. 서버 지원 배포판을 기준으로 배포판·커널·아키텍처 조건을 확인하세요. 데스크톱에는 Defender for Endpoint P2 권한이 필요하고, 서버에는 Defender for Servers 등의 서버용 라이선스가 필요합니다. Microsoft 365 E5·E7의 사용자 권한만으로 서버 라이선스를 충족한다고 판단하지 마세요.
+- **Amazon Linux 2 ARM64:** Defender 지원은 **2026년 10월 31일**에 종료됐습니다. 해당 서버가 남아 있다면 지원되는 배포판으로 전환하세요. 이 종료는 ARM64에만 해당하며 Amazon Linux 2 x64(AMD64)는 계속 지원 목록에 있습니다.
+- **Linux 데스크톱:** 지원 범위가 **Public Preview**로 확대됐습니다. 서버 지원 배포판을 기준으로 배포판·커널·아키텍처 조건을 확인하세요. 데스크톱에는 Defender for Endpoint P2 권한이 필요하고, 서버에는 Defender for Servers Plan 1·2, Defender for Endpoint for servers 같은 서버용 라이선스가 필요합니다. Defender는 기기가 워크스테이션임을 확실히 판단할 신호가 없으면 서버로 분류하므로, 데스크톱 파일럿 기기가 포털에서 어떻게 분류되는지 확인하세요. Microsoft 365 E5·E7의 사용자 권한만으로 서버 라이선스를 충족한다고 판단하지 마세요.
 - **11월 Linux 빌드:** `101.26101.0000`은 OpenSSL을 3.6.4로 올리고, Defender 포털에 CentOS의 세부 버전이 빠지던 문제와 패키지 검사 중 메모리 사용을 개선했습니다. [최신 릴리스 기록](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases)과 배포 저장소의 버전을 대조하세요.
 
 - **12월 예정 변경:** Microsoft는 11월 17일 Ignite 발표에서 Linux 파일 생성·삭제·이름 변경 이벤트를 사용자 지정 데이터 수집 대상으로 넣는 기능을 **2026년 12월 9일 공개 미리 보기**로 제공한다고 밝혔습니다. 같은 발표는 배포 도구의 내장 오프보딩을 Linux에도 제공한다고 설명하지만 제공 상태와 날짜는 밝히지 않았습니다. 확인 전까지는 기존 오프보딩 패키지 절차를 유지하세요. [Ignite 2026 엔드포인트 보안 발표](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-what%E2%80%99s-new-in-endpoint-security/4573835)
@@ -225,12 +227,6 @@ mdatp health --field product_expiration
 - 모니터링 가이드
 
 ---
-
-## 한국어 요약
-
-Linux 서버에 Defender for Endpoint를 설치하고 조직에 등록하는 절차입니다.
-
-배포판과 버전, 패키지 저장소, 네트워크와 라이선스 조건을 확인한 뒤 설치합니다. 완료 후에는 기기의 보호 상태와 포털 등록 결과를 함께 확인하세요.
 
 ## 현장 체크리스트 {/* #field-checklist */}
 

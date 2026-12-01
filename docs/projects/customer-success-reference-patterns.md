@@ -67,13 +67,11 @@ toc_max_heading_level: 2
 <ReadingSection open>
 <ReadingSummary>
 
-## 한국어 요약
+## 페이지 활용 방법 {/* #한국어-요약 */}
 
 </ReadingSummary>
 
-고객 프로젝트 경험에서 공개할 수 있는 작업 방식과 문서 구성을 정리했습니다. 고객명, 프로젝트명과 계약 정보는 제외했습니다.
-
-제조·금융·물류·유통 등 업종별 과제와 Microsoft 365, 보안, Copilot과 이전 작업의 접근 방법을 참고하세요.
+제조·금융·물류·유통 등 업종별 과제를 먼저 찾고, Microsoft 365, 보안, Copilot, 마이그레이션 작업에서 어떤 접근 방법과 산출물을 썼는지 비교해 보세요. 각 패턴은 고객 프로젝트에서 공개할 수 있는 작업 방식과 문서 구성만 담고 있습니다.
 
 </ReadingSection>
 
@@ -273,7 +271,7 @@ toc_max_heading_level: 2
 
 ### 제조: Copilot 도입 운영 모델 {/* #manufacturing-copilot-adoption-operating-model */}
 
-**과제:** 데이터 노출, 라이선스 가치, 경영진의 기대를 관리하면서 Microsoft 365 Copilot을 도입하려 했습니다.
+**과제:** 데이터 노출, 라이선스 가치, 경영진의 기대를 관리하면서 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)을 도입하려 했습니다.
 
 **접근 방식:**
 

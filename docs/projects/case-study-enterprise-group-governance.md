@@ -56,7 +56,9 @@ toc_max_heading_level: 2
   </div>
 </section>
 
-이 익명화 사례는 Entra ID, Intune, Microsoft 365 거버넌스와 멀티 테넌트 운영 결정을 다룬 그룹사 패턴을 요약합니다.
+<span id="한국어-요약" />
+
+이 익명화 사례는 여러 사업부와 계열사가 Microsoft 365를 서로 다른 기준으로 운영하던 그룹사가 공통 정책과 책임을 정한 과정을 요약합니다. Entra ID, Intune, Microsoft 365의 관리 기준, 멀티 테넌트 운영 방침, 예외 승인 절차를 다룹니다. 고객명과 내부 프로젝트명은 공개하지 않습니다.
 
 ## 거버넌스 패턴 구성도 {/* #visual-governance-pattern */}
 
@@ -98,12 +100,6 @@ toc_max_heading_level: 2
     </div>
   </div>
 </div>
-
-## 한국어 요약
-
-여러 사업부와 계열사가 Microsoft 365를 서로 다른 기준으로 운영할 때 공통 정책과 책임을 정한 사례입니다.
-
-계정·기기·협업 서비스의 관리 기준, 테넌트 운영 방침과 예외 승인 절차를 정리했습니다. 고객명과 내부 프로젝트명은 공개하지 않습니다.
 
 ## 사업 배경 {/* #business-context */}
 

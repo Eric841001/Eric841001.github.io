@@ -32,17 +32,13 @@ sidebar_label: "가상 머신"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 Azure Virtual Machines는 플랫폼 서비스(PaaS)나 SaaS로 바로 옮기기 어려운 워크로드에 IaaS(서비스형 인프라) 컴퓨팅을 제공합니다.
 
-VM을 설계할 때는 처음부터 ID, 네트워크, 백업, 모니터링, 패치, 비용, 보안을 함께 검토해야 합니다. 관리 체계 없이 서버를 그대로 옮기면(lift-and-shift) 온-프레미스의 복잡성이 클라우드에서 다시 생기는 경우가 많습니다.
-
-## 한국어 요약
-
-Azure Virtual Machines로 업무 시스템을 운영할 때 확인할 설계 항목을 정리했습니다.
-
-서버 크기와 디스크뿐 아니라 네트워크, 접근 권한, 백업, 패치, 모니터링과 비용 담당자를 함께 정합니다.
+VM을 설계할 때는 서버 크기와 디스크만 정하지 말고 처음부터 ID, 네트워크, 접근 권한, 백업, 모니터링, 패치, 비용, 보안을 함께 검토하고 항목별 담당자를 정해야 합니다. 관리 체계 없이 서버를 그대로 옮기면(lift-and-shift) 온-프레미스의 복잡성이 클라우드에서 다시 생기는 경우가 많습니다.
 
 ## 업무 시나리오 {/* #business-scenario */}
 
@@ -137,6 +133,7 @@ VM 이전은 현대화로 가는 중간 단계인 경우가 많습니다. 어떤
 
 - [Azure Virtual Machines 개요](https://learn.microsoft.com/en-us/azure/virtual-machines/overview)
 - [Azure 클라우드 도입 프레임워크(Cloud Adoption Framework)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
+
 ## 검색 키워드
 
 - Azure Virtual Machines architecture

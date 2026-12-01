@@ -59,19 +59,13 @@ toc_max_heading_level: 2
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 이 문서는 Microsoft Global Secure Access(GSA)로 테넌트 제한, 회사 접근 통제, Microsoft 365 애플리케이션 제한을 적용하는 방법을 설명합니다.
 
-사용자가 관리 기기에서 승인된 회사 테넌트와 애플리케이션에만 접근하도록 하는 것이 목표입니다.
-
----
-
-## 한국어 요약
-
-Global Secure Access와 테넌트 제한을 이용해 승인된 Microsoft 365 테넌트로의 접속을 관리하는 설계입니다.
-
-트래픽 전달 경로와 허용할 테넌트를 정한 뒤 Conditional Access와 Intune의 기기 준수 정책을 연결합니다. 개인 계정, 승인된 협력사 계정과 우회 경로를 각각 시험하세요.
+사용자가 관리 기기에서 승인된 회사 테넌트와 애플리케이션에만 접근하도록 하는 것이 목표입니다. 먼저 트래픽 전달 경로와 허용할 테넌트를 정한 뒤 Conditional Access와 Intune 기기 준수 정책을 연결합니다. 적용 전에는 개인 계정, 승인된 협력사 계정, 우회 경로를 각각 시험하세요.
 
 ---
 
@@ -261,7 +255,7 @@ Universal Tenant Restrictions는 구성된 GSA 클라이언트나 원격 네트�
 
 ## 권장 Conditional Access 정책 {/* #recommended-conditional-access-policies */}
 
-Microsoft 트래픽에 대해서는 [Microsoft 트래픽 프로필 선행 조건](https://learn.microsoft.com/en-us/entra/global-secure-access/tutorial-microsoft-traffic-introduction), 사용자 할당, 지원되는 클라이언트·전달 경로와 Universal Tenant Restrictions 구성을 확인하세요. Microsoft 서비스 트래픽 기능은 Entra ID P1/P2에 포함되며, 전체 Internet Access와 Private Access는 별도 라이선스가 필요합니다. 테넌트 제한과 우회 경로는 [현재 알려진 제한 사항](https://learn.microsoft.com/en-us/entra/global-secure-access/reference-current-known-limitations)과 대조해 시험하세요.
+Microsoft 트래픽에 대해서는 [Microsoft 트래픽 프로필 선행 조건](https://learn.microsoft.com/en-us/entra/global-secure-access/tutorial-microsoft-traffic-introduction), 사용자 할당, 지원되는 클라이언트·전달 경로와 Universal Tenant Restrictions 구성을 확인하세요. Microsoft 트래픽 프로필과 UTR은 Microsoft Entra Internet Access for Microsoft services 기능으로 Entra ID P1/P2에 포함되며, 전체 Internet Access와 Private Access는 Microsoft Entra Suite나 단독 라이선스가 필요합니다([GSA 라이선스 개요](https://learn.microsoft.com/en-us/entra/global-secure-access/overview-what-is-global-secure-access#licensing-overview)). 테넌트 제한과 우회 경로는 [현재 알려진 제한 사항](https://learn.microsoft.com/en-us/entra/global-secure-access/reference-current-known-limitations)과 대조해 시험하세요.
 
 ### 클라이언트와 원격 네트워크에서의 적용 {/* #client-and-remote-network-enforcement */}
 
