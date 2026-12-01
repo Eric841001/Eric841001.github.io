@@ -48,7 +48,7 @@ Microsoft 365 라이선스는 업무 요구 사항을 생산성, 보안, 규정 
 
 Microsoft 365 라이선스를 논의할 때는 기능 사용 권한(entitlement)도 검토해야 합니다. 어떤 SKU를 구매했는지와 함께, 필요한 보안, 규정 준수, 엔드포인트, Copilot과 에이전트 통제에 쓸 서비스 플랜이 포함되어 있고 활성화되어 있으며 실제로 사용할 수 있는지 확인하세요.
 
-현재 계획 수립 기준은 다음 문서를 참고하세요. [Microsoft 라이선스 기능 업데이트](../licensing/july-2026-microsoft-licensing-update)
+현재 계획 수립 기준은 다음 문서를 참고하세요. [Microsoft 라이선스 기능 변경](../licensing/july-2026-microsoft-licensing-update)
 
 ## E7과 추가 구독 비교
 

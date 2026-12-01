@@ -212,4 +212,4 @@ toc_max_heading_level: 2
 - [조건부 액세스](../security/conditional-access)
 - [Zero Trust 참조 아키텍처](../security/zero-trust-framework)
 - [Microsoft 365 보안](../search/microsoft-365-security)
-- [문의와 자료 요청](../contact)
+- [문의와 자료 요청(Contact and Asset Request)](../contact)

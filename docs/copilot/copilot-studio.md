@@ -97,8 +97,8 @@ Copilot Studio는 챗봇 제작 도구로도 쓰이지만, 기업 규모의 에�
     </div>
     <div aria-label="Copilot Studio 관련 페이지" className="kc-topic-hero__actions">
       <a href="/knowledge/copilot/copilot-studio-2026-platform-update" className="kc-topic-button kc-topic-button--primary">2026 플랫폼 업데이트</a>
-      <a href="/knowledge/copilot/agent-factory-operating-model" className="kc-topic-button">Agent Factory</a>
-      <a href="/knowledge/copilot/multi-agent-framework" className="kc-topic-button">Multi-Agent Framework</a>
+      <a href="/knowledge/copilot/agent-factory-operating-model" className="kc-topic-button">에이전트 팩토리</a>
+      <a href="/knowledge/copilot/multi-agent-framework" className="kc-topic-button">다중 에이전트 프레임워크</a>
     </div>
   </div>
   <div aria-label="Copilot Studio 운영 모델 그림" className="kc-factory-panel">

@@ -240,7 +240,7 @@ hide_title: true
   </div>
 </div>
 
-시작하기: [문의 및 자료 요청](/knowledge/contact)
+시작하기: [문의 및 자료 요청(Contact and Asset Request)](/knowledge/contact)
 
 ## 품질 기준 {/* #quality-standard */}
 

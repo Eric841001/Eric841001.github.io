@@ -1,65 +1,72 @@
 ---
 id: intune-deployment-playbook
 title: "Microsoft Intune 배포 플레이북"
-description: "Microsoft Intune Deployment Playbook - Microsoft Intune provides a cloud native endpoint management platform for securing and managing corporate devices."
+description: "Windows, macOS, iOS, Android 기기에 Intune을 배포하는 단계별 플레이북입니다. 진단, 등록·준수·구성 설계, 파일럿, 단계별 배포, 운영 인계와 최신 서비스 변경을 다룹니다."
 sidebar_label: "Intune 배포"
 toc_max_heading_level: 2
 ---
 
 # Microsoft Intune 배포 플레이북
 
-<section aria-label="Intune deployment playbook hero" className="kc-topic-hero">
+<ReadingControls />
+
+<section aria-label="Intune 배포 플레이북 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Endpoint Modernization Playbook</span>
-    <h2>Deploy Intune as an operating model, not only a device tool</h2>
-    <p>Successful Intune deployment connects enrollment, compliance, configuration, application delivery, update rings, Defender signals, Conditional Access and support handover into one repeatable endpoint management program.</p>
-    <div aria-label="Intune deployment signals" className="kc-hero-signal-row">
-      <span>Enroll</span>
-      <span>Comply</span>
-      <span>Secure</span>
-      <span>Operate</span>
+    <span className="kc-topic-hero__eyebrow">엔드포인트 현대화 플레이북</span>
+    <h2>Intune 배포를 엔드포인트 운영 모델로 설계합니다</h2>
+    <p>Intune 배포는 등록, 준수, 구성, 앱 배포, 업데이트 링, Defender 신호, Conditional Access, 지원 인계를 하나의 반복 가능한 엔드포인트 관리 프로그램으로 연결해야 성공합니다.</p>
+    <div aria-label="Intune 배포 주요 단계" className="kc-hero-signal-row">
+      <span>등록</span>
+      <span>준수</span>
+      <span>보안</span>
+      <span>운영</span>
     </div>
-    <div aria-label="Intune related pages" className="kc-topic-hero__actions">
+    <div aria-label="Intune 관련 페이지" className="kc-topic-hero__actions">
       <a href="/knowledge/security/conditional-access" className="kc-topic-button kc-topic-button--primary">Conditional Access</a>
       <a href="/knowledge/security/zero-trust-framework" className="kc-topic-button">Zero Trust</a>
-      <a href="/knowledge/security/security-architecture" className="kc-topic-button">Security Architecture</a>
+      <a href="/knowledge/security/security-architecture" className="kc-topic-button">보안 아키텍처</a>
     </div>
   </div>
-  <div aria-label="Intune deployment operating model" className="kc-factory-panel">
+  <div aria-label="Intune 배포 운영 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Deployment Control Tower</span>
-      <strong>From inventory to managed endpoint operations</strong>
+      <span>배포 관제 체계</span>
+      <strong>자산 파악에서 관리되는 엔드포인트 운영까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#assessment-phase" className="kc-factory-card">
         <small>01</small>
-        <strong>Assess</strong>
-        <span>Identity, devices, BYOD, apps, security posture and support readiness.</span>
+        <strong>진단</strong>
+        <span>ID, 기기, BYOD, 앱, 보안 상태, 지원 준비 상태.</span>
       </a>
       <a href="#architecture-design" className="kc-factory-card">
         <small>02</small>
-        <strong>Design</strong>
-        <span>Enrollment, compliance, configuration, apps, updates and baselines.</span>
+        <strong>설계</strong>
+        <span>등록, 준수, 구성, 앱, 업데이트, 보안 기준.</span>
       </a>
       <a href="#pilot-deployment" className="kc-factory-card">
         <small>03</small>
-        <strong>Pilot</strong>
-        <span>Validate user experience, device health, policy impact and app delivery.</span>
+        <strong>파일럿</strong>
+        <span>사용자 경험, 기기 상태, 정책 영향, 앱 배포를 확인합니다.</span>
       </a>
       <a href="#operational-handover" className="kc-factory-card">
         <small>04</small>
-        <strong>Operate</strong>
-        <span>Runbooks, ownership, reporting, exception handling and improvement loop.</span>
+        <strong>운영</strong>
+        <span>런북, 담당, 보고, 예외 처리, 개선 순환.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Deployment rule</strong>
-      <span>Do not enforce strict compliance before enrollment, application readiness and support processes are validated with pilot users.</span>
+      <strong>배포 원칙</strong>
+      <span>파일럿 사용자로 등록, 앱 준비 상태, 지원 절차를 확인하기 전에는 엄격한 준수 정책을 강제하지 않습니다.</span>
     </div>
   </div>
 </section>
 
+<ReadingSection open>
+<ReadingSummary>
+
 ## Intune 2611 배포 전 확인할 변경 {/* #intune-2611-changes */}
+
+</ReadingSummary>
 
 11월 16일 주간의 서비스 릴리스 2611에 다음 변경이 추가됐습니다. [공식 변경 목록](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-november-16-2026-service-release-2611)에서 사용하는 기능부터 확인하세요. 순차 배포되므로 관리 화면에 아직 보이지 않을 수 있습니다.
 
@@ -95,7 +102,14 @@ Intune Customer Success 블로그(2026-11-23)에 따르면, **2027년 초**부�
 
 근거: [Intune 11월 16일 주간 변경(2611)](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-november-16-2026-service-release-2611), [macOS 정책 갱신 주기](https://learn.microsoft.com/en-us/intune/device-configuration/troubleshoot-device-profiles#policy-refresh-intervals), [PowerShell 스크립트 할당](https://learn.microsoft.com/en-us/intune/device-management/tools/run-powershell-scripts-windows), [Windows 서버 등록 차단 해제](https://learn.microsoft.com/en-us/intune/device-enrollment/restrictions#blocking-server-devices), [CIS 감사 기준](https://learn.microsoft.com/en-us/intune/device-security/security-baselines/cis-audit-baseline), [개발 중 기능 — JIT 등록](https://learn.microsoft.com/en-us/intune/whats-new/in-development#just-in-time-registration-automatically-enabled-for-eligible-iosipados-tenants-), [개발 중 기능 — macOS 최소 버전](https://learn.microsoft.com/en-us/intune/whats-new/in-development#updated-minimum-supported-version-for-macos).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 2026년 10월 변경 사항
+
+</ReadingSummary>
 
 10월에는 보안 기준, Apple 앱 할당, Windows 원격 지원과 Android eSIM 관리에 변경이 있습니다. [Intune 공식 변경 기록](https://learn.microsoft.com/en-us/intune/whats-new/)에서 사용하는 기능의 적용 조건을 확인하고 배포 계획에 반영하세요.
 
@@ -105,7 +119,14 @@ Intune Customer Success 블로그(2026-11-23)에 따르면, **2027년 초**부�
 
 Intune 서비스 변경은 순차 배포됩니다. 발표 날짜만으로 모든 테넌트에 기능이 적용됐다고 판단하지 말고 실제 관리 화면과 시험 기기에서 확인하세요.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## Intune 2610 배포 전 확인할 변경 {/* #intune-2610-changes */}
+
+</ReadingSummary>
 
 10월 26일 주간의 서비스 릴리스 2610에는 다음 변경이 추가됐습니다. [공식 변경 목록](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-october-26-2026-service-release-2610)을 기준으로 사용하는 기능부터 점검하세요.
 
@@ -126,7 +147,14 @@ Intune 서비스 변경은 순차 배포됩니다. 발표 날짜만으로 모든
 
 Scoped permissions의 정식 제공 항목은 11월 2일 개정된 2610 변경 목록에서 빠졌습니다. [세부 문서](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/scope-tags#permission-behavior-across-role-assignments)에서는 선택형 공개 미리 보기로 안내합니다. 자동 활성화됐다고 가정하지 말고 `Tenant administration > Roles > Settings`에서 실제 상태를 확인하세요. 활성화하면 서로 다른 범위 태그의 권한을 합치지 않고 각각 적용합니다. 되돌릴 수 없는 전환이므로 Permissions Assessment Report로 관리자별 권한 변화를 먼저 확인하세요.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## Android Enterprise eSIM 일괄 관리 {/* #android-esim-bulk-actions */}
+
+</ReadingSummary>
 
 10월 26일 주간 변경 기록에 회사 소유 Android Enterprise 기기의 eSIM 일괄 관리가 추가됐습니다.
 
@@ -139,7 +167,14 @@ Scoped permissions의 정식 제공 항목은 11월 2일 개정된 2610 변경 �
 
 근거: [Intune 10월 26일 주간 변경](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-october-26-2026), [eSIM 지원 조건과 일괄 활성화](https://learn.microsoft.com/en-us/intune/device-management/actions/update-cellular-data-plan#activate-esims-on-multiple-android-enterprise-devices), [일괄 초기화와 eSIM 유지 조건](https://learn.microsoft.com/en-us/intune/device-management/actions/wipe#wipe-multiple-android-enterprise-devices).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## Windows 지원 종료 일정 — 2027년 1월 {/* #windows-lifecycle-2027 */}
+
+</ReadingSummary>
 
 Intune으로 관리하는 기기 중 아래 버전이 남아 있으면 업데이트 링과 준수 정책에서 따로 관리해야 합니다.
 
@@ -158,395 +193,489 @@ Intune으로 관리하는 기기 중 아래 버전이 남아 있으면 업데이
 
 출처: [2027년 지원 종료 제품](https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2027), [Windows 10 Enterprise LTSC 2021 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-10-enterprise-ltsc-2021), [Windows 10 IoT Enterprise LTSC 2021 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-10-iot-enterprise-ltsc-2021), [Windows Server 2016 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016), [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 핵심 요약 {/* #executive-summary */}
 
-Microsoft Intune provides a cloud-native endpoint management platform for securing and managing corporate devices.
+</ReadingSummary>
 
-This playbook defines the assessment, design, implementation and operational activities required for successful Intune deployment across Windows, macOS, iOS and Android devices.
+Microsoft Intune은 회사 기기를 보호하고 관리하는 클라우드 기반 엔드포인트 관리 플랫폼입니다.
 
-The objective is to establish a secure and manageable endpoint environment aligned with Zero Trust principles.
+이 플레이북은 Windows, macOS, iOS, Android 기기에 Intune을 배포할 때 필요한 진단, 설계, 구현, 운영 활동을 정리합니다.
 
----
+목표는 Zero Trust 원칙에 맞춰 안전하고 관리 가능한 엔드포인트 환경을 만드는 것입니다.
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 배포 목표 {/* #deployment-objectives */}
 
-The deployment should achieve:
+</ReadingSummary>
 
-- Centralized endpoint management
-- Device compliance evaluation and Conditional Access integration
-- Secure access control
-- Automated device provisioning
-- Application lifecycle management
-- Endpoint security integration
-- Operational efficiency
+배포로 달성할 목표는 다음과 같습니다.
 
----
+- 엔드포인트 중앙 관리
+- 기기 준수 평가와 Conditional Access 연동
+- 안전한 접근 통제
+- 기기 프로비저닝 자동화
+- 앱 수명 주기 관리
+- 엔드포인트 보안 연동
+- 운영 효율화
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 배포 프레임워크 {/* #deployment-framework */}
 
-<div aria-label="Intune deployment framework" className="kc-journey-map">
+</ReadingSummary>
+
+<div aria-label="Intune 배포 프레임워크" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Deployment Framework</span>
-    <strong>Assessment to operational handover</strong>
+    <span>배포 프레임워크</span>
+    <strong>진단에서 운영 인계까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Assessment</strong>
-      <span>Identity, devices, security, BYOD, app inventory and business constraints.</span>
+      <strong>진단</strong>
+      <span>ID, 기기, 보안, BYOD, 앱 목록, 업무상 제약.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Design</strong>
-      <span>Enrollment, compliance, configuration profiles, apps and update rings.</span>
+      <strong>설계</strong>
+      <span>등록, 준수, 구성 프로필, 앱, 업데이트 링.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Pilot</strong>
-      <span>Representative users, validation checklist, issue log and support route.</span>
+      <strong>파일럿</strong>
+      <span>대표 사용자, 확인 체크리스트, 이슈 기록, 지원 경로.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Rollout</strong>
-      <span>Production waves, communications, monitoring and exception handling.</span>
+      <strong>배포</strong>
+      <span>운영 환경 웨이브, 사용자 안내, 모니터링, 예외 처리.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Handover</strong>
-      <span>Runbook, owners, reporting cadence and continuous improvement backlog.</span>
+      <strong>인계</strong>
+      <span>런북, 담당자, 보고 주기, 지속적 개선 백로그.</span>
     </div>
   </div>
 </div>
 
----
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 진단 단계 {/* #assessment-phase */}
 
+</ReadingSummary>
+
 ### ID 검토 {/* #identity-review */}
 
-Review:
+검토 항목:
 
 - Microsoft Entra ID
-- Hybrid Identity
+- 하이브리드 ID
 - Conditional Access
 - MFA
-- Device Join Strategy
+- 기기 조인 전략
 
 ---
 
 ### 기기 검토 {/* #device-review */}
 
-Review:
+검토 항목:
 
-- Windows devices
-- macOS devices
-- Mobile devices
-- BYOD requirements
-- Shared device requirements
+- Windows 기기
+- macOS 기기
+- 모바일 기기
+- BYOD 요구 사항
+- 공용 기기 요구 사항
 
 ---
 
 ### 보안 검토 {/* #security-review */}
 
-Review:
+검토 항목:
 
-- Endpoint protection
-- Defender deployment
-- Compliance requirements
-- Data protection requirements
+- 엔드포인트 보호
+- Defender 배포
+- 준수 요구 사항
+- 데이터 보호 요구 사항
 
----
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 아키텍처 설계 {/* #architecture-design */}
 
+</ReadingSummary>
+
 ### 기기 등록 {/* #device-enrollment */}
 
-Microsoft Entra join describes device identity; Intune enrollment establishes device management. Joining Entra ID alone does not prove successful MDM enrollment. Use the [Windows enrollment guide](https://learn.microsoft.com/en-us/intune/device-enrollment/windows/guide) to choose and validate the management path.
+Microsoft Entra join은 기기 ID를 나타내고, Intune 등록은 기기 관리를 시작하는 단계입니다. Entra ID에 조인했다는 사실만으로 MDM 등록이 성공했다고 볼 수 없습니다. [Windows 등록 가이드](https://learn.microsoft.com/en-us/intune/device-enrollment/windows/guide)를 참고해 관리 경로를 고르고 검증하세요.
 
-| Enrollment path | Scenario and prerequisites |
+| 등록 경로 | 시나리오와 사전 요구 사항 |
 |---|---|
-| Automatic MDM enrollment | Eligible users and configured MDM scope; commonly combined with Entra join |
-| Group Policy enrollment | Eligible AD domain-joined devices with the required Entra hybrid join and MDM configuration |
-| Windows Autopilot | Supported corporate provisioning scenarios; verify mode, identity and enrollment requirements |
-| User-driven BYOD enrollment | Personal devices allowed by the organization's enrollment restrictions |
-| Co-management | Configuration Manager and Intune management with planned workload ownership |
+| 자동 MDM 등록 | 자격이 있는 사용자와 구성된 MDM 범위가 필요합니다. 흔히 Entra join과 함께 사용합니다 |
+| 그룹 정책 등록 | 필요한 Entra hybrid join과 MDM 설정을 갖춘, 자격이 있는 AD 도메인 가입 기기 |
+| Windows Autopilot | 지원되는 회사 기기 프로비저닝 시나리오. 모드, ID, 등록 요구 사항을 확인합니다 |
+| 사용자 주도 BYOD 등록 | 조직의 등록 제한에서 허용한 개인 기기 |
+| 공동 관리(Co-management) | 워크로드 담당을 계획한 상태에서 Configuration Manager와 Intune으로 함께 관리 |
 
 ---
 
 ### 기기 관리 모델 {/* #device-management-model */}
 
-<div aria-label="Intune device management model" className="kc-journey-map">
+<div aria-label="Intune 기기 관리 모델" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Device Management Model</span>
-    <strong>Identity-driven endpoint control plane</strong>
+    <span>기기 관리 모델</span>
+    <strong>ID 중심의 엔드포인트 통제 계층</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
       <strong>Entra ID</strong>
-      <span>Users, groups, device identity, join type and Conditional Access targeting.</span>
+      <span>사용자, 그룹, 기기 ID, 조인 유형, Conditional Access 대상 지정.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
       <strong>Intune</strong>
-      <span>Endpoint management plane for enrollment, policy, apps and reporting.</span>
+      <span>등록, 정책, 앱, 보고를 담당하는 엔드포인트 관리 계층.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Compliance</strong>
-      <span>Device health, OS version, encryption, jailbreak/root and access readiness.</span>
+      <strong>준수</strong>
+      <span>기기 상태, OS 버전, 암호화, 탈옥·루팅 여부, 접근 준비 상태.</span>
     </div>
     <div className="kc-journey-node">
       <small>04</small>
-      <strong>Configuration</strong>
-      <span>Platform settings, restrictions, security baselines and user experience controls.</span>
+      <strong>구성</strong>
+      <span>플랫폼 설정, 제한, 보안 기준, 사용자 경험 통제.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>05</small>
-      <strong>Security</strong>
-      <span>Defender, attack surface reduction, updates, app protection and risk signals.</span>
+      <strong>보안</strong>
+      <span>Defender, 공격 표면 축소, 업데이트, 앱 보호, 위험 신호.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>06</small>
-      <strong>Operate</strong>
-      <span>Dashboards, tickets, exceptions, app lifecycle and policy improvement.</span>
+      <strong>운영</strong>
+      <span>대시보드, 티켓, 예외, 앱 수명 주기, 정책 개선.</span>
     </div>
   </div>
 </div>
 
----
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 준수 정책 설계 {/* #compliance-policy-design */}
 
-Recommended controls:
+</ReadingSummary>
+
+권장 통제:
 
 ### Windows {/* #windows */}
 
-- BitLocker enabled
-- Antivirus enabled
-- Firewall enabled
-- Minimum OS version
-- Secure Boot enabled
+- BitLocker 사용
+- 바이러스 백신 사용
+- 방화벽 사용
+- 최소 OS 버전
+- 보안 부팅(Secure Boot) 사용
 
 ### 모바일 기기 {/* #mobile-devices */}
 
-- Device encryption
-- Screen lock
-- Minimum OS version
-- Jailbreak detection
+- 기기 암호화
+- 화면 잠금
+- 최소 OS 버전
+- 탈옥 탐지
 
----
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 구성 프로필 설계 {/* #configuration-profile-design */}
 
-Recommended baseline:
+</ReadingSummary>
+
+권장 기준:
 
 ### Windows {/* #windows-1 */}
 
-- Password policy
-- Browser configuration
-- Device restrictions
-- OneDrive configuration
-- Office application settings
+- 암호 정책
+- 브라우저 구성
+- 기기 제한
+- OneDrive 구성
+- Office 앱 설정
 
 ### macOS {/* #macos */}
 
-- Password requirements
-- Device restrictions
-- Security controls
+- 암호 요구 사항
+- 기기 제한
+- 보안 통제
 
----
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## Windows Update for Business {/* #windows-update-for-business */}
 
-Recommended settings:
+</ReadingSummary>
 
-| Setting | Recommendation |
+권장 설정:
+
+| 설정 | 권장 사항 |
 |---|---|
-| Feature Updates | Controlled deployment |
-| Quality Updates | Monthly deployment |
-| Ring Strategy | Pilot → Broad Rollout |
-| Deferral Policy | Defined by business requirement |
+| 기능 업데이트 | 통제된 배포 |
+| 품질 업데이트 | 매월 배포 |
+| 링 전략 | 파일럿 → 전체 배포 |
+| 연기 정책 | 업무 요구 사항에 따라 정의 |
 
----
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 앱 배포 {/* #application-deployment */}
 
-Deployment categories:
+</ReadingSummary>
+
+배포 분류:
 
 ### 필수 앱 {/* #required-applications */}
 
-Examples:
+예시:
 
 - Microsoft 365 Apps
 - Teams
 - OneDrive
-- Security agents
+- 보안 에이전트
 
 ---
 
 ### 선택 설치 앱 {/* #available-applications */}
 
-Examples:
+예시:
 
 - Power BI Desktop
 - Visio
 - Project
 
----
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 보안 연동 {/* #security-integration */}
 
+</ReadingSummary>
+
 ### Microsoft Defender {/* #microsoft-defender */}
 
-Integrate:
+연동 항목:
 
 - Defender for Endpoint
-- Device Risk Signals
-- Compliance Policies
+- 기기 위험 신호
+- 준수 정책
 
 ---
 
 ### Conditional Access {/* #conditional-access */}
 
-Example:
+예시:
 
-<div aria-label="Intune Conditional Access signal flow" className="kc-journey-map">
+<div aria-label="Intune Conditional Access 신호 흐름" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Conditional Access Signal Flow</span>
-    <strong>Access should depend on trusted user, device and session context</strong>
+    <span>Conditional Access 신호 흐름</span>
+    <strong>접근 허용은 신뢰할 수 있는 사용자, 기기, 세션 정보에 따라 결정해야 합니다</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>User</strong>
-      <span>Entra ID user, group, role and authentication strength.</span>
+      <strong>사용자</strong>
+      <span>Entra ID 사용자, 그룹, 역할, 인증 강도.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Device</strong>
-      <span>Compliant, encrypted, managed and healthy endpoint state.</span>
+      <strong>기기</strong>
+      <span>준수, 암호화, 관리, 정상 상태의 엔드포인트.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Session</strong>
-      <span>Location, app, risk, network and sign-in context.</span>
+      <strong>세션</strong>
+      <span>위치, 앱, 위험, 네트워크, 로그인 정보.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Policy</strong>
-      <span>Conditional Access combines signals and enforces grant/session controls.</span>
+      <strong>정책</strong>
+      <span>Conditional Access가 신호를 종합해 허용·세션 통제를 적용합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Access</strong>
-      <span>Grant, block, require MFA, require compliant device or limit session.</span>
+      <strong>접근</strong>
+      <span>허용, 차단, MFA 요구, 준수 기기 요구, 세션 제한.</span>
     </div>
   </div>
 </div>
 
----
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 파일럿 배포 {/* #pilot-deployment */}
 
-Author-proposed pilot sizes for planning; these are not Microsoft requirements. Include representative device types, applications and support scenarios:
+</ReadingSummary>
 
-| User Population | Pilot Users |
+아래 파일럿 규모는 작성자가 계획 수립용으로 제안하는 값이며 Microsoft 요구 사항이 아닙니다. 대표적인 기기 유형, 앱, 지원 시나리오를 포함하세요.
+
+| 사용자 규모 | 파일럿 사용자 |
 |---|---|
 | 100 | 10 |
 | 500 | 25 |
 | 1,000 | 50 |
 | 5,000+ | 100+ |
 
-Pilot validation:
+파일럿에서 확인할 항목:
 
-- Enrollment success
-- Application deployment
-- Policy enforcement
-- User experience
-- Security validation
+- 등록 성공
+- 앱 배포
+- 정책 적용
+- 사용자 경험
+- 보안 검증
 
----
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 운영 환경 배포 {/* #production-rollout */}
 
-Recommended approach:
+</ReadingSummary>
+
+권장 방식:
 
 ### 1차 웨이브 {/* #wave-1 */}
 
-IT Team
+IT 팀
 
 ### 2차 웨이브 {/* #wave-2 */}
 
-Business Champions
+현업 챔피언
 
 ### 3차 웨이브 {/* #wave-3 */}
 
-General Users
+일반 사용자
 
 ### 4차 웨이브 {/* #wave-4 */}
 
-Remaining Population
+나머지 사용자
 
----
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 운영 인계 {/* #operational-handover */}
 
-Deliverables:
+</ReadingSummary>
 
-- Configuration documentation
-- Policy documentation
-- Application catalog
-- Support procedures
-- Administrative training
+산출물:
 
----
+- 구성 문서
+- 정책 문서
+- 앱 카탈로그
+- 지원 절차
+- 관리자 교육
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## KPI 프레임워크 {/* #kpi-framework */}
 
-| Area | KPI |
-|---|---|
-| Enrollment | Managed devices |
-| Compliance | Compliant device percentage |
-| Security | Device risk score |
-| Updates | Update compliance |
-| Applications | Deployment success rate |
-| Operations | Ticket reduction |
+</ReadingSummary>
 
----
+| 영역 | KPI |
+|---|---|
+| 등록 | 관리 기기 수 |
+| 준수 | 준수 기기 비율 |
+| 보안 | 기기 위험 점수 |
+| 업데이트 | 업데이트 준수율 |
+| 앱 | 배포 성공률 |
+| 운영 | 티켓 감소 |
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 주요 위험 {/* #common-risks */}
 
-| Risk | Impact | Mitigation |
-|---|---|---|
-| Enrollment failure | Deployment delay | Pilot validation |
-| Legacy application issues | User disruption | Application testing |
-| Weak compliance policies | Security exposure | Baseline standards |
-| Incomplete inventory | Planning issues | Discovery assessment |
-| User resistance | Adoption delay | Communication and training |
+</ReadingSummary>
 
----
+| 위험 | 영향 | 완화 조치 |
+|---|---|---|
+| 등록 실패 | 배포 지연 | 파일럿 검증 |
+| 레거시 앱 문제 | 사용자 업무 중단 | 앱 테스트 |
+| 약한 준수 정책 | 보안 노출 | 기준 표준 수립 |
+| 불완전한 자산 목록 | 계획 차질 | 사전 조사 진단 |
+| 사용자 저항 | 도입 지연 | 사용자 안내와 교육 |
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 운영 교훈 {/* #lessons-learned */}
 
-- Device inventory is critical
-- Pilot deployment reduces rollout risk
-- Compliance policies should start simple
-- Test critical applications before expanding enrollment
-- Conditional Access should be introduced gradually
-- Verify support staff can perform the documented recovery and escalation steps
+</ReadingSummary>
 
----
+- 기기 자산 목록이 가장 중요합니다
+- 파일럿 배포로 전체 배포 위험을 줄입니다
+- 준수 정책은 단순하게 시작합니다
+- 등록 범위를 넓히기 전에 핵심 앱을 테스트합니다
+- Conditional Access는 단계적으로 도입합니다
+- 지원 담당자가 문서화된 복구·에스컬레이션 절차를 실제로 수행할 수 있는지 확인합니다
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 참고 자료 {/* #references */}
 
-- Microsoft Intune Documentation
+</ReadingSummary>
+
+- Microsoft Intune 문서
 - Microsoft Learn
-- Microsoft Entra Documentation
-- Microsoft Defender Documentation
+- Microsoft Entra 문서
+- Microsoft Defender 문서
 - Microsoft Security Adoption Framework
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 검색 키워드
+
+</ReadingSummary>
 
 - Microsoft 365 playbook
 - Copilot readiness playbook
@@ -555,7 +684,19 @@ Deliverables:
 - change management playbook
 - Microsoft 365 구축 방법론
 - Copilot 도입 방법론
+- Intune deployment playbook
+- Intune 배포 플레이북
+- 엔드포인트 관리
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
+</ReadingSummary>
+
 <BriefingCTA />
+
+</ReadingSection>
