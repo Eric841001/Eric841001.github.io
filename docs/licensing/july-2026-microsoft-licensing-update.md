@@ -102,6 +102,8 @@ Microsoft는 해당 Defender·Intune 기능의 상용 배포 완료 일정을 20
 - **고객 조건:** 기존 좌석 중 Office 365 E3 비율이 50% 미만이고 Microsoft 365 비율이 5% 미만이어야 합니다. 2026년에 Office 365 좌석을 갱신한 고객은 제외됩니다.
 - **할인 기준:** 30%는 **파트너 순가격(net partner price)** 기준입니다. 공개 정가에 일괄 적용하거나 고객 견적이 반드시 30% 낮아진다고 계산하지 마세요.
 
+- **대상 고객 찾기:** 2026년 12월 1일부터 이 프로모션이 Cloud Ascent에 통합되어, 파트너는 Cloud Ascent에서 적격 고객을 확인할 수 있습니다.
+
 [Microsoft의 E3 프로모션 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-october#introducing-a-30-promotional-offer-on-microsoft-365-e3)와 파트너 프로모션 자료로 고객 자격·주문 조건을 확인한 뒤 견적을 받으세요. E5·E7과 비교할 때도 정가 비교와 프로모션 견적을 구분해야 합니다.
 
 ## 11월 Copilot Chat fair-use 제한 {/* #copilot-chat-fair-use-november-9 */}
@@ -118,12 +120,23 @@ Microsoft는 Microsoft 365 Copilot 라이선스가 없는 상용 테넌트 사�
 
 2026년 10월 공지의 구매 조건과 11월 3일에 정정된 사용량 과금 일정을 구분하세요.
 
-- **구매 조건:** 12월 1일부터 적격 기본 구독을 먼저 구매하지 않아도 주문할 수 있는 새 Copilot·Copilot Business 상품이 제공될 예정입니다. 이것이 모든 Office 앱·서비스의 사용 권한을 포함한다는 뜻은 아닙니다.
-- **기존 구독:** 현재 적격 기본 구독을 요구하는 상품에는 `(add-on)`이 붙습니다. 기존 구독은 계속 갱신·수량 조정할 수 있으며 새 상품이 나온다는 이유로 사용자 라이선스를 재할당할 필요는 없습니다. 자동화는 상품명보다 제품·SKU ID를 기준으로 확인하세요.
+- **구매 조건(12월 1일 시행 공지):** Partner Center 10월 공지에 따라 2026년 12월 1일부터 적격 기본 구독을 먼저 구매하지 않아도 주문할 수 있는 새 Copilot·Copilot Business 상품이 제공되고, 신규 구매는 이 새 상품으로 바뀝니다. 새 상품은 별도의 제품·SKU ID를 가집니다. 이것이 모든 Office 앱·서비스의 사용 권한을 포함한다는 뜻은 아닙니다. 12월 1일 기준 [Copilot 라이선스 옵션 문서](https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options)는 아직 기존 add-on 기준으로 설명하므로, 견적 전에 가격 목록에서 실제 상품명과 SKU를 확인하세요.
+- **기존 구독:** 적격 기본 구독을 요구하는 기존 상품에는 `(add-on)`이 붙었고, CSP에서는 12월 1일 판매가 종료됩니다. 판매 종료는 지원 종료가 아니므로 기존 구독은 계속 갱신·수량 조정할 수 있으며 새 상품이 나온다는 이유로 사용자 라이선스를 재할당할 필요는 없습니다. 자동화는 상품명보다 제품·SKU ID를 기준으로 확인하세요.
 - **CSP 과금:** 신규 Copilot Business 상품의 사용량 과금 기본 활성화는 12월 1일이 아니라 <strong>Microsoft FY27 Q3(2027년 1~3월)</strong>에 시작될 예정입니다. 신규 구매가 있는 테넌트의 기존 Copilot Business 구독에도 기본 활성화되며, 한국을 포함한 모든 시장이 대상입니다. 사용자당 월 4,000 Copilot Credits는 무료 제공량이 아닌 조정 가능한 기본 지출 한도이며, 실제 사용량이 청구됩니다.
 - **샌드박스:** Partner Center 샌드박스의 기존 11월 2일 제공 일정은 연기됐습니다. 새 날짜는 아직 발표되지 않았으므로 후속 준비 안내를 확인하세요.
 
 출처: [Partner Center 10월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-october#copilot-offers-and-name-updates), [Partner Center 11월 정정](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#availability-update-updates-to-usage-based-billing-for-new-microsoft-365-copilot-business-licenses-and-partner-center-sandbox-environments). 구매 전 현재 가격 목록·SKU·지역 조건을 다시 확인하세요.
+
+## 11월 25일 발표된 CSP 체험·프로모션 변경 {/* #november-2026-csp-offers */}
+
+Partner Center의 2026년 11월 25일 공지(Ignite recap: AI Business Solutions)에 다음 변경이 포함됐습니다. 모두 CSP 파트너 대상 조건이므로 고객 견적 전에 파트너 프로모션 자료로 자격을 확인하세요.
+
+- **Copilot in 30 체험 연장:** 체험 제공 기간이 **2027년 3월 31일**까지 연장됐습니다. 2026년 12월 1일부터는 새 체험 제품·SKU ID `CFQ7TTBZWGG1:0008`로 주문해야 하므로, 주문 자동화나 견적 도구에 기존 ID가 남아 있지 않은지 확인하세요.
+- **Microsoft 365 E7 AI Activation Offer:** 2027년 3월 31일까지 새 CSP 구독으로 E7 라이선스 300개 이상을 구매한 적격 고객은 6개월 동안 사용할 수 있는 7,500달러 상당의 Copilot Credits를 추가 비용 없이 받습니다. 아래 E7 크레딧 프로모션(Copilot Studio 용량 팩 조건)과는 다른 행사이므로 두 조건을 따로 확인하세요.
+- **파트너 혜택:** Partner Launch Benefits와 Partner Success Core Benefits에 Microsoft 365 Copilot Business가 추가 비용 없이 포함됩니다.
+- **Business Central + Copilot Business 묶음 상품:** 2027년 1월 1일부터 제공됩니다. 대상 좌석 수, 가격과 기본 구독 요구 여부는 11월 5일 공지와 12월 가격 목록에서 확인하세요.
+
+출처: [Partner Center 2026년 11월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november).
 
 ## E7 크레딧 프로모션과 AI Builder 갱신
 

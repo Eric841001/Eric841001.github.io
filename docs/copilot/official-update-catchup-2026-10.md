@@ -7,10 +7,11 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 
 # Copilot 기능·배포 변경 — 2026년 10~11월
 
-2026년 10월부터 11월 22일까지 확인한 공식 발표와 시행 예정 변경을 정리했습니다. 모든 테넌트에서 즉시 사용할 수 있다는 의미는 아닙니다. 대상 앱·플랫폼, 라이선스, 지역, 단계적 배포 여부는 연결된 원문과 실제 테넌트에서 확인하세요.
+2026년 10월부터 11월 22일까지 확인한 공식 발표와 시행 예정 변경을 정리하고, 12월 1일에 11월 월간 업데이트와 12월 1일 구매 조건 변경을 다시 확인해 반영했습니다. 모든 테넌트에서 즉시 사용할 수 있다는 의미는 아닙니다. 대상 앱·플랫폼, 라이선스, 지역, 단계적 배포 여부는 연결된 원문과 실제 테넌트에서 확인하세요.
 
 ## 주요 변경 사항 {/* #이번-확인의-핵심-변경 */}
 
+- [11월 24일 Microsoft Copilot 11월 월간 업데이트](#november-2026-monthly-update) · Workspaces 메모리, Cowork GCC, Teams 순차 통역 과금, 관리자 주도 온보딩 일정
 - [11월 20일 GPT-6.2 Sol·Astra 배포](#gpt-6-2-sol-astra) · 앱별 eligible users와 Frontier 범위, OpenAI 하위처리자·지역 조건 구분
 - [11월 18일 Work IQ 메모리 확대](#work-iq-memory-personalization) · 메모리 인용 GA와 앱·이메일·MCP 순차 배포, 현재 관리 문서의 Preview·보존 제한 구분
 - [11월 17일 모델 변경 평가](#copilot-agent-kit-model-assessment) · Copilot Agent Kit Preview의 테스트 엔진·게시 동작·크레딧 조건
@@ -35,6 +36,22 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 - [고객 대화형 Harness](#customer-conversation-harness) · 10월 Preview → 11월 18일 GA
 - [10월 21일 Cowork 플러그인](#cowork-role-skills) · 기능별 순차 배포
 
+## 11월 24일 Microsoft Copilot 11월 월간 업데이트 {/* #november-2026-monthly-update */}
+
+Microsoft의 [What's New in Microsoft Copilot — November 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395)(게시 2026-11-24)에서 운영에 영향을 주는 항목입니다. Microsoft는 이 글의 날짜가 **잠정이며 바뀔 수 있다**고 밝혔습니다.
+
+| 항목 | 발표 상태 | 적용 전 확인 |
+|---|---|---|
+| Workspaces의 Work IQ 메모리 | 11월 Frontier, 12월 전 세계 | [11월 18일 메모리 확대](#work-iq-memory-personalization)의 GA 순차 배포 범위와 구분해 대표 사용자 화면을 확인합니다. |
+| Workspaces 추천 | 11월 Frontier, 12월 전 세계 | Copilot이 관련 Workspaces를 추천합니다. 추천 대상은 사용자가 접근할 수 있는 Workspaces라는 점을 확인하고 권한 정리를 먼저 점검합니다. |
+| Cowork 정부 클라우드 | 11월 GCC 배포, 12월 GCC-High 예정 | 정부 클라우드 테넌트는 상용 클라우드와 제공 시점이 다르므로 테넌트 유형별로 확인합니다. |
+| Teams 순차 통역 | 11월 배포 | 지출 정책을 설정한 뒤 회의 주최자에게 Copilot Credits 사용량으로 과금됩니다. 정책을 켜기 전에 사용 부서와 월 한도를 정합니다. |
+| Microsoft 365 Insights Agent | 11월 배포 | 에이전트 도입·참여도와 사용자 피드백을 확인합니다. [Insights Agent V2](#insights-agent-v2)의 피드백 공유 설정과 조회 권한을 함께 검토합니다. |
+| 관리자 주도 Copilot 온보딩 | 12월 Frontier, 2027년 1월 전 세계 | 1월 전 세계 배포 전에 사용자 안내 문구와 담당자를 정해 둡니다. |
+| OneNote의 Copilot 기능 | 11월 Frontier | Frontier 등록 사용자에게만 먼저 표시됩니다. |
+| PowerPoint의 근거 자료 확대 | 11월 배포 | 메일·회의·Teams 채팅·사람을 근거로 쓸 수 있습니다. 슬라이드에 들어간 내용의 원본 권한과 외부 공유 여부를 발표 전에 검토하게 합니다. |
+| HR Documents & Policies 플러그인 | 11월 배포 | Cowork와 Word에서 사용합니다. 인사 규정의 최신본이 어느 사이트에 있는지 정하고, 답변을 공식 규정으로 확정하기 전에 인사 담당자가 확인하게 합니다. |
+
 ## 11월 20일 GPT-6.2 Sol·Astra 배포 {/* #gpt-6-2-sol-astra */}
 
 Microsoft는 GPT-6.2 Sol과 GPT-6.2 Astra를 Microsoft Copilot에 전 세계 순차 배포한다고 발표했습니다. 발표는 두 모델을 모두 모든 앱의 GA로 분류하지 않으며, **모델·앱별 eligible users와 Frontier 범위가 다릅니다**.
@@ -57,7 +74,8 @@ Microsoft는 Work IQ 메모리가 Copilot의 사용자 선호를 여러 경험�
 | 기능 | 11월 18일 발표 상태 | 적용 전 확인 |
 |---|---|---|
 | 메모리 인용 | GA | Copilot Chat 응답의 `Sources > Personalization`에서 실제로 사용된 사용자 지정 지침, 저장된 메모리, 대화에서 학습한 메모리와 과거 채팅을 확인합니다. 메모리가 응답에 의미 있게 영향을 준 경우에만 표시됩니다. |
-| Microsoft 365 앱 간 메모리 | GA 순차 배포 | Word·Excel·PowerPoint·Workspaces·Pages·Outlook·Teams에서 문체·형식·작업 방식을 학습한다고 발표했습니다. 앱별 표시와 결과를 대표 사용자로 확인하고, 선호 추론을 조직 표준이나 승인된 사실로 취급하지 않습니다. |
+| Microsoft 365 앱 간 메모리 | GA 순차 배포(Workspaces는 아래 행 참고) | Word·Excel·PowerPoint·Workspaces·Pages·Outlook·Teams에서 문체·형식·작업 방식을 학습한다고 발표했습니다. 앱별 표시와 결과를 대표 사용자로 확인하고, 선호 추론을 조직 표준이나 승인된 사실로 취급하지 않습니다. |
+| Workspaces의 Work IQ 메모리 | 11월 24일 월간 업데이트: 11월 Frontier, 12월 전 세계 순차 배포(잠정) | 11월 18일 발표는 Workspaces를 GA 순차 배포 앱에 함께 적었지만, 11월 월간 업데이트는 Frontier 배포 후 12월 전 세계 배포로 구분합니다. Frontier에 등록하지 않은 사용자에게는 12월 전까지 표시되지 않을 수 있습니다. |
 | 이메일 문체 | GA 순차 배포 | 대상 사용자에게 기능이 표시되는지 확인하고, 수신자·상황별 문체가 적절한지 사용자가 발송 전에 검토하게 합니다. |
 | Work IQ MCP 메모리 | GA 순차 배포 | 권한이 있는 에이전트·앱이 사용자 지정 지침, 저장된 메모리와 Copilot Chat 기록에서 파생된 메모리를 읽을 수 있습니다. 연결 앱, 사용자 동의·권한, 사용 목적과 출력 노출 범위를 별도로 검토합니다. |
 
@@ -389,9 +407,9 @@ Microsoft는 외부 메일처럼 신뢰되지 않은 콘텐츠를 기본 모델�
 
 출처: [Microsoft 공식 블로그 — Building Trust-Aware Controls for AI](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/building-trust-aware-controls-for-ai-differentiated-handling-of-untrusted-conten/4562160). 이 계층은 기존 권한·DLP·Defender 통제를 대체하지 않으며, 외부 콘텐츠 식별과 감사·탐지·차단 정책을 함께 운영해야 합니다.
 
-## Copilot 구매·과금 변경 예고 {/* #copilot-december-2026-purchase-changes */}
+## Copilot 구매·과금 일정 {/* #copilot-december-2026-purchase-changes */}
 
-Copilot의 기본 구독 구매 조건은 2026년 12월 1일 변경될 예정입니다. CSP에서 Microsoft 365 Copilot Business를 새로 구매할 때 사용량 과금이 기본으로 켜지는 시점은 2027년 1~3월로 연기됐습니다. 한국도 대상이며, 새로 구매한 테넌트에서는 기존 Copilot Business 라이선스에도 적용됩니다. [구매 조건 안내](../licensing/july-2026-microsoft-licensing-update#copilot-december-2026-purchase-changes) · [Microsoft의 11월 정정 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#availability-update-updates-to-usage-based-billing-for-new-microsoft-365-copilot-business-licenses-and-partner-center-sandbox-environments)
+Partner Center 공지에 따라 2026년 12월 1일부터 기본 구독 없이 살 수 있는 새 Copilot·Copilot Business 상품이 신규 구매에 적용되고, 기존 `(add-on)` 상품은 CSP 판매가 종료됩니다. 기존 구독은 계속 갱신할 수 있습니다. CSP에서 Microsoft 365 Copilot Business를 새로 구매할 때 사용량 과금이 기본으로 켜지는 시점은 2027년 1~3월로 연기됐습니다. 한국도 대상이며, 새로 구매한 테넌트에서는 기존 Copilot Business 라이선스에도 적용됩니다. [구매 조건 안내](../licensing/july-2026-microsoft-licensing-update#copilot-december-2026-purchase-changes) · [Microsoft의 11월 정정 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#availability-update-updates-to-usage-based-billing-for-new-microsoft-365-copilot-business-licenses-and-partner-center-sandbox-environments)
 
 ## 10월 15일 Copilot for legal GA
 

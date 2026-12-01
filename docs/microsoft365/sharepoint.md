@@ -591,14 +591,16 @@ Authoritative designation identifies organization-managed sources in supported C
 
 ## SharePoint·OneDrive 에이전트 전환 {/* #agent-upgrade-2026 */}
 
-새 에이전트 생성 방식을 `.agent` 파일 저장에서 Microsoft Copilot Agent Builder로 바꾸는 기능은 2026년 11월 중순부터 순차 배포하는 일정입니다. 날짜만으로 적용 완료를 판단하지 말고 해당 테넌트의 생성 화면과 업그레이드 버튼을 확인하세요. 기존 `.agent` 파일은 **2027년 3월 말까지** 작동합니다. Microsoft의 11월 4일 추가 안내는 사용 중지를 4월 초부터 중순까지 단계적으로 진행할 계획이라고 설명합니다. 이전 준비의 기준일은 3월 말로 잡으세요. 자동 전환을 기다리지 말고 소유자와 사용 위치를 확인해 이전을 준비하세요.
+새 에이전트 생성 방식을 `.agent` 파일 저장에서 Microsoft Copilot Agent Builder로 바꾸는 기능은 2026년 11월 중순부터 순차 배포되고 있습니다. Microsoft의 11월 23일 개정 안내(5.0)는 **2026년 12월 초 배포 완료**를 예상합니다. 날짜만으로 적용 완료를 판단하지 말고 해당 테넌트의 생성 화면과 업그레이드 버튼을 확인하세요. 기존 `.agent` 파일은 **2027년 3월 말까지** 작동합니다. 같은 개정 안내는 사용 중지를 2027년 4월 초에 시작해 4월 중순까지 마칠 계획이라고 설명하고, Learn 문서는 3월 이후 작동하지 않는다고만 적고 있습니다. 이전 준비의 기준일은 3월 말로 잡으세요. 자동 전환을 기다리지 말고 소유자와 사용 위치를 확인해 이전을 준비하세요.
 
 - 사이트 내용에 대한 일반 질문은 Copilot in SharePoint로, 사이트 안의 반복 작업은 스킬로 이전할 수 있습니다.
 - 별도 지침이 필요한 질문·검색·분석용 에이전트는 Agent Builder 전환을 검토하세요. 전환 기능과 `convert-agent-file-to-skill` 도구도 11월 중순부터 순차 배포하므로 실제 메뉴 표시를 확인하세요.
 - 전환 후 공유 권한과 지식 원본 접근 권한을 다시 확인하세요. 원래 조직 전체에 공유한 경우를 제외하면 전환된 에이전트는 비공개이므로 다시 공유해야 합니다. Teams 채팅·채널에서도 다시 추가해야 합니다.
-- Copilot Studio에서 만든 에이전트는 새로 만들 필요 없이 Microsoft Copilot 앱 게시 설정을 검토합니다. Agent Chat 웹 파트는 제공 예정이므로 현재 사용 가능한 것으로 안내하지 마세요.
+- Copilot Studio에서 만든 에이전트는 새로 만들 필요 없이 Microsoft Copilot 앱 게시 설정을 검토합니다. Agent Chat 웹 파트는 아직 개발 중입니다. 11월 23일 개정 안내 기준 로드맵(ID 575298)은 2026년 11월 미리 보기, 2027년 1월 정식 제공을 표시하지만, Learn 문서는 여전히 "제공 예정"으로 적고 있으므로 현재 사용 가능한 것으로 안내하지 마세요.
 
 전환해도 기존 사용 이력은 새 에이전트로 이전되지 않습니다. 필요한 보고서는 미리 확보하고, 새 사용 통계가 별도로 시작된다는 점을 운영 담당자에게 안내하세요.
+
+출처: [Upgrade agents in SharePoint and OneDrive](https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents), [SharePoint agents are changing(2026-11-23 개정 5.0)](https://techcommunity.microsoft.com/blog/microsoftmissioncriticalblog/sharepoint-agents-are-changing-what-customers-need-to-know-for-preparation/4568460).
 
 출처: [SharePoint·OneDrive 에이전트 업그레이드](https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents), [Microsoft의 전환 일정·준비 안내](https://techcommunity.microsoft.com/blog/microsoftmissioncriticalblog/sharepoint-agents-are-changing-what-customers-need-to-know-for-preparation/4568460).
 

@@ -197,6 +197,16 @@ Automation is valuable only when the response boundary is clear. Defender XDR pr
 | Attack disruption | Review prerequisites, blast radius, exception handling and post-action audit. |
 | Custom detection | Require owner, test result, false positive review and retirement date. |
 
+## 2026년 11월 사용자 지정 탐지·Identity 변경 {/* #november-2026-detection-updates */}
+
+[Defender XDR 변경 목록](https://learn.microsoft.com/en-us/defender-xdr/whats-new)의 2026년 11월 항목 중 탐지 운영에 영향을 주는 변경입니다. 미리 보기 기능은 테넌트에 따라 늦게 표시될 수 있습니다.
+
+- **사용자 지정 탐지 규칙의 경고 그룹화(미리 보기):** 2026년 11월 17일부터 시간 범위와 일치 조건을 정해, 같은 규칙에서 나온 관련 경고를 하나의 인시던트로 묶을 수 있습니다. 묶는 범위를 넓히면 서로 다른 공격이 한 인시던트에 섞일 수 있으므로 규칙 소유자가 기준을 정하고 시험 결과를 남기세요.
+- **엔터티 매핑 확대(미리 보기):** 같은 날부터 엔터티마다 식별자를 최대 4개까지 매핑하고, 같은 엔터티 유형을 여러 번 추가할 수 있습니다. 자동 조사·대응이 매핑된 엔터티를 기준으로 동작하므로 기존 규칙을 바꿀 때 대응 대상이 넓어지지 않는지 확인하세요.
+- **Identity 이벤트 추가:** `IdentityDirectoryEvents`에서 DRSR·GPO 업데이트 이벤트를, `IdentityQueryEvents`에서 LDAP 검색·LDAP ping 이벤트를, `IdentityLogonEvents`에서 Kerberos·LDAP bind 확장 이벤트를 볼 수 있습니다. DCSync 의심 활동이나 GPO 변경 탐지 쿼리를 이 테이블 기준으로 다시 점검하세요.
+- **ISOC 새 메뉴 경로(미리 보기):** Integrated Security Operations Center를 사용하는 조직은 메뉴 경로가 바뀝니다. 운영 매뉴얼의 화면 경로를 변경 목록의 표와 맞춰 고치세요.
+- **GitHub Copilot CLI 기기 코드 피싱 탐지(미리 보기):** GitHub Copilot CLI를 노린 기기 코드 피싱의 탐지와 공격 중단을 다룹니다. 조건부 액세스의 기기 코드 흐름 차단 정책과 함께 검토하세요.
+
 ## Hunting Starter Pack
 
 Advanced hunting normally provides **30 days of native Defender data**. Since November 15, 2026, eligible Microsoft Defender Suite, Microsoft 365 E5 and E7 customers can receive **up to 90 days for supported data through ISOC**. The benefit must be enabled for the tenant, and the actual query range depends on retained data; it does not create missing historical records. See [hunting retention and prerequisites](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview).

@@ -75,6 +75,17 @@ toc_max_heading_level: 2
 - **CIS 감사(공개 미리 보기):** Windows 11 기기를 CIS Microsoft Intune for Windows 11 Benchmark와 비교해 설정별 결과를 보고합니다. 설정을 바꾸거나 고치지 않으며 Intune Advanced Analytics가 필요합니다.
 - **Windows Server 관리(Insider 미리 보기):** Windows Server Insider 미리 보기 빌드만 등록할 수 있고, 비운영 환경의 시험·평가 용도입니다. 운영 환경 사용은 지원되지 않습니다. 서버 등록은 기본으로 차단되므로 등록 제한 프로필에서 허용해야 합니다. 기존 Windows 정책·앱 할당이 서버에 적용되지 않도록 전용 시범 그룹과 할당 필터를 쓰세요.
 
+### iOS·iPadOS 개인 기기 등록의 기본 방식 변경 {/* #ios-web-based-enrollment-default */}
+
+Intune Customer Success 블로그(2026-11-23)에 따르면, **2027년 초**부터 관리자가 iOS·iPadOS 등록 프로필을 새로 만들거나 등록 프로필이 없을 때 **웹 기반 기기 등록**이 기본 등록 방식이 됩니다. 기존 등록 프로필에는 영향이 없고, iOS·iPadOS용 회사 포털 앱이 사라지는 것도 아닙니다. 세부 일정은 Message center `MC1476216`을 확인하세요.
+
+- 개인 iOS·iPadOS 기기용 웹 기반 등록 프로필을 미리 만들어 시범 사용자로 시험합니다.
+- 등록하는 사용자에게 Microsoft Authenticator를 필수 앱으로 배포합니다.
+- Microsoft Entra ID SSO 확장 정책에 JIT 등록 설정을 추가하거나 갱신합니다.
+- 등록 중 로그인 요구가 일관되도록 조건부 액세스 정책을 정리합니다. 등록 단계에서 MFA가 두 번 요구되지 않는지 확인하세요.
+
+출처: [Use web-based device enrollment for BYOD enrollment on iOS/iPadOS](https://techcommunity.microsoft.com/blog/intunecustomersuccess/use-web-based-device-enrollment-for-byod-enrollment-on-iosipados/4576027).
+
 ### 2611 무렵 예정된 변경
 
 아래는 [개발 중 기능 목록](https://learn.microsoft.com/en-us/intune/whats-new/in-development)에 있는 계획입니다. 실제 적용 여부는 변경 기록과 테넌트에서 다시 확인하세요.

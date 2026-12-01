@@ -111,6 +111,16 @@ Microsoft는 macOS 27의 Endpoint DLP 권한 변경을 미리 보기로 안내�
 - **Windows와 macOS의 앱 제어 차이:** 제한된 앱 목록이나 규칙에 추가한 제한된 앱 그룹에 속하지 않는 앱의 접근 제어는 Windows에서 지원하지만 macOS에서는 지원하지 않습니다. 같은 규칙을 배포해도 보호 범위가 같다고 가정하지 마세요. [운영체제별 지원 표](https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about)를 확인하세요.
 - **Exchange의 필수 레이블 지정:** 민감도 레이블 조건과 정책 팁을 사용하는 DLP 정책에서 필수 레이블 지정 창으로 레이블을 선택하면 정책 팁을 다시 평가하지 않습니다. 팁이 표시되지 않아도 설정한 DLP 동작은 적용됩니다. 경고 표시와 실제 전송 결과를 나누어 시험하세요. [레이블 조건과 정책 팁](https://learn.microsoft.com/en-us/purview/dlp-sensitivity-label-as-condition)을 참고하세요.
 
+## Defender for Cloud Apps 파일 정책 종료 {/* #mdca-file-policies-retirement */}
+
+Microsoft Defender for Cloud Apps의 **파일 정책은 2027년 1월 6일 종료**됩니다. 파일 기반 데이터 보호를 계속하려면 Microsoft Purview DLP 또는 자동 레이블 지정 정책으로 옮겨야 합니다. 종료일 이후에도 같은 보호가 유지된다고 가정하지 마세요.
+
+- **정책 목록 정리:** Defender for Cloud Apps에서 사용 중인 파일 정책과 각 정책의 대상 앱, 조건, 거버넌스 작업(격리·공유 제거·레이블 적용 등), 담당자를 표로 정리합니다.
+- **대체 정책 설계:** 민감 정보 검사와 공유 제한은 Purview DLP로, 레이블 적용은 자동 레이블 지정 정책으로 나눠 옮깁니다. 기존 정책과 결과가 같은지 시뮬레이션 모드로 먼저 비교하세요.
+- **일정:** 12월 안에 대체 정책을 시뮬레이션으로 배포하고, 결과를 확인한 뒤 1월 6일 전에 적용하는 순서를 권합니다. 종료 후 무엇이 계속 동작하는지는 공식 문서에 명시되어 있지 않으므로 실제 테넌트에서 확인하세요.
+
+출처: [Defender for Cloud Apps 데이터 보호 정책](https://learn.microsoft.com/en-us/defender-cloud-apps/data-protection-policies)
+
 ## Endpoint DLP 적용 범위
 
 `Devices` 위치의 정책은 **사용자와 기기가 모두 대상에 포함되어야** 적용됩니다. 기기 온보딩만 완료하고 사용자 범위를 빠뜨리지 않았는지 확인하세요. 로컬 기기에 한 번도 저장하지 않은 데이터는 Endpoint DLP가 파일로 검사·분류할 수 없습니다. 예를 들어 Word에서 만든 문서를 로컬 저장 없이 USB에 바로 저장하는 동작은 이 방식으로 검사하거나 차단하지 못합니다. [사용자·기기 범위와 저장하지 않은 파일의 제한](https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about)을 참고하세요.

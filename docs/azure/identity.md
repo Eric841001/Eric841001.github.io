@@ -64,6 +64,16 @@ Standard 그룹은 **하루 두 번** 갱신됩니다. 즉시 접근을 허용�
 
 출처: [기존 memberOf 종료](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-member-of), [MemberOf Next 요구 사항과 전환 절차](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-advanced#move-existing-memberof-groups-to-memberof-next).
 
+## SMS·음성 인증 발송 방식 변경 {/* #sms-voice-provider-2027 */}
+
+Microsoft Entra의 2026년 11월 업데이트(2026-11-06)에 따르면, 조직이 SMS·음성 인증 발송에 쓸 통신 공급자를 직접 선택하는 기능이 정식 제공됐습니다. 지원 공급자는 Soprano, Telesign, Infobip이며, 인증 처리 자체는 계속 Entra가 맡습니다. **Microsoft가 제공하던 발송 방식은 2027년 2월 1일 종료**되므로 그 전에 공급자를 설정해야 합니다.
+
+- SMS·음성 인증을 쓰는 사용자 수와 용도(MFA, 셀프 서비스 암호 재설정 등)를 먼저 확인합니다. 종료 후 어떤 흐름이 영향을 받는지는 [전화 공급자 문서](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-phone-providers)에서 확인하세요.
+- 공급자 계약과 비용, 국가별 발송 지원 여부를 확인하고 시범 그룹으로 발송을 시험합니다.
+- 가능하면 SMS·음성 대신 Microsoft Authenticator, 패스키, Windows Hello for Business 같은 강한 인증 방법으로 옮기는 계획을 함께 세웁니다. 같은 업데이트에서 Windows Hello for Business와 macOS Platform SSO가 단독 MFA 요소로 인정되는 기능도 정식 제공됐고, 11월 초부터 순차 배포됩니다.
+
+출처: [What's new in Microsoft Entra — November 2026](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/what%E2%80%99s-new-in-microsoft-entra-november-2026/4556457).
+
 ## Business Scenario
 
 - Secure Azure administrator access

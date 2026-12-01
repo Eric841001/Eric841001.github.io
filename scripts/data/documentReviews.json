@@ -300,9 +300,9 @@
   },
   "/knowledge/azure/identity": {
     "file": "docs/azure/identity.md",
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "2026-11-30 추가 대조: PIM 앱 역할(미리 보기)의 Microsoft 365 E7 요건, 에이전트·에이전트 ID 자격 할당, 정식 라이선스 미발표, PIM 개요의 할당 대상 표. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-01): Microsoft 제공 SMS·음성 인증 발송의 2027-02-01 종료와 공급자 선택 기능, Windows Hello for Business·Platform SSO 단독 MFA 요소 GA. 이전 검토: 2026-11-30 추가 대조: PIM 앱 역할(미리 보기)의 Microsoft 365 E7 요건, 에이전트·에이전트 ID 자격 할당, 정식 라이선스 미발표, PIM 개요의 할당 대상 표. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -349,10 +349,15 @@
         "title": "Activate app roles in PIM",
         "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/app-roles-activate",
         "checkedFor": "앱 역할 활성화 사전 요건은 Governance, 할당 문서는 미리 보기에 E7을 명시합니다."
+      },
+      {
+        "title": "entra-nov-2026",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/what%E2%80%99s-new-in-microsoft-entra-november-2026/4556457",
+        "checkedFor": "공급자 선택 GA, Soprano·Telesign·Infobip, 2027-02-01 기존 발송 종료와 WHfB·Platform SSO 단독 MFA GA·11월 초 배포 시작을 대조했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "실제 계정 생성·로그인·역할 활성화·정책 적용은 시험하지 않았습니다. 다른 모든 문장의 오늘 기준 개별 검증 완료를 뜻하지 않습니다. 앱 역할 미리 보기의 Governance 단독 자격은 개요와 E7 요구 세부 문서가 달라 확정하지 않았습니다."
+    "notChecked": "영향받는 인증 흐름(MFA·SSPR)의 세부 범위는 연결된 전화 공급자 문서를 열어 확인하지 않았고, 공급자 계약·비용과 테넌트 설정은 확인하지 않았습니다. 실제 계정 생성·로그인·역할 활성화·정책 적용은 시험하지 않았습니다. 다른 모든 문장의 오늘 기준 개별 검증 완료를 뜻하지 않습니다. 앱 역할 미리 보기의 Governance 단독 자격은 개요와 E7 요구 세부 문서가 달라 확정하지 않았습니다."
   },
   "/knowledge/azure/landing-zone": {
     "file": "docs/azure/landing-zone.md",
@@ -1052,9 +1057,9 @@
   },
   "/knowledge/copilot/official-update-catchup-2026-10": {
     "file": "docs/copilot/official-update-catchup-2026-10.md",
-    "checkedOn": "2026-11-23",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조: GPT-6.2 Sol·Astra의 앱별 eligible users·Frontier 범위, 전 세계 순차 배포, OpenAI 하위처리자·지역 조건과 모델 평가 기준을 확인했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조: 11월 18일 Microsoft 공식 발표의 Customer Conversation Harness 일반 공급 안내와 10월 Preview 기록을 구분했습니다. 기존 채널별 제약은 유지하며 GA를 모든 개별 기능의 제공으로 확대하지 않았습니다.",
+    "scope": "이번 대조·수정(2026-12-01): 11월 월간 업데이트(Workspaces 메모리 Frontier·12월 전 세계, Workspaces 추천, Cowork GCC·GCC-High, Teams 순차 통역 과금, Insights Agent, 관리자 주도 온보딩, OneNote, PowerPoint 근거 자료, HR 플러그인)와 12월 1일 구매 조건 시행 공지. 이전 검토: 이번 대조: GPT-6.2 Sol·Astra의 앱별 eligible users·Frontier 범위, 전 세계 순차 배포, OpenAI 하위처리자·지역 조건과 모델 평가 기준을 확인했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조: 11월 18일 Microsoft 공식 발표의 Customer Conversation Harness 일반 공급 안내와 10월 Preview 기록을 구분했습니다. 기존 채널별 제약은 유지하며 GA를 모든 개별 기능의 제공으로 확대하지 않았습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -1161,10 +1166,20 @@
         "title": "Partner Center November 2026 announcements",
         "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#availability-update-updates-to-usage-based-billing-for-new-microsoft-365-copilot-business-licenses-and-partner-center-sandbox-environments",
         "checkedFor": "사용량 과금 기본 적용 시점과 한국 포함 여부, 신규 구매 시 기존 라이선스 적용 범위를 확인했습니다. 이 공지에서 예로 든 세 서비스의 명칭도 대조했습니다."
+      },
+      {
+        "title": "copilot-nov-2026",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395",
+        "checkedFor": "게시일 11월 24일, 날짜는 잠정이라는 문구와 항목별 배포 시점을 대조했다. 상단 날짜는 11월 30일로 표시되어 게시일 표기가 엇갈린다."
+      },
+      {
+        "title": "pc-2026-10",
+        "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-october",
+        "checkedFor": "12월 1일부터 기본 구독 없는 새 Copilot·Copilot Business 상품이 신규 구매에 적용되고 CSP add-on 상품 판매가 종료된다는 공지를 대조했다. 실제 주문 화면은 확인하지 않았다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "실제 테넌트에서 Agent Kit 설치·역할·연결 참조, 모델 변경·게시, 평가 실행과 실제 크레딧 차감은 시험하지 않았습니다. 이 기록은 전체 기술 문장의 개별 근거 대조 완료를 뜻하지 않습니다. 이번 범위는 고객 응대용 Harness의 출시 상태입니다. 다른 모든 기술 문장의 오늘 기준 개별 대조나 실제 고객 테넌트에서의 채널 연결 시험을 의미하지 않습니다."
+    "notChecked": "테넌트의 Frontier 등록 상태와 실제 앱 화면, GCC·GCC-High 테넌트 배포, Teams 순차 통역의 실제 청구 결과는 확인하지 않았습니다. 실제 테넌트에서 Agent Kit 설치·역할·연결 참조, 모델 변경·게시, 평가 실행과 실제 크레딧 차감은 시험하지 않았습니다. 이 기록은 전체 기술 문장의 개별 근거 대조 완료를 뜻하지 않습니다. 이번 범위는 고객 응대용 Harness의 출시 상태입니다. 다른 모든 기술 문장의 오늘 기준 개별 대조나 실제 고객 테넌트에서의 채널 연결 시험을 의미하지 않습니다."
   },
   "/knowledge/copilot/overview": {
     "file": "docs/copilot/overview.md",
@@ -1973,9 +1988,9 @@
   },
   "/knowledge/knowledge-center/mde-linux-onboarding": {
     "file": "docs/knowledge-center/mde-linux-onboarding.md",
-    "checkedOn": "2026-11-18",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "Linux 지원·라이선스·프록시·공존 조건, 수동 설치·Python·연결 확인 명령, 감사 모드, 10·11월 빌드를 다시 대조했습니다. 11월 12일 의존 패키지 공지와 OS·채널 변경 시 재설치를 추가하고, AL2 지원 종료일과 개별 에이전트 만료일을 구분했습니다.",
+    "scope": "이번 대조·수정(2026-12-01): Linux 파일 이벤트 사용자 지정 수집의 12월 9일 미리 보기와 Linux 내장 오프보딩 발표. 이전 검토: Linux 지원·라이선스·프록시·공존 조건, 수동 설치·Python·연결 확인 명령, 감사 모드, 10·11월 빌드를 다시 대조했습니다. 11월 12일 의존 패키지 공지와 OS·채널 변경 시 재설치를 추가하고, AL2 지원 종료일과 개별 에이전트 만료일을 구분했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2012,10 +2027,15 @@
         "title": "Defender feature availability",
         "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
         "checkedFor": "Linux 감사 모드의 정식 제공과 최소 빌드, Linux 데스크톱 지원의 미리 보기 상태를 대조했습니다."
+      },
+      {
+        "title": "ignite-endpoint",
+        "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-what%E2%80%99s-new-in-endpoint-security/4573835",
+        "checkedFor": "Linux 파일 생성·삭제·이름 변경 이벤트의 12월 9일 공개 미리 보기와 내장 오프보딩의 Linux 포함 문구를 대조했다. 오프보딩의 제공 상태·날짜는 원문에 없다."
       }
     ],
     "reviewLevel": "설정·적용 조건 확인",
-    "notChecked": "본문의 명시한 기술 조건과 공식 근거를 대조했습니다. 설치·온보딩·탐지·정책 적용을 실제 기기나 테넌트에서 시험하지 않았으며, 작성자 권고와 납품 항목은 Microsoft 보장 사항이 아닙니다."
+    "notChecked": "Linux 배포 도구의 실제 오프보딩 메뉴와 수집 이벤트는 기기에서 확인하지 않았습니다. 본문의 명시한 기술 조건과 공식 근거를 대조했습니다. 설치·온보딩·탐지·정책 적용을 실제 기기나 테넌트에서 시험하지 않았으며, 작성자 권고와 납품 항목은 Microsoft 보장 사항이 아닙니다."
   },
   "/knowledge/knowledge-center/mde-macos-onboarding": {
     "file": "docs/knowledge-center/mde-macos-onboarding.md",
@@ -2276,9 +2296,9 @@
   },
   "/knowledge/licensing/e3-vs-e5": {
     "file": "docs/licensing/e3-vs-e5.md",
-    "checkedOn": "2026-11-18",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
+    "scope": "이번 대조·수정(2026-12-01): 12월 1일 Copilot 구매 조건 시행 공지에 맞춘 요약 문장(정본 동기화). 이전 검토: 이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2335,16 +2355,26 @@
         "title": "Partner Center — E3 CSP promotional offer",
         "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-october#introducing-a-30-promotional-offer-on-microsoft-365-e3",
         "checkedFor": "10월 26일 공지: 2026-10-27~2027-06-30, CSP 신규 300석 이상, 연간 약정, Office 365 E3 50% 미만·Microsoft 365 5% 미만, 2026년 Office 365 갱신 고객 제외, Teams 양 상품 및 파트너 순가격 30% 기준을 대조. 실제 고객 자격·최종 견적은 확인하지 않음."
+      },
+      {
+        "title": "pc-2026-10",
+        "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-october",
+        "checkedFor": "12월 1일부터 기본 구독 없는 새 Copilot·Copilot Business 상품이 신규 구매에 적용되고 CSP add-on 상품 판매가 종료된다는 공지를 대조했다. 실제 주문 화면은 확인하지 않았다."
+      },
+      {
+        "title": "copilot-license-options",
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
+        "checkedFor": "12월 1일 기준 이 문서가 여전히 add-on과 적격 기본 구독 기준으로 설명해 시행 공지와 갱신 시점이 다름을 확인했다."
       }
     ],
     "reviewLevel": "설정·적용 조건 확인",
-    "notChecked": "이번 검토는 기록한 구매·과금 일정과 적용 조건에 한정합니다. 문서의 다른 기술 문장 전체를 이번에 대조한 것은 아니며, 고객별 계약·가격·사용량·테넌트 설정은 확인하지 않았습니다."
+    "notChecked": "구매 조건 문장 외의 비교표 내용은 이번에 다시 대조하지 않았고, 실제 주문 화면도 확인하지 않았습니다. 이번 검토는 기록한 구매·과금 일정과 적용 조건에 한정합니다. 문서의 다른 기술 문장 전체를 이번에 대조한 것은 아니며, 고객별 계약·가격·사용량·테넌트 설정은 확인하지 않았습니다."
   },
   "/knowledge/licensing/july-2026-microsoft-licensing-update": {
     "file": "docs/licensing/july-2026-microsoft-licensing-update.md",
-    "checkedOn": "2026-11-18",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정: Copilot 기본 구독 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)의 서로 다른 일정. Office 365 E3를 생산성 전용으로 보는 표현은 2026년 메일 보안 포함 조건에 맞춰 수정했습니다. 추가로 상용 패키지의 메일·기기 관리 기능, Copilot Chat 제한, AI Builder 크레딧 계약 조건과 Defender for Office 365 Plan 1·2 기능을 대조했습니다.",
+    "scope": "이번 대조·수정(2026-12-01): 12월 1일 구매 조건 시행 공지와 add-on CSP 판매 종료, E3 프로모션의 Cloud Ascent 통합, 11월 25일 Copilot in 30 연장·새 체험 SKU·E7 AI Activation Offer·파트너 혜택과 Business Central 묶음 상품 제공일. 이전 검토: 이번 대조·수정: Copilot 기본 구독 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)의 서로 다른 일정. Office 365 E3를 생산성 전용으로 보는 표현은 2026년 메일 보안 포함 조건에 맞춰 수정했습니다. 추가로 상용 패키지의 메일·기기 관리 기능, Copilot Chat 제한, AI Builder 크레딧 계약 조건과 Defender for Office 365 Plan 1·2 기능을 대조했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2436,10 +2466,25 @@
         "title": "Copilot Chat fair-use limits",
         "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#copilot-chat-limits-for-users-without-a-microsoft-365-copilot-license",
         "checkedFor": "무라이선스 사용자의 적용 시작일·2,000석 기준·변동 한도·진행 중 응답 유지와 Message center 식별자를 대조했습니다."
+      },
+      {
+        "title": "pc-2026-10",
+        "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-october",
+        "checkedFor": "12월 1일부터 기본 구독 없는 새 Copilot·Copilot Business 상품이 신규 구매에 적용되고 CSP add-on 상품 판매가 종료된다는 공지를 대조했다. 실제 주문 화면은 확인하지 않았다."
+      },
+      {
+        "title": "copilot-license-options",
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
+        "checkedFor": "12월 1일 기준 이 문서가 여전히 add-on과 적격 기본 구독 기준으로 설명해 시행 공지와 갱신 시점이 다름을 확인했다."
+      },
+      {
+        "title": "pc-2026-11",
+        "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november",
+        "checkedFor": "11월 25일 Ignite recap 항목의 Copilot in 30 2027-03-31 연장, CFQ7TTBZWGG1:0008 SKU, E7 300석·7,500달러·6개월 조건과 BC 묶음 2027-01-01 제공을 대조했다. 묶음 가격은 원문 전체를 확인하지 못해 싣지 않았다."
       }
     ],
     "reviewLevel": "설정·적용 조건 확인",
-    "notChecked": "기록된 문장과 표의 제품 조건을 공식 문서와 대조했습니다. 문서 전체 또는 블로그 전체 문장의 검증 완료를 뜻하지 않으며, 고객별 계약·견적·라이선스 활성화·실제 과금·테넌트 실행은 확인하지 않았습니다."
+    "notChecked": "CSP 가격 목록의 실제 SKU·가격, 국가별 프로모션 자격, Partner Center 주문 화면은 확인하지 않았습니다. 기록된 문장과 표의 제품 조건을 공식 문서와 대조했습니다. 문서 전체 또는 블로그 전체 문장의 검증 완료를 뜻하지 않으며, 고객별 계약·견적·라이선스 활성화·실제 과금·테넌트 실행은 확인하지 않았습니다."
   },
   "/knowledge/licensing/overview": {
     "file": "docs/licensing/overview.md",
@@ -2474,9 +2519,9 @@
   },
   "/knowledge/microsoft365/e3-vs-e5": {
     "file": "docs/microsoft365/e3-vs-e5.md",
-    "checkedOn": "2026-11-18",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
+    "scope": "이번 대조·수정(2026-12-01): 12월 1일 Copilot 구매 조건 시행 공지에 맞춘 요약 문장. 이전 검토: 이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2528,10 +2573,20 @@
         "title": "November correction to Copilot Business billing rollout",
         "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#availability-update-updates-to-usage-based-billing-for-new-microsoft-365-copilot-business-licenses-and-partner-center-sandbox-environments",
         "checkedFor": "사용량 과금 기본 활성화는 FY27 Q3(2027년 1~3월)로 연기됐고 한국을 포함한 전체 시장에 적용됩니다. 월 4,000 크레딧은 무료량이 아닌 기본 지출 한도입니다."
+      },
+      {
+        "title": "pc-2026-10",
+        "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-october",
+        "checkedFor": "12월 1일부터 기본 구독 없는 새 Copilot·Copilot Business 상품이 신규 구매에 적용되고 CSP add-on 상품 판매가 종료된다는 공지를 대조했다. 실제 주문 화면은 확인하지 않았다."
+      },
+      {
+        "title": "copilot-license-options",
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
+        "checkedFor": "12월 1일 기준 이 문서가 여전히 add-on과 적격 기본 구독 기준으로 설명해 시행 공지와 갱신 시점이 다름을 확인했다."
       }
     ],
     "reviewLevel": "설정·적용 조건 확인",
-    "notChecked": "이번 검토는 기록한 구매·과금 일정과 적용 조건에 한정합니다. 문서의 다른 기술 문장 전체를 이번에 대조한 것은 아니며, 고객별 계약·가격·사용량·테넌트 설정은 확인하지 않았습니다."
+    "notChecked": "구매 조건 문장 외의 비교표 내용은 이번에 다시 대조하지 않았고, 실제 주문 화면도 확인하지 않았습니다. 이번 검토는 기록한 구매·과금 일정과 적용 조건에 한정합니다. 문서의 다른 기술 문장 전체를 이번에 대조한 것은 아니며, 고객별 계약·가격·사용량·테넌트 설정은 확인하지 않았습니다."
   },
   "/knowledge/microsoft365/exchange-online": {
     "file": "docs/microsoft365/exchange-online.md",
@@ -2591,9 +2646,9 @@
   },
   "/knowledge/microsoft365/licensing": {
     "file": "docs/microsoft365/licensing.md",
-    "checkedOn": "2026-11-18",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다.",
+    "scope": "이번 대조·수정(2026-12-01): 12월 1일 Copilot 구매 조건 시행 공지에 맞춘 요약 문장. 이전 검토: 이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2615,10 +2670,20 @@
         "title": "November correction to Copilot Business billing rollout",
         "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#availability-update-updates-to-usage-based-billing-for-new-microsoft-365-copilot-business-licenses-and-partner-center-sandbox-environments",
         "checkedFor": "사용량 과금 기본 활성화는 FY27 Q3(2027년 1~3월)로 연기됐고 한국을 포함한 전체 시장에 적용됩니다. 월 4,000 크레딧은 무료량이 아닌 기본 지출 한도입니다."
+      },
+      {
+        "title": "pc-2026-10",
+        "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-october",
+        "checkedFor": "12월 1일부터 기본 구독 없는 새 Copilot·Copilot Business 상품이 신규 구매에 적용되고 CSP add-on 상품 판매가 종료된다는 공지를 대조했다. 실제 주문 화면은 확인하지 않았다."
+      },
+      {
+        "title": "copilot-license-options",
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
+        "checkedFor": "12월 1일 기준 이 문서가 여전히 add-on과 적격 기본 구독 기준으로 설명해 시행 공지와 갱신 시점이 다름을 확인했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "이번 검토는 기록한 구매·과금 일정과 적용 조건에 한정합니다. 문서의 다른 기술 문장 전체를 이번에 대조한 것은 아니며, 고객별 계약·가격·사용량·테넌트 설정은 확인하지 않았습니다."
+    "notChecked": "구매 조건 문장 외의 라이선스 설명은 이번에 다시 대조하지 않았고, 실제 주문 화면도 확인하지 않았습니다. 이번 검토는 기록한 구매·과금 일정과 적용 조건에 한정합니다. 문서의 다른 기술 문장 전체를 이번에 대조한 것은 아니며, 고객별 계약·가격·사용량·테넌트 설정은 확인하지 않았습니다."
   },
   "/knowledge/microsoft365/onedrive": {
     "file": "docs/microsoft365/onedrive.md",
@@ -2714,9 +2779,9 @@
   },
   "/knowledge/microsoft365/sharepoint": {
     "file": "docs/microsoft365/sharepoint.md",
-    "checkedOn": "2026-11-18",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조: 허브 연결과 접근 권한, 에이전트 생성·업그레이드의 11월 중순 순차 배포 일정, .agent 종료 일정, 공유 권한·Teams 재추가·사용 이력·웹 파트의 제공 상태.",
+    "scope": "이번 대조·수정(2026-12-01): 에이전트 전환 기능의 12월 초 완료 예상, 2027년 4월 사용 중지 일정과 Learn 문서의 표현 차이, Agent Chat 웹 파트 로드맵 일정. 이전 검토: 이번 대조: 허브 연결과 접근 권한, 에이전트 생성·업그레이드의 11월 중순 순차 배포 일정, .agent 종료 일정, 공유 권한·Teams 재추가·사용 이력·웹 파트의 제공 상태.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2767,12 +2832,12 @@
       {
         "title": "Agent upgrade",
         "url": "https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents",
-        "checkedFor": "11월 중순 순차 배포, 2027년 3월 말까지 기존 파일 지원, 전환 후 비공개 기본값의 예외와 Teams 재추가·기존 이력 미이전·웹 파트 제공 예정 조건을 확인했다."
+        "checkedFor": "11월 중순 배포 시작, 3월 말까지 작동, Agent Chat 웹 파트 제공 예정 표기와 convert-agent-file-to-skill 배포 시점을 대조했다."
       },
       {
         "title": "Transition preparation",
         "url": "https://techcommunity.microsoft.com/blog/microsoftmissioncriticalblog/sharepoint-agents-are-changing-what-customers-need-to-know-for-preparation/4568460",
-        "checkedFor": "기존 파일은 3월 말까지 지원하고 사용 중지는 4월 초부터 중순까지 진행할 계획이라는 일정 차이를 확인했다."
+        "checkedFor": "11월 23일 개정 5.0의 12월 초 완료 예상, 4월 초~중순 사용 중지, 로드맵 575298의 11월 미리 보기·1월 GA 표기를 대조했다."
       },
       {
         "title": "Hub planning",
@@ -2781,7 +2846,7 @@
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "위에 명시한 제품 조건과 일정만 이번에 대조했습니다. 실제 테넌트의 배포 완료, 권한 적용과 마이그레이션 결과는 시험하지 않았으며 다른 절의 이전 검토를 오늘의 재검증으로 처리하지 않았습니다."
+    "notChecked": "실제 테넌트의 생성 화면 전환 여부와 업그레이드 버튼 표시, 전환 후 공유 권한은 확인하지 않았습니다. 위에 명시한 제품 조건과 일정만 이번에 대조했습니다. 실제 테넌트의 배포 완료, 권한 적용과 마이그레이션 결과는 시험하지 않았으며 다른 절의 이전 검토를 오늘의 재검증으로 처리하지 않았습니다."
   },
   "/knowledge/microsoft365/teams": {
     "file": "docs/microsoft365/teams.md",
@@ -3079,9 +3144,9 @@
   },
   "/knowledge/playbooks/intune-deployment-playbook": {
     "file": "docs/playbooks/intune-deployment-playbook.md",
-    "checkedOn": "2026-11-25",
+    "checkedOn": "2026-12-01",
     "kind": "설계·실행 프레임워크",
-    "scope": "이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
+    "scope": "이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -3117,7 +3182,7 @@
       {
         "title": "Intune 2610",
         "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
-        "checkedFor": "Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건"
+        "checkedFor": "12월 1일 기준 최신 항목이 11월 16일 주간 2611이며 이후 주간 항목이 없음을 확인했다."
       },
       {
         "title": "STIG audit",
@@ -3128,10 +3193,15 @@
         "title": "Scoped permissions",
         "url": "https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/scope-tags",
         "checkedFor": "GA 발표와 미리 보기로 남은 세부 문서의 차이, 전환 비가역성과 권한 평가 보고서를 확인했습니다."
+      },
+      {
+        "title": "intune-web-enrollment",
+        "url": "https://techcommunity.microsoft.com/blog/intunecustomersuccess/use-web-based-device-enrollment-for-byod-enrollment-on-iosipados/4576027",
+        "checkedFor": "2027년 초 기본값 전환, 기존 프로필 영향 없음, Authenticator·SSO 확장 JIT·조건부 액세스 준비 항목과 MC1476216 참조를 대조했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "이번에는 기존 검토 이후 공식 자료의 변경 사항과 해당 문장을 대조했습니다. 전체 기술 문장을 새로 개별 검증하거나 실제 테넌트에서 기능을 시험한 것은 아닙니다. 2611 항목은 공식 변경 목록과 개발 중 목록의 문구로 확인했으며 실제 테넌트에서 메뉴·체크인 주기·자동 활성화를 시험하지 않았습니다. 개발 중 항목은 출시 전 계획입니다."
+    "notChecked": "Message center MC1476216 본문과 실제 등록 프로필 화면, 기기 등록 시험은 확인하지 않았습니다. 이번에는 기존 검토 이후 공식 자료의 변경 사항과 해당 문장을 대조했습니다. 전체 기술 문장을 새로 개별 검증하거나 실제 테넌트에서 기능을 시험한 것은 아닙니다. 2611 항목은 공식 변경 목록과 개발 중 목록의 문구로 확인했으며 실제 테넌트에서 메뉴·체크인 주기·자동 활성화를 시험하지 않았습니다. 개발 중 항목은 출시 전 계획입니다."
   },
   "/knowledge/playbooks/m365-assessment-playbook": {
     "file": "docs/playbooks/m365-assessment-playbook.md",
@@ -3974,9 +4044,9 @@
   },
   "/knowledge/security/defender-for-endpoint": {
     "file": "docs/security/defender-for-endpoint.md",
-    "checkedOn": "2026-11-26",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조: 2026-11-26 갱신된 Defender for Endpoint 11월 변경 목록의 기기 인벤토리 도메인 필터(GA)와 평가 내보내기 API 서버 측 필터(Preview), 기존 11월 항목(미리 보기 기능 개별 관리·내장 오프보딩)을 확인해 11월 운영 변경 절을 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 개별 대조: P2의 EDR·자동 조사, 서버 별도 라이선스, Linux·macOS 지원 변경, Store 앱 취약점 범위, 기기 위험 기반 준수 통합, 웹 필터 감사, 로컬 AI 검색 조건. ASR 활성 백신 요구 사항과 Warn 임시 해제의 관리자 승인 조건을 보완했습니다.",
+    "scope": "이번 대조·수정(2026-12-01): Ignite 2026 엔드포인트 보안 발표의 ClickFix 복구 배포, 12월 9일 사용자 지정 데이터 수집 미리 보기, 상태 대시보드, Linux 내장 오프보딩. 이전 검토: 이번 대조: 2026-11-26 갱신된 Defender for Endpoint 11월 변경 목록의 기기 인벤토리 도메인 필터(GA)와 평가 내보내기 API 서버 측 필터(Preview), 기존 11월 항목(미리 보기 기능 개별 관리·내장 오프보딩)을 확인해 11월 운영 변경 절을 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 개별 대조: P2의 EDR·자동 조사, 서버 별도 라이선스, Linux·macOS 지원 변경, Store 앱 취약점 범위, 기기 위험 기반 준수 통합, 웹 필터 감사, 로컬 AI 검색 조건. ASR 활성 백신 요구 사항과 Warn 임시 해제의 관리자 승인 조건을 보완했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -4048,10 +4118,15 @@
         "title": "ASR rules overview",
         "url": "https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview",
         "checkedFor": "Windows의 활성 백신 요구 사항과 수동 모드·EDR 차단 모드의 차이, Warn의 24시간 해제와 4.18.26060부터 적용되는 관리자 승인, 규칙별 지원 차이를 대조했습니다."
+      },
+      {
+        "title": "ignite-endpoint",
+        "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-what%E2%80%99s-new-in-endpoint-security/4573835",
+        "checkedFor": "ClickFix 복구의 연말 완료, 12월 9일 공개 미리 보기와 대상 이벤트, 대시보드 몇 주 내 미리 보기, Windows·Linux 내장 오프보딩 문구를 대조했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "기재한 제품 조건을 공식 문서와 대조했습니다. 실제 기기의 ASR 경고·관리자 승인·차단, 테넌트의 준수·조건부 액세스·보안 신호 수집은 시험하지 않았습니다. 운영 담당자·단계·지표는 작성자의 권고입니다. 11월 운영 변경 절은 공식 문서 문구로 확인했으며 실제 포털 필터나 API 호출을 시험하지 않았습니다."
+    "notChecked": "Learn 변경 목록에는 아직 없는 발표 기준 항목이며, 포털 표시와 실제 수집 결과는 확인하지 않았습니다. 기재한 제품 조건을 공식 문서와 대조했습니다. 실제 기기의 ASR 경고·관리자 승인·차단, 테넌트의 준수·조건부 액세스·보안 신호 수집은 시험하지 않았습니다. 운영 담당자·단계·지표는 작성자의 권고입니다. 11월 운영 변경 절은 공식 문서 문구로 확인했으며 실제 포털 필터나 API 호출을 시험하지 않았습니다."
   },
   "/knowledge/security/defender-for-office365": {
     "file": "docs/security/defender-for-office365.md",
@@ -4091,9 +4166,9 @@
   },
   "/knowledge/security/defender-xdr": {
     "file": "docs/security/defender-xdr.md",
-    "checkedOn": "2026-11-27",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조: Hunting Starter Pack에 Teams 통화·회의 조사용 CallActivityEvents 테이블 문단을 추가하며 기록 항목(시작·예약자, 통화 유형·예약 방식, 계정 유형·소속 테넌트·클라이언트)과 Defender for Office 365 배포 전제 조건을 확인했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번 대조: Defender 신호의 상관 분석, Advanced hunting 기본 30일과 ISOC 대상 최대 90일 보존, 유료 180일 연장, Sentinel 연결·권한, 미리 보기 incident case의 종료와 에이전트 세션 조건.",
+    "scope": "이번 대조·수정(2026-12-01): 2026년 11월 사용자 지정 탐지 경고 그룹화·엔터티 매핑, Identity 이벤트 추가, ISOC 메뉴 경로, GitHub Copilot CLI 기기 코드 피싱 탐지. 이전 검토: 이번 대조: Hunting Starter Pack에 Teams 통화·회의 조사용 CallActivityEvents 테이블 문단을 추가하며 기록 항목(시작·예약자, 통화 유형·예약 방식, 계정 유형·소속 테넌트·클라이언트)과 Defender for Office 365 배포 전제 조건을 확인했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번 대조: Defender 신호의 상관 분석, Advanced hunting 기본 30일과 ISOC 대상 최대 90일 보존, 유료 180일 연장, Sentinel 연결·권한, 미리 보기 incident case의 종료와 에이전트 세션 조건.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -4130,10 +4205,15 @@
         "title": "Case management",
         "url": "https://learn.microsoft.com/en-us/defender-xdr/manage-incident-cases",
         "checkedFor": "사건을 닫아도 관련 경고가 자동 해결되지 않으며 에이전트 세션은 Project Perception 접근 권한이 필요하다."
+      },
+      {
+        "title": "xdr-whats-new",
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
+        "checkedFor": "11월 17일 시작 경고 그룹화·엔터티 매핑 미리 보기, 세 Identity 테이블의 이벤트 종류, ISOC 새 경로와 Copilot CLI 탐지 미리 보기를 대조했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "공식 기능·보존 기간·라이선스 조건을 대조했습니다. 실제 테넌트의 ISOC 활성화, 과거 데이터 존재, 쿼리 실행·과금과 사건 종료 동작은 시험하지 않았습니다. CallActivityEvents 문단은 공식 스키마 문서로 확인했으며 실제 테넌트에서 쿼리를 실행하지 않았습니다."
+    "notChecked": "실제 탐지 규칙 설정 화면, Identity 테이블의 ActionType 값과 ISOC 메뉴는 테넌트에서 확인하지 않았습니다. 공식 기능·보존 기간·라이선스 조건을 대조했습니다. 실제 테넌트의 ISOC 활성화, 과거 데이터 존재, 쿼리 실행·과금과 사건 종료 동작은 시험하지 않았습니다. CallActivityEvents 문단은 공식 스키마 문서로 확인했으며 실제 테넌트에서 쿼리를 실행하지 않았습니다."
   },
   "/knowledge/security/defender": {
     "file": "docs/security/defender.md",
@@ -4188,9 +4268,9 @@
   },
   "/knowledge/security/dlp": {
     "file": "docs/security/dlp.md",
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "2026-11-30 추가 대조: 네트워크 데이터 보안의 Azure Firewall 연동(미리 보기) 라이선스와 종량제 불필요 조건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-01): Defender for Cloud Apps 파일 정책의 2027-01-06 종료와 Purview DLP·자동 레이블 지정 이전. 이전 검토: 2026-11-30 추가 대조: 네트워크 데이터 보안의 Azure Firewall 연동(미리 보기) 라이선스와 종량제 불필요 조건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -4237,10 +4317,15 @@
         "title": "dlp-label-tips",
         "url": "https://learn.microsoft.com/en-us/purview/dlp-sensitivity-label-as-condition",
         "checkedFor": "인라인 웹 트래픽은 암호화 파일 본문을 추출하지 못하며 메타데이터 조건만 평가합니다. 사용자 지정 정책 팁은 미지원이며 Exchange 필수 레이블 선택 후 팁 재평가 제한도 확인했습니다."
+      },
+      {
+        "title": "mdca-file-policies",
+        "url": "https://learn.microsoft.com/en-us/defender-cloud-apps/data-protection-policies",
+        "checkedFor": "파일 정책 2027-01-06 종료와 Purview DLP·자동 레이블 지정으로의 이전 권고를 대조했다. 종료 후 계속 동작하는 기능은 원문에 없다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "위에 명시한 문장과 조건을 대조했습니다. 전체 문서의 모든 기술 문장을 오늘 기준으로 재검증한 것은 아니며, 실제 고객 테넌트의 API 호출·정책 차단·과금 결과는 시험하지 않았습니다."
+    "notChecked": "이전 가이드 문서 본문과 실제 테넌트의 파일 정책·대체 정책 결과는 확인하지 않았습니다. 위에 명시한 문장과 조건을 대조했습니다. 전체 문서의 모든 기술 문장을 오늘 기준으로 재검증한 것은 아니며, 실제 고객 테넌트의 API 호출·정책 차단·과금 결과는 시험하지 않았습니다."
   },
   "/knowledge/security/information-barriers": {
     "file": "docs/security/information-barriers.md",
@@ -4668,9 +4753,9 @@
   },
   "/knowledge/toolkit/license-advisor": {
     "file": "docs/toolkit/license-advisor.md",
-    "checkedOn": "2026-11-18",
+    "checkedOn": "2026-12-01",
     "kind": "설계·실행 프레임워크",
-    "scope": "이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다.",
+    "scope": "이번 대조·수정(2026-12-01): 12월 1일 Copilot 구매 조건 시행 공지에 맞춘 안내 문장. 이전 검토: 이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -4697,10 +4782,20 @@
         "title": "November correction to Copilot Business billing rollout",
         "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#availability-update-updates-to-usage-based-billing-for-new-microsoft-365-copilot-business-licenses-and-partner-center-sandbox-environments",
         "checkedFor": "사용량 과금 기본 활성화는 FY27 Q3(2027년 1~3월)로 연기됐고 한국을 포함한 전체 시장에 적용됩니다. 월 4,000 크레딧은 무료량이 아닌 기본 지출 한도입니다."
+      },
+      {
+        "title": "pc-2026-10",
+        "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-october",
+        "checkedFor": "12월 1일부터 기본 구독 없는 새 Copilot·Copilot Business 상품이 신규 구매에 적용되고 CSP add-on 상품 판매가 종료된다는 공지를 대조했다. 실제 주문 화면은 확인하지 않았다."
+      },
+      {
+        "title": "copilot-license-options",
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
+        "checkedFor": "12월 1일 기준 이 문서가 여전히 add-on과 적격 기본 구독 기준으로 설명해 시행 공지와 갱신 시점이 다름을 확인했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "이번 검토는 기록한 구매·과금 일정과 적용 조건에 한정합니다. 문서의 다른 기술 문장 전체를 이번에 대조한 것은 아니며, 고객별 계약·가격·사용량·테넌트 설정은 확인하지 않았습니다."
+    "notChecked": "구매 조건 문장 외의 추천 로직과 비교 내용은 이번에 다시 대조하지 않았고, 실제 주문 화면도 확인하지 않았습니다. 이번 검토는 기록한 구매·과금 일정과 적용 조건에 한정합니다. 문서의 다른 기술 문장 전체를 이번에 대조한 것은 아니며, 고객별 계약·가격·사용량·테넌트 설정은 확인하지 않았습니다."
   },
   "/knowledge/toolkit/migration-checklist": {
     "file": "docs/toolkit/migration-checklist.md",
