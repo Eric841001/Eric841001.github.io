@@ -2612,7 +2612,7 @@
     "file": "docs/microsoft365/exchange-online.md",
     "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-01): SMTP AUTH 기본 인증의 2026년 12월 말 기존 테넌트 기본 비활성화, EWS 단계적 비활성화와 2027년 4월 완전 종료·허용 목록·테넌트 간 공유·하이브리드 요구, Reject Direct Send GA와 적용 절차. 이전 검토: 2026-11-30 추가 대조: 캐나다 시간대 변경 안내의 11월 24일 개정(Outlook·Exchange Online 업데이트 배포 완료, cmdlet으로 회의 보정). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-01): SMTP AUTH 기본 인증의 2026년 12월 말 기존 테넌트 기본 비활성화, EWS 단계적 비활성화와 2027년 4월 완전 종료·AppID 허용 목록·EWSEnabled 임시 재활성화·온-프레미스 비대상·테넌트 간 공유·하이브리드 요구, Reject Direct Send GA와 적용 절차. 이전 검토: 2026-11-30 추가 대조: 캐나다 시간대 변경 안내의 11월 24일 개정(Outlook·Exchange Online 업데이트 배포 완료, cmdlet으로 회의 보정). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2679,6 +2679,11 @@
         "title": "reject-direct-send",
         "url": "https://techcommunity.microsoft.com/blog/exchange/reject-direct-send-now-generally-available-in-exchange-online/4573787",
         "checkedFor": "전 세계 GA와 GCC High·DoD 제외, 새 테넌트 기본 적용·기존 테넌트 수동 적용, cmdlet, 30분 반영, 파트너 커넥터, 550 5.7.68 오류와 SRS 없는 전달 문제를 대조했다."
+      },
+      {
+        "title": "ews-time-almost-up",
+        "url": "https://techcommunity.microsoft.com/blog/exchange/exchange-online-ews-your-time-is-almost-up/4492361",
+        "checkedFor": "AppID 허용 목록과 EWSEnabled=True, Null 테넌트의 False 전환, 월간 Message center 사용 현황, 2027-04-01 이후 EWSEnabled 관리 불가·예외 없음, 온-프레미스 EWS 비대상, 하이브리드의 Exchange SE 필요를 대조했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",

@@ -134,7 +134,7 @@ Partner Center의 2026년 11월 25일 공지(Ignite recap: AI Business Solutions
 - **Copilot in 30 체험 연장:** 같은 페이지의 11월 6일 항목에 있던 2026년 12월 31일 종료일이 11월 25일 공지로 **2027년 3월 31일**까지 연장됐습니다. 2026년 12월 1일부터는 새 체험 제품·SKU ID `CFQ7TTBZWGG1:0008`로 주문해야 하므로, 주문 자동화나 견적 도구에 기존 ID가 남아 있지 않은지 확인하세요.
 - **Microsoft 365 E7 AI Activation Offer:** 2027년 3월 31일까지 새 CSP 구독으로 E7 라이선스 300개 이상을 구매한 적격 고객은 6개월 동안 사용할 수 있는 7,500달러 상당의 Copilot Credits를 추가 비용 없이 받습니다. 아래 E7 크레딧 프로모션(Copilot Studio 용량 팩 조건)과는 다른 행사이므로 두 조건을 따로 확인하세요.
 - **파트너 혜택:** Partner Launch Benefits와 Partner Success Core Benefits에 Microsoft 365 Copilot Business가 추가 비용 없이 포함됩니다.
-- **Business Central + Copilot Business 묶음 상품:** 2027년 1월 1일부터 제공됩니다. 11월 5일 공지에 따르면 300석 이하 고객 대상이고, Microsoft 365 기본 구독 없이 구매할 수 있으며, 미국 달러 정가는 Essentials 묶음 사용자당 월 95달러, Premium 묶음 월 125달러입니다. 정가는 바뀔 수 있으므로 12월 1일부터 공개되는 CSP 가격 목록 미리 보기에서 확인하세요.
+- **Business Central + Copilot Business 묶음 상품:** 2027년 1월 1일부터 제공됩니다. 11월 5일 공지에 따르면 300석 이하 고객 대상이고, Microsoft 365 기본 구독 없이 구매할 수 있습니다. 다만 Copilot 기능은 고객이 라이선스를 가진 Microsoft 365 앱·서비스에 따라 달라집니다. 미국 달러 정가는 Essentials 묶음 사용자당 월 95달러, Premium 묶음 월 125달러입니다. 정가는 바뀔 수 있으므로 12월 1일부터 공개되는 CSP 가격 목록 미리 보기에서 확인하세요.
 
 출처: [Partner Center 2026년 11월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november).
 

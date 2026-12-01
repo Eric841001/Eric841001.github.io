@@ -202,7 +202,7 @@ Automation is valuable only when the response boundary is clear. Defender XDR pr
 [Defender XDR 변경 목록](https://learn.microsoft.com/en-us/defender-xdr/whats-new)의 2026년 11월 항목 중 탐지 운영에 영향을 주는 변경입니다. 미리 보기 기능은 테넌트에 따라 늦게 표시될 수 있습니다.
 
 - **사용자 지정 탐지 규칙의 경고 그룹화(미리 보기):** 2026년 11월 17일부터 시간 범위와 일치 조건을 정해, 같은 규칙에서 나온 관련 경고를 하나의 인시던트로 묶을 수 있습니다. 묶는 범위를 넓히면 서로 다른 공격이 한 인시던트에 섞일 수 있으므로 규칙 소유자가 기준을 정하고 시험 결과를 남기세요.
-- **엔터티 매핑 확대(미리 보기):** 같은 날부터 엔터티마다 식별자를 최대 4개까지 매핑하고, 같은 엔터티 유형을 여러 번 추가할 수 있습니다. 매핑된 엔터티는 경고에서 실행하는 대응 작업의 대상 범위에 영향을 줄 수 있으므로, 기존 규칙을 바꿀 때 대응 대상이 넓어지지 않는지 시험하세요.
+- **엔터티 매핑 확대(미리 보기):** 같은 날부터 엔터티마다 식별자를 최대 4개까지 매핑하고, 같은 엔터티 유형을 여러 번 추가할 수 있습니다. 추가한 식별자는 경고의 영향받는 자산과 관련 증거에 표시됩니다. 기존 규칙을 바꿀 때는 경고에서 실행하는 대응 작업의 대상이 의도대로인지 시험하세요.
 - **Identity 이벤트 추가:** `IdentityDirectoryEvents`에서 DRSR·GPO 업데이트 이벤트를, `IdentityQueryEvents`에서 LDAP 검색·LDAP ping 이벤트를, `IdentityLogonEvents`에서 Kerberos·LDAP bind 확장 이벤트를 볼 수 있습니다. DCSync 의심 활동이나 GPO 변경 탐지 쿼리를 이 테이블 기준으로 다시 점검하세요.
 - **ISOC 새 메뉴 경로(미리 보기):** Integrated Security Operations Center를 사용하는 조직은 메뉴 경로가 바뀝니다. 운영 매뉴얼의 화면 경로를 변경 목록의 표와 맞춰 고치세요.
 - **GitHub Copilot CLI 기기 코드 피싱 탐지(미리 보기):** GitHub Copilot CLI를 노린 기기 코드 피싱의 탐지와 공격 중단을 다룹니다. 조건부 액세스의 기기 코드 흐름 차단 정책과 함께 검토하세요.
