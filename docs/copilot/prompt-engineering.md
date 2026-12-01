@@ -72,6 +72,10 @@ toc_max_heading_level: 2
 
 ## 프롬프트 설계가 중요한 이유 {/* #why-prompt-engineering-matters */}
 
+Copilot의 답변은 요청에 담긴 목표, 맥락, 참고할 원본과 기대하는 결과 형식에 따라 달라집니다. 같은 업무를 팀원마다 다르게 요청하면 결과의 형식과 품질이 들쭉날쭉해지고, 검토하는 사람의 부담도 커집니다.
+
+효과가 확인된 프롬프트를 표준으로 정해 라이브러리에 두고, 소유자와 검토 기준을 함께 관리하면 팀 전체가 비슷한 품질의 결과를 얻을 수 있습니다. 반복해서 쓰이는 프롬프트는 나중에 Copilot Studio 에이전트 후보로 검토할 수도 있습니다. 다만 프롬프트만으로 해결되지 않는 문제도 있으므로, 아래 실패 유형과 원인을 함께 확인하세요.
+
 ## 자주 나타나는 실패 유형 {/* #common-failure-patterns */}
 
 조직에서 자주 겪는 문제:
@@ -118,6 +122,8 @@ toc_max_heading_level: 2
 ---
 
 ## 권장 프롬프트 프레임워크 {/* #recommended-prompt-framework */}
+
+아래 R-T-C-O-C 모델과 업무용 템플릿은 워크숍에서 프롬프트를 같은 구조로 작성하도록 돕는 출발점입니다.
 
 ## R-T-C-O-C 모델 {/* #r-t-c-o-c-model */}
 
@@ -387,6 +393,8 @@ Project Timeline
 
 ## Copilot Studio 프롬프트 설계 {/* #copilot-studio-prompt-design */}
 
+반복해서 쓰이는 프롬프트를 Copilot Studio의 스킬이나 에이전트로 옮길 때 고려할 순서와 설계 원칙입니다.
+
 ## 프롬프트 → 스킬 → 에이전트 {/* #prompt--skill--agent */}
 
 아래 순서는 가능한 개발 방식 중 하나입니다. 프롬프트가 저절로 스킬이나 에이전트가 되지는 않습니다. 구현하려면 도구 정의, 권한, 실행 로직, 시험과 소유자도 필요합니다.
@@ -567,10 +575,12 @@ Project Timeline
 
 - [Microsoft Copilot 도입과 온보딩](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - [Microsoft Copilot 릴리스 정보](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
-- Microsoft Copilot Adoption Framework
-- 기업 프롬프트 설계 모범 사례
+- [Microsoft Adoption의 Copilot 자료](https://adoption.microsoft.com/en-us/copilot/)
+- [Microsoft Copilot 프롬프트 작성 시작하기](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot)
+
 ## 검색 키워드
 
+- Microsoft Copilot
 - Microsoft 365 Copilot
 - Copilot Studio
 - AI Agent governance

@@ -10,13 +10,15 @@ toc_max_heading_level: 2
 
 ## 핵심 요약 {/* #executive-summary */}
 
-Microsoft는 Excel Copilot에 스킬(Skills)을 도입했습니다. 스킬은 기존의 프롬프트 기반 상호작용을 넘어, 특정 작업에 맞춘 기능을 재사용할 수 있게 합니다.
+Microsoft는 2026년 6월 25일 [Copilot in Excel: Built for the era of Frontier Finance](https://www.microsoft.com/en-us/copilot/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/) 발표에서 Excel Copilot의 스킬(Skills)을 소개했습니다. 스킬은 반복 작업에 쓰는 지시를 저장해 두고 다시 불러 쓰는 기능입니다. 현재 Excel에서는 Microsoft가 제공하는 기본 스킬(`@brandkit`, `@chart-design`, `@clean-data`, `@skill-builder`, `@theme-design`), OneDrive에 저장하는 사용자 지정 스킬, 플러그인이 제공하는 스킬을 사용할 수 있습니다.
 
-스킬은 분석과 보고에 반복해서 쓰는 지시를 저장합니다. 결과를 사용하기 전에 재무 가정, 권한, 변경 기록을 따로 검증하세요.
+스킬은 분석과 보고에 반복해서 쓰는 지시와 출력 형식을 저장합니다. 스킬을 썼다고 계산이 정확하거나 감사 기록이 남는 것은 아니므로, 중요한 재무 파일은 담당자가 원본 자료, 계산 가정, 권한, 변경 내용을 따로 검토해야 합니다.
+
+<span id="한국어-요약" />
 
 이 가이드는 문서로 확인된 Excel 기능과 이 문서에서 제안하는 재무 작업 흐름을 함께 다룹니다. 아키텍처와 재무 시나리오는 설계 예시이며, 별도의 Microsoft 제품이나 재무 정확성을 보장하는 것이 아닙니다.
 
-[공식 Excel Skills 가이드](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-skills)는 Microsoft가 관리하는 스킬과 사용자 지정 스킬을 모두 설명합니다. 현재 안내에는 표시 언어가 영어여야 한다는 요건이 명시되어 있지 않습니다. 배포 전에 계정 사용 권한, 앱 빌드, 언어 지원, 사용할 수 있는 메뉴를 확인하세요. skill-builder는 아직 순차 배포 중입니다.
+[공식 Excel Skills 가이드](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-skills)는 Microsoft가 관리하는 스킬과 사용자 지정 스킬을 모두 설명합니다. 현재 안내에는 표시 언어가 영어여야 한다는 요건이 명시되어 있지 않으며, [Copilot in Excel FAQ](https://support.microsoft.com/en-us/excel/copilot/frequently-asked-questions-about-copilot-in-excel)의 지원 언어 목록에는 한국어가 들어 있습니다. 다만 Copilot은 주로 영어 자료로 학습돼 다른 언어의 프롬프트나 데이터에서는 품질이 떨어질 수 있습니다. 배포 전에 계정 사용 권한, 앱 빌드, 언어 지원, 사용할 수 있는 메뉴를 확인하세요. skill-builder는 아직 순차 배포 중입니다.
 
 <section aria-label="Excel Copilot 스킬 소개" className="kc-topic-hero kc-topic-hero--agent">
   <div className="kc-topic-hero__content">
@@ -290,7 +292,7 @@ Excel Copilot은 다음 기능을 제공합니다.
 
 ### 예정 {/* #upcoming */}
 
-앞으로 나올 마켓플레이스나 파트너 재무 통합은 제공 여부를 따로 확인합니다. 이 가이드는 공급자 데이터나 커넥터의 제공 날짜나 사용 권한을 확정하지 않습니다.
+앞으로 나올 마켓플레이스나 파트너 재무 통합은 제공 여부를 따로 확인합니다. 참고로 2026년 6월 발표 시점에 Microsoft는 개발자와 파트너가 Microsoft Marketplace와 Microsoft 365 admin center를 통해 스킬을 배포하는 기능을 2026년 3분기에 제공할 예정이라고 밝혔고, 타사 데이터 커넥터에는 공급자의 별도 라이선스나 구독이 필요할 수 있다고 안내했습니다. 이 내용은 발표 당시 계획이므로 현재 테넌트에서 실제로 제공되는지 확인한 뒤 계획에 반영하세요. 이 가이드는 공급자 데이터나 커넥터의 제공 날짜나 사용 권한을 확정하지 않습니다.
 
 ---
 
@@ -314,14 +316,10 @@ Excel Copilot 스킬은 AI가 보조하는 스프레드시트에서 AI를 활용
 
 - [Microsoft 365 Copilot release notes — September 23, 2026](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#september-23-2026)
 - [Microsoft 365 Copilot release notes — August 25, 2026](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-25-2026)
-- Microsoft 365 Blog
-- Copilot in Excel Skills 문서
-- Frontier Finance Initiative
-## 한국어 요약
-
-Excel Skills로 반복하는 분석·보고 작업의 지시와 출력 형식을 저장해 사용할 수 있습니다. 기능을 쓰기 전에 지원 언어, 앱 버전과 계정 조건을 확인하세요.
-
-중요한 재무 파일은 원본 자료, 계산 가정과 변경 내용을 담당자가 검토해야 합니다. 스킬 사용만으로 계산의 정확성이나 감사 기록이 보장되지는 않습니다.
+- [Copilot in Excel: Built for the era of Frontier Finance (2026년 6월 25일)](https://www.microsoft.com/en-us/copilot/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/)
+- [Use skills for repeatable tasks with Copilot in Excel](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-skills)
+- [Record a skill with Copilot in Excel](https://support.microsoft.com/en-gb/excel/copilot/copilot-in-excel-record-a-skill)
+- [Create guidelines for a workbook with Copilot in Excel rules](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-rules)
 
 ## 검색 키워드
 

@@ -441,8 +441,10 @@ toc_max_heading_level: 2
 ## 참고 자료 {/* #references */}
 
 - [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
-- Microsoft Copilot Adoption Framework
-- Prosci Change Management Methodology
+- [Microsoft Adoption: Microsoft Copilot](https://adoption.microsoft.com/en-us/copilot/)
+- [Copilot Success Kit](https://adoption.microsoft.com/en-us/copilot/success-kit/)
+- [Microsoft Champions Community](https://adoption.microsoft.com/en-us/champions-community/)
+- [Prosci ADKAR Model](https://www.prosci.com/methodology/adkar)
 
 ## 검색 키워드
 

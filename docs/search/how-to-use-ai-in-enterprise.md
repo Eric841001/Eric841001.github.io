@@ -2,7 +2,7 @@
 id: how-to-use-ai-in-enterprise
 title: "기업에서 AI를 활용하는 방법"
 sidebar_label: "기업 AI 활용"
-description: 기업에서 AI를 적용할 업무를 고르고 Microsoft 365 Copilot, 사용 가능한 추론 모델, Copilot Studio, Microsoft 365 Agents, Copilot Cowork, 변화 관리를 연결하는 방법을 안내합니다.
+description: 기업에서 AI를 적용할 업무를 고르고 Microsoft Copilot, 사용 가능한 추론 모델, Copilot Studio, Microsoft 365 Agents, Copilot Cowork, 변화 관리를 연결하는 방법을 안내합니다.
 keywords:
   - AI 활용 방법
   - Microsoft 365 AI 활용
@@ -90,7 +90,8 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
     </a>
   </div>
 </div>
-## 한국어 요약
+
+## 업무와 도구 선택 순서 {/* #한국어-요약 */}
 
 AI를 사용할 업무를 먼저 고릅니다. 문서 작성, 자료 분석, 회의 요약이나 여러 단계의 작업 중 어떤 부분을 맡길지 정하고 결과를 검토할 담당자를 지정하세요.
 
@@ -283,7 +284,7 @@ AI 도입을 업무 방식의 변화로 다룹니다. 교육에서는 실제 업
 <div className="kc-request-panel">
   <small>자료 요청</small>
   <strong>시나리오와 기밀 유지 범위가 정해진 뒤 실무 자료를 요청하세요.</strong>
-  <span>기업 AI 도입 로드맵, Copilot 모델 선택 가이드, Copilot 역할별 시나리오 라이브러리, AI 에이전트 기회 평가, Copilot Studio Agent 접수 템플릿, Copilot Cowork 거버넌스 체크리스트, 경영진 대상 AI 도입 브리핑은 <a href="../contact">Contact and Asset Request</a>에서 요청할 수 있습니다.</span>
+  <span>기업 AI 도입 로드맵, Copilot 모델 선택 가이드, Copilot 역할별 시나리오 라이브러리, AI 에이전트 기회 평가, Copilot Studio Agent 접수 템플릿, Copilot Cowork 거버넌스 체크리스트, 경영진 대상 AI 도입 브리핑은 <a href="../contact">문의와 자료 요청</a>에서 요청할 수 있습니다.</span>
 </div>
 
 ## 검색 키워드

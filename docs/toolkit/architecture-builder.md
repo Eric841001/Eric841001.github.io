@@ -14,6 +14,10 @@ toc_max_heading_level: 2
 
 프레임워크에 설계 결정을 기록하고, 일관성·용량·보안·운영 측면에서 검증할 테스트를 정합니다.
 
+<span id="한국어-요약" />
+
+고객 요구사항을 Microsoft 365, Azure, 보안, Copilot 설계로 옮길 때는 구성도와 함께 적용할 정책, 담당자, 위험, 검증 방법을 기록하고 실행 순서를 정합니다.
+
 ---
 
 <section className="kc-topic-hero" aria-label="아키텍처 빌더 소개">
@@ -251,10 +255,14 @@ toc_max_heading_level: 2
 
 ### 기반 요구사항 {/* #foundation-requirements */}
 
-- Entra ID
+- Microsoft Entra ID 회사·학교 계정
+- 적격 Microsoft 365 기본 라이선스와 Microsoft Copilot 라이선스
+- Exchange Online 사서함(메일·일정·회의 데이터를 쓰는 기능)
+- OneDrive 계정(일부 Copilot 기능)
 - SharePoint Online
 - Teams
-- Exchange Online
+
+Microsoft Copilot(이전 이름 Microsoft 365 Copilot)의 현재 요구 사항은 [Microsoft Copilot requirements](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)에서 확인하세요.
 
 ---
 
@@ -364,16 +372,10 @@ toc_max_heading_level: 2
 
 ## 참고 자료 {/* #references */}
 
-- Microsoft Cloud Adoption Framework
-- Microsoft Well-Architected Framework
-- Microsoft Learn
-- Microsoft Security Adoption Framework
-
-## 한국어 요약
-
-고객 요구사항을 Microsoft 365, Azure, 보안과 Copilot 설계로 정리할 때 쓰는 도구입니다.
-
-구성도와 함께 적용할 정책, 담당자, 위험과 검증 방법을 기록하고 실행 순서를 정합니다.
+- [Microsoft Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
+- [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
+- [Microsoft Security Adoption Framework](https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-model)
+- [Microsoft Copilot requirements](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)
 
 ## 검색 키워드
 

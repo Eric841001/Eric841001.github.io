@@ -243,7 +243,7 @@ Structure the WBS for enterprise consulting engagements.
 
 ---
 
-## Microsoft 365 Copilot 전략 프롬프트 {/* #microsoft-365-copilot-strategy-prompt */}
+## Microsoft Copilot 전략 프롬프트 {/* #microsoft-365-copilot-strategy-prompt */}
 
 **목적**
 
@@ -446,11 +446,11 @@ Explain the review criteria and evidence gaps. If a score is requested, label it
 
 ## 참고 자료 {/* #references */}
 
-- Microsoft Learn
-- Microsoft Cloud Adoption Framework
-- Microsoft Well-Architected Framework
-- Microsoft Security Adoption Framework
-- Microsoft Copilot Adoption Framework
+- [Microsoft Learn](https://learn.microsoft.com/en-us/)
+- [Microsoft Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
+- [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
+- [Microsoft Security Adoption Framework](https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-model)
+- [Microsoft Adoption의 Copilot 자료](https://adoption.microsoft.com/en-us/copilot/)
 
 ## 검색 키워드
 
