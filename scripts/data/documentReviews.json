@@ -413,9 +413,9 @@
   },
   "/knowledge/azure/virtual-machines": {
     "file": "docs/azure/virtual-machines.md",
-    "checkedOn": "2026-11-16",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조 범위: VM 운영 책임과 크기·네트워크 설계, 신규 VNet 프라이빗 서브넷 기본값·API 버전·기존 VNet 영향 제외",
+    "scope": "이번 대조·수정(2026-12-01): Windows Server 2016 연장 지원 종료 일정과 ESU 기간, 날짜 표기 차이. 이전 검토: 이번 대조 범위: VM 운영 책임과 크기·네트워크 설계, 신규 VNet 프라이빗 서브넷 기본값·API 버전·기존 VNet 영향 제외",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -427,10 +427,25 @@
         "title": "virtual-machines current guidance",
         "url": "https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/default-outbound-access",
         "checkedFor": "2026-03-31 이후 API의 새 VNet 프라이빗 서브넷 기본값, Portal 기본값, 이전 API와 기존 VNet 유지, 명시적 송신 경로 필요."
+      },
+      {
+        "title": "ws2016-lifecycle",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016",
+        "checkedFor": "연장 지원 종료 2027-01-13 06:59 PT와 2030년 1월까지의 ESU 3년 기간을 확인했다. Azure ESU 제공 방식은 이 페이지에 없다."
+      },
+      {
+        "title": "eos-2027",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2027",
+        "checkedFor": "Windows Server 2016이 2027년 1월 12일 종료 목록에 있음을 대조했다."
+      },
+      {
+        "title": "win-message-center",
+        "url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
+        "checkedFor": "11월 13일 알림의 1월 13일 종료, ESU 등록 서버만 업데이트, Essentials 기능 종료를 대조했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "위 항목의 공식 설명과 원문을 대조했습니다. 실제 고객 테넌트·기기에서 실행하지 않았고 고객 성과·비용 절감·규정 충족을 독립 인증하지 않았습니다. 전체 블로그의 문장별 대조는 별도 비공개 기록에서 진행 중입니다."
+    "notChecked": "Azure VM의 ESU 제공 방식·비용과 실제 VM 인벤토리는 확인하지 않았습니다. 위 항목의 공식 설명과 원문을 대조했습니다. 실제 고객 테넌트·기기에서 실행하지 않았고 고객 성과·비용 절감·규정 충족을 독립 인증하지 않았습니다. 전체 블로그의 문장별 대조는 별도 비공개 기록에서 진행 중입니다."
   },
   "/knowledge/contact": {
     "file": "docs/contact.md",
@@ -2595,9 +2610,9 @@
   },
   "/knowledge/microsoft365/exchange-online": {
     "file": "docs/microsoft365/exchange-online.md",
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-01",
     "kind": "기술·운영 가이드",
-    "scope": "2026-11-30 추가 대조: 캐나다 시간대 변경 안내의 11월 24일 개정(Outlook·Exchange Online 업데이트 배포 완료, cmdlet으로 회의 보정). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-01): SMTP AUTH 기본 인증의 2026년 12월 말 기존 테넌트 기본 비활성화, EWS 단계적 비활성화와 2027년 4월 완전 종료·허용 목록·테넌트 간 공유·하이브리드 요구, Reject Direct Send GA와 적용 절차. 이전 검토: 2026-11-30 추가 대조: 캐나다 시간대 변경 안내의 11월 24일 개정(Outlook·Exchange Online 업데이트 배포 완료, cmdlet으로 회의 보정). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2644,10 +2659,30 @@
         "title": "canada-timezone",
         "url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes",
         "checkedFor": "11월 24일 개정본은 Outlook·Exchange Online을 Updates have been released로 분류하고 관리자에게 Exchange Online PowerShell cmdlet으로 회의 보정을 권장합니다."
+      },
+      {
+        "title": "smtp-auth-timeline",
+        "url": "https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835",
+        "checkedFor": "12월 말 기존 테넌트 기본 비활성화와 관리자 재활성화 가능, 새 테넌트 OAuth만 지원, 2027년 하반기 최종 제거일 발표를 대조했다. 재활성화 절차와 사용처 보고서는 원문에 없다."
+      },
+      {
+        "title": "ews-deprecation",
+        "url": "https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-ews-exchange-online",
+        "checkedFor": "2026년 10월 단계적 비활성화 시작, 2027년 4월 완전 종료, EWS 사용 보고서·EWS Analyzer와 Graph 이전 권고를 대조했다. 하이브리드와 EWSAllowedAppIDs는 이 문서에 없다."
+      },
+      {
+        "title": "ews-coffee-corner",
+        "url": "https://techcommunity.microsoft.com/blog/microsoftmissioncriticalblog/coffee-corner-november-2026-%E2%80%93-ews-countdown-teams-versions-and-guest-invitation-/4574377",
+        "checkedFor": "7일 전 Message center 예고, EWSAllowedAppIDs 등록, 테넌트 간 일정 공유 이전, 하이브리드의 Exchange Server SE 요구와 Exchange 2016·2019 중단을 대조했다. 현장 지원팀 블로그이므로 문서에 출처를 구분했다."
+      },
+      {
+        "title": "reject-direct-send",
+        "url": "https://techcommunity.microsoft.com/blog/exchange/reject-direct-send-now-generally-available-in-exchange-online/4573787",
+        "checkedFor": "전 세계 GA와 GCC High·DoD 제외, 새 테넌트 기본 적용·기존 테넌트 수동 적용, cmdlet, 30분 반영, 파트너 커넥터, 550 5.7.68 오류와 SRS 없는 전달 문제를 대조했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "이번에는 기존 검토 이후 공식 자료의 변경 사항과 해당 문장을 대조했습니다. 전체 기술 문장을 새로 개별 검증하거나 실제 테넌트에서 기능을 시험한 것은 아닙니다."
+    "notChecked": "테넌트별 EWS 비활성화 날짜(Message center), SMTP 기본 인증 재활성화 절차, 실제 테넌트의 Reject Direct Send 적용 결과와 Change Optics Report 화면은 확인하지 않았습니다. 이번에는 기존 검토 이후 공식 자료의 변경 사항과 해당 문장을 대조했습니다. 전체 기술 문장을 새로 개별 검증하거나 실제 테넌트에서 기능을 시험한 것은 아닙니다."
   },
   "/knowledge/microsoft365/licensing": {
     "file": "docs/microsoft365/licensing.md",
@@ -3151,7 +3186,7 @@
     "file": "docs/playbooks/intune-deployment-playbook.md",
     "checkedOn": "2026-12-01",
     "kind": "설계·실행 프레임워크",
-    "scope": "이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
+    "scope": "이번 대조·수정(2026-12-01): Windows 11 23H2 Enterprise·Education 업데이트 종료, Windows 10 Enterprise LTSC 2021·IoT Enterprise LTSC 2021·Windows Server 2016의 2027년 1월 종료 일정과 날짜 표기 차이. 이전 검토: 이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -3203,10 +3238,30 @@
         "title": "intune-web-enrollment",
         "url": "https://techcommunity.microsoft.com/blog/intunecustomersuccess/use-web-based-device-enrollment-for-byod-enrollment-on-iosipados/4576027",
         "checkedFor": "2027년 초 기본값 전환, 기존 프로필 영향 없음, Authenticator·SSO 확장 JIT·조건부 액세스 준비 항목과 MC1476216 참조를 대조했다."
+      },
+      {
+        "title": "eos-2027",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2027",
+        "checkedFor": "LTSC 2021과 Server 2016이 1월 12일 종료 목록에, IoT Enterprise LTSC 2021이 연장 지원 전환 목록에 있음을 대조했다."
+      },
+      {
+        "title": "ltsc-2021",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-10-enterprise-ltsc-2021",
+        "checkedFor": "일반 지원 종료 시각 2027-01-13 06:59 PT와 3년 ESU 기간을 확인했다."
+      },
+      {
+        "title": "iot-ltsc-2021",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-10-iot-enterprise-ltsc-2021",
+        "checkedFor": "일반 지원 종료 2027-01-13, 연장 지원 2032-01-14 종료를 확인했다."
+      },
+      {
+        "title": "win-message-center",
+        "url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
+        "checkedFor": "11월 10일 23H2 Enterprise·Education 업데이트 종료와 11월 13일 LTSC 2021·Server 2016 60일 알림의 1월 13일 표기를 대조했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "Message center MC1476216 본문과 실제 등록 프로필 화면, 기기 등록 시험은 확인하지 않았습니다. 이번에는 기존 검토 이후 공식 자료의 변경 사항과 해당 문장을 대조했습니다. 전체 기술 문장을 새로 개별 검증하거나 실제 테넌트에서 기능을 시험한 것은 아닙니다. 2611 항목은 공식 변경 목록과 개발 중 목록의 문구로 확인했으며 실제 테넌트에서 메뉴·체크인 주기·자동 활성화를 시험하지 않았습니다. 개발 중 항목은 출시 전 계획입니다."
+    "notChecked": "ESU 가입 조건·가격과 Intune 기기 목록의 실제 필터 결과는 확인하지 않았습니다. Message center MC1476216 본문과 실제 등록 프로필 화면, 기기 등록 시험은 확인하지 않았습니다. 이번에는 기존 검토 이후 공식 자료의 변경 사항과 해당 문장을 대조했습니다. 전체 기술 문장을 새로 개별 검증하거나 실제 테넌트에서 기능을 시험한 것은 아닙니다. 2611 항목은 공식 변경 목록과 개발 중 목록의 문구로 확인했으며 실제 테넌트에서 메뉴·체크인 주기·자동 활성화를 시험하지 않았습니다. 개발 중 항목은 출시 전 계획입니다."
   },
   "/knowledge/playbooks/m365-assessment-playbook": {
     "file": "docs/playbooks/m365-assessment-playbook.md",

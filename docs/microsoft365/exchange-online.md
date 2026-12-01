@@ -549,6 +549,44 @@ Validate:
 
 ---
 
+## SMTP AUTH 기본 인증 기본 비활성화 — 2026년 12월 말 {/* #smtp-auth-basic-2026 */}
+
+Microsoft의 일정 안내(2026-01-29 개정 3.0)에 따르면 **2026년 12월 말 기존 테넌트에서 SMTP AUTH 기본 인증(Basic Authentication)이 기본으로 꺼집니다.** 관리자는 필요하면 다시 켤 수 있습니다. 2026년 12월 이후 새로 만든 테넌트에서는 처음부터 사용할 수 없고 OAuth만 지원합니다. 최종 제거일은 2027년 하반기에 발표할 예정입니다.
+
+복합기·스캐너, 업무 시스템의 알림 메일, 오래된 스크립트처럼 사용자 이름과 암호로 `smtp.office365.com`에 접속하는 장치·앱은 12월 말 이후 메일 발송에 실패할 수 있습니다.
+
+- **사용처 찾기:** 메일 발송 계정과 장치 목록을 담당 부서별로 정리하고, 메일 흐름 보고서와 로그인 로그에서 기본 인증으로 SMTP에 접속한 기록을 찾습니다. Microsoft의 일정 안내에는 사용처를 찾는 보고서가 따로 적혀 있지 않습니다.
+- **전환:** 앱은 OAuth로 바꾸고, OAuth를 지원하지 않는 장치는 커넥터를 이용한 직접 전송이나 사내 릴레이 같은 다른 발송 방식을 검토합니다.
+- **임시 재활성화:** Microsoft는 다시 켤 수 있다고만 밝혔고, 2026년 12월 1일 기준 정확한 설정 절차는 공개하지 않았습니다. 다시 켜는 것은 전환이 끝날 때까지의 임시 조치로만 쓰고, 담당자와 종료 시점을 정해 두세요.
+
+출처: [Updated Exchange Online SMTP AUTH Basic Authentication deprecation timeline](https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835).
+
+## Exchange Online EWS 종료 — 2027년 4월 {/* #ews-retirement-2027 */}
+
+Exchange Online의 EWS(Exchange Web Services)는 **2026년 10월부터 모든 조직에서 단계적으로 꺼지고 있고, 2027년 4월에 완전히 종료**됩니다. 완전 종료 후에는 관리자가 다시 켤 수 없습니다. EWS를 쓰는 사내 앱과 외부 업체 앱은 Microsoft Graph로 옮겨야 합니다.
+
+- **사용처 찾기:** Microsoft 365 관리 센터의 EWS 사용 보고서와 EWS Analyzer로 EWS를 쓰는 앱과 사용자를 확인합니다. Microsoft 현장 지원팀 블로그는 사용 보고서를 90일 동안 계속 확인하라고 권합니다.
+- **단계적 비활성화:** 같은 블로그(2026-11-18)에 따르면 EWS 설정을 바꾸지 않은 테넌트는 여러 차례로 나눠 꺼지며, 그때마다 Message center에 7일 전 예고가 올라옵니다. 테넌트별 날짜는 공개 문서에 없으므로 Message center를 확인하세요.
+- **허용 목록:** EWS를 당분간 유지하려면 사용을 허용할 앱을 `EWSAllowedAppIDs`에 등록해야 합니다. 목록에 있는 앱은 모두 2027년 4월 전에 Graph로 옮겨야 할 대상입니다. 이전이 끝난 앱은 목록에서 지우세요.
+- **다른 테넌트와의 일정 공유:** 다른 Microsoft 365 테넌트와의 일정(free/busy)·MailTips 공유도 EWS를 사용합니다. 2027년 4월 전에 테넌트 간 액세스 정책으로 옮겨야 하고, 상대 테넌트도 같은 작업을 해야 합니다.
+- **하이브리드 환경:** 온-프레미스와 클라우드 사서함 사이의 일정·MailTips는 2027년 4월까지 Microsoft Graph를 쓰는 Exchange Server SE가 필요합니다. 지원이 끝난 Exchange 2016·2019는 2027년 4월에 이 기능이 완전히 멈춥니다.
+- **시험:** 4월 전에 시험 비활성화 기간을 두어 문제를 미리 찾으라고 권합니다.
+
+출처: [Deprecation of EWS in Exchange Online](https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-ews-exchange-online), [Coffee Corner: November 2026 — EWS countdown(2026-11-18)](https://techcommunity.microsoft.com/blog/microsoftmissioncriticalblog/coffee-corner-november-2026-%E2%80%93-ews-countdown-teams-versions-and-guest-invitation-/4574377). Learn 문서에는 하이브리드 영향과 `EWSAllowedAppIDs` 설명이 없으므로, 이 두 항목은 블로그와 Message center를 함께 확인하세요.
+
+## Reject Direct Send 정식 제공 {/* #reject-direct-send */}
+
+2026년 11월 16일부터 Exchange Online 전 세계 테넌트에서 **Reject Direct Send가 정식 제공**됩니다. GCC High·DoD 환경에서는 아직 사용할 수 없습니다. 이 설정을 켜면 조직의 도메인을 보낸 사람(봉투 발신자, P1 MAIL FROM)으로 쓰면서 인증된 경로를 거치지 않은 메일을 거부합니다. 하위 도메인은 `MatchSubDomains`가 True일 때 함께 적용됩니다.
+
+- **기본값:** 새 테넌트에서는 기본으로 켜지고 끌 수 없습니다. 기존 테넌트에서는 기본으로 꺼져 있어 관리자가 직접 켜야 합니다.
+- **켜기 전에:** 복합기, 외부 발송 서비스, 업무 시스템처럼 조직 도메인으로 직접 메일을 보내는 정상 발송원을 찾습니다. `Reports > Mail flow > Change Optics Report`에서 Direct Send 수신 사례를 볼 수 있고, SPF 레코드에 등록된 발송원도 출발점이 됩니다.
+- **정상 발송원 허용:** 발송원의 TLS 인증서와 일치하는 파트너 인바운드 커넥터를 만듭니다(권장). 인증서를 쓸 수 없으면 발송 IP 주소로 커넥터를 만듭니다.
+- **적용:** Organization Configuration 역할이 있는 관리자가 `Set-OrganizationConfig -RejectDirectSend $true`로 켜고, `Get-OrganizationConfig | Format-List RejectDirectSend`로 확인합니다. 서비스 전체에 반영되기까지 최대 30분이 걸립니다.
+- **거부 확인:** 거부된 메일은 `550 5.7.68 TenantInboundAttribution; Direct Send not allowed for this organization from unauthorized sources` 오류를 받습니다. 커넥터 귀속은 `Get-MessageTraceV2 -MessageId "<메시지 ID>" | Get-MessageTraceDetailV2 | Format-List`로 확인합니다.
+- **알려진 문제:** SRS 없이 메일을 전달하는 외부 전달 서비스는 파트너 커넥터가 없으면 거부됩니다.
+
+출처: [Reject Direct Send now generally available in Exchange Online(2026-11-16)](https://techcommunity.microsoft.com/blog/exchange/reject-direct-send-now-generally-available-in-exchange-online/4573787).
+
 ## 캐나다 시간대 변경 후 일정 점검 {/* #canada-time-zone-2026 */}
 
 2026년 11월 1일 캐나다의 대상 지역은 시계를 한 시간 뒤로 돌리지 않았습니다. British Columbia는 UTC−07:00, Alberta는 UTC−06:00, Manitoba는 UTC−05:00을 유지하며, 일부 인접 지역도 영향을 받습니다.

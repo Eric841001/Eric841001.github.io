@@ -84,6 +84,16 @@ Azure Virtual Machines로 업무 시스템을 운영할 때 확인할 설계 항
 
 이 변경이 기존 가상 네트워크의 송신 연결을 일괄 차단하는 것은 아닙니다. 배포 템플릿의 API 버전과 서브넷의 `defaultOutboundAccess`, 실제 송신 경로를 함께 확인하세요. OS 업데이트와 외부 패키지 다운로드도 시범 VM에서 시험합니다. [기본 송신 연결 변경 범위](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/default-outbound-access#retirement-of-default-outbound-access-scope-and-impact)를 참고하세요.
 
+## Windows Server 2016 연장 지원 종료 {/* #windows-server-2016-eos */}
+
+Windows Server 2016의 모든 버전은 **2027년 1월 12일** 연장 지원이 끝납니다. 제품 수명 주기 페이지와 Windows 메시지 센터 알림은 종료 시각을 1월 13일(태평양 시간 오전 6시 59분)로 적지만, 계획은 1월 12일을 기준으로 세우세요. 종료 후에는 ESU(확장 보안 업데이트)에 등록한 서버만 보안 업데이트를 받으며, 수명 주기 페이지에는 2030년 1월까지 3년 동안의 ESU 기간이 표시되어 있습니다. Windows Server 2016 Essentials 기능도 같은 날 종료됩니다.
+
+- Azure와 온-프레미스의 Windows Server 2016 VM 목록을 만들고, 업그레이드·재구축·ESU 중 하나를 VM별로 정합니다.
+- Azure VM의 ESU 제공 방식과 비용은 수명 주기 페이지에 연결된 ESU 안내에서 확인하세요.
+- 업그레이드 전에 애플리케이션 지원 여부와 백업·복구 절차를 시험합니다.
+
+출처: [Windows Server 2016 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016), [2027년 지원 종료 제품](https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2027), [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center).
+
 ## Security
 
 - Avoid public RDP or SSH exposure.

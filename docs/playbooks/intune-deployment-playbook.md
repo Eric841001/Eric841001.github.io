@@ -139,6 +139,25 @@ Scoped permissions의 정식 제공 항목은 11월 2일 개정된 2610 변경 �
 
 근거: [Intune 10월 26일 주간 변경](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-october-26-2026), [eSIM 지원 조건과 일괄 활성화](https://learn.microsoft.com/en-us/intune/device-management/actions/update-cellular-data-plan#activate-esims-on-multiple-android-enterprise-devices), [일괄 초기화와 eSIM 유지 조건](https://learn.microsoft.com/en-us/intune/device-management/actions/wipe#wipe-multiple-android-enterprise-devices).
 
+## Windows 지원 종료 일정 — 2027년 1월 {/* #windows-lifecycle-2027 */}
+
+Intune으로 관리하는 기기 중 아래 버전이 남아 있으면 업데이트 링과 준수 정책에서 따로 관리해야 합니다.
+
+| 제품 | 종료 내용 | 날짜 |
+|---|---|---|
+| Windows 11 23H2 Enterprise·Education | 업데이트 종료. 2026년 11월 보안 업데이트가 마지막입니다 | 2026-11-10(종료됨) |
+| Windows 10 Enterprise LTSC 2021 | 일반 지원 종료. 최대 3년의 ESU(확장 보안 업데이트)를 구매할 수 있습니다 | 2027-01-12 |
+| Windows Server 2016(모든 버전) | 연장 지원 종료. 이후에는 ESU에 등록한 서버만 보안 업데이트를 받습니다 | 2027-01-12 |
+| Windows 10 IoT Enterprise LTSC 2021 | 일반 지원 종료 후 연장 지원으로 전환. 연장 지원은 2032년 1월까지입니다 | 2027-01-12 |
+
+**날짜 표기 차이:** Microsoft 수명 주기 목록은 2027년 1월 12일로 적고, 제품별 수명 주기 페이지와 2026년 11월 13일 Windows 메시지 센터 알림은 1월 13일(태평양 시간 오전 6시 59분까지)로 적습니다. 한국 시간으로는 1월 13일 밤까지지만, 계획은 더 이른 1월 12일을 기준으로 세우세요.
+
+- **찾기:** Intune 기기 목록에서 OS 버전·에디션으로 대상 기기를 걸러 담당자를 정합니다. LTSC 2021과 IoT Enterprise LTSC 2021은 종료 내용이 다르므로 에디션을 정확히 구분하세요.
+- **전환 또는 ESU:** 1월 12일 전에 전환할 수 없는 기기는 ESU 구매 여부를 결정합니다. ESU 가입 조건과 구매 방법은 각 제품의 수명 주기 페이지에 연결된 ESU 안내에서 확인하세요.
+- **준수 정책:** 종료된 버전을 준수 정책의 최소 OS 버전으로 걸러 낼지, 예외 그룹으로 관리할지 정합니다.
+
+출처: [2027년 지원 종료 제품](https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2027), [Windows 10 Enterprise LTSC 2021 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-10-enterprise-ltsc-2021), [Windows 10 IoT Enterprise LTSC 2021 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-10-iot-enterprise-ltsc-2021), [Windows Server 2016 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016), [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center).
+
 ## Executive Summary
 
 Microsoft Intune provides a cloud-native endpoint management platform for securing and managing corporate devices.
