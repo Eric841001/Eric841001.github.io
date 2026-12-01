@@ -220,10 +220,9 @@ toc_max_heading_level: 2
 
 ## 참고 자료 {/* #references */}
 
-- Microsoft Cloud Adoption Framework
-- Microsoft 365 배포 가이드
-- Microsoft Well-Architected Framework
-- 프로젝트 관리의 일정 계획 방법
+- [Microsoft Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
+- [Microsoft 365 for enterprise 배포·운영 문서](https://learn.microsoft.com/en-us/microsoft-365/enterprise/)
+- [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
 
 ## 검색 키워드
 

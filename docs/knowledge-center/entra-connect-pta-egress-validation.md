@@ -34,21 +34,15 @@ toc_max_heading_level: 3
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 프록시 차단 로그는 연결 시도가 있었다는 증거입니다. 그 기록만으로 해당 대상이 Microsoft Entra Connect Sync나 통과 인증(Pass-through Authentication, PTA)에 꼭 필요하다는 증거가 되지는 않습니다.
 
-송신 통신이 제한된 환경에서는 Connect 서버, 각 PTA 에이전트, 테스트 클라이언트의 트래픽을 따로 수집하세요. 후보 엔드포인트를 모두 분류하고, 현재 Microsoft 문서와 대조한 뒤, 해당 후보 하나만 허용했다가 다시 차단해 기능 의존성을 증명합니다. 이렇게 하면 브라우저, Windows, 테넌트별 트래픽, 타사 트래픽이 운영 환경의 ID 허용 목록에 섞여 들어가지 않습니다.
+송신 통신이 제한된 환경에서는 Connect 서버, 각 PTA 에이전트, 테스트 클라이언트의 트래픽을 따로 수집하고, 어떤 프로세스가 호출했는지와 기능이 실패·복구되는지를 확인하세요. 후보 엔드포인트를 모두 분류하고, 현재 Microsoft 문서와 대조한 뒤, 해당 후보 하나만 허용했다가 다시 차단해 기능 의존성을 증명합니다. 이렇게 하면 브라우저, Windows, 테넌트별 트래픽, 타사 트래픽이 운영 환경의 ID 허용 목록에 섞여 들어가지 않습니다.
 
-현재 Microsoft 문서에 따르면 PTA 기능 동작에는 송신 TCP 443을, 인증서 폐기 확인에는 TCP 80을 사용합니다. TCP 8080은 443을 사용할 수 없을 때 에이전트 상태 보고용으로 선택적으로 사용하며 사용자 로그인에는 쓰이지 않습니다. 이전 버전의 Connect나 PTA 에이전트는 추가 포트가 필요할 수 있으므로 방화벽 결정을 내리기 전에 설치된 버전을 기록해야 합니다.
-
----
-
-## 한국어 요약
-
-프록시의 차단 기록은 통신을 시도했다는 뜻이며, 해당 주소를 반드시 허용해야 한다는 근거는 아닙니다. Entra Connect 서버, PTA 서버와 사용자 기기의 기록을 나누고 호출 프로세스와 기능의 실패·복구 여부를 확인하세요.
-
-PTA는 기능 통신에 TCP 443, 인증서 폐기 확인에 TCP 80을 사용합니다. TCP 8080은 443을 사용할 수 없을 때 상태 보고에만 선택적으로 사용합니다. 구버전 에이전트의 추가 포트는 설치 버전별로 확인하세요. PTA와 Microsoft Entra 사이의 송신 TLS 통신에는 중간 검사나 TLS 종료를 적용하지 않습니다.
+현재 Microsoft 문서에 따르면 PTA 기능 동작에는 송신 TCP 443을, 인증서 폐기 확인에는 TCP 80을 사용합니다. TCP 8080은 443을 사용할 수 없을 때 에이전트 상태 보고용으로 선택적으로 사용하며 사용자 로그인에는 쓰이지 않습니다. 이전 버전의 Connect나 PTA 에이전트는 추가 포트가 필요할 수 있으므로 방화벽 결정을 내리기 전에 설치된 버전을 기록해야 합니다. PTA 에이전트와 Microsoft Entra 사이의 송신 TLS 통신에는 인라인 검사나 TLS 종료를 적용하지 않습니다.
 
 ---
 
@@ -119,12 +113,12 @@ flowchart LR
 | `*.msappproxy.net` | TCP 443 | PTA 클라우드 통신 |
 | `*.servicebus.windows.net` | TCP 443 | PTA 클라우드 통신 |
 | `login.windows.net`, `login.microsoftonline.com` | TCP 443 | 에이전트 최초 등록 |
-| `autologon.microsoftazuread-sso.com` | 송신 HTTP 프록시 경유 | Seamless SSO를 사용할 때 필요하며, Microsoft는 이 주소를 명시적으로 목록에 넣으라고 안내함 |
+| `autologon.microsoftazuread-sso.com` | 송신 HTTP 프록시 경유 | 송신 HTTP 프록시를 사용하면 허용 목록에 넣어야 함. 와일드카드가 받아들여지지 않을 수 있어 Microsoft는 이 주소를 명시적으로 지정하라고 안내함 |
 | Microsoft 문서에 나온 CRL·OCSP 대상 | TCP 80 | PTA 빠른 시작 문서의 최신 목록 사용 |
 
 이전 버전에서는 TCP `5671`, `8080`, `9090–9091`, `9350`, `9352`, `10100–10120`이 필요할 수 있습니다. 일반적인 표만 보고 이 포트를 영구적으로 허용하거나 차단하지 마세요. 설치된 Entra Connect, PTA, Connect Health 버전을 기록하고 해당 버전에 맞는 문서를 적용하세요.
 
-> **TLS 검사 예외:** PTA 에이전트와 Microsoft Entra 엔드포인트 사이의 송신 TLS 트래픽에는 인라인 검사와 TLS 종료를 적용하지 마세요. 보안 모니터링을 넓게 해제하지 말고, 문서에 나온 에이전트 트래픽에만 예외를 좁게 적용합니다.
+> **TLS 검사 예외:** PTA 에이전트와 Microsoft Entra 엔드포인트 사이의 송신 TLS 트래픽에는 인라인 검사와 TLS 종료를 적용하지 마세요. 보안 모니터링을 넓게 해제하지 말고, 문서에 나온 에이전트 트래픽에만 예외를 좁게 적용합니다. Connect Sync도 Microsoft Entra ID와의 트래픽을 중간에서 풀어 분석하는 구성을 지원하지 않습니다([Connect 사전 요구 사항](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-prerequisites)).
 
 ## 프록시 구성 범위 {/* #proxy-configuration-boundaries */}
 

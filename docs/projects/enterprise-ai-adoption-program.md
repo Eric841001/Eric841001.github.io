@@ -51,7 +51,9 @@ toc_max_heading_level: 2
   </div>
 </section>
 
-기업 AI 도입 프로그램은 Copilot, Copilot Studio, AI 에이전트 과제를 도구 배포 일정으로만 관리하지 않도록, 거버넌스를 갖춘 업무 혁신 프로그램으로 운영하는 방법을 정리합니다.
+<span id="한국어-요약" />
+
+기업 AI 도입 프로그램은 Copilot, Copilot Studio, AI 에이전트 과제를 도구 배포 일정으로만 관리하지 않도록, 거버넌스를 갖춘 업무 혁신 프로그램으로 운영하는 방법을 정리합니다. 업무 가운데 Copilot이나 에이전트를 적용할 대상을 찾고 도입·지원·운영 계획을 세웁니다. 도구를 고르기 전에 담당자, 자료 접근 권한, 작업 승인 절차를 정하고, 사용자 교육과 지원, 비용과 결과 측정 방법도 함께 준비하세요.
 
 ## 프로그램 흐름 한눈에 보기 {/* #visual-program-story */}
 
@@ -93,12 +95,6 @@ toc_max_heading_level: 2
     </div>
   </div>
 </div>
-
-## 한국어 요약
-
-기업의 업무 중 Copilot이나 에이전트를 사용할 대상을 찾고 도입·지원·운영 계획을 정하는 문서입니다.
-
-도구를 선택하기 전에 담당자, 자료 접근 권한과 작업 승인 절차를 정합니다. 사용자 교육과 지원, 비용과 결과 측정도 함께 준비하세요.
 
 ## 대상 고객 {/* #target-customers */}
 
@@ -152,7 +148,7 @@ toc_max_heading_level: 2
 
 ## 산출물 {/* #deliverables */}
 
-- Microsoft 365 Copilot 준비 상태 진단
+- Microsoft Copilot 준비 상태 진단
 - Copilot 도입 운영 모델
 - AI 활용 사례 카탈로그
 - 경영진용 도입 로드맵

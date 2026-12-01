@@ -54,19 +54,15 @@ toc_max_heading_level: 2
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 엔터프라이즈 보안 아키텍처는 Zero Trust 모델로 설계해야 합니다.
 
 목표는 사용자, 디바이스, 애플리케이션, 데이터 접근을 계속 확인하면서 사이버 위험을 줄이고 안전하게 일할 수 있게 하는 것입니다.
 
-Microsoft 보안 아키텍처는 ID, 엔드포인트, 메일, 협업, 클라우드 앱, 데이터 보호, 보안 운영을 하나의 운영 모델로 통합합니다.
-
-## 한국어 요약
-
-Microsoft 제품으로 Zero Trust 보안을 구성할 때 참고할 수 있는 설계입니다.
-
-Entra ID와 Conditional Access로 접근을 제어하고, Intune과 Defender로 기기 상태를 확인하며, Purview로 데이터를 보호합니다. 제품별 담당자와 사고 대응 절차도 함께 정합니다.
+Microsoft 보안 아키텍처는 ID, 엔드포인트, 메일, 협업, 클라우드 앱, 데이터 보호, 보안 운영을 하나의 운영 모델로 통합합니다. Entra ID와 Conditional Access로 접근을 제어하고, Intune과 Defender로 기기 상태를 확인하며, Purview로 데이터를 보호합니다. 제품마다 담당자와 사고 대응 절차도 함께 정해 두세요.
 
 ## 비즈니스 시나리오 {/* #business-scenario */}
 
@@ -143,14 +139,14 @@ Entra ID와 Conditional Access로 접근을 제어하고, Intune과 Defender로 
 | 기능 | 일반적으로 필요한 라이선스 |
 |---|---|
 | Conditional Access | Microsoft Entra ID P1 |
-| Identity Protection | Microsoft Entra ID P2 |
+| Microsoft Entra ID Protection | Microsoft Entra ID P2 |
 | Privileged Identity Management | Microsoft Entra ID P2 또는 Microsoft Entra ID Governance |
 | Defender for Endpoint P2 | Microsoft 365 E5·E7 또는 해당 기능을 포함하는 적격 보안 구독 |
 | Defender for Office 365 P2 | Microsoft 365 E5·E7 또는 해당 기능을 포함하는 적격 보안 구독 |
-| Defender XDR | Microsoft 365 E5·E7에 포함된 고급 보안 기능 |
+| Defender XDR 전체 기능 | Microsoft 365 E5·E7. E3는 기본 위협 방어 수준만 포함 |
 | Purview advanced compliance | Microsoft 365 E5·E7의 고급 Purview 기능. 적용 위치·사용자 조건 별도 확인 |
 
-E7에는 E5의 보호 기능과 Copilot·Entra Suite·Agent 365가 포함됩니다. 보안 기능만 필요한 사용자와 AI·에이전트 관리까지 필요한 사용자를 구분하세요. [공식 플랜 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [Entra 라이선스](https://learn.microsoft.com/en-us/entra/fundamentals/licensing)에서 포함 범위를 확인합니다. 이 표는 가능한 구독 예시이며 모든 대체 구독을 나열하지는 않습니다.
+Microsoft 365 E7에는 E5의 기능에 Microsoft Copilot, Microsoft Entra Suite, Microsoft Agent 365가 더해집니다. 보안 기능만 필요한 사용자와 AI·에이전트 관리까지 필요한 사용자를 구분하세요. [공식 플랜 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [Entra 라이선스](https://learn.microsoft.com/en-us/entra/fundamentals/licensing)에서 포함 범위를 확인합니다. 이 표는 가능한 구독 예시이며 모든 대체 구독을 나열하지는 않습니다.
 
 ## 교훈 {/* #lessons-learned */}
 

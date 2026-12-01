@@ -32,11 +32,13 @@ description: Microsoft 365, Copilot, Purview, 보안, Zero Trust, Azure 아키�
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 목적 {/* #purpose */}
 
 이 페이지는 Microsoft MVP와 커뮤니티의 공개 지식 자료를 기업용 Microsoft 365, Copilot, 보안, Purview, Azure 아키텍처 업무에 활용할 수 있도록 실무용 자료 지도로 정리합니다.
 
-외부 글을 그대로 옮기지 않습니다. 신뢰할 만한 커뮤니티 패턴을 꾸준히 살피고, 컨설팅에 바로 쓸 체크리스트로 바꾸고, Microsoft 공식 문서와 실제 딜리버리 경험에 연결합니다.
+외부 글을 그대로 옮기지 않습니다. 신뢰할 만한 커뮤니티 패턴을 꾸준히 살피고, 컨설팅에 바로 쓸 체크리스트로 바꾸고, Microsoft 공식 문서와 실제 딜리버리 경험에 연결합니다. 커뮤니티 글은 운영 경험을 참고하는 데 사용하고, 현재 지원 조건과 설정 방법은 Microsoft 공식 문서에서 다시 확인하세요.
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
   <span>자료 조사 운영 순환</span>
@@ -58,12 +60,6 @@ description: Microsoft 365, Copilot, Purview, 보안, Zero Trust, Azure 아키�
   <strong>직접 작성한 가이드 게시</strong>
   <span>얻은 통찰을 체크리스트, 런북, 아키텍처 노트와 업데이트 백로그 항목으로 정리합니다.</span>
 </div></div></div>
-
-## 한국어 요약
-
-Microsoft MVP와 커뮤니티 전문가의 공개 블로그·기술 자료를 주제별로 모았습니다.
-
-커뮤니티 글은 운영 경험을 참고하는 데 사용하고, 현재 지원 조건과 설정 방법은 Microsoft 공식 문서와 다시 확인하세요.
 
 ## 자료 조사 원칙 {/* #research-principles */}
 
@@ -88,11 +84,11 @@ Microsoft MVP와 커뮤니티 전문가의 공개 블로그·기술 자료를 �
 
 다음 자료는 지속적인 모니터링과 주제 발굴에 유용합니다.
 
-- [Microsoft 365 for IT Pros](https://office365itpros.com/) - Microsoft 365 관리, PowerShell, Graph, Teams, Exchange, Entra ID, Purview, Copilot 운영 실무.
+- [Office 365 for IT Pros](https://office365itpros.com/) - Microsoft 365 관리, PowerShell, Graph, Teams, Exchange, Entra ID, Purview, Copilot 운영 실무.
 - [Joanne C Klein](https://joannecklein.com/) - Microsoft 365 규정 준수, 정보 거버넌스, 레코드 관리와 Purview 중심 가이드.
 - [Daniel Chronlund Tech Blog](https://danielchronlund.com/) - 작성자가 직접 운영하는 기술 블로그입니다. 적용하기 전에 글마다 현재 Microsoft 문서와 대조하세요.
 - [Microsoft Zero Trust Guidance Center](https://learn.microsoft.com/en-us/security/zero-trust/) - Zero Trust 아키텍처, 핵심 영역, 시나리오와 평가 자료를 담은 공식 문서.
-- [Microsoft 365 Copilot data, privacy and security](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy) - Copilot 데이터 범위, Microsoft Graph, 권한, 보안과 규정 준수 동작에 관한 공식 문서.
+- [Data, Privacy, and Security for Microsoft Copilot](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy) - Microsoft Copilot(이전 이름 Microsoft 365 Copilot)의 데이터 범위, Microsoft Graph, 권한, 보안과 규정 준수 동작에 관한 공식 문서.
 - [Microsoft Purview documentation](https://learn.microsoft.com/en-us/purview/) - Purview 규정 준수와 데이터 거버넌스 공식 문서.
 
 ## 콘텐츠 품질 개선 백로그 {/* #content-quality-backlog */}

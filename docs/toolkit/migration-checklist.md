@@ -50,11 +50,13 @@ toc_max_heading_level: 2
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 이 점검표는 Microsoft 365 전환, 테넌트 간 마이그레이션, Exchange Online 마이그레이션, SharePoint 마이그레이션, 클라우드 현대화 프로젝트에 쓸 수 있는 표준 마이그레이션 검증 체계를 제공합니다.
 
-점검표로 마이그레이션 위험을 파악하고, 허용할 수 있는 업무 중단 수준을 합의하고, 전환 전에 복구 절차와 사용자 업무 흐름을 테스트하세요.
+점검표로 마이그레이션 위험을 파악하고, 허용할 수 있는 업무 중단 수준을 합의하고, 전환 전에 복구 절차와 사용자 업무 흐름을 테스트하세요. 사용자 안내, 이전 후 검증, 운영 인수인계까지 항목마다 담당자와 완료 조건을 정해 두세요.
 
 ---
 
@@ -352,17 +354,11 @@ toc_max_heading_level: 2
 
 ## 참고 자료 {/* #references */}
 
-- Microsoft Learn
-- Microsoft Exchange Online 마이그레이션 지침
-- Microsoft SharePoint 마이그레이션 지침
-- Microsoft Entra 문서
-- Microsoft Cloud Adoption Framework
-
-## 한국어 요약
-
-메일·파일·테넌트 이전을 준비할 때 확인할 조사, 설계, 시험 이전과 전환 항목입니다.
-
-복구 절차와 사용자 안내, 이전 후 검증과 운영 인수인계까지 담당자와 완료 조건을 정합니다.
+- [Exchange Online 메일함 마이그레이션 방법](https://learn.microsoft.com/en-us/exchange/mailbox-migration/mailbox-migration)
+- [테넌트 간 메일함 마이그레이션](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-mailbox-migration)
+- [SharePoint·OneDrive로 마이그레이션](https://learn.microsoft.com/en-us/sharepointmigration/migrate-to-sharepoint-online)
+- [Microsoft Entra 문서](https://learn.microsoft.com/en-us/entra/)
+- [Cloud Adoption Framework for Microsoft](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
 
 ## 검색 키워드
 

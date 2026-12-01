@@ -60,11 +60,11 @@ sidebar_label: "Purview"
   </div>
 </section>
 
-## 한국어 요약
+## 핵심 요약 {/* #한국어-요약 */}
 
-Purview의 데이터 분류·보호·보존·감사 기능을 정리한 문서입니다.
+이 문서는 Microsoft Purview의 데이터 분류, 보호, 보존, 감사 기능을 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)과 에이전트 도입 준비 관점에서 정리합니다.
 
-보안·법무·IT 담당자와 자료 소유자가 보호할 정보와 보관·공유 기준을 합의합니다. 기능별 라이선스와 적용되는 앱은 따로 확인하세요.
+보안·법무·IT 담당자와 자료 소유자가 보호할 정보와 보관·공유 기준을 먼저 합의합니다. 기능별 라이선스와 적용되는 앱은 따로 확인하세요.
 
 ## 업무 시나리오 {/* #business-scenario */}
 
@@ -248,9 +248,9 @@ Copilot 준비는 Purview와 접근 권한 정리를 함께 진행해야 합니�
 
 ## 최근 데이터 보호 기능
 
-- Windows 기기의 FTP·SFTP 전송은 [Endpoint DLP 설정](./dlp#ftp-sftp-전송과-네트워크-보호)에서 다룹니다.
-- 외부 클라우드·AI 앱으로 전송하는 자료는 GSA나 지원 SASE 연동의 네트워크 정책을 따로 구성합니다. 적용 경로와 사용권을 구분하세요.
-- IB 정책을 변경했다면 [사이트 보고서](./information-barriers#정책-변경-후-사이트-보고서)로 기존 세그먼트 조합을 확인합니다.
+- **Endpoint DLP의 FTP·SFTP 전송 보호(2026년 10월 정식 제공):** Windows 기기에서 FTP·SFTP로 전송하는 민감 데이터를 모니터링하고 제한 작업을 적용할 수 있습니다. 구성 방법은 [Endpoint DLP 설정](./dlp#ftp-sftp-전송과-네트워크-보호)에서 다룹니다.
+- **Global Secure Access 연동 네트워크 데이터 보호(2026년 9월 정식 제공):** 브라우저, 앱, API, 추가 기능을 통해 외부 클라우드·생성형 AI 앱으로 보내는 텍스트와 파일을 네트워크 계층에서 검사하고 DLP 정책에 따라 제한합니다. 테넌트 제한이나 Endpoint DLP와는 별도로 구성해야 하므로 적용 경로와 사용권을 구분하세요.
+- **Information Barriers 정책 준수 보고서(2026년 9월 추가):** IB 정책을 변경했다면 [사이트 보고서](./information-barriers#정책-변경-후-사이트-보고서)로 더 이상 정책에 맞지 않는 SharePoint 사이트, OneDrive 계정, SharePoint Embedded 컨테이너를 확인합니다.
 
 출처: [Microsoft Purview 2026년 변경 목록](https://learn.microsoft.com/en-us/purview/whats-new).
 
@@ -259,5 +259,5 @@ Copilot 준비는 Purview와 접근 권한 정리를 함께 진행해야 합니�
 - [Microsoft Purview 설명서](https://learn.microsoft.com/en-us/purview/)
 - [민감도 레이블 알아보기](https://learn.microsoft.com/en-us/purview/sensitivity-labels)
 - [데이터 손실 방지 알아보기](https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp)
-- [Microsoft 365 Copilot 데이터 보안과 규정 준수](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy)
+- [Microsoft Copilot의 데이터, 개인정보 보호와 보안](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy)
 - [문의와 자료 요청](../contact)

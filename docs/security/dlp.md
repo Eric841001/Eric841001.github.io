@@ -84,7 +84,7 @@ DLP는 보안 규칙과 함께 업무 통제 수단으로 설계해야 합니다
 
 ## FTP·SFTP 전송과 네트워크 보호 {/* #ftp-sftp-전송과-네트워크-보호 */}
 
-Microsoft는 2026년 10월 Endpoint DLP의 FTP·SFTP 전송 보호를 일반 공급으로 안내했습니다. Purview에 온보딩한 Windows 기기에서 `Devices` 위치의 정책에 `FTP and SFTP transfers` 활동을 추가합니다. 소수 사용자를 `Audit only`로 먼저 운영하고 Activity explorer의 전송 기록을 확인한 뒤 차단 여부를 정하세요. [설정 절차와 권한](https://learn.microsoft.com/en-us/purview/endpoint-dlp-ftp-sftp-short)을 확인합니다.
+Microsoft는 메시지 센터 공지(MC1404319)에서 Endpoint DLP의 FTP·SFTP 전송 보호를 2026년 10월에 일반 공급한다고 안내했습니다. 이 보호는 기본으로 꺼져 있습니다. Purview에 온보딩한 관리 대상 Windows 기기에서 `Devices` 위치의 정책에 `FTP and SFTP transfers` 활동을 추가합니다. 동작은 `Audit only`, `Block`, `Block with override`, `Allow` 중에서 고를 수 있고, Activity explorer에서는 `File transfer by FTP/SFTP` 활동으로 기록을 확인합니다. 소수 사용자를 `Audit only`로 먼저 운영하고 Activity explorer의 전송 기록을 확인한 뒤 차단 여부를 정하세요. [설정 절차와 권한](https://learn.microsoft.com/en-us/purview/endpoint-dlp-ftp-sftp-short)을 확인합니다.
 
 네트워크 DLP와 Endpoint DLP는 적용 경로가 다릅니다. Entra Global Secure Access 연동은 **Microsoft 365 E7** 또는 **Purview E5 상당의 사용권 + Entra Internet Access 상당의 사용권** 중 하나의 조합이 필요합니다. Azure Firewall 연동(미리 보기)은 매핑된 계정의 Purview E5 상당 사용권과, AI Security 추가 기능을 켠 Azure Firewall Premium이 필요하며 종량제 설정은 필요하지 않습니다. 다른 SASE·보안 브라우저 연동에는 Purview E5 상당의 사용권과 Purview 종량제 설정이 필요하며, B2B 게스트는 네트워크 보호 정책 대상에서 제외됩니다. [연동별 라이선스와 제한](https://learn.microsoft.com/en-us/purview/dlp-network-data-security-learn)을 확인하고 실제 전송 경로를 시험하세요.
 
@@ -104,9 +104,9 @@ Teams의 **공유 채널**과 **외부 액세스 채팅**은 DLP 적용 방식�
 
 ## macOS 27 권한과 운영 시 주의할 점 {/* #macos-27-permissions */}
 
-Microsoft는 macOS 27의 Endpoint DLP 권한 변경을 미리 보기로 안내합니다. 클라이언트는 **101.26072 이상**이어야 하며, `설정 > 개인정보 보호 및 보안 > Device Control and Data Access` 권한을 확인하세요. MDM으로 배포한 뒤에도 사용자가 이 권한을 끌 수 있습니다. 이때 Safari·Chrome·Firefox의 URL과 브라우저 정보를 가져오지 못하므로 권한 상태와 복구 알림을 함께 관리해야 합니다.
+macOS 27에서는 Endpoint DLP가 브라우저와 웹 사이트 정보를 가져올 때 쓰던 권한이 손쉬운 사용(Accessibility)에서 Device Control and Data Access로 바뀝니다. 클라이언트는 **101.26072 이상**이어야 하며, `설정 > 개인정보 보호 및 보안 > Device Control and Data Access` 권한을 확인하세요. MDM으로 배포한 뒤에도 사용자가 이 권한을 끌 수 있습니다. 이때 Safari·Chrome·Firefox의 URL과 브라우저 정보를 가져오지 못하므로 권한 상태와 복구 알림을 함께 관리해야 합니다.
 
-권한이 없을 때 적용할 업로드 보호와 브라우저 붙여넣기 보호는 각각 설정합니다. 두 설정의 기본값은 `Enforce`이며 `Audit`에서는 기록만 남기고 추가 제한을 적용하지 않습니다. 시험 목적으로 `Audit`를 사용한다면 보호 공백을 고려하고 권한 복구 여부를 확인하세요. [macOS 27 설정과 보호 모드](https://learn.microsoft.com/en-us/purview/endpoint-dlp-macos-27-changes)에 자세한 조건이 있습니다.
+권한이 없을 때 적용할 업로드 보호와 브라우저 붙여넣기 보호는 각각 설정합니다. 두 설정의 기본값은 `Enforce`이며 `Audit`에서는 기록만 남기고 추가 제한을 적용하지 않습니다. 시험 목적으로 `Audit`를 사용한다면 보호 공백을 고려하고 권한 복구 여부를 확인하세요. [macOS 27 설정과 보호 모드](https://learn.microsoft.com/en-us/purview/endpoint-dlp-macos-27-changes)에 자세한 조건이 있습니다. Purview의 기기 세부 정보에서 Accessibility 상태가 **Not updated**로 표시되면 해당 기기에서 권한이 꺼진 것이므로 조치가 필요합니다.
 
 - **Windows와 macOS의 앱 제어 차이:** 제한된 앱 목록이나 규칙에 추가한 제한된 앱 그룹에 속하지 않는 앱의 접근 제어는 Windows에서 지원하지만 macOS에서는 지원하지 않습니다. 같은 규칙을 배포해도 보호 범위가 같다고 가정하지 마세요. [운영체제별 지원 표](https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about)를 확인하세요.
 - **Exchange의 필수 레이블 지정:** 민감도 레이블 조건과 정책 팁을 사용하는 DLP 정책에서 필수 레이블 지정 창으로 레이블을 선택하면 정책 팁을 다시 평가하지 않습니다. 팁이 표시되지 않아도 설정한 DLP 동작은 적용됩니다. 경고 표시와 실제 전송 결과를 나누어 시험하세요. [레이블 조건과 정책 팁](https://learn.microsoft.com/en-us/purview/dlp-sensitivity-label-as-condition)을 참고하세요.
@@ -129,7 +129,7 @@ Microsoft Defender for Cloud Apps의 **파일 정책은 2027년 1월 6일 종료
 
 ## 라이선스 {/* #licensing */}
 
-Microsoft 365 워크로드와 기기 전반에 고급 DLP를 적용하려면 상위 규정 준수 라이선스가 필요할 수 있습니다. 제안서에 정책 범위를 확정하기 전에 워크로드별 적용 범위를 확인하세요.
+Microsoft 365 워크로드와 기기 전반에 고급 DLP를 적용하려면 상위 규정 준수 라이선스가 필요할 수 있습니다. 예를 들어 Office 365·Microsoft 365 E3는 Exchange, SharePoint, OneDrive의 DLP와 Teams에서 공유한 파일 보호를 포함하지만, Teams 채팅·채널 메시지의 DLP에는 E5 계열 라이선스가 필요합니다. [Teams DLP 라이선스](https://learn.microsoft.com/en-us/purview/dlp-microsoft-teams#dlp-licensing-for-microsoft-teams)를 확인하세요. 제안서에 정책 범위를 확정하기 전에 워크로드별 적용 범위를 확인하세요.
 
 ## 보안 {/* #security */}
 
@@ -210,6 +210,7 @@ Copilot은 사용자가 이미 접근할 수 있는 콘텐츠를 찾아 보여 �
 ## 참고 자료 {/* #references */}
 
 - [Microsoft Purview DLP 개요](https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp)
+
 ## 검색 키워드
 
 - Microsoft Purview DLP

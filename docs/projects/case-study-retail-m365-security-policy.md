@@ -52,19 +52,15 @@ description: 유통 기업의 Microsoft 365 보안 정책 현대화 사례를 �
   </div>
 </section>
 
+<span id="korean-summary" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 한 유통 기업은 ID, 접근, 협업, 엔드포인트, 데이터 보호, Power Platform 거버넌스 전반에서 Microsoft 365 보안·정책 설정을 검토해야 했습니다.
 
-이 프로젝트에서는 Microsoft 365 라이선스 기능과 현재 상태 점검 결과를 실행 가능한 보안 개선 백로그, 선행 조건 로드맵, 구현 가이드로 정리했습니다.
+이 프로젝트에서는 보유 라이선스에서 사용할 수 있는 기능과 현재 설정을 확인하고, 그 결과를 실행 가능한 보안 개선 백로그, 선행 조건 로드맵, 구현 가이드로 정리했습니다. 개선 과제마다 선행 조건, 적용 영향, 작업 순서를 기록했습니다.
 
-## 한국어 요약 {/* #korean-summary */}
-
-유통 업종 고객은 Microsoft 365 환경에서 ID, 접근 권한, 협업, 엔드포인트, 데이터 보호, Power Platform 정책을 통합적으로 점검해야 했습니다.
-
-보유 라이선스에서 사용할 수 있는 기능과 현재 설정을 확인했습니다. 개선 과제마다 선행 조건, 적용 영향과 작업 순서를 기록했습니다.
-
-공개 사례에는 고객명, 실제 사용자 수, 도메인, 내부 부서명, 기존 솔루션명, 세부 일정, 내부 파일명은 포함하지 않습니다.
+공개 사례에는 고객명, 실제 사용자 수, 도메인, 내부 부서명, 기존 솔루션명, 세부 일정, 내부 파일명을 포함하지 않습니다.
 
 ## 비즈니스 과제 {/* #business-challenge */}
 
@@ -177,7 +173,7 @@ Power Platform 데이터 정책은 앱·흐름·에이전트의 커넥터 사용
       <strong>Conditional Access 정비</strong>
       <span>관리자 역할, 게스트 사용자, 인증 정책, 예외 모델.</span>
     </a>
-    <a href="/knowledge/knowledge-center/intune-ios-compliance">
+    <a href="/knowledge/playbooks/intune-deployment-playbook#architecture-design">
       <small>엔드포인트</small>
       <strong>기기 정책 배포</strong>
       <span>기기 분류, Entra ID join 전략, Intune 준비 상태, Windows 기준 설정.</span>
@@ -197,10 +193,10 @@ Power Platform 데이터 정책은 앱·흐름·에이전트의 커넥터 사용
       <strong>XDR 준비 상태</strong>
       <span>엔드포인트 신호, 메일 보호, 모니터링, 대응 담당.</span>
     </a>
-    <a href="/knowledge/security/dlp">
+    <a href="https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention">
       <small>Power Platform</small>
       <strong>커넥터 거버넌스</strong>
-      <span>환경 분리, 커넥터 제한, DLP 정책, 수명 주기 모델.</span>
+      <span>환경 분리, 커넥터 제한, 데이터 정책, 수명 주기 모델. Microsoft Learn의 Power Platform 데이터 정책 문서로 연결합니다.</span>
     </a>
   </div>
 </div>
@@ -283,7 +279,7 @@ Power Platform 데이터 정책은 앱·흐름·에이전트의 커넥터 사용
     <strong>ID 및 접근 정책 점검</strong>
     <span>관리자 역할, 게스트 접근, MFA, Conditional Access, 인증 상태.</span>
   </a>
-  <a href="/knowledge/knowledge-center/intune-usb-whitelist">
+  <a href="/knowledge/playbooks/intune-deployment-playbook#deployment-framework">
     <small>엔드포인트</small>
     <strong>Intune 정책 로드맵</strong>
     <span>기기 소유 구분, 등록, 준수, 보안 기준, 배포 순서.</span>
@@ -293,10 +289,10 @@ Power Platform 데이터 정책은 앱·흐름·에이전트의 커넥터 사용
     <strong>Purview 및 DLP 계획 가이드</strong>
     <span>민감도 레이블, DLP 정책, 외부 공유, 문서 보호 선행 조건.</span>
   </a>
-  <a href="/knowledge/security/dlp">
+  <a href="/knowledge/contact">
     <small>플랫폼</small>
     <strong>Power Platform 거버넌스 체크리스트</strong>
-    <span>환경, 커넥터, DLP, 담당자, 수명 주기 검토 항목.</span>
+    <span>환경, 커넥터, 데이터 정책, 담당자, 수명 주기 검토 항목을 담은 비식별 체크리스트를 요청합니다.</span>
   </a>
   <a href="/knowledge/downloads/risk-register-template">
     <small>로드맵</small>

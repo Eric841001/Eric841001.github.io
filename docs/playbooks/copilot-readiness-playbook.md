@@ -1,11 +1,11 @@
 ---
 id: copilot-readiness-playbook
-title: "Microsoft 365 Copilot 도입 준비 플레이북"
-description: "Microsoft 365 Copilot 도입 전에 ID, 보안, 거버넌스, 정보 구조, 규정 준수, 사용자 준비 상태를 진단하고 보호 문서 오류를 근거 중심으로 해결하는 플레이북입니다."
+title: "Microsoft Copilot 도입 준비 플레이북"
+description: "Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 도입 전에 ID, 보안, 거버넌스, 정보 구조, 규정 준수, 사용자 준비 상태를 진단하고 보호 문서 오류를 근거 중심으로 해결하는 플레이북입니다."
 sidebar_label: "Copilot 도입 준비"
 ---
 
-# Microsoft 365 Copilot 도입 준비 플레이북
+# Microsoft Copilot 도입 준비 플레이북
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
@@ -33,13 +33,17 @@ sidebar_label: "Copilot 도입 준비"
   </div>
 </section>
 
+<span id="한국어-운영-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
-Microsoft 365 Copilot 도입 준비는 기술 배포 작업만으로 끝나지 않습니다.
+Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 도입 준비는 기술 배포 작업만으로 끝나지 않습니다. Microsoft는 2026년 11월 기준 요구 사항 문서에서 Microsoft 365 Copilot Chat도 Microsoft Copilot Chat으로 이름이 바뀌었다고 안내합니다.
 
 ID, 보안, 거버넌스, 정보 구조, 규정 준수, 운영, 변화 관리를 함께 맞춰야 도입이 정착합니다.
 
 이 플레이북은 조직의 준비 상태를 진단하고 전사 규모의 Copilot 배포를 준비하는 절차를 설명합니다.
+
+Copilot 라이선스를 할당했다고 배포 준비가 끝난 것은 아닙니다. 사용할 기능에 맞춰 Entra ID, 앱, OneDrive, 네트워크 조건을 확인하고, 메일·일정·모임 등 사서함 데이터를 쓰는 기능은 Exchange Online 사서함도 확인합니다. Copilot 프롬프트와 응답의 보존 여부는 사용자 화면이 아니라 Purview 보존 정책과 eDiscovery 결과로 검증합니다.
 
 ---
 
@@ -106,7 +110,7 @@ ID, 보안, 거버넌스, 정보 구조, 규정 준수, 운영, 변화 관리를
 
 ---
 
-### Microsoft 365 Copilot 워크로드 사전 요구 사항 {/* #microsoft-365-copilot-workload-prerequisites */}
+### Microsoft Copilot 워크로드 사전 요구 사항 {/* #microsoft-365-copilot-workload-prerequisites */}
 
 요구 사항은 선택한 기능에 따라 다릅니다. [현재 Copilot 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)에서 라이선스가 필요한 기능, 자격을 갖춘 사용자가 쓸 수 있는 Copilot Chat, 앱별 의존 관계를 구분하세요.
 
@@ -118,7 +122,7 @@ ID, 보안, 거버넌스, 정보 구조, 규정 준수, 운영, 변화 관리를
 | Microsoft 365 Apps | 지원되는 앱을 배포하고, 연결된 환경(connected experiences)의 개인정보 보호 설정을 검토하고, Office Feature Updates 작업이 실행되도록 허용합니다. |
 | OneDrive | 선택한 Copilot 시나리오가 OneDrive 기반 기능에 의존하면 OneDrive를 프로비저닝합니다. |
 | 브라우저 | 웹용 Word, Excel, PowerPoint의 Copilot에 필요한 쿠키를 허용합니다. 응답에 포함된 링크를 쓰려면 `[*.]safelinks.protection.outlook.com`의 타사 쿠키를 허용하세요. 차단하면 **Unable to verify link** 오류가 발생할 수 있습니다. |
-| 네트워크 | Microsoft 365 엔드포인트와 `*.cloud.microsoft`, `*.office.com`에 대한 WebSocket 연결을 모두 허용합니다. TLS 검사, 프록시 시간 제한, 경계 보안 통제를 검토합니다. |
+| 네트워크 | Microsoft 365 엔드포인트와 `*.cloud.microsoft` 도메인 전체를 허용하고, `*.office.com`, `*.cloud.microsoft`, `copilot.cloud.microsoft`에 대한 WebSocket(WSS) 연결을 허용합니다. Copilot 앱의 기본 주소가 `copilot.cloud.microsoft`로 바뀌고 있으므로 URL 필터와 프록시에서 이 주소가 막히지 않는지 확인합니다. TLS 검사, 프록시 시간 제한, 경계 보안 통제를 검토합니다. |
 
 클라이언트의 자격 표시나 라이선스 취득 상태만 보고 Exchange Online 사서함, OneDrive, 네트워크, 애플리케이션 의존 관계의 프로비저닝이 끝났다고 판단하지 마세요. 파일럿 검수 전에 라이선스 권한과 워크로드 프로비저닝 근거를 모두 기록합니다.
 
@@ -218,11 +222,7 @@ ID, 보안, 거버넌스, 정보 구조, 규정 준수, 운영, 변화 관리를
 
 ---
 
-Copilot 및 AI 앱 보존 정책은 규정 준수를 위해 사용자 프롬프트와 응답을 보존하고 삭제할 수 있습니다. Microsoft Purview는 백엔드 보존과 eDiscovery 처리를 위해 사용자의 Exchange Online 사서함에 있는 숨겨진 폴더를 사용합니다. 따라서 Copilot 화면에 보이는 메시지로는 규정 준수 데이터가 보존되었는지 영구 삭제되었는지 정확히 판단할 수 없습니다. 정책 범위, eDiscovery 검색 가능 여부, 다른 보존(hold) 설정, 그리고 Copilot 및 AI 앱용으로 새로 만든 정책이 사용하는 별도 보존 위치를 검증하세요.
-
-### 한국어 운영 요약
-
-Copilot 라이선스가 할당됐다는 사실만으로 배포 준비가 끝난 것은 아닙니다. 사용할 기능에 맞춰 Entra ID, 앱, OneDrive와 네트워크 조건을 확인하세요. 메일·일정·모임 등 사서함 자료를 사용하는 기능은 Exchange Online 사서함도 필요합니다. 또한 Copilot 프롬프트와 응답의 보존은 사용자 화면이 아니라 Purview 보존 및 eDiscovery 근거로 검증해야 합니다.
+Copilot 및 AI 앱 보존 정책은 규정 준수를 위해 사용자 프롬프트와 응답을 보존하고 삭제할 수 있습니다. Microsoft Purview는 백엔드 보존과 eDiscovery 처리를 위해 사용자의 Exchange Online 사서함에 있는 숨겨진 폴더를 사용합니다. 따라서 Copilot 화면에 보이는 메시지로는 규정 준수 데이터가 보존되었는지 영구 삭제되었는지 정확히 판단할 수 없습니다. 정책 범위, eDiscovery 검색 가능 여부, 다른 보존(hold) 설정, 그리고 Copilot 및 AI 앱용으로 새로 만든 정책이 사용하는 별도 보존 위치를 검증하세요. 예전에는 Copilot 메시지가 **Teams chats and Copilot interactions** 위치에 포함됐지만, 새로 만드는 보존 정책은 <strong>Microsoft Copilot experiences</strong>, <strong>Enterprise AI apps</strong>, <strong>Other AI apps</strong> 위치를 따로 지원합니다. 만료된 메시지는 SubstrateHolds 폴더를 거쳐 삭제되며, 1일 삭제 정책도 실제 영구 삭제까지 며칠이 더 걸릴 수 있습니다. [Copilot 및 AI 앱의 보존 이해하기](https://learn.microsoft.com/en-us/purview/retention-policies-copilot)를 참고하세요.
 
 ## 사용자 준비 상태 {/* #user-readiness */}
 
@@ -414,7 +414,7 @@ Copilot 라이선스가 할당됐다는 사실만으로 배포 준비가 끝난 
 - [ ]   선택한 Copilot 또는 Copilot Chat 기능의 라이선스 요구 사항을 확인했습니다.
 - [ ]   사서함 데이터를 사용하는 파일럿 시나리오에 대해 Exchange Online 사서함 프로비저닝을 확인했습니다.
 - [ ]   Microsoft Entra ID, 지원되는 앱, 개인정보 보호 설정, 브라우저 설정, OneDrive 의존 시나리오를 검증했습니다.
-- [ ]   프록시와 검사 장비에서 Microsoft 365 엔드포인트와 `*.cloud.microsoft`, `*.office.com`에 대한 WSS를 허용했습니다.
+- [ ]   프록시와 검사 장비에서 Microsoft 365 엔드포인트와 `*.cloud.microsoft`, `*.office.com`, `copilot.cloud.microsoft`에 대한 WSS를 허용했습니다.
 - [ ]   SharePoint 권한, 민감도 레이블 게시 범위, 암호화 권한, DLP 모드를 문서화했습니다.
 - [ ]   실패한 시험과 성공한 시험에 같은 보호 콘텐츠를 사용하고 한 번에 한 가지 의존 요소만 바꿨습니다.
 - [ ]   Copilot 및 AI 앱의 보존 위치, 보존 기간, 보존(hold) 설정, eDiscovery 검증을 규정 준수 담당자가 승인했습니다.
@@ -424,10 +424,9 @@ Copilot 라이선스가 할당됐다는 사실만으로 배포 준비가 끝난 
 
 ## 참고 자료 {/* #references */}
 
-- [조직에 Microsoft 365 Copilot을 배포하기 위한 최소 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)
-- [Microsoft 365 Copilot을 위한 Microsoft 365 앱 및 네트워크 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)
+- [Microsoft Copilot 요구 사항(라이선스, 사서함, 앱, 브라우저, 네트워크)](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)
 - [Copilot 및 AI 앱의 보존 이해하기](https://learn.microsoft.com/en-us/purview/retention-policies-copilot)
-- [Microsoft 365 Copilot 도입 자료](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
+- [Microsoft Copilot 도입 자료](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 
 위 문제 해결 방식은 익명화한 현장 조사 결과를 일반화한 것입니다. 지원되는 요구 사항과 보존 동작은 Microsoft Learn을 기준으로 삼고, 패킷 수준의 해석은 해당 사례에 한정된 기술 관찰로 보세요.
 

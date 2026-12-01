@@ -160,7 +160,7 @@ Microsoft 365 영역은 기업의 협업, 보안, 운영 기준, 라이선스 �
 - Defender
 - Purview DLP
 - 민감도 레이블(Sensitivity Label)
-- Microsoft Information Protection
+- Microsoft Purview Information Protection(이전 이름 Microsoft Information Protection)
 
 ### Copilot {/* #copilot */}
 

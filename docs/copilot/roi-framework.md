@@ -33,19 +33,15 @@ description: "Microsoft 365 Copilot의 투자 효과를 생산성, 품질, 사�
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
-Microsoft 365 Copilot 도입 효과는 라이선스 할당이나 활성 사용량만으로 판단하지 말고 업무 성과로 측정해야 합니다.
+Microsoft Copilot(이전 이름 Microsoft 365 Copilot)의 도입 효과는 라이선스 할당, 사용 인원, 접속 횟수만으로 판단하지 말고 업무 시간, 결과물 품질, 검토 비용 같은 업무 성과로 측정해야 합니다.
 
-이 프레임워크는 생산성, 품질, 위험 감소, 사용 정착도, 운영 효율 영역에서 측정할 수 있는 가치를 정하는 데 도움을 줍니다.
+이 프레임워크는 생산성, 품질, 위험 감소, 사용 정착도, 운영 효율 영역에서 측정할 수 있는 가치를 정하는 데 도움을 줍니다. 도입 전 기준값을 기록하고 같은 업무의 도입 후 결과와 비교합니다. 이 문서의 지표와 예시는 측정 계획을 세울 때 참고하세요.
 
----
-
-## 한국어 요약
-
-Copilot의 효과는 사용 인원과 접속 횟수 외에 업무 시간, 결과물 품질과 검토 비용으로 확인합니다.
-
-도입 전 기준값을 기록하고 같은 업무의 도입 후 결과와 비교합니다. 이 문서의 계산식과 예시 수치는 측정 계획을 세울 때 참고하세요. 절약한 시간을 실제 비용 절감으로 바로 계산하지 말고, 재무 담당자와 환산 기준을 정하세요. 라이선스·교육·지원·결과 검토에 든 비용도 포함합니다. [Microsoft의 효과 측정 안내](https://adoption.microsoft.com/en-us/copilot/measure-business-impact/)는 실측 결과와 금액 추정치를 구분하도록 설명합니다.
+절약한 시간을 실제 비용 절감으로 바로 계산하지 말고, 재무 담당자와 환산 기준을 정하세요. 라이선스·교육·지원·결과 검토에 든 비용도 포함합니다. [Microsoft의 효과 측정 안내](https://adoption.microsoft.com/en-us/copilot/measure-business-impact/)는 실측 결과와 모델로 추정한 금액 가치를 구분하고, 기준값과 같은 데이터 출처·방법으로 결과를 측정하도록 설명합니다.
 
 ---
 
@@ -185,9 +181,10 @@ Copilot의 가치를 측정하기 전에 현재 기준값을 먼저 정합니다
 
 - [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - [Microsoft Copilot release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
-- Microsoft 365 Copilot 도입 가이드
-- Microsoft Viva와 사용 정착 측정 방법
-- Microsoft Purview와 책임 있는 AI 거버넌스 가이드
+- [Microsoft Adoption: Microsoft Copilot](https://adoption.microsoft.com/en-us/copilot/)
+- [How to measure the business impact of AI](https://adoption.microsoft.com/en-us/copilot/measure-business-impact/)
+- [Microsoft Copilot Dashboard(Viva Insights)](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/copilot-dashboard)
+- [Microsoft Purview data security and compliance protections for generative AI apps](https://learn.microsoft.com/en-us/purview/ai-microsoft-purview)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

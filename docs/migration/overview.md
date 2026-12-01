@@ -29,9 +29,11 @@ hide_title: true
   ]}
 />
 
+<span id="한국어-요약" />
+
 이 마이그레이션 섹션에서는 Microsoft 365, Exchange Online, Google Workspace, 파일 서버, SharePoint, Teams와 테넌트 시나리오별 기업 마이그레이션 가이드를 제공합니다.
 
-마이그레이션은 업무 연속성을 지키는 프로그램으로 계획하세요. 핵심 작업은 진단, 대상 환경 설계, 배치 구성, 커뮤니케이션, 보안 검증, 전환(cutover), 롤백과 하이퍼케어입니다.
+마이그레이션은 업무 연속성을 지키는 프로그램으로 계획하세요. 핵심 작업은 원본 자료와 권한 조사, 대상 환경 설계, 시험 이전, 배치 구성, 커뮤니케이션, 보안 검증, 전환(cutover), 롤백과 하이퍼케어입니다.
 
 ## 마이그레이션 통제 흐름 {/* #visual-migration-control-flow */}
 
@@ -68,12 +70,6 @@ hide_title: true
     </div>
   </div>
 </div>
-
-## 한국어 요약
-
-Exchange Online, Google Workspace, 파일 서버와 테넌트 간 이전 자료를 모았습니다.
-
-원본 자료와 권한을 조사하고 대상 환경, 시험 이전, 전환·복구 절차와 전환 후 지원 계획을 준비합니다.
 
 ## 마이그레이션 시나리오 {/* #migration-scenarios */}
 
@@ -140,6 +136,9 @@ Exchange Online, Google Workspace, 파일 서버와 테넌트 간 이전 자료�
 
 - [Microsoft 365 tenant-to-tenant migrations](https://learn.microsoft.com/en-us/microsoft-365/migration/microsoft-365-tenant-to-tenant-migrations)
 - [SharePoint Migration Tool](https://learn.microsoft.com/en-us/sharepointmigration/introducing-the-sharepoint-migration-tool)
+- [Migrate your file shares to Microsoft 365 with Migration Manager](https://learn.microsoft.com/en-us/sharepointmigration/mm-get-started)
+- [Cross-tenant mailbox migration](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-mailbox-migration)
+
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
 <BriefingCTA />

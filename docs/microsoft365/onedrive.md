@@ -32,19 +32,15 @@ sidebar_label: "OneDrive"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 OneDrive는 Microsoft 365에서 개인 업무 파일의 저장, 동기화, 공유 기능을 제공합니다.
 
-엔터프라이즈 설계에서는 OneDrive를 협업·데이터 보호 아키텍처의 일부로 관리해야 합니다. OneDrive 설정은 외부 공유, 장치 동기화, 보존, DLP, 마이그레이션, Copilot 준비에 영향을 줍니다.
+엔터프라이즈 설계에서는 OneDrive를 협업·데이터 보호 아키텍처의 일부로 관리해야 합니다. OneDrive 설정은 외부 공유, 장치 동기화, 보존, DLP, 퇴사자 파일 처리, 마이그레이션, Copilot 준비에 영향을 줍니다. Known Folder Move(폴더 이동)와 공유 정책을 적용하기 전에 대상 사용자, 파일 소유자, 예외 처리 방법을 정하고 데이터 보호 정책을 확인하세요.
 
 규제 때문에 협업 범위를 나눠야 한다면 Microsoft Purview Information Barriers와 함께 OneDrive를 검토하세요. 사용자가 서로 분리된 사업 그룹에 속해 있으면 Segment 기반 정책이 파일 공유, 직접 링크 접근, 검색 동작에 영향을 줄 수 있습니다.
-
-## 한국어 요약
-
-OneDrive의 동기화, 외부 공유, 데이터 보존과 퇴사자 파일 처리를 정리했습니다.
-
-폴더 이동과 공유 정책을 적용하기 전에 대상 사용자, 파일 소유자와 예외 처리 방법을 정하고 데이터 보호 정책을 확인하세요.
 
 ## 업무 시나리오 {/* #business-scenario */}
 

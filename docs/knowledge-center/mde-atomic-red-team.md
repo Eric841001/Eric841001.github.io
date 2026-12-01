@@ -33,11 +33,17 @@ sidebar_label: "Atomic Red Team 검증"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
+
+이 문서는 Atomic Red Team으로 Defender for Endpoint와 Defender XDR의 탐지, 기록, 사고 대응 절차를 시험하는 방법을 다룹니다.
 
 Atomic Red Team은 ATT&CK에 매핑된 테스트로 공격자 행위를 실제로 실행합니다. 격리되고 승인된 환경에서 사용하기 전에 각 테스트와 전제 조건, 정리(cleanup) 단계를 검토하세요. 이 라이브러리에 들어 있다고 해서 테스트가 무해한 것은 아닙니다. [공식 Atomic Red Team 프로젝트](https://github.com/redcanaryco/atomic-red-team)를 참고하세요.
 
 선택한 기법과 구성에 대한 탐지와 대응을 시험하는 데 도움이 되지만, 그 테스트를 통과했다고 모든 공격을 탐지할 수 있다는 뜻은 아닙니다.
+
+테스트를 실행한 뒤에는 예상한 기록과 경고가 생성됐는지 확인하고, SOC 담당자가 원인을 파악해 조치할 수 있는지도 점검합니다. 실행 전에 승인을 받고 격리된 시험 환경을 준비해야 합니다.
 
 ---
 
@@ -112,7 +118,7 @@ Atomic Red Team은 ATT&CK에 매핑된 테스트로 공격자 행위를 실제�
 
 ---
 
-ATT&CK v19에서는 기존 Defense Evasion 전술이 Stealth와 Defense Impairment로 나뉘었습니다. 오래된 Atomic 테스트는 T1562 시절의 ID를 그대로 쓰고 있을 수 있으므로, T1562를 현재의 상위 기법으로 다루지 말고 테스트 라이브러리 리비전을 기록한 뒤 각 테스트를 현재 기법에 정확히 매핑하세요. [공식 ATT&CK 업데이트](https://attack.mitre.org/resources/updates/updates-april-2026/)를 참고하세요. 위 표의 항목은 기법 이름이며, 더 넓은 범위의 ATT&CK 전술(tactic)이 아닙니다. 정확한 하위 기법과 예상 행위는 [MITRE ATT&CK 엔터프라이즈 기법 목록](https://attack.mitre.org/techniques/enterprise/)에서 고르세요.
+2026년 4월 28일 공개된 ATT&CK v19에서는 기존 Defense Evasion 전술이 Stealth와 Defense Impairment로 나뉘었습니다. 이때 Impair Defenses(T1562)는 Disable or Modify Tools(T1685)로 대체(revoked)됐습니다. 오래된 Atomic 테스트는 T1562 시절의 ID를 그대로 쓰고 있을 수 있으므로, T1562를 현재의 상위 기법으로 다루지 말고 테스트 라이브러리 리비전을 기록한 뒤 각 테스트를 현재 기법에 정확히 매핑하세요. [공식 ATT&CK 업데이트](https://attack.mitre.org/resources/updates/updates-april-2026/)를 참고하세요. 위 표의 항목은 기법 이름이며, 더 넓은 범위의 ATT&CK 전술(tactic)이 아닙니다. 정확한 하위 기법과 예상 행위는 [MITRE ATT&CK 엔터프라이즈 기법 목록](https://attack.mitre.org/techniques/enterprise/)에서 고르세요.
 
 현재 ATT&CK 버전은 2026년 10월 13일 공개된 **v20.1**입니다([ATT&CK 버전 기록](https://attack.mitre.org/resources/versions/)). 위의 v19 설명은 기법 분류가 바뀐 이력입니다. 새 시험 계획에는 현재 기법·하위 기법 ID와 사용한 Atomic 테스트의 커밋을 함께 기록하세요.
 
@@ -187,12 +193,6 @@ Atomic 테스트는 실행 전에 범위를 정하고 승인을 받아야 합니
 
 ---
 
-## 한국어 요약
-
-Atomic Red Team으로 Defender for Endpoint와 Defender XDR의 탐지·기록·사고 대응 절차를 시험하는 방법입니다.
-
-테스트 실행 후 예상한 기록과 경고가 생성됐는지 확인하고, 담당자가 원인을 파악해 조치할 수 있는지도 점검합니다. 실행 전 승인과 격리된 시험 환경이 필요합니다.
-
 ## 검증 증적 모델 {/* #validation-evidence-model */}
 
 | 증적 | 필요한 이유 |
@@ -207,6 +207,9 @@ Atomic Red Team으로 Defender for Endpoint와 Defender XDR의 탐지·기록·�
 ## 참고 자료 {/* #references */}
 
 - [Defender for Endpoint 개요](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint)
+- [MITRE ATT&CK 버전 기록](https://attack.mitre.org/resources/versions/)
+- [Atomic Red Team 프로젝트](https://github.com/redcanaryco/atomic-red-team)
+
 ## 관련 문서 {/* #related-documents */}
 
 - [Defender for Endpoint](../security/defender-for-endpoint)

@@ -33,11 +33,13 @@ sidebar_label: "OMEv2 암호 해제 규칙"
   </div>
 </section>
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
-이 가이드는 특정 외부 발송 메일 시나리오에서 Exchange Online 전송 규칙으로 OMEv2 보호와 RMS 첨부파일 암호화를 해제하는 방법을 설명합니다.
+이 가이드는 승인된 외부 발송 메일 예외에 한해 Exchange Online 전송(메일 흐름) 규칙으로 OMEv2 보호와 RMS 첨부파일 암호화를 해제하는 방법을 설명합니다.
 
-이 구성은 민감한 문서의 암호화 보호를 없앨 수 있으므로 신중하게 사용해야 합니다.
+이 구성은 민감한 문서의 암호화 보호를 없앨 수 있으므로 신중하게 사용해야 합니다. 수신자·발신자·도메인을 좁게 지정하고, 업무상 이유와 승인자, 예외 종료일을 기록합니다. 규칙을 적용한 뒤에는 승인된 수신자와 그 밖의 수신자를 각각 시험합니다.
 
 ---
 
@@ -149,7 +151,7 @@ Set-TransportRule `
 
 ---
 
-EAC의 Exchange Transport Rule 보고서에서 규칙 일치 건수를 확인할 수 있습니다. 규칙의 Severity가 `Not audit`이면 보고서에 포함되지 않습니다. 대부분의 기록은 24시간 안에 나타나지만 최대 5일이 걸릴 수 있습니다. 규칙이 일치했다는 기록만으로 첨부 파일의 암호화 해제까지 성공했다고 판단하지 말고, 시험 수신자가 받은 메일과 파일을 직접 확인하세요. [규칙 사용 현황 확인](https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/manage-mail-flow-rules#monitor-rule-usage)
+규칙을 만들거나 고친 뒤 실제 메일에 적용되기까지 30분 이상 걸릴 수 있으므로, 시험은 반영 시간을 두고 진행합니다. EAC의 Exchange Transport Rule 보고서에서 규칙 일치 건수를 확인할 수 있습니다. 규칙의 Severity가 `Not audit`이면 보고서에 포함되지 않습니다. 대부분의 기록은 24시간 안에 나타나지만 최대 5일이 걸릴 수 있습니다. 규칙이 일치했다는 기록만으로 첨부 파일의 암호화 해제까지 성공했다고 판단하지 말고, 시험 수신자가 받은 메일과 파일을 직접 확인하세요. [규칙 사용 현황 확인](https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/manage-mail-flow-rules#monitor-rule-usage)
 
 ## 거버넌스 요구 사항 {/* #governance-requirements */}
 
@@ -158,6 +160,7 @@ EAC의 Exchange Transport Rule 보고서에서 규칙 일치 건수를 확인할
 | 데이터 보호 | 민감도와 업무상 필요성을 확인합니다 |
 | 수신자 검증 | 외부 수신자를 신뢰할 수 있는지 확인합니다 |
 | 감사 | 전송 규칙 변경 이력을 보관합니다 |
+| 예외 기간 | 승인자와 예외 종료일을 기록합니다 |
 | 예외 검토 | 예외를 정기적으로 검토합니다 |
 | 위험 수용 | 업무 부서의 승인을 기록합니다 |
 
@@ -192,12 +195,6 @@ EAC의 Exchange Transport Rule 보고서에서 규칙 일치 건수를 확인할
 - [Microsoft Purview Message Encryption rules](https://learn.microsoft.com/en-us/purview/define-mail-flow-rules-to-encrypt-email)
 
 ---
-
-## 한국어 요약
-
-Exchange Online 메일 흐름 규칙으로 승인된 예외 메일과 첨부파일의 암호화를 해제하는 방법을 설명합니다.
-
-수신자·발신자·도메인을 좁게 지정하고 업무상 이유, 승인자와 예외 종료일을 기록하세요. 규칙 적용 후에는 승인 대상과 그 밖의 수신자를 각각 시험해야 합니다.
 
 ## 예외 승인 체크리스트 {/* #exception-approval-checklist */}
 

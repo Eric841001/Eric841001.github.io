@@ -38,18 +38,16 @@ Google Workspace 마이그레이션 프로그램은 지원되는 메일, 일정,
 
 프로그램은 ID, 데이터, 협업, 변화 관리 작업 흐름으로 나눠 계획합니다. 메일만 보면 사용자 업무 방식, 파일 소유권, 공존 기간의 복잡성을 놓치게 됩니다.
 
-## 한국어 요약
+<span id="한국어-요약" />
 
-Google Workspace의 메일·일정·연락처와 Drive 자료를 Microsoft 365로 옮길 때 필요한 준비 사항입니다.
-
-계정과 도메인, 별칭·그룹, 파일 소유권과 외부 공유를 점검하세요. Exchange의 메일 이전과 Drive 자료 이전은 도구와 지원 범위를 따로 확인합니다.
+준비 단계에서는 계정과 도메인, 별칭·그룹, 파일 소유권과 외부 공유를 점검합니다. 메일·일정·연락처는 Exchange Online의 이전 기능으로, Drive 자료는 Migration Manager로 옮기므로 두 경로의 도구와 지원 범위를 따로 확인하세요.
 
 ## 비즈니스 시나리오 {/* #business-scenario */}
 
 - 협업 플랫폼 통합
 - Gmail과 Drive에서 Exchange Online, Teams, SharePoint, OneDrive로 이전
 - ID와 보안 통제 표준화
-- Microsoft 365 Copilot 도입 준비
+- Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 도입 준비
 - 중복 라이선스와 관리 부담 축소
 
 ## 아키텍처 {/* #architecture */}
@@ -87,7 +85,7 @@ Google Workspace의 메일·일정·연락처와 Drive 자료를 Microsoft 365�
 
 ## 지원되는 이전 경로 {/* #supported-migration-paths */}
 
-메일, 일정, 연락처는 Exchange Online 문서에 나온 Google Workspace 사서함 이전 방법을 사용합니다. Google Drive 파일에는 SharePoint Migration Tool(SPMT)이 아니라 **Migration Manager for Google Workspace**를 사용합니다. SPMT는 온프레미스 SharePoint와 파일 공유를 원본으로 지원합니다. Google Drive의 ID 매핑과 권한 설정은 따로 검토하세요. 사용자를 매핑하는 것만으로는 파일 단위 권한 이전이 켜지지 않습니다. [Migration Manager의 현재 작업 흐름](https://learn.microsoft.com/en-us/sharepointmigration/mm-google-overview)을 참고하세요.
+메일, 일정, 연락처는 Exchange Online 문서에 나온 Google Workspace 사서함 이전 방법을 사용합니다. Google Drive 파일에는 SharePoint Migration Tool(SPMT)이 아니라 **Migration Manager for Google Workspace**를 사용합니다. SPMT는 온프레미스 SharePoint와 파일 공유를 원본으로 지원합니다. Google Drive의 ID 매핑과 권한 설정은 따로 검토하세요. 사용자를 매핑하는 것만으로는 파일 단위 권한 이전이 켜지지 않습니다. [Migration Manager의 현재 작업 흐름](https://learn.microsoft.com/en-us/sharepointmigration/mm-google-overview)을 참고하세요. Microsoft 365 라이선스가 300개 미만인 테넌트에서는 이전 프로젝트를 만들 때 단계를 줄인 Migration Manager Lite가 기본으로 켜집니다. 안내형 설정에도 작업 선택, 대상 지정, ID 매핑, 이전 설정 단계가 들어 있으므로 위 점검 항목은 그대로 적용합니다.
 
 ### 이전한 일정과 회의실 예약 확인
 
@@ -147,6 +145,8 @@ Drive의 파일별 권한과 이전 버전은 별도 이전 설정을 확인해�
 
 - [Migrate Google Workspace mailboxes](https://learn.microsoft.com/en-us/exchange/mailbox-migration/perform-g-suite-migration)
 - [Migration Manager for Google Workspace](https://learn.microsoft.com/en-us/sharepointmigration/mm-google-overview)
+- [SharePoint Migration Tool(SPMT) 지원 원본](https://learn.microsoft.com/en-us/sharepointmigration/introducing-the-sharepoint-migration-tool)
+
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
 <BriefingCTA />
