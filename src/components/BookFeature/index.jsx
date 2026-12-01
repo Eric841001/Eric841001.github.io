@@ -60,7 +60,7 @@ export default function BookFeature({variant = 'band'}) {
   if (variant === 'toc') {
     const open = book.stores.filter(s => s.url);
     return (
-      <aside className={styles.toc} aria-label="저자의 책">
+      <aside className={styles.toc} aria-label="저자의 책 (목차 옆)">
         <p className={styles.k}>저자의 책</p>
         <Link to="/knowledge/book" className={styles.tocLink}>
           <Cover className={styles.tocCover} />
@@ -77,7 +77,7 @@ export default function BookFeature({variant = 'band'}) {
 
   if (variant === 'inline') {
     return (
-      <aside className={styles.inline} aria-label="저자의 책">
+      <aside className={styles.inline} aria-label="저자의 책 (문서 끝)">
         <Cover className={styles.inlineCover} />
         <div className={styles.inlineText}>
           <p className={styles.k}>저자의 책</p>

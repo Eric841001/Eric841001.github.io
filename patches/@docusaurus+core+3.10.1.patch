@@ -1,0 +1,16 @@
+diff --git a/node_modules/@docusaurus/core/lib/client/docusaurus.js b/node_modules/@docusaurus/core/lib/client/docusaurus.js
+index 0f105f5..eab1895 100644
+--- a/node_modules/@docusaurus/core/lib/client/docusaurus.js
++++ b/node_modules/@docusaurus/core/lib/client/docusaurus.js
+@@ -15,7 +15,10 @@ const loaded = new Set();
+ // If user is on slow or constrained connection.
+ const isSlowConnection = () => navigator.connection?.effectiveType.includes('2g') ||
+     navigator.connection?.saveData;
+-const canPrefetch = (routePath) => !isSlowConnection() && !loaded.has(routePath) && !fetched.has(routePath);
++// Site patch: skip viewport-triggered prefetch on narrow (mobile) screens to save data.
++// Tap/hover preload (canPreload) is unchanged.
++const isNarrowScreen = () => typeof window !== 'undefined' && window.matchMedia?.('(max-width: 996px)').matches;
++const canPrefetch = (routePath) => !isSlowConnection() && !isNarrowScreen() && !loaded.has(routePath) && !fetched.has(routePath);
+ const canPreload = (routePath) => !isSlowConnection() && !loaded.has(routePath);
+ const getChunkNamesToLoad = (path) => Object.entries(routesChunkNames)
+     .filter(
