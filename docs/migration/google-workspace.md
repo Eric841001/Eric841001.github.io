@@ -1,6 +1,6 @@
 ---
 title: "Google Workspace 마이그레이션"
-description: Google Workspace to Microsoft 365 migration guide for Gmail, Calendar, Drive, identity mapping, coexistence, security and user adoption.
+description: Google Workspace에서 Microsoft 365로 이전할 때 Gmail, Calendar, Drive, ID 매핑, 공존, 보안, 사용자 적응을 준비하는 방법을 설명합니다.
 sidebar_label: "Google Workspace"
 ---
 
@@ -9,34 +9,34 @@ sidebar_label: "Google Workspace"
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
     <span className="kc-eyebrow">GOOGLE WORKSPACE MIGRATION</span>
-    <h2>Move identity, data and user behavior as one program</h2>
-    <p>Coordinate Gmail, Calendar, Drive, domains, collaboration, security and adoption rather than treating the transition as a mail-only migration.</p>
+    <h2>ID, 데이터, 사용자 업무 방식을 하나의 프로그램으로 이전합니다</h2>
+    <p>메일만 옮기는 작업으로 보지 말고 Gmail, Calendar, Drive, 도메인, 협업, 보안, 사용자 적응을 함께 조율합니다.</p>
   </div>
-  <div aria-label="Google Workspace migration focus" className="kc-hero-metrics">
+  <div aria-label="Google Workspace 마이그레이션 중점 영역" className="kc-hero-metrics">
     <div>
-      <strong>Identity</strong>
-      <span>Domains, aliases and groups</span>
+      <strong>ID</strong>
+      <span>도메인, 별칭, 그룹</span>
     </div>
     <div>
-      <strong>Messaging</strong>
-      <span>Mail, calendar and coexistence</span>
+      <strong>메시징</strong>
+      <span>메일, 일정, 공존</span>
     </div>
     <div>
-      <strong>Content</strong>
-      <span>Drive ownership and sharing</span>
+      <strong>콘텐츠</strong>
+      <span>Drive 소유권과 공유</span>
     </div>
     <div>
-      <strong>Adoption</strong>
-      <span>Waves, training and hypercare</span>
+      <strong>사용자 적응</strong>
+      <span>이전 단계, 교육, 집중 지원</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-A Google Workspace migration program covers supported mail, calendar, contacts and Drive content, plus the redesign of collaboration workflows for Microsoft 365.
+Google Workspace 마이그레이션 프로그램은 지원되는 메일, 일정, 연락처, Drive 콘텐츠의 이전과 함께 Microsoft 365에 맞춘 협업 방식 재설계를 다룹니다.
 
-The program should be planned as identity, data, collaboration and change management workstreams. A mail-only view misses user behavior, file ownership and coexistence complexity.
+프로그램은 ID, 데이터, 협업, 변화 관리 작업 흐름으로 나눠 계획합니다. 메일만 보면 사용자 업무 방식, 파일 소유권, 공존 기간의 복잡성을 놓치게 됩니다.
 
 ## 한국어 요약
 
@@ -44,50 +44,50 @@ Google Workspace의 메일·일정·연락처와 Drive 자료를 Microsoft 365�
 
 계정과 도메인, 별칭·그룹, 파일 소유권과 외부 공유를 점검하세요. Exchange의 메일 이전과 Drive 자료 이전은 도구와 지원 범위를 따로 확인합니다.
 
-## Business Scenario
+## 비즈니스 시나리오 {/* #business-scenario */}
 
-- Consolidate collaboration platforms
-- Move from Gmail and Drive to Exchange Online, Teams, SharePoint and OneDrive
-- Standardize identity and security controls
-- Prepare Microsoft 365 Copilot adoption
-- Reduce duplicate licensing and administration
+- 협업 플랫폼 통합
+- Gmail과 Drive에서 Exchange Online, Teams, SharePoint, OneDrive로 이전
+- ID와 보안 통제 표준화
+- Microsoft 365 Copilot 도입 준비
+- 중복 라이선스와 관리 부담 축소
 
-## Architecture
+## 아키텍처 {/* #architecture */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>Google Workspace migration path</span>
-  <strong>Identity, data, collaboration, adoption</strong>
-</div><div aria-label="Google Workspace migration architecture" className="kc-journey-map"><div className="kc-journey-node is-source">
+  <span>Google Workspace 이전 경로</span>
+  <strong>ID, 데이터, 협업, 사용자 적응</strong>
+</div><div aria-label="Google Workspace 마이그레이션 아키텍처" className="kc-journey-map"><div className="kc-journey-node is-source">
   <small>01</small>
   <strong>Google Workspace</strong>
-  <span>Inventory Gmail, Calendar, Drive, shared drives, groups, aliases and external collaborators.</span>
+  <span>Gmail, Calendar, Drive, 공유 드라이브, 그룹, 별칭, 외부 협업자 목록을 조사합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>02</small>
-  <strong>Assessment</strong>
-  <span>Map identity, domain, mail, calendar, Drive ownership and coexistence complexity.</span>
+  <strong>사전 평가</strong>
+  <span>ID, 도메인, 메일, 일정, Drive 소유권과 공존 기간의 복잡성을 정리합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>03</small>
-  <strong>Microsoft 365 target</strong>
-  <span>Move to Exchange Online, Teams, SharePoint, OneDrive and security baseline.</span>
+  <strong>Microsoft 365 대상 환경</strong>
+  <span>Exchange Online, Teams, SharePoint, OneDrive와 기본 보안 기준으로 이전합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>User adoption</strong>
-  <span>Support behavior change, training, migration waves and post-cutover hypercare.</span>
+  <strong>사용자 적응</strong>
+  <span>업무 방식 변화, 교육, 단계별 이전, 전환 후 집중 지원을 제공합니다.</span>
 </div></div></div>
 
-## Implementation
+## 구현 {/* #implementation */}
 
-1. Assess users, aliases, groups, mail routing and Drive ownership.
-2. Design identity and coexistence model.
-3. Prepare Exchange Online, SharePoint, OneDrive and Teams.
-4. Run pilot migration for representative users.
-5. Plan communication, training and support.
-6. Execute migration waves.
-7. Validate mail flow, calendars, permissions and file access.
+1. 사용자, 별칭, 그룹, 메일 라우팅, Drive 소유권을 조사합니다.
+2. ID와 공존 모델을 설계합니다.
+3. Exchange Online, SharePoint, OneDrive, Teams를 준비합니다.
+4. 대표 사용자를 대상으로 시험 이전을 실행합니다.
+5. 공지, 교육, 지원 계획을 세웁니다.
+6. 단계별 이전을 실행합니다.
+7. 메일 흐름, 일정, 권한, 파일 액세스를 검증합니다.
 
-## Supported migration paths
+## 지원되는 이전 경로 {/* #supported-migration-paths */}
 
-Use Exchange Online's documented Google Workspace mailbox migration for mail, calendar and contacts. For Google Drive files, use **Migration Manager for Google Workspace**, not SharePoint Migration Tool (SPMT): SPMT supports on-premises SharePoint and file shares as sources. Review Google Drive identity mapping and permission settings separately; mapping a user alone does not enable file-level permission migration. See [Migration Manager's current workflow](https://learn.microsoft.com/en-us/sharepointmigration/mm-google-overview).
+메일, 일정, 연락처는 Exchange Online 문서에 나온 Google Workspace 사서함 이전 방법을 사용합니다. Google Drive 파일에는 SharePoint Migration Tool(SPMT)이 아니라 **Migration Manager for Google Workspace**를 사용합니다. SPMT는 온프레미스 SharePoint와 파일 공유를 원본으로 지원합니다. Google Drive의 ID 매핑과 권한 설정은 따로 검토하세요. 사용자를 매핑하는 것만으로는 파일 단위 권한 이전이 켜지지 않습니다. [Migration Manager의 현재 작업 흐름](https://learn.microsoft.com/en-us/sharepointmigration/mm-google-overview)을 참고하세요.
 
 ### 이전한 일정과 회의실 예약 확인
 
@@ -103,47 +103,47 @@ Exchange의 Google Workspace 배치 이전은 개인 일정과 회의실 예약�
 
 Drive의 파일별 권한과 이전 버전은 별도 이전 설정을 확인해야 합니다. 계정 매핑이 끝났다는 이유만으로 파일 권한과 모든 버전이 함께 복사된다고 판단하지 마세요. [Migration Manager 준비 사항](https://learn.microsoft.com/en-us/sharepointmigration/mm-google-overview#get-started)에 따라 대상 경로·권한·버전 설정을 각각 확인합니다.
 
-## Security
+## 보안 {/* #security */}
 
-- Review third-party app access before migration.
-- Map Google groups to Microsoft 365 groups carefully.
-- Validate sharing links and external collaborators.
-- Apply Conditional Access and device compliance after migration readiness.
+- 이전 전에 타사 앱 액세스를 검토합니다.
+- Google 그룹을 Microsoft 365 그룹에 신중하게 매핑합니다.
+- 공유 링크와 외부 협업자를 검증합니다.
+- 이전 준비가 끝나면 Conditional Access와 장치 규정 준수를 적용합니다.
 
-## Decision Checklist
+## 의사결정 체크리스트 {/* #decision-checklist */}
 
-| Decision | Recommended Question |
+| 결정 항목 | 확인할 질문 |
 |---|---|
-| Coexistence | Is coexistence required or will users cut over by wave? |
-| Identity mapping | How are users, aliases, groups and domains mapped? |
-| Drive ownership | Who owns shared drives and orphaned content? |
-| Calendar | Which room, resource and shared calendar scenarios are in scope? |
-| Adoption | How will users learn Outlook, Teams, SharePoint and OneDrive workflows? |
+| 공존 | 공존 기간이 필요합니까, 아니면 사용자를 단계별로 한 번에 전환합니까? |
+| ID 매핑 | 사용자, 별칭, 그룹, 도메인을 어떻게 매핑합니까? |
+| Drive 소유권 | 공유 드라이브와 소유자가 없는 콘텐츠는 누가 책임집니까? |
+| 일정 | 회의실, 리소스, 공유 캘린더 중 어떤 시나리오를 범위에 포함합니까? |
+| 사용자 적응 | 사용자가 Outlook, Teams, SharePoint, OneDrive 작업 방식을 어떻게 익힙니까? |
 
-## Delivery Artifacts
+## 제공 산출물 {/* #delivery-artifacts */}
 
-- Google Workspace assessment report
-- User, alias and group mapping workbook
-- Gmail and calendar migration plan
-- Drive and shared drive mapping plan
-- Cutover communication template
-- Hypercare support model
+- Google Workspace 사전 평가 보고서
+- 사용자, 별칭, 그룹 매핑 워크북
+- Gmail 및 일정 이전 계획
+- Drive 및 공유 드라이브 매핑 계획
+- 전환 공지 템플릿
+- 집중 지원(hypercare) 운영 모델
 
-## Customer Success Pattern
+## 고객 적용 패턴 {/* #customer-success-pattern */}
 
-The following are planning examples, not measured customer results.
+다음은 계획 예시이며 실제 고객 측정 결과가 아닙니다.
 
-| Industry | Scenario | Pattern |
+| 산업 | 시나리오 | 패턴 |
 |---|---|---|
-| Retail | Gmail and Drive consolidation | Department wave plan and shared drive owner validation |
-| Technology | Google to Microsoft 365 transition | Coexistence, user mapping and Teams adoption support |
-| Manufacturing | Global collaboration standardization | Regional champions and file ownership cleanup |
+| 유통 | Gmail과 Drive 통합 | 부서별 이전 단계 계획과 공유 드라이브 소유자 확인 |
+| 기술 | Google에서 Microsoft 365로 전환 | 공존, 사용자 매핑, Teams 사용 지원 |
+| 제조 | 글로벌 협업 표준화 | 지역별 챔피언과 파일 소유권 정리 |
 
-## Lessons Learned
+## 운영 교훈 {/* #lessons-learned */}
 
-Assess Drive ownership and shared drives alongside mailbox migration. Use the inventory and pilot results to assign exception owners and cutover actions.
+사서함 이전과 함께 Drive 소유권과 공유 드라이브를 평가합니다. 조사 결과와 시험 이전 결과를 바탕으로 예외 담당자와 전환 작업을 지정합니다.
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Migrate Google Workspace mailboxes](https://learn.microsoft.com/en-us/exchange/mailbox-migration/perform-g-suite-migration)
 - [Migration Manager for Google Workspace](https://learn.microsoft.com/en-us/sharepointmigration/mm-google-overview)
@@ -159,3 +159,6 @@ Assess Drive ownership and shared drives alongside mailbox migration. Use the in
 - Google Workspace to Microsoft 365
 - tenant migration planning
 - Google Workspace 마이그레이션
+- Gmail에서 Exchange Online으로 이전
+- Google Drive SharePoint 이전
+- 테넌트 이전 계획

@@ -1,6 +1,6 @@
 ---
 title: "Defender for Endpoint"
-description: Microsoft Defender for Endpoint deployment, device risk, ASR rollout, vulnerability management and SOC operations guide.
+description: Microsoft Defender for Endpoint 배포, 기기 위험 신호, ASR 단계별 적용, 취약점 관리와 SOC 운영 절차를 담당자와 점검 항목 중심으로 정리한 가이드입니다.
 sidebar_label: "Defender for Endpoint"
 ---
 

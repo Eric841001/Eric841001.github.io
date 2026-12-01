@@ -1,137 +1,137 @@
 ---
 id: architecture-builder
 title: "아키텍처 빌더"
-description: "Enterprise Architecture Builder - This architecture builder provides a standardized framework for designing Microsoft 365, Azure, Security and Copilot..."
+description: "Microsoft 365, Azure, 보안, Copilot 아키텍처를 설계할 때 요구사항, 현재 상태, 격차, 목표 설계, 로드맵과 운영 담당을 정리하는 표준 프레임워크입니다."
 sidebar_label: "아키텍처 빌더"
 toc_max_heading_level: 2
 ---
 
 # 아키텍처 빌더
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-This architecture builder provides a standardized framework for designing Microsoft 365, Azure, Security and Copilot architectures.
+이 아키텍처 빌더는 Microsoft 365, Azure, 보안, Copilot 아키텍처를 설계할 때 쓰는 표준 프레임워크입니다.
 
-Use the framework to record design decisions and define tests for consistency, capacity, security and operations.
+프레임워크에 설계 결정을 기록하고, 일관성·용량·보안·운영 측면에서 검증할 테스트를 정합니다.
 
 ---
 
-<section className="kc-topic-hero" aria-label="Architecture Builder hero">
+<section className="kc-topic-hero" aria-label="아키텍처 빌더 소개">
   <div className="kc-topic-hero__content">
     <span className="kc-topic-hero__eyebrow">Enterprise Architecture Builder</span>
-    <h2>Convert requirements into target architecture and delivery roadmap</h2>
-    <div className="kc-topic-hero__lede">Architecture Builder standardizes business requirements, current state, gap analysis, target design, governance, risk and operational handover across Microsoft cloud engagements.</div>
-    <div className="kc-hero-signal-row" aria-label="Architecture Builder signals">
-      <span>Business</span>
-      <span>Current</span>
-      <span>Target</span>
-      <span>Operate</span>
+    <h2>요구사항을 목표 아키텍처와 실행 로드맵으로 바꿉니다</h2>
+    <div className="kc-topic-hero__lede">아키텍처 빌더는 Microsoft 클라우드 프로젝트에서 비즈니스 요구사항, 현재 상태, 격차 분석, 목표 설계, 거버넌스, 위험, 운영 인계를 같은 형식으로 정리합니다.</div>
+    <div className="kc-hero-signal-row" aria-label="아키텍처 빌더 단계">
+      <span>비즈니스</span>
+      <span>현재</span>
+      <span>목표</span>
+      <span>운영</span>
     </div>
   </div>
-  <div className="kc-factory-panel" aria-label="Architecture Builder operating model">
+  <div className="kc-factory-panel" aria-label="아키텍처 빌더 운영 모델">
     <div className="kc-factory-panel__header">
-      <span>Architecture Design Model</span>
-      <strong>Requirement to approved roadmap</strong>
+      <span>아키텍처 설계 모델</span>
+      <strong>요구사항에서 승인된 로드맵까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#business-requirements" className="kc-factory-card">
         <small>01</small>
-        <strong>Business</strong>
-        <span>Capture drivers, constraints, stakeholders, compliance and transformation goals.</span>
+        <strong>비즈니스</strong>
+        <span>추진 요인, 제약 조건, 이해관계자, 규정 준수, 전환 목표를 정리합니다.</span>
       </a>
       <a href="#identity-architecture" className="kc-factory-card">
         <small>02</small>
-        <strong>Foundation</strong>
-        <span>Design identity, collaboration, security, governance and Copilot foundations.</span>
+        <strong>기반</strong>
+        <span>ID, 협업, 보안, 거버넌스, Copilot 기반을 설계합니다.</span>
       </a>
       <a href="#migration-architecture" className="kc-factory-card">
         <small>03</small>
-        <strong>Transition</strong>
-        <span>Define source, target, migration strategy, cutover and hypercare model.</span>
+        <strong>전환</strong>
+        <span>원본, 대상, 이전 전략, 전환, 집중 지원 모델을 정합니다.</span>
       </a>
       <a href="#operational-model" className="kc-factory-card">
         <small>04</small>
-        <strong>Operate</strong>
-        <span>Assign owners, cadence, monitoring, handover and architecture review loop.</span>
+        <strong>운영</strong>
+        <span>담당자, 운영 주기, 모니터링, 인계, 아키텍처 검토 절차를 정합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Architecture rule</strong>
-      <span>Do not draw target architecture without decisions, risks, owners, roadmap and operating model.</span>
+      <strong>아키텍처 원칙</strong>
+      <span>결정 사항, 위험, 담당자, 로드맵, 운영 모델 없이 목표 아키텍처를 그리지 않습니다.</span>
     </div>
   </div>
 </section>
 
-## Architecture Design Methodology
+## 아키텍처 설계 방법론 {/* #architecture-design-methodology */}
 
-<div className="kc-journey-map" aria-label="Architecture design methodology">
+<div className="kc-journey-map" aria-label="아키텍처 설계 방법론">
   <div className="kc-journey-map__header">
-    <span>Architecture Design Methodology</span>
-    <strong>Business requirement to operational architecture</strong>
+    <span>아키텍처 설계 방법론</span>
+    <strong>비즈니스 요구사항에서 운영 아키텍처까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Requirements</strong>
-      <span>Goals, constraints, stakeholders, compliance and business outcomes.</span>
+      <strong>요구사항</strong>
+      <span>목표, 제약 조건, 이해관계자, 규정 준수, 비즈니스 성과.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Current state</strong>
-      <span>Tenant, identity, workloads, security posture, governance and risks.</span>
+      <strong>현재 상태</strong>
+      <span>테넌트, ID, 워크로드, 보안 상태, 거버넌스, 위험.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Gap analysis</strong>
-      <span>Control gaps, dependencies, licensing needs and operational blockers.</span>
+      <strong>격차 분석</strong>
+      <span>통제 격차, 종속성, 필요한 라이선스, 운영상 걸림돌.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Target design</strong>
-      <span>Microsoft 365, Azure, Security, Copilot and Migration architecture decisions.</span>
+      <strong>목표 설계</strong>
+      <span>Microsoft 365, Azure, 보안, Copilot, 마이그레이션 아키텍처 결정.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Roadmap</strong>
-      <span>Implementation phases, workstreams, milestones, owners and handover cadence.</span>
+      <strong>로드맵</strong>
+      <span>구현 단계, 작업 흐름, 마일스톤, 담당자, 인계 주기.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## Business Requirements
+## 비즈니스 요구사항 {/* #business-requirements */}
 
-### Business Drivers
+### 비즈니스 추진 요인 {/* #business-drivers */}
 
-Review:
+검토 항목:
 
-- Digital transformation
-- Security modernization
-- Compliance requirements
-- Cost optimization
-- Collaboration improvement
-- Copilot readiness
+- 디지털 전환
+- 보안 현대화
+- 규정 준수 요구사항
+- 비용 최적화
+- 협업 개선
+- Copilot 준비 상태
 
 ---
 
-### Stakeholders
+### 이해관계자 {/* #stakeholders */}
 
-Identify:
+확인할 대상:
 
 - CIO
 - CISO
-- IT Director
-- Infrastructure Team
-- Security Team
-- Compliance Team
-- Business Owners
+- IT 책임자
+- 인프라 팀
+- 보안 팀
+- 규정 준수 팀
+- 현업 담당자
 
 ---
 
-## Identity Architecture
+## ID 아키텍처 {/* #identity-architecture */}
 
-### Components
+### 구성 요소 {/* #components */}
 
 - Microsoft Entra ID
 - MFA
@@ -140,64 +140,64 @@ Identify:
 - PIM
 - Self-Service Password Reset
 
-### Design Questions
+### 설계 질문 {/* #design-questions */}
 
-- Hybrid or cloud-only?
-- MFA strategy?
-- Guest access requirements?
-- Administrative model?
-- Identity lifecycle process?
+- 하이브리드입니까, 클라우드 전용입니까?
+- MFA 전략은 무엇입니까?
+- 게스트 액세스 요구사항은 무엇입니까?
+- 관리자 모델은 어떻게 구성합니까?
+- ID 수명 주기 프로세스는 어떻게 운영합니까?
 
 ---
 
-## Collaboration Architecture
+## 협업 아키텍처 {/* #collaboration-architecture */}
 
 ### Exchange Online
 
-Review:
+검토 항목:
 
-- Mailbox architecture
-- Mail routing
-- SMTP dependencies
-- Hybrid requirements
+- 사서함 아키텍처
+- 메일 라우팅
+- SMTP 종속성
+- 하이브리드 요구사항
 
 ---
 
 ### Microsoft Teams
 
-Review:
+검토 항목:
 
-- Teams lifecycle
-- Guest access
-- External access
-- Meeting governance
+- Teams 수명 주기
+- 게스트 액세스
+- 외부 액세스
+- 회의 거버넌스
 
 ---
 
 ### SharePoint Online
 
-Review:
+검토 항목:
 
-- Site architecture
-- Permission model
-- Information architecture
-- External sharing
+- 사이트 아키텍처
+- 권한 모델
+- 정보 아키텍처
+- 외부 공유
 
 ---
 
 ### OneDrive
 
-Review:
+검토 항목:
 
-- Storage model
-- Sharing controls
-- Retention requirements
+- 저장소 모델
+- 공유 통제
+- 보존 요구사항
 
 ---
 
-## Security Architecture
+## 보안 아키텍처 {/* #security-architecture */}
 
-### Identity Security
+### ID 보안 {/* #identity-security */}
 
 - MFA
 - Conditional Access
@@ -206,16 +206,16 @@ Review:
 
 ---
 
-### Endpoint Security
+### 엔드포인트 보안 {/* #endpoint-security */}
 
 - Intune
-- Compliance Policies
-- Configuration Profiles
-- Device Management
+- 규정 준수 정책(Compliance Policies)
+- 구성 프로필(Configuration Profiles)
+- 장치 관리
 
 ---
 
-### Threat Protection
+### 위협 방어 {/* #threat-protection */}
 
 - Defender for Endpoint
 - Defender for Office 365
@@ -224,7 +224,7 @@ Review:
 
 ---
 
-### Data Protection
+### 데이터 보호 {/* #data-protection */}
 
 - Purview
 - Sensitivity Labels
@@ -233,23 +233,23 @@ Review:
 
 ---
 
-## Governance Architecture
+## 거버넌스 아키텍처 {/* #governance-architecture */}
 
-### Governance Areas
+### 거버넌스 영역 {/* #governance-areas */}
 
-| Area | Focus |
+| 영역 | 중점 |
 |---|---|
-| Identity | Access governance |
-| Collaboration | Teams and SharePoint governance |
-| Security | Policy management |
-| Compliance | Regulatory controls |
-| Operations | Platform ownership |
+| ID | 액세스 거버넌스 |
+| 협업 | Teams 및 SharePoint 거버넌스 |
+| 보안 | 정책 관리 |
+| 규정 준수 | 규제 통제 |
+| 운영 | 플랫폼 소유권 |
 
 ---
 
-## Copilot Architecture
+## Copilot 아키텍처 {/* #copilot-architecture */}
 
-### Foundation Requirements
+### 기반 요구사항 {/* #foundation-requirements */}
 
 - Entra ID
 - SharePoint Online
@@ -258,7 +258,7 @@ Review:
 
 ---
 
-### Security Requirements
+### 보안 요구사항 {/* #security-requirements */}
 
 - Sensitivity Labels
 - DLP
@@ -267,102 +267,102 @@ Review:
 
 ---
 
-### Readiness Validation
+### 준비 상태 검증 {/* #readiness-validation */}
 
-- Permission review
-- Data quality review
-- Security validation
-- Governance validation
-
----
-
-## Azure Architecture
-
-### Landing Zone Components
-
-- Management Groups
-- Subscriptions
-- Resource Groups
-- Networking
-- Security Controls
+- 권한 검토
+- 데이터 품질 검토
+- 보안 검증
+- 거버넌스 검증
 
 ---
 
-### Governance Controls
+## Azure 아키텍처 {/* #azure-architecture */}
+
+### 랜딩 존 구성 요소 {/* #landing-zone-components */}
+
+- 관리 그룹
+- 구독
+- 리소스 그룹
+- 네트워킹
+- 보안 통제
+
+---
+
+### 거버넌스 통제 {/* #governance-controls */}
 
 - Azure Policy
 - RBAC
 - Cost Management
-- Monitoring
+- 모니터링
 
 ---
 
-## Migration Architecture
+## 마이그레이션 아키텍처 {/* #migration-architecture */}
 
-### Source Environment
+### 원본 환경 {/* #source-environment */}
 
-Review:
+검토 항목:
 
-- Identity
-- Email
-- Collaboration
-- File Services
-- Security
-
----
-
-### Target Environment
-
-Define:
-
-- Target architecture
-- Migration strategy
-- Cutover model
-- Hypercare model
+- ID
+- 이메일
+- 협업
+- 파일 서비스
+- 보안
 
 ---
 
-## Operational Model
+### 대상 환경 {/* #target-environment */}
 
-### Ownership Model
+정할 항목:
 
-| Area | Owner |
+- 목표 아키텍처
+- 마이그레이션 전략
+- 전환(cutover) 모델
+- 집중 지원(hypercare) 모델
+
+---
+
+## 운영 모델 {/* #operational-model */}
+
+### 소유권 모델 {/* #ownership-model */}
+
+| 영역 | 담당 |
 |---|---|
-| Identity | IAM Team |
-| Security | Security Team |
-| Collaboration | M365 Team |
-| Azure | Cloud Team |
-| Governance | IT Leadership |
+| ID | IAM 팀 |
+| 보안 | 보안 팀 |
+| 협업 | M365 팀 |
+| Azure | 클라우드 팀 |
+| 거버넌스 | IT 경영진 |
 
 ---
 
-## Deliverables
+## 산출물 {/* #deliverables */}
 
-Architecture outputs should include:
+아키텍처 산출물에는 다음이 포함되어야 합니다.
 
-- Current State Assessment
-- Gap Analysis
-- Target Architecture
-- Governance Model
-- Roadmap
-- Risk Register
-- Executive Summary
-
----
-
-## Architecture Review Checklist
-
-- Business requirements validated
-- Security requirements validated
-- Compliance requirements validated
-- Governance model defined
-- Operational ownership defined
-- Risks documented
-- Roadmap approved
+- 현재 상태 평가
+- 격차 분석
+- 목표 아키텍처
+- 거버넌스 모델
+- 로드맵
+- 위험 등록부
+- 경영진 요약
 
 ---
 
-## References
+## 아키텍처 검토 체크리스트 {/* #architecture-review-checklist */}
+
+- 비즈니스 요구사항 검증 완료
+- 보안 요구사항 검증 완료
+- 규정 준수 요구사항 검증 완료
+- 거버넌스 모델 정의 완료
+- 운영 담당 정의 완료
+- 위험 문서화 완료
+- 로드맵 승인 완료
+
+---
+
+## 참고 자료 {/* #references */}
 
 - Microsoft Cloud Adoption Framework
 - Microsoft Well-Architected Framework
@@ -384,6 +384,8 @@ Architecture outputs should include:
 - Microsoft cloud architecture design
 - Microsoft 아키텍처 설계
 - Microsoft 365 아키텍처 템플릿
+- 목표 아키텍처 워크숍
+- 아키텍처 결정 기록
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

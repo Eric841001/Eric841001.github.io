@@ -2,7 +2,7 @@
 sidebar_position: 1
 title: "Azure"
 toc_max_heading_level: 2
-description: "Azure - This Azure section focuses on enterprise cloud architecture patterns that commonly support Microsoft 365, Security, Copilot and migration programs."
+description: "Microsoft 365, 보안, Copilot, 마이그레이션 프로그램을 받쳐 주는 Azure 엔터프라이즈 클라우드 아키텍처 패턴과 랜딩 존, ID, 네트워크, 비용 관리 자료를 모았습니다."
 sidebar_label: "Azure 개요"
 hide_title: true
 ---
@@ -29,31 +29,31 @@ hide_title: true
   ]}
 />
 
-This Azure section focuses on enterprise cloud architecture patterns that commonly support Microsoft 365, Security, Copilot and migration programs.
+이 Azure 섹션은 Microsoft 365, 보안, Copilot, 마이그레이션 프로그램을 받쳐 주는 엔터프라이즈 클라우드 아키텍처 패턴을 다룹니다.
 
-Azure work in enterprise consulting is rarely isolated. It often supports identity, network, landing zone, secure access, monitoring, migration staging, application modernization and cost governance decisions.
+엔터프라이즈 컨설팅에서 Azure 작업은 따로 진행되는 경우가 드뭅니다. ID, 네트워크, 랜딩 존, 보안 접근, 모니터링, 마이그레이션 스테이징, 애플리케이션 현대화, 비용 거버넌스에 관한 결정을 함께 다루는 경우가 많습니다.
 
-## Visual Azure Foundation Map
+## Azure 기반 구성도 {/* #visual-azure-foundation-map */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>Azure foundation map</span>
-  <strong>Governed workload landing</strong>
-</div><div aria-label="Azure foundation map" className="kc-journey-map"><div className="kc-journey-node is-source">
+  <span>Azure 기반 구성도</span>
+  <strong>거버넌스를 갖춘 워크로드 배치</strong>
+</div><div aria-label="Azure 기반 구성도" className="kc-journey-map"><div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Governance baseline</strong>
-  <span>Management groups, subscription model, policy, naming, tagging and ownership.</span>
+  <strong>거버넌스 기준</strong>
+  <span>관리 그룹, 구독 모델, 정책, 명명 규칙, 태그, 소유자 지정</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>02</small>
-  <strong>Identity and network</strong>
-  <span>Entra ID, RBAC, PIM, hub-spoke, DNS, firewall and private access patterns.</span>
+  <strong>ID와 네트워크</strong>
+  <span>Entra ID, RBAC, PIM, 허브-스포크, DNS, 방화벽, 프라이빗 접근 패턴</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>03</small>
-  <strong>Security and operations</strong>
-  <span>Defender, logging, monitoring, backup, patching and incident process.</span>
+  <strong>보안과 운영</strong>
+  <span>Defender, 로깅, 모니터링, 백업, 패치, 인시던트 처리 절차</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Workload landing</strong>
-  <span>VMs, migration staging, applications, AI services and FinOps accountability.</span>
+  <strong>워크로드 배치</strong>
+  <span>VM, 마이그레이션 스테이징, 애플리케이션, AI 서비스, FinOps 책임 체계</span>
 </div></div></div>
 
 ## 한국어 요약
@@ -62,59 +62,59 @@ Azure 도입에 필요한 랜딩 존, ID, 네트워크, 보안과 비용 관리 
 
 업무 시스템을 배포하기 전에 접근 권한, 모니터링과 운영 담당자를 정해 두면 운영 중 발생하는 변경과 장애에 대응하기 쉽습니다.
 
-## Scope
+## 범위 {/* #scope */}
 
-| Area | Focus |
+| 영역 | 주요 내용 |
 |---|---|
-| Landing zone | subscription structure, management groups, policy, network and governance baseline |
-| Identity | Entra ID integration, role model, privileged access and hybrid identity considerations |
-| Network | hub-spoke design, private connectivity, DNS, firewall and secure access dependencies |
-| Workload | virtual machines, migration staging, backup, monitoring and operational ownership |
-| Cost | estimation, sizing, reserved capacity, tagging and accountability model |
-| Security | Defender, logging, policy enforcement and compliance-ready evidence |
+| 랜딩 존 | 구독 구조, 관리 그룹, 정책, 네트워크, 거버넌스 기준 |
+| ID | Entra ID 연동, 역할 모델, 권한 있는 접근, 하이브리드 ID 고려 사항 |
+| 네트워크 | 허브-스포크 설계, 프라이빗 연결, DNS, 방화벽, 보안 접근 의존성 |
+| 워크로드 | 가상 머신, 마이그레이션 스테이징, 백업, 모니터링, 운영 담당자 |
+| 비용 | 비용 산정, 규모 산정, 예약 용량, 태그, 책임 모델 |
+| 보안 | Defender, 로깅, 정책 적용, 규정 준수 증빙 |
 
-## Typical Consulting Questions
+## 컨설팅에서 자주 받는 질문 {/* #typical-consulting-questions */}
 
-- Which Azure foundation is required before workload migration?
-- How should identity, network and governance boundaries be designed?
-- Which workloads should stay isolated, shared or consolidated?
-- What monitoring, backup and security controls are required for operations?
-- How should cost ownership and tagging be structured?
+- 워크로드를 마이그레이션하기 전에 어떤 Azure 기반을 갖춰야 합니까?
+- ID, 네트워크, 거버넌스 경계는 어떻게 설계해야 합니까?
+- 어떤 워크로드를 분리하고, 어떤 워크로드를 공유하거나 통합해야 합니까?
+- 운영에 필요한 모니터링, 백업, 보안 통제는 무엇입니까?
+- 비용 소유자와 태그 구조는 어떻게 정해야 합니까?
 
-## Decision Checklist
+## 결정 체크리스트 {/* #decision-checklist */}
 
-| Decision Area | Questions To Resolve |
+| 결정 영역 | 정해야 할 사항 |
 |---|---|
-| Landing zone | Management group, subscription, policy and resource organization model |
-| Identity | Entra ID integration, privileged access, break-glass and role assignment policy |
-| Network | Hub-spoke, DNS, firewall, private endpoint and on-premises connectivity design |
-| Security | Defender, logging, vulnerability management and compliance evidence requirements |
-| Operations | Monitoring, backup, patching, incident process and ownership model |
-| Cost | Tagging, budget, reservation, right-sizing and chargeback/showback policy |
+| 랜딩 존 | 관리 그룹, 구독, 정책, 리소스 구성 모델 |
+| ID | Entra ID 연동, 권한 있는 접근, 비상 접근(break-glass) 계정, 역할 할당 정책 |
+| 네트워크 | 허브-스포크, DNS, 방화벽, 프라이빗 엔드포인트, 온프레미스 연결 설계 |
+| 보안 | Defender, 로깅, 취약점 관리, 규정 준수 증빙 요구 사항 |
+| 운영 | 모니터링, 백업, 패치, 인시던트 처리 절차, 담당자 모델 |
+| 비용 | 태그, 예산, 예약, 적정 크기 조정, 비용 청구(chargeback)·비용 공유(showback) 정책 |
 
-## Consulting Scenarios
+## 컨설팅 시나리오 {/* #consulting-scenarios */}
 
-- Manufacturing workloads that require secure connectivity between plant, office and cloud.
-- Financial or regulated environments that require control evidence, logging and policy enforcement.
-- Microsoft 365 migration programs that need temporary staging, identity integration or secure admin operations.
-- AI and automation initiatives that require Azure governance before expanding into production workloads.
+- 공장, 사무실, 클라우드를 안전하게 연결해야 하는 제조업 워크로드
+- 통제 증빙, 로깅, 정책 적용이 필요한 금융 또는 규제 대상 환경
+- 임시 스테이징, ID 연동, 안전한 관리자 작업이 필요한 Microsoft 365 마이그레이션 프로그램
+- 운영 워크로드로 확장하기 전에 Azure 거버넌스를 먼저 갖춰야 하는 AI·자동화 과제
 
-## Recommended Reading
+## 함께 읽을 문서 {/* #recommended-reading */}
 
-- [Azure Landing Zone Architecture](./landing-zone)
-- [Azure Identity](./identity)
-- [Virtual Machines](./virtual-machines)
-- [Azure Landing Zone Reference Architecture](../architecture/azure-landing-zone-architecture)
-- [Security Reference Architecture](../architecture/security-reference-architecture)
+- [Azure 랜딩 존 아키텍처](./landing-zone)
+- [Azure ID 관리](./identity)
+- [가상 머신](./virtual-machines)
+- [Azure 랜딩 존 참조 아키텍처](../architecture/azure-landing-zone-architecture)
+- [보안 참조 아키텍처](../architecture/security-reference-architecture)
 
-## Delivery Assets
+## 제공 산출물 {/* #delivery-assets */}
 
-- landing zone decision workbook
-- subscription and resource group model
-- identity and access control matrix
-- firewall and network dependency checklist
-- cost estimate and tagging standard
-- operations handover checklist
+- 랜딩 존 결정 워크북
+- 구독과 리소스 그룹 모델
+- ID와 접근 통제 매트릭스
+- 방화벽과 네트워크 의존성 체크리스트
+- 비용 산정과 태그 표준
+- 운영 인수인계 체크리스트
 
 ## 캐나다 시간대 변경과 예약 실행 {/* #canada-automation-time-zone */}
 
@@ -122,17 +122,21 @@ Azure 도입에 필요한 랜딩 존, ID, 네트워크, 보안과 비용 관리 
 
 출처: [Microsoft의 제품별 시간대 변경 안내](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes). 현재 안내는 Azure Products를 "No significant impact anticipated"로 표시합니다.
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Azure Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
 - [Azure landing zones](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)
+
 ## 검색 키워드
 
 - Azure Landing Zone
 - Azure 아키텍처
 - Azure governance
+- Azure 거버넌스
 - Azure cost optimization
+- Azure 비용 최적화
 - Azure network design
+- Azure 네트워크 설계
 - Entra ID Azure integration
 - Defender for Cloud
 - Azure 운영 모델

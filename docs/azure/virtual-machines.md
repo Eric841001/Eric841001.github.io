@@ -1,6 +1,6 @@
 ---
 title: "Azure 가상 머신"
-description: Azure Virtual Machines architecture guide for workload placement, networking, backup, monitoring, patching, cost control and security baseline.
+description: Azure Virtual Machines로 업무 시스템을 운영할 때 필요한 배치, 네트워크, 백업, 모니터링, 패치, 비용 관리와 보안 기준을 정리한 설계 가이드입니다.
 sidebar_label: "가상 머신"
 ---
 
@@ -9,34 +9,34 @@ sidebar_label: "가상 머신"
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
     <span className="kc-eyebrow">AZURE COMPUTE ARCHITECTURE</span>
-    <h2>Run virtual machines with operational control built in</h2>
-    <p>Place every workload inside a governed design for identity, network, resilience, security, monitoring and cost ownership.</p>
+    <h2>운영 통제를 갖춘 상태로 가상 머신 운영하기</h2>
+    <p>모든 워크로드를 ID, 네트워크, 복원력, 보안, 모니터링, 비용 담당자를 정한 관리 체계 안에 배치합니다.</p>
   </div>
-  <div aria-label="Azure virtual machine architecture focus" className="kc-hero-metrics">
+  <div aria-label="Azure 가상 머신 아키텍처 중점 항목" className="kc-hero-metrics">
     <div>
-      <strong>Compute</strong>
-      <span>Workload purpose and sizing</span>
+      <strong>컴퓨팅</strong>
+      <span>워크로드 목적과 크기 산정</span>
     </div>
     <div>
-      <strong>Network</strong>
-      <span>Private access and segmentation</span>
+      <strong>네트워크</strong>
+      <span>프라이빗 접근과 네트워크 분리</span>
     </div>
     <div>
-      <strong>Resilience</strong>
-      <span>Backup, patching and monitoring</span>
+      <strong>복원력</strong>
+      <span>백업, 패치, 모니터링</span>
     </div>
     <div>
-      <strong>Governance</strong>
-      <span>Security posture and cost control</span>
+      <strong>거버넌스</strong>
+      <span>보안 상태와 비용 통제</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Azure Virtual Machines provide infrastructure-as-a-service compute for workloads that cannot immediately move to platform services or SaaS.
+Azure Virtual Machines는 플랫폼 서비스(PaaS)나 SaaS로 바로 옮기기 어려운 워크로드에 IaaS(서비스형 인프라) 컴퓨팅을 제공합니다.
 
-VM architecture should consider identity, network, backup, monitoring, patching, cost and security from the beginning. Lift-and-shift without governance often recreates on-premises complexity in the cloud.
+VM을 설계할 때는 처음부터 ID, 네트워크, 백업, 모니터링, 패치, 비용, 보안을 함께 검토해야 합니다. 관리 체계 없이 서버를 그대로 옮기면(lift-and-shift) 온-프레미스의 복잡성이 클라우드에서 다시 생기는 경우가 많습니다.
 
 ## 한국어 요약
 
@@ -44,19 +44,19 @@ Azure Virtual Machines로 업무 시스템을 운영할 때 확인할 설계 항
 
 서버 크기와 디스크뿐 아니라 네트워크, 접근 권한, 백업, 패치, 모니터링과 비용 담당자를 함께 정합니다.
 
-## Business Scenario
+## 업무 시나리오 {/* #business-scenario */}
 
-- Migrate legacy servers to Azure
-- Host workloads requiring OS-level control
-- Build hybrid infrastructure
-- Support temporary migration or modernization stages
-- Separate production and non-production environments
+- 기존 서버를 Azure로 이전
+- 운영체제 수준의 제어가 필요한 워크로드 호스팅
+- 하이브리드 인프라 구축
+- 일시적인 마이그레이션 또는 현대화 단계 지원
+- 운영 환경과 비운영 환경 분리
 
-## Architecture
+## 아키텍처 {/* #architecture */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>Azure VM architecture</span>
-  <strong>Compute with governance controls</strong>
+  <span>Azure VM 아키텍처</span>
+  <strong>거버넌스 통제를 갖춘 컴퓨팅</strong>
 </div><ArchitectureFigure
   id="azure-virtual-machine-architecture"
   title="Azure 가상 머신"
@@ -69,14 +69,14 @@ Azure Virtual Machines로 업무 시스템을 운영할 때 확인할 설계 항
   ]}
 /></div>
 
-## Implementation
+## 구현 절차 {/* #implementation */}
 
-1. Size VM based on workload data.
-2. Select region, availability and storage design.
-3. Configure network, NSG and access path.
-4. Apply identity and admin access controls.
-5. Enable backup, monitoring and update management.
-6. Validate performance and cost after deployment.
+1. 워크로드 데이터를 근거로 VM 크기를 정합니다.
+2. 리전, 가용성, 스토리지 설계를 선택합니다.
+3. 네트워크, NSG, 접근 경로를 구성합니다.
+4. ID와 관리자 접근 통제를 적용합니다.
+5. 백업, 모니터링, 업데이트 관리를 켭니다.
+6. 배포 후 성능과 비용을 검증합니다.
 
 ## 신규 가상 네트워크의 송신 연결
 
@@ -94,49 +94,49 @@ Windows Server 2016의 모든 버전은 **2027년 1월 12일** 연장 지원이 
 
 출처: [Windows Server 2016 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016), [2027년 지원 종료 제품](https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2027), [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center).
 
-## Security
+## 보안 {/* #security */}
 
-- Avoid public RDP or SSH exposure.
-- Use Bastion, VPN or privileged access paths.
-- Apply Defender for Cloud recommendations.
-- Encrypt disks and protect backups.
-- Patch operating systems regularly.
+- RDP나 SSH를 공용 인터넷에 노출하지 않습니다.
+- Bastion, VPN 또는 특권 접근 경로를 사용합니다.
+- Defender for Cloud 권장 사항을 적용합니다.
+- 디스크를 암호화하고 백업을 보호합니다.
+- 운영체제 패치를 정기적으로 적용합니다.
 
-## Decision Checklist
+## 의사 결정 체크리스트 {/* #decision-checklist */}
 
-| Decision | Recommended Question |
+| 결정 항목 | 확인할 질문 |
 |---|---|
-| Workload fit | Should this workload remain on VM or move to PaaS/SaaS later? |
-| Availability | What SLA, region and availability zone design is required? |
-| Access path | How will administrators connect without public RDP or SSH? |
-| Backup | What RPO/RTO and restore test cadence are required? |
-| Cost | Who owns VM rightsizing, shutdown schedule and reservation review? |
+| 워크로드 적합성 | 이 워크로드를 VM에 계속 둘 것인가, 나중에 PaaS/SaaS로 옮길 것인가? |
+| 가용성 | 어떤 SLA, 리전, 가용성 영역 설계가 필요한가? |
+| 접근 경로 | 공용 RDP나 SSH 없이 관리자가 어떻게 접속할 것인가? |
+| 백업 | 필요한 RPO/RTO와 복원 시험 주기는 무엇인가? |
+| 비용 | VM 크기 최적화, 종료 일정, 예약 인스턴스 검토는 누가 담당하는가? |
 
-## Delivery Artifacts
+## 산출물 {/* #delivery-artifacts */}
 
-- VM workload assessment
-- VM sizing and availability design
-- Network and access path design
-- Backup and monitoring baseline
-- Patch and security operating model
-- Cost optimization review
+- VM 워크로드 평가
+- VM 크기와 가용성 설계
+- 네트워크와 접근 경로 설계
+- 백업과 모니터링 기준
+- 패치와 보안 운영 모델
+- 비용 최적화 검토
 
-## Customer Success Pattern
+## 고객 적용 사례 유형 {/* #customer-success-pattern */}
 
-| Industry | Scenario | Pattern |
+| 업종 | 시나리오 | 적용 방식 |
 |---|---|---|
-| Manufacturing | Legacy server migration | VM landing zone with backup, monitoring and patch baseline |
-| Retail | Seasonal workload | Rightsizing, schedule control and cost governance |
-| Finance | Regulated workload | Private access, disk encryption and evidence-based operations |
+| 제조 | 기존 서버 이전 | 백업, 모니터링, 패치 기준을 갖춘 VM 랜딩 존 |
+| 유통 | 계절성 워크로드 | 크기 최적화, 운영 일정 통제, 비용 거버넌스 |
+| 금융 | 규제 대상 워크로드 | 프라이빗 접근, 디스크 암호화, 근거 자료 기반 운영 |
 
-## Lessons Learned
+## 운영에서 얻은 교훈 {/* #lessons-learned */}
 
-VM migration is often a bridge to modernization. Document which workloads should remain on VMs and which should later move to PaaS or SaaS.
+VM 이전은 현대화로 가는 중간 단계인 경우가 많습니다. 어떤 워크로드를 VM에 남기고 어떤 워크로드를 나중에 PaaS나 SaaS로 옮길지 문서로 남기세요.
 
-## References
+## 참고 자료 {/* #references */}
 
-- [Azure Virtual Machines overview](https://learn.microsoft.com/en-us/azure/virtual-machines/overview)
-- [Azure Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
+- [Azure Virtual Machines 개요](https://learn.microsoft.com/en-us/azure/virtual-machines/overview)
+- [Azure 클라우드 도입 프레임워크(Cloud Adoption Framework)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
 ## 검색 키워드
 
 - Azure Virtual Machines architecture
@@ -145,23 +145,26 @@ VM migration is often a bridge to modernization. Document which workloads should
 - Azure VM backup monitoring
 - Azure IaaS architecture
 - Azure 가상 머신 설계
+- Azure VM 마이그레이션
+- Azure VM 보안 기준
+- Azure VM 백업 모니터링
 
-## Validation Evidence
+## 검증 근거 자료 {/* #validation-evidence */}
 
-| Evidence | Purpose |
+| 근거 자료 | 목적 |
 |---|---|
-| Sizing record | Confirms VM size is based on workload data rather than guesswork |
-| Network access design | Shows private access, Bastion, VPN or privileged admin path |
-| Backup and restore test | Records measured data loss and recovery time for the tested restore scenario |
-| Defender for Cloud recommendation review | Confirms security posture is tracked after deployment |
+| 크기 산정 기록 | VM 크기를 추측이 아닌 워크로드 데이터로 정했는지 확인 |
+| 네트워크 접근 설계 | 프라이빗 접근, Bastion, VPN 또는 특권 관리자 경로를 제시 |
+| 백업·복원 시험 | 시험한 복원 시나리오에서 측정한 데이터 손실량과 복구 시간을 기록 |
+| Defender for Cloud 권장 사항 검토 | 배포 후에도 보안 상태를 추적하는지 확인 |
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
-- [Azure Overview](./overview)
-- [Azure Landing Zone](./landing-zone)
-- [Azure Identity](./identity)
-- [Azure Landing Zone Architecture](../architecture/azure-landing-zone-architecture)
-- [Contact and Asset Request](../contact)
+- [Azure 개요](./overview)
+- [Azure 랜딩 존](./landing-zone)
+- [Azure ID](./identity)
+- [Azure 랜딩 존 아키텍처](../architecture/azure-landing-zone-architecture)
+- [문의 및 자료 요청](../contact)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

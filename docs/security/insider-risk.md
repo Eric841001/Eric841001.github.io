@@ -1,6 +1,6 @@
 ---
 title: "내부자 위험 관리"
-description: Microsoft Purview Insider Risk Management guide for insider risk signals, policy design, privacy, investigation workflow and governance.
+description: Microsoft Purview Insider Risk Management의 위험 신호, 정책 설계, 개인정보 보호, 조사 절차와 거버넌스를 정리한 가이드입니다.
 sidebar_label: "내부자 위험 관리"
 ---
 
@@ -18,34 +18,34 @@ sidebar_label: "내부자 위험 관리"
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
     <span className="kc-eyebrow">PURVIEW INSIDER RISK</span>
-    <h2>Investigate sensitive risk with privacy-aware governance</h2>
-    <p>Define signals, triage, role separation, case evidence and accountable actions before insider-risk policies are activated.</p>
+    <h2>개인정보 보호 원칙을 지키며 민감한 위험 조사하기</h2>
+    <p>내부자 위험 정책을 켜기 전에 탐지 신호, 1차 분류, 역할 분리, 사례 증거, 책임 있는 조치를 정합니다.</p>
   </div>
-  <div aria-label="Insider Risk Management focus" className="kc-hero-metrics">
+  <div aria-label="Insider Risk Management 중점 항목" className="kc-hero-metrics">
     <div>
-      <strong>Signals</strong>
-      <span>Approved activity indicators</span>
+      <strong>신호</strong>
+      <span>승인된 활동 지표</span>
     </div>
     <div>
-      <strong>Privacy</strong>
-      <span>Role and data boundaries</span>
+      <strong>개인정보</strong>
+      <span>역할과 데이터 경계</span>
     </div>
     <div>
-      <strong>Cases</strong>
-      <span>Triage and investigation workflow</span>
+      <strong>사례</strong>
+      <span>1차 분류와 조사 절차</span>
     </div>
     <div>
-      <strong>Evidence</strong>
-      <span>Actions and audit trail</span>
+      <strong>증거</strong>
+      <span>조치와 감사 기록</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Microsoft Purview Insider Risk Management helps organizations identify risky user activities that may indicate data theft, policy violation, security negligence or business-sensitive behavior.
+Microsoft Purview Insider Risk Management는 데이터 유출, 정책 위반, 보안 부주의 또는 업무상 민감한 행동을 나타낼 수 있는 사용자 활동을 찾아냅니다.
 
-Because insider risk can involve employee privacy, HR, legal and compliance concerns, the architecture must define governance, case handling, permissions and evidence rules before policies are activated.
+내부자 위험은 직원 개인정보, 인사, 법무, 규정 준수 문제와 얽힐 수 있습니다. 따라서 정책을 켜기 전에 거버넌스, 사례 처리, 권한, 증거 취급 규칙을 설계에 포함해야 합니다.
 
 ## 한국어 요약
 
@@ -53,85 +53,85 @@ Purview Insider Risk Management는 조직 내부의 위험 행위를 탐지하�
 
 정책을 켜기 전에 개인정보 보호, 인사·법무 검토, 조사 권한과 증거 취급 절차를 정하세요.
 
-## Business Scenario
+## 업무 시나리오 {/* #business-scenario */}
 
-- Sensitive data exfiltration monitoring
-- Departing employee risk management
-- Security policy violation review
-- Data leakage investigation
-- Compliance-driven user activity monitoring
-- Executive and privileged user risk review
+- 민감한 데이터의 외부 유출 모니터링
+- 퇴사 예정 직원의 위험 관리
+- 보안 정책 위반 검토
+- 데이터 유출 조사
+- 규정 준수 요구에 따른 사용자 활동 모니터링
+- 임원과 특권 사용자의 위험 검토
 
-## Insider Risk Architecture
+## 내부자 위험 아키텍처 {/* #insider-risk-architecture */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>Insider risk case model</span>
-  <strong>Privacy-aware investigation flow</strong>
-</div><div aria-label="Insider Risk Management case model" className="kc-journey-map"><div className="kc-journey-node is-source">
+  <span>내부자 위험 사례 모델</span>
+  <strong>개인정보 보호를 고려한 조사 흐름</strong>
+</div><div aria-label="Insider Risk Management 사례 모델" className="kc-journey-map"><div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Activity signals</strong>
-  <span>User and data activity signals are evaluated within approved policy boundaries.</span>
+  <strong>활동 신호</strong>
+  <span>승인된 정책 범위 안에서 사용자와 데이터 활동 신호를 평가합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>02</small>
-  <strong>Alert triage</strong>
-  <span>Review context, severity, privacy rules, false positives and escalation criteria.</span>
+  <strong>경보 1차 분류</strong>
+  <span>상황, 심각도, 개인정보 보호 규칙, 오탐, 상위 보고 기준을 검토합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>03</small>
-  <strong>Case investigation</strong>
-  <span>Coordinate HR, legal, compliance and security review with role separation.</span>
+  <strong>사례 조사</strong>
+  <span>역할을 분리한 상태에서 인사, 법무, 규정 준수, 보안 부서의 검토를 조율합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Action and evidence</strong>
-  <span>Apply remediation or risk acceptance and preserve audit trail responsibly.</span>
+  <strong>조치와 증거</strong>
+  <span>개선 조치나 위험 수용을 적용하고 감사 기록을 책임 있게 보존합니다.</span>
 </div></div></div>
 
-## Core Design Areas
+## 핵심 설계 영역 {/* #core-design-areas */}
 
-| Area | Design Focus | Output |
+| 영역 | 설계 중점 | 산출물 |
 |---|---|---|
-| Policy scope | User groups, risk scenarios and trigger events | Policy scope matrix |
-| Privacy | Pseudonymization, reviewer roles and approval process | Privacy guardrail |
-| Investigation | Alert triage, case creation and evidence review | Case handling runbook |
-| Governance | HR, legal, compliance and security involvement | Governance model |
-| Remediation | User coaching, access review or escalation | Response playbook |
+| 정책 범위 | 사용자 그룹, 위험 시나리오, 트리거 이벤트 | 정책 범위 매트릭스 |
+| 개인정보 보호 | 가명 처리, 검토자 역할, 승인 절차 | 개인정보 보호 기준 |
+| 조사 | 경보 1차 분류, 사례 생성, 증거 검토 | 사례 처리 운영 절차서 |
+| 거버넌스 | 인사, 법무, 규정 준수, 보안 부서의 참여 | 거버넌스 모델 |
+| 개선 조치 | 사용자 안내, 접근 권한 검토 또는 상위 보고 | 대응 플레이북 |
 
-## Decision Checklist
+## 의사 결정 체크리스트 {/* #decision-checklist */}
 
-| Decision | Recommended Question |
+| 결정 항목 | 확인할 질문 |
 |---|---|
-| Use case | Which insider risk scenario is justified by business risk? |
-| Scope | Which users or groups are included, and why? |
-| Privacy | How are employee privacy and reviewer access protected? |
-| Case ownership | Who can investigate, approve and close cases? |
-| Evidence | What evidence can be exported or shared? |
-| Remediation | Which actions are allowed after a confirmed risk? |
+| 사용 사례 | 업무상 위험으로 정당화되는 내부자 위험 시나리오는 무엇인가? |
+| 범위 | 어떤 사용자나 그룹을 포함하며, 그 이유는 무엇인가? |
+| 개인정보 보호 | 직원 개인정보와 검토자 접근 권한을 어떻게 보호하는가? |
+| 사례 담당 | 누가 사례를 조사하고 승인하고 종료할 수 있는가? |
+| 증거 | 어떤 증거를 내보내거나 공유할 수 있는가? |
+| 개선 조치 | 위험이 확인된 뒤 허용되는 조치는 무엇인가? |
 
-## Anti-Patterns
+## 피해야 할 방식 {/* #anti-patterns */}
 
-- Enabling broad monitoring without privacy and legal review
-- Treating insider risk alerts as security incidents without context
-- Giving too many administrators access to sensitive case data
-- Starting with high-noise policies before piloting specific scenarios
-- Failing to document why a user group is in scope
+- 개인정보 보호와 법무 검토 없이 넓은 범위의 모니터링 켜기
+- 상황을 확인하지 않고 내부자 위험 경보를 보안 사고로 처리하기
+- 너무 많은 관리자에게 민감한 사례 데이터 접근 권한 주기
+- 특정 시나리오를 파일럿으로 시험하기 전에 오탐이 많은 정책부터 시작하기
+- 사용자 그룹을 범위에 포함한 이유를 문서로 남기지 않기
 
-## Delivery Artifacts
+## 산출물 {/* #delivery-artifacts */}
 
-- Insider risk governance model
-- Policy scope and justification matrix
-- Privacy and role separation guide
-- Case triage and escalation runbook
-- Evidence handling procedure
-- Executive risk reporting template
+- 내부자 위험 거버넌스 모델
+- 정책 범위와 근거 매트릭스
+- 개인정보 보호와 역할 분리 가이드
+- 사례 1차 분류와 상위 보고 운영 절차서
+- 증거 취급 절차
+- 경영진용 위험 보고 템플릿
 
-## Customer Success Pattern
+## 고객 적용 사례 유형 {/* #customer-success-pattern */}
 
-| Industry | Scenario | Pattern |
+| 업종 | 시나리오 | 적용 방식 |
 |---|---|---|
-| Financial Services | Departing employee risk | Narrow scope, legal review and evidence-based case handling |
-| Manufacturing | Sensitive design data | Data exfiltration signal review with Purview labels |
-| Technology | Privileged user monitoring | Role-separated investigation and periodic governance review |
+| 금융 | 퇴사 예정 직원 위험 | 좁은 범위, 법무 검토, 증거 기반 사례 처리 |
+| 제조 | 민감한 설계 데이터 | Purview 레이블과 함께 데이터 유출 신호 검토 |
+| 기술 | 특권 사용자 모니터링 | 역할을 분리한 조사와 정기 거버넌스 검토 |
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Insider Risk Management](https://learn.microsoft.com/en-us/purview/insider-risk-management)
 ## 검색 키워드
@@ -143,13 +143,16 @@ Purview Insider Risk Management는 조직 내부의 위험 행위를 탐지하�
 - insider risk governance
 - 내부자 위험 관리
 - Microsoft Purview 내부자 위험
+- 내부자 위험 정책 설계
+- 데이터 유출 모니터링
+- 퇴사자 위험 관리
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
 - [Purview](./purview)
-- [Data Lifecycle Management](./data-lifecycle)
+- [데이터 수명 주기 관리(Data Lifecycle Management)](./data-lifecycle)
 - [Compliance Manager](./compliance-manager)
-- [Security Reference Architecture](../architecture/security-reference-architecture)
+- [보안 참조 아키텍처](../architecture/security-reference-architecture)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

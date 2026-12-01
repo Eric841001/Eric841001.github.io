@@ -1,70 +1,84 @@
 ---
 id: copilot-cowork-cost-governance
 title: "Copilot Cowork 비용과 거버넌스"
-description: Microsoft 365 Copilot Cowork governance guide for long-running work, Copilot Credits, access control, cost management, approval and value measurement.
+description: Microsoft 365 Copilot Cowork에 장시간 업무를 맡기기 전에 정할 접근 범위, Copilot Credits 예산, 승인 절차, 비용 관리와 가치 측정 기준을 정리합니다.
 sidebar_label: "Cowork 비용·거버넌스"
 ---
 
 # Copilot Cowork 비용과 거버넌스
 
+<ReadingControls />
+
 import UpdateBrief from '@site/src/components/UpdateBrief';
 
 <UpdateBrief />
 
-<section aria-label="Copilot Cowork governance landing" className="kc-topic-hero">
+<section aria-label="Copilot Cowork 거버넌스 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Long-Running AI Work Governance</span>
-    <h2>Move from chat to action only when ownership, approval and cost controls are ready</h2>
-    <p>Copilot Cowork is designed for complex, long-running, multi-tool work. That makes it powerful, but it also means organizations need access control, budget guardrails, security review, value measurement and operating ownership before broad rollout.</p>
-    <div aria-label="Copilot Cowork actions" className="kc-topic-hero__actions">
-      <a href="/knowledge/search/copilot-adoption" className="kc-topic-button kc-topic-button--primary">Adoption Path</a>
-      <a href="/knowledge/copilot/copilot-studio-2026-platform-update" className="kc-topic-button">Platform Update</a>
-      <a href="/knowledge/contact" className="kc-topic-button">Request Governance Checklist</a>
+    <span className="kc-topic-hero__eyebrow">장시간 AI 업무 거버넌스</span>
+    <h2>담당자, 승인 절차, 비용 통제가 준비된 뒤에 대화에서 실행 단계로 넘어가세요</h2>
+    <p>Copilot Cowork는 여러 도구를 사용하는 복잡하고 오래 걸리는 업무를 위해 설계되었습니다. 그만큼 활용 범위가 넓으므로, 전사 배포 전에 접근 통제, 예산 한도, 보안 검토, 가치 측정과 운영 담당자를 정해야 합니다.</p>
+    <div aria-label="Copilot Cowork 바로가기" className="kc-topic-hero__actions">
+      <a href="/knowledge/search/copilot-adoption" className="kc-topic-button kc-topic-button--primary">도입 경로</a>
+      <a href="/knowledge/copilot/copilot-studio-2026-platform-update" className="kc-topic-button">플랫폼 업데이트</a>
+      <a href="/knowledge/contact" className="kc-topic-button">거버넌스 체크리스트 요청</a>
     </div>
   </div>
-  <div aria-label="Copilot Cowork governance model" className="kc-factory-panel">
+  <div aria-label="Copilot Cowork 거버넌스 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Cowork Control Model</span>
-      <strong>Control first</strong>
+      <span>Cowork 통제 모델</span>
+      <strong>통제 먼저</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#when-to-use-cowork" className="kc-factory-card">
         <small>01</small>
-        <strong>Use case</strong>
-        <span>Reserve Cowork for work that is multi-step, long-running or crosses tools.</span>
+        <strong>사용 사례</strong>
+        <span>여러 단계로 진행되거나, 오래 걸리거나, 여러 도구를 넘나드는 업무에만 Cowork를 사용합니다.</span>
       </a>
       <a href="#cost-and-billing-control-plane" className="kc-factory-card">
         <small>02</small>
         <strong>Credits</strong>
-        <span>Plan Copilot Credits, budgets, alerts, hard caps and reporting.</span>
+        <span>Copilot Credits, 예산, 알림, 사용 상한과 보고 체계를 계획합니다.</span>
       </a>
       <a href="#approval-and-security-model" className="kc-factory-card">
         <small>03</small>
-        <strong>Approvals</strong>
-        <span>Require human review for sensitive actions, external communication and file changes.</span>
+        <strong>승인</strong>
+        <span>민감한 작업, 외부 커뮤니케이션, 파일 변경에는 사람의 검토를 요구합니다.</span>
       </a>
       <a href="#value-review-model" className="kc-factory-card">
         <small>04</small>
-        <strong>Value</strong>
-        <span>Compare completed work, rework reduction, time saved, quality and credit consumption.</span>
+        <strong>가치</strong>
+        <span>완료한 업무, 재작업 감소, 절약한 시간, 품질과 Credits 소비량을 비교합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Cowork should not be the default for every prompt</strong>
-      <span>Keep quick reasoning in Copilot Chat. Use Cowork when the task needs sustained execution, tool use, approvals, cost visibility and an accountable owner.</span>
+      <strong>모든 프롬프트에 Cowork를 기본으로 사용하지 마세요</strong>
+      <span>빠른 질의와 추론은 Copilot Chat에서 처리합니다. 지속적인 실행, 도구 사용, 승인, 비용 확인과 책임 담당자가 필요한 업무에 Cowork를 사용하세요.</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+<ReadingSection open>
+<ReadingSummary>
 
-Microsoft 365 Copilot Cowork is not just another chat interface. It is an agentic work execution capability for complex, long-running, multi-tool tasks across Microsoft 365 context and business workflows.
+## 핵심 요약 {/* #executive-summary */}
 
-Adoption planning should therefore start with operating controls, not feature excitement. Organizations need to prepare access scope, usage-based billing, Copilot Credits, spending limits, budget alerts, security governance, approval workflows and ownership before broad rollout.
+</ReadingSummary>
 
-Microsoft's June 30 update describes Copilot Cowork plugins as packages that can combine repeatable skills with secure connectors to business systems and be distributed through Microsoft Marketplace. Microsoft's June 16 GA announcement states that Cowork is generally available worldwide and requires a Microsoft 365 Copilot User Subscription License, with usage billed in Copilot Credits; individual plugin availability still varies, and capabilities marked as coming soon should not be treated as available. Before enabling a plugin, review its provider, requested data and actions, connector permissions, approval points for write or external actions, and the Microsoft 365 and Purview controls currently available for prompts, responses and generated artifacts. The June announcement listed DLP as coming soon. The [current Purview support matrix](https://learn.microsoft.com/en-us/purview/ai-copilot-cowork) now lists data loss prevention as supported for Cowork. Check the applicable policy conditions and test the intended content and action paths before rollout.
+Microsoft 365 Copilot Cowork는 Microsoft 365 맥락과 업무 흐름에 걸쳐 복잡하고 오래 걸리며 여러 도구를 사용하는 작업을 실행하는 에이전트형 업무 실행 기능입니다. 기존 채팅 화면과 같은 방식으로 다루면 안 됩니다.
+
+따라서 도입 계획은 기능 기대감보다 운영 통제부터 정해야 합니다. 전사 배포 전에 접근 범위, 사용량 기반 과금, Copilot Credits, 지출 한도, 예산 알림, 보안 거버넌스, 승인 절차와 담당자를 준비하세요.
+
+Microsoft의 6월 30일 업데이트는 Copilot Cowork 플러그인을 반복 사용할 스킬과 업무 시스템용 보안 커넥터를 묶어 Microsoft Marketplace로 배포할 수 있는 패키지로 설명합니다. 6월 16일 GA 발표에 따르면 Cowork는 전 세계에 일반 공급되었고 Microsoft 365 Copilot User Subscription License가 필요하며, 사용량은 Copilot Credits로 청구됩니다. 개별 플러그인의 제공 여부는 여전히 다르며, 출시 예정(coming soon)으로 표시된 기능은 사용할 수 있는 기능으로 취급하지 마세요. 플러그인을 켜기 전에 제공자, 요청하는 데이터와 작업, 커넥터 권한, 쓰기·외부 작업의 승인 지점, 그리고 프롬프트·응답·생성 결과물에 현재 적용할 수 있는 Microsoft 365와 Purview 통제를 검토합니다. 6월 발표에서는 DLP를 출시 예정으로 안내했습니다. [현재 Purview 지원표](https://learn.microsoft.com/en-us/purview/ai-copilot-cowork)는 이제 Cowork에 대해 데이터 손실 방지(DLP)를 지원 기능으로 표시합니다. 배포 전에 적용할 정책 조건을 확인하고 대상 콘텐츠와 작업 경로를 시험하세요.
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 한국어 요약
+
+</ReadingSummary>
 
 Copilot Cowork에 여러 단계의 업무를 맡기려면 사용할 도구와 자료, 작업 권한을 먼저 정해야 합니다.
 
@@ -74,7 +88,7 @@ Copilot Cowork에 여러 단계의 업무를 맡기려면 사용할 도구와 �
 
 Microsoft의 6월 16일 발표에 따르면 Copilot Cowork는 일반 공급(GA)되었으며 Microsoft 365 Copilot User Subscription License가 필요합니다. 사용량은 Copilot Credits로 청구됩니다. 6월 30일 발표된 플러그인은 반복해서 사용할 스킬과 업무 시스템 연결용 커넥터를 묶어 Microsoft Marketplace로 배포하는 방식입니다.
 
-플러그인을 켜기 전에 제공자, 요청하는 자료와 권한, 실행할 작업을 확인하세요. 파일 변경이나 외부 시스템 작업에는 승인 절차를 정하고, 프롬프트·응답·생성 파일에 적용되는 Microsoft 365와 Purview 보호 기능을 확인합니다. 6월 발표에서는 DLP를 출시 예정으로 안내했지만, 현재 Purview 지원표에는 Cowork의 지원 기능으로 표시되어 있습니다. 적용할 정책과 자료 유형을 확인하고 실제 차단 동작을 시험하세요. 플러그인의 제공 여부는 해당 제공자의 현재 안내를 따릅니다. 관련 공식 발표는 아래 References에서 확인할 수 있습니다.
+플러그인을 켜기 전에 제공자, 요청하는 자료와 권한, 실행할 작업을 확인하세요. 파일 변경이나 외부 시스템 작업에는 승인 절차를 정하고, 프롬프트·응답·생성 파일에 적용되는 Microsoft 365와 Purview 보호 기능을 확인합니다. 6월 발표에서는 DLP를 출시 예정으로 안내했지만, 현재 Purview 지원표에는 Cowork의 지원 기능으로 표시되어 있습니다. 적용할 정책과 자료 유형을 확인하고 실제 차단 동작을 시험하세요. 플러그인의 제공 여부는 해당 제공자의 현재 안내를 따릅니다. 관련 공식 발표는 아래 참고 자료에서 확인할 수 있습니다.
 
 ### GPT-6.2 Sol·Astra 모델 점검 {/* #gpt-6-2-sol-astra */}
 
@@ -181,7 +195,14 @@ Copilot Studio 에이전트의 통제는 한 포털에서 끝나지 않습니다
 
 출처: [Microsoft 공식 금융 워크플로 발표](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/use-connected-financial-intelligence-with-copilot-in-real-financial-workflows/4571099), [Federated connectors overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview), [Manage federated connector availability](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/manage-federated-connectors).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## Plugin Catalog 준비와 패키지 검토 {/* #plugin-catalog-ignite-2026 */}
+
+</ReadingSummary>
 
 Microsoft는 11월 17일 Ignite 개막에 맞춰 공개 Plugin Catalog를 시작했고, 11월 18일 현재 [공개 카탈로그](https://www.microsoft.com/en-us/copilot/features/plugins/explore)에서 목록·검색·분류를 확인할 수 있습니다. Copilot Home의 탐색 메뉴에도 플러그인이 표시되기 시작합니다. 공개 카탈로그는 생태계 탐색용이므로 조직에서 즉시 사용할 수 있다는 의미로 해석하지 마세요.
 
@@ -192,7 +213,14 @@ Microsoft는 11월 17일 Ignite 개막에 맞춰 공개 Plugin Catalog를 시작
 
 공식 근거는 [Plugins at Microsoft Ignite 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/plugins-at-microsoft-ignite-2026/4569951)와 [플러그인·스킬·MCP 서버 관리](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers)에서 확인할 수 있습니다. Ignite 세션 안내는 향후 기능을 포함할 수 있으므로 현재 제공 상태와 구분합니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## Work IQ 사람·조직 맥락 파일럿 {/* #work-iq-people-org-context */}
+
+</ReadingSummary>
 
 Work IQ의 사람·조직 맥락은 Cowork가 조직의 공식 데이터와 회사별 용어를 바탕으로 인원수·비율·평균·분포를 분석하도록 돕습니다. 2026년 11월 16일 발표 기준으로 분석 추론, 조직 스킬 인사이트, 표준·사용자 지정 사람 데이터는 GA이며, 회사 정의와 가이드라인을 반영하는 조직 맥락은 Frontier입니다. 기능은 12월까지 순차 배포되므로 같은 테넌트에서도 대상 사용자별 화면을 확인하세요.
 
@@ -204,302 +232,386 @@ Work IQ의 사람·조직 맥락은 Cowork가 조직의 공식 데이터와 회�
 
 출처: [사람·조직 맥락 공식 발표](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/copilot-that-understands-your-organization-introducing-people-and-org-context-in/4573356), [Workforce Insights Agent 구성](https://learn.microsoft.com/en-us/copilot/manage/configure-workforce-insights-agent).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## Power Platform Admin Plugin Preview {/* #power-platform-admin-plugin-preview */}
 
-Microsoft announced the Power Platform Admin (preview) plugin for Cowork in October 2026. It provides read-only, AI-generated insights about Power Platform environments, apps, flows, agents, inventory, usage, ownership, capacity and licensing. It does not independently change administrative settings, so administrators should validate the source data before contacting makers or changing policies and environments.
+</ReadingSummary>
 
-- A Microsoft 365 administrator can install the plugin for all users or selected users and groups from `Agents > Tools > Registry`. Installation does not grant Cowork access or Power Platform data permissions.
-- The account that connects through Power Platform for Admins V2 must have the Global Administrator, Power Platform Administrator or Dynamics 365 Administrator role. Confirm the intended account and tenant before completing OAuth consent.
-- Questions consume Copilot Credits. Pilot a small set of governance scenarios, measure actual consumption, and configure a Cowork spending policy before broad rollout.
-- Keep `Ask Advisor` approval scoped to trusted scenarios. Do not place passwords, access tokens or client secrets in a Cowork conversation, and review supported regions, AI subprocessors and Cowork compliance guidance for the target tenant.
+Microsoft는 2026년 10월 Cowork용 Power Platform Admin (preview) 플러그인을 발표했습니다. 이 플러그인은 Power Platform 환경, 앱, 흐름, 에이전트, 인벤토리, 사용량, 소유자, 용량과 라이선스에 대해 AI가 생성한 읽기 전용 인사이트를 제공합니다. 관리 설정을 스스로 변경하지 않으므로, 관리자는 메이커에게 연락하거나 정책과 환경을 변경하기 전에 원본 데이터를 확인해야 합니다.
 
-Managed Environments are not required to ask questions. Their separate governance features retain their own requirements, and the preview plugin remains an insight layer rather than an administrative change engine.
+- Microsoft 365 관리자는 `Agents > Tools > Registry`에서 모든 사용자 또는 선택한 사용자·그룹에 플러그인을 설치할 수 있습니다. 설치만으로 Cowork 접근 권한이나 Power Platform 데이터 권한이 부여되지는 않습니다.
+- Power Platform for Admins V2로 연결하는 계정에는 Global Administrator, Power Platform Administrator 또는 Dynamics 365 Administrator 역할이 있어야 합니다. OAuth 동의를 완료하기 전에 사용할 계정과 테넌트가 맞는지 확인하세요.
+- 질문할 때마다 Copilot Credits가 소비됩니다. 소수의 거버넌스 시나리오로 파일럿을 진행해 실제 소비량을 측정하고, 전사 배포 전에 Cowork 지출 정책을 구성하세요.
+- `Ask Advisor` 승인은 신뢰할 수 있는 시나리오로 한정합니다. Cowork 대화에 암호, 액세스 토큰, 클라이언트 비밀을 입력하지 말고, 대상 테넌트에 대해 지원 지역, AI 하위처리자와 Cowork 규정 준수 안내를 검토하세요.
 
-## When To Use Cowork
+질문하는 데 Managed Environments는 필요하지 않습니다. Managed Environments의 별도 거버넌스 기능에는 각자의 요구 사항이 그대로 적용되며, 이 preview 플러그인은 관리 변경을 실행하는 도구가 아니라 인사이트를 제공하는 계층입니다.
 
-<div aria-label="When to use Copilot Cowork" className="kc-platform-fit">
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## Cowork 사용 시점 {/* #when-to-use-cowork */}
+
+</ReadingSummary>
+
+<div aria-label="Copilot Cowork 사용 시점" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-    <small>Use Cowork</small>
-    <strong>Long-running work</strong>
-    <span>The task runs beyond a quick chat, needs intermediate steps, or continues while the user is not actively prompting.</span>
+    <small>Cowork 사용</small>
+    <strong>장시간 업무</strong>
+    <span>짧은 대화로 끝나지 않고 중간 단계가 필요하거나, 사용자가 계속 프롬프트를 입력하지 않는 동안에도 진행되는 업무입니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Use Cowork</small>
-    <strong>Multi-tool execution</strong>
-    <span>The task spans Microsoft 365 content, business files, plugins, browser use or workflow actions.</span>
+    <small>Cowork 사용</small>
+    <strong>여러 도구 실행</strong>
+    <span>Microsoft 365 콘텐츠, 업무 파일, 플러그인, 브라우저 사용 또는 워크플로 작업에 걸친 업무입니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Use Cowork</small>
-    <strong>Approval-driven work</strong>
-    <span>The task may change files, communicate externally, generate artifacts or affect downstream decisions.</span>
+    <small>Cowork 사용</small>
+    <strong>승인이 필요한 업무</strong>
+    <span>파일을 변경하거나, 외부와 소통하거나, 결과물을 생성하거나, 후속 의사결정에 영향을 줄 수 있는 업무입니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Stay in Chat</small>
-    <strong>Quick reasoning</strong>
-    <span>Simple summarization, brainstorming, drafting or Q&amp;A should usually remain in Copilot Chat.</span>
+    <small>Chat 유지</small>
+    <strong>빠른 추론</strong>
+    <span>간단한 요약, 아이디어 정리, 초안 작성, 질의응답은 대체로 Copilot Chat에서 처리합니다.</span>
   </div>
 </div>
 
 Copilot 구매 조건과 CSP 신규 Copilot Business 과금 변경은 [시행 전 확인사항](../licensing/july-2026-microsoft-licensing-update#copilot-december-2026-purchase-changes)에 정리했습니다. 사용량 과금 기본 활성화 일정은 2027년 1~3월로 정정됐으므로 현재 구독·사용 권한과 시행 예정 조건을 구분하세요.
 
-## Cost and Billing Control Plane
+</ReadingSection>
 
-Microsoft describes usage-based billing as actual usage measured in Copilot Credits. For Cowork planning, the cost discussion should focus on control, visibility and efficiency rather than price alone.
+<ReadingSection>
+<ReadingSummary>
 
-<div aria-label="Copilot Cowork cost control plane" className="kc-context-panel">
+## 비용·과금 통제 체계 {/* #cost-and-billing-control-plane */}
+
+</ReadingSummary>
+
+Microsoft는 사용량 기반 과금을 Copilot Credits로 측정한 실제 사용량으로 설명합니다. Cowork 계획에서 비용 논의는 가격만 보지 말고 통제, 가시성과 효율에 초점을 맞춰야 합니다.
+
+<div aria-label="Copilot Cowork 비용 통제 체계" className="kc-context-panel">
   <div className="kc-context-panel__lead">
-    <small>Cost Control</small>
-    <strong>Budgeting must happen before adoption scales.</strong>
-    <span>Copilot Credits create flexibility, but long-running agentic work can consume variable resources. Teams should define budget owner, usage scope, reporting cadence and approval thresholds before expanding access.</span>
+    <small>비용 통제</small>
+    <strong>도입 규모를 키우기 전에 예산을 정해야 합니다.</strong>
+    <span>Copilot Credits는 유연하게 쓸 수 있지만, 오래 걸리는 에이전트형 업무는 소비하는 자원량이 일정하지 않습니다. 접근 범위를 넓히기 전에 예산 담당자, 사용 범위, 보고 주기와 승인 기준을 정하세요.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="/knowledge/licensing/july-2026-microsoft-licensing-update">
-      <small>Access</small>
-      <strong>Who can use Cowork?</strong>
-      <span>Limit access by pilot group, role, business scenario and readiness level.</span>
+      <small>접근</small>
+      <strong>누가 Cowork를 사용할 수 있나요?</strong>
+      <span>파일럿 그룹, 역할, 업무 시나리오와 준비 수준에 따라 접근을 제한합니다.</span>
     </a>
     <a href="/knowledge/downloads/overview">
-      <small>Budget</small>
-      <strong>How much can be spent?</strong>
-      <span>Define tenant, group or user budget limits, hard caps and alert thresholds.</span>
+      <small>예산</small>
+      <strong>얼마까지 사용할 수 있나요?</strong>
+      <span>테넌트, 그룹 또는 사용자 단위의 예산 한도, 사용 상한과 알림 기준을 정합니다.</span>
     </a>
     <a href="/knowledge/contact">
-      <small>Request</small>
-      <strong>How are more credits approved?</strong>
-      <span>Create a credit request process before users hit limits during active work.</span>
+      <small>요청</small>
+      <strong>추가 Credits는 어떻게 승인하나요?</strong>
+      <span>사용자가 작업 도중 한도에 도달하기 전에 Credits 요청 절차를 만듭니다.</span>
     </a>
     <a href="/knowledge/copilot/governance">
-      <small>Reporting</small>
-      <strong>Who reviews consumption?</strong>
-      <span>Review usage by user, group, feature, task type and value signal.</span>
+      <small>보고</small>
+      <strong>누가 소비량을 검토하나요?</strong>
+      <span>사용자, 그룹, 기능, 작업 유형과 가치 지표별로 사용량을 검토합니다.</span>
     </a>
     <a href="/knowledge/copilot/roi-framework">
-      <small>Value</small>
-      <strong>Was it worth the credits?</strong>
-      <span>Compare cost with task completion, quality, time saved and rework reduction.</span>
+      <small>가치</small>
+      <strong>Credits를 쓸 만했나요?</strong>
+      <span>비용을 작업 완료, 품질, 절약한 시간, 재작업 감소와 비교합니다.</span>
     </a>
     <a href="/knowledge/security/purview">
-      <small>Compliance</small>
-      <strong>What needs retention?</strong>
-      <span>Review generated artifacts, prompts, responses, audit, eDiscovery and compliance needs.</span>
+      <small>규정 준수</small>
+      <strong>무엇을 보존해야 하나요?</strong>
+      <span>생성 결과물, 프롬프트, 응답, 감사, eDiscovery와 규정 준수 요구 사항을 검토합니다.</span>
     </a>
   </div>
 </div>
 
-### Spending policy scope
+### 지출 정책 적용 범위 {/* #spending-policy-scope */}
 
-The **Auto-apply new services** option is enabled by default for spending policies. Newly supported Copilot services and agents can therefore inherit an existing policy. Turn this option off for policies that require a separate review before adding a service, and check the actual service list, users and limits. Cowork access requires a spending policy that includes Cowork; installing a plugin or changing its registry entry does not grant that access. Even a one-credit limit grants access until that limit is reached. To block access, exclude the user from every policy that selects Cowork. Disabling Anthropic models alone also leaves access through other allowed models. See [Cowork access controls](https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance).
+지출 정책의 **Auto-apply new services** 옵션은 기본으로 켜져 있습니다. 따라서 새로 지원되는 Copilot 서비스와 에이전트가 기존 정책을 상속할 수 있습니다. 서비스를 추가하기 전에 별도 검토가 필요한 정책에서는 이 옵션을 끄고, 실제 서비스 목록, 사용자와 한도를 확인하세요. Cowork에 접근하려면 Cowork를 포함하는 지출 정책이 있어야 하며, 플러그인을 설치하거나 레지스트리 항목을 변경해도 접근 권한은 생기지 않습니다. 한도를 1 Credit으로 정해도 그 한도에 도달할 때까지는 접근이 허용됩니다. 접근을 막으려면 Cowork를 선택한 모든 정책에서 해당 사용자를 제외하세요. Anthropic 모델만 비활성화하면 허용된 다른 모델을 통한 접근은 그대로 남습니다. [Cowork 접근 통제](https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance)를 참고하세요.
 
-The Microsoft 365 admin center manages supported services such as Cowork and Work IQ API. Copilot Studio environments and agents can now opt in to resource-based spending policies in this dashboard. Power Platform controls remain in effect for scopes that have not opted in; not every Copilot experience uses this dashboard. The Copilot Cost Management API reports credits rather than currency charges or invoices. See [current billing scope and policy behavior](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits).
+Microsoft 365 관리 센터는 Cowork와 Work IQ API 같은 지원 서비스를 관리합니다. 이제 Copilot Studio 환경과 에이전트도 이 대시보드에서 리소스 기반 지출 정책에 옵트인할 수 있습니다. 옵트인하지 않은 범위에는 Power Platform 통제가 계속 적용되며, 모든 Copilot 환경이 이 대시보드를 사용하지는 않습니다. Copilot Cost Management API는 통화 기준 요금이나 청구서가 아니라 Credits를 보고합니다. [현재 과금 범위와 정책 동작](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits)을 참고하세요.
 
-## Cost Drivers
+</ReadingSection>
 
-<div aria-label="Copilot Cowork cost drivers" className="kc-operating-model">
+<ReadingSection>
+<ReadingSummary>
+
+## 비용 발생 요인 {/* #cost-drivers */}
+
+</ReadingSummary>
+
+<div aria-label="Copilot Cowork 비용 발생 요인" className="kc-operating-model">
   <div className="kc-operating-stage">
-    <small>Model</small>
-    <strong>Model use</strong>
-    <span>Reasoning depth and model selection can affect the resource profile of the task.</span>
+    <small>모델</small>
+    <strong>모델 사용</strong>
+    <span>추론 깊이와 모델 선택에 따라 작업의 자원 사용량이 달라질 수 있습니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Context</small>
-    <strong>Context retrieval</strong>
-    <span>Organizational context, files, Work IQ signals and knowledge search add work to the task.</span>
+    <small>맥락</small>
+    <strong>맥락 검색</strong>
+    <span>조직 맥락, 파일, Work IQ 신호와 지식 검색이 작업량을 늘립니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Tools</small>
-    <strong>Tool calls</strong>
-    <span>Plugins, browser use, business systems and workflow steps can increase cost and risk.</span>
+    <small>도구</small>
+    <strong>도구 호출</strong>
+    <span>플러그인, 브라우저 사용, 업무 시스템과 워크플로 단계는 비용과 위험을 높일 수 있습니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Runtime</small>
-    <strong>Long-running orchestration</strong>
-    <span>Longer task duration, retry, evaluation and orchestration increase operational weight.</span>
+    <small>실행 시간</small>
+    <strong>장시간 오케스트레이션</strong>
+    <span>작업 시간이 길어지고 재시도, 평가와 오케스트레이션이 늘수록 운영 부담이 커집니다.</span>
   </div>
 </div>
 
-## Task Complexity Model
+</ReadingSection>
 
-<div aria-label="Copilot Cowork task complexity model" className="kc-maturity-ladder">
+<ReadingSection>
+<ReadingSummary>
+
+## 작업 복잡도 모델 {/* #task-complexity-model */}
+
+</ReadingSummary>
+
+<div aria-label="Copilot Cowork 작업 복잡도 모델" className="kc-maturity-ladder">
   <div className="kc-maturity-step">
-    <small>Light</small>
-    <strong>Focused task</strong>
-    <span>Small number of sources, limited reasoning and one primary output. Good for early pilot validation.</span>
+    <small>가벼움</small>
+    <strong>집중된 작업</strong>
+    <span>자료원이 적고 추론이 제한적이며 주요 결과물이 하나입니다. 초기 파일럿 검증에 적합합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Medium</small>
-    <strong>Structured business task</strong>
-    <span>Multiple sources, structured reasoning, several outputs and a clear reviewer. Good for role-based scenarios.</span>
+    <small>중간</small>
+    <strong>구조화된 업무</strong>
+    <span>여러 자료원, 구조화된 추론, 여러 결과물과 명확한 검토자가 있습니다. 역할별 시나리오에 적합합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Heavy</small>
-    <strong>Broad multi-step work</strong>
-    <span>Many sources, deep reasoning, many outputs, plugin or browser use and strong governance requirements.</span>
+    <small>무거움</small>
+    <strong>광범위한 다단계 업무</strong>
+    <span>자료원과 결과물이 많고 깊은 추론, 플러그인 또는 브라우저 사용이 필요하며 거버넌스 요구 수준이 높습니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Restricted</small>
-    <strong>Sensitive or regulated work</strong>
-    <span>Requires human approval, legal/security review, retention decision and explicit value justification.</span>
+    <small>제한</small>
+    <strong>민감하거나 규제 대상인 업무</strong>
+    <span>사람의 승인, 법무·보안 검토, 보존 결정과 명시적인 가치 근거가 필요합니다.</span>
   </div>
 </div>
 
-## Approval and Security Model
+</ReadingSection>
 
-<div aria-label="Copilot Cowork approval and security journey" className="kc-journey-map">
+<ReadingSection>
+<ReadingSummary>
+
+## 승인·보안 모델 {/* #approval-and-security-model */}
+
+</ReadingSummary>
+
+<div aria-label="Copilot Cowork 승인·보안 흐름" className="kc-journey-map">
   <div className="kc-journey-node kc-journey-node--demand">
     <small>01</small>
-    <strong>User request</strong>
-    <span>User describes the long-running work and expected output.</span>
+    <strong>사용자 요청</strong>
+    <span>사용자가 장시간 업무와 기대하는 결과물을 설명합니다.</span>
   </div>
   <div className="kc-journey-node">
     <small>02</small>
-    <strong>Scope check</strong>
-    <span>Classify source data, target actions, external impact and expected cost.</span>
+    <strong>범위 확인</strong>
+    <span>원본 데이터, 대상 작업, 외부 영향과 예상 비용을 분류합니다.</span>
   </div>
   <div className="kc-journey-node kc-journey-node--control">
     <small>03</small>
-    <strong>Approval gate</strong>
-    <span>Require review for file changes, external communication or sensitive analysis.</span>
+    <strong>승인 단계</strong>
+    <span>파일 변경, 외부 커뮤니케이션, 민감한 분석에는 검토를 요구합니다.</span>
   </div>
   <div className="kc-journey-node">
     <small>04</small>
-    <strong>Execution</strong>
-    <span>Cowork performs the task with Microsoft 365 context, tools and configured policies.</span>
+    <strong>실행</strong>
+    <span>Cowork가 Microsoft 365 맥락, 도구와 구성된 정책을 사용해 작업을 수행합니다.</span>
   </div>
   <div className="kc-journey-node">
     <small>05</small>
-    <strong>Review</strong>
-    <span>Reviewer checks output quality, policy alignment, cost and follow-up actions.</span>
+    <strong>검토</strong>
+    <span>검토자가 결과물 품질, 정책 준수, 비용과 후속 조치를 확인합니다.</span>
   </div>
   <div className="kc-journey-node kc-journey-node--outcome">
     <small>06</small>
-    <strong>Decision</strong>
-    <span>Accept, revise, escalate, reuse as pattern or retire the scenario.</span>
+    <strong>결정</strong>
+    <span>수용, 수정, 상위 보고, 패턴으로 재사용 또는 시나리오 종료를 결정합니다.</span>
   </div>
 </div>
 
-## Pilot Readiness
+</ReadingSection>
 
-<div aria-label="Copilot Cowork pilot readiness" className="kc-platform-fit">
+<ReadingSection>
+<ReadingSummary>
+
+## 파일럿 준비 {/* #pilot-readiness */}
+
+</ReadingSummary>
+
+<div aria-label="Copilot Cowork 파일럿 준비" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-    <small>Tenant</small>
-    <strong>Copilot and Cowork test tenant</strong>
-    <span>Tenant, user licensing, service availability and Microsoft 365 data readiness are prepared.</span>
+    <small>테넌트</small>
+    <strong>Copilot·Cowork 시험 테넌트</strong>
+    <span>테넌트, 사용자 라이선스, 서비스 제공 상태와 Microsoft 365 데이터 준비가 끝났습니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Billing</small>
-    <strong>Usage-based billing configured</strong>
-    <span>Prepaid, pay-as-you-go or existing capacity model is understood and connected to billing ownership.</span>
+    <small>과금</small>
+    <strong>사용량 기반 과금 구성</strong>
+    <span>선불, 종량제 또는 기존 용량 모델을 이해하고 과금 담당자와 연결했습니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Users</small>
-    <strong>Pilot groups selected</strong>
-    <span>Pilot users are mapped to light, medium and heavy task scenarios by role.</span>
+    <small>사용자</small>
+    <strong>파일럿 그룹 선정</strong>
+    <span>파일럿 사용자를 역할별로 가벼움·중간·무거움 작업 시나리오에 배정했습니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Governance</small>
-    <strong>Spending policies and alerts</strong>
-    <span>Budget limits, alert recipients, credit request flow and expansion criteria are defined.</span>
+    <small>거버넌스</small>
+    <strong>지출 정책과 알림</strong>
+    <span>예산 한도, 알림 수신자, Credits 요청 절차와 확대 기준을 정했습니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Security</small>
-    <strong>Purview and compliance review</strong>
-    <span>Retention, audit, eDiscovery, sensitivity labels, DLP and compliance requirements are reviewed.</span>
+    <small>보안</small>
+    <strong>Purview·규정 준수 검토</strong>
+    <span>보존, 감사, eDiscovery, 민감도 레이블, DLP와 규정 준수 요구 사항을 검토했습니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Scenarios</small>
-    <strong>Measurable business workflows</strong>
-    <span>Scenarios are selected with success criteria, expected effort, owner and reviewer.</span>
+    <small>시나리오</small>
+    <strong>측정 가능한 업무 흐름</strong>
+    <span>성공 기준, 예상 작업량, 담당자와 검토자를 정해 시나리오를 선정했습니다.</span>
   </div>
 </div>
 
-## Value Review Model
+</ReadingSection>
 
-<div aria-label="Copilot Cowork value review model" className="kc-maturity-ladder">
+<ReadingSection>
+<ReadingSummary>
+
+## 가치 검토 모델 {/* #value-review-model */}
+
+</ReadingSummary>
+
+<div aria-label="Copilot Cowork 가치 검토 모델" className="kc-maturity-ladder">
   <div className="kc-maturity-step">
-    <small>Value</small>
-    <strong>Meaningful workflow</strong>
-    <span>Does the workflow reduce effort, improve quality, shorten cycle time or reduce operational risk?</span>
+    <small>가치</small>
+    <strong>의미 있는 업무 흐름</strong>
+    <span>이 업무 흐름이 작업량을 줄이거나, 품질을 높이거나, 처리 시간을 단축하거나, 운영 위험을 낮추나요?</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Usage</small>
-    <strong>Credit consumption pattern</strong>
-    <span>Which personas and task types consume the most credits, and do they produce measurable outcomes?</span>
+    <small>사용량</small>
+    <strong>Credits 소비 패턴</strong>
+    <span>어떤 사용자 유형과 작업 유형이 Credits를 가장 많이 소비하며, 측정 가능한 결과를 내나요?</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Quality</small>
-    <strong>Output review</strong>
-    <span>How often does the output need correction, escalation or additional human review?</span>
+    <small>품질</small>
+    <strong>결과물 검토</strong>
+    <span>결과물을 얼마나 자주 수정하거나, 상위 보고하거나, 사람이 추가로 검토해야 하나요?</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Risk</small>
-    <strong>Policy and data boundary</strong>
-    <span>Did the task stay within data, security, compliance and approval boundaries?</span>
+    <small>위험</small>
+    <strong>정책·데이터 경계</strong>
+    <span>작업이 데이터, 보안, 규정 준수와 승인 경계 안에서 수행되었나요?</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Scale</small>
-    <strong>Expansion decision</strong>
-    <span>Expand only when value, usage, cost, risk and owner model are acceptable.</span>
+    <small>확대</small>
+    <strong>확대 결정</strong>
+    <span>가치, 사용량, 비용, 위험과 담당자 모델이 모두 수용 가능할 때만 확대합니다.</span>
   </div>
 </div>
 
-## Workshop Questions
+</ReadingSection>
 
-<div aria-label="Copilot Cowork workshop questions" className="kc-entry-hub">
+<ReadingSection>
+<ReadingSummary>
+
+## 워크숍 질문 {/* #workshop-questions */}
+
+</ReadingSummary>
+
+<div aria-label="Copilot Cowork 워크숍 질문" className="kc-entry-hub">
   <a href="/knowledge/licensing/overview">
-    <small>Licensing</small>
-    <strong>Who is eligible?</strong>
-    <span>Which users have Microsoft 365 Copilot licenses and which groups should see Cowork first?</span>
+    <small>라이선스</small>
+    <strong>누가 사용 대상인가요?</strong>
+    <span>어떤 사용자에게 Microsoft 365 Copilot 라이선스가 있고, 어떤 그룹에 Cowork를 먼저 보여줄까요?</span>
   </a>
   <a href="/knowledge/copilot/roi-framework">
-    <small>Cost</small>
-    <strong>Who owns the budget?</strong>
-    <span>Who approves credit consumption, limits, alerts and overage handling?</span>
+    <small>비용</small>
+    <strong>예산 담당자는 누구인가요?</strong>
+    <span>Credits 소비, 한도, 알림과 초과 사용 처리를 누가 승인하나요?</span>
   </a>
   <a href="/knowledge/security/purview">
-    <small>Compliance</small>
-    <strong>What must be retained?</strong>
-    <span>Which prompts, responses, artifacts, audit events or generated files require retention or eDiscovery?</span>
+    <small>규정 준수</small>
+    <strong>무엇을 보존해야 하나요?</strong>
+    <span>어떤 프롬프트, 응답, 결과물, 감사 이벤트 또는 생성 파일에 보존이나 eDiscovery가 필요한가요?</span>
   </a>
   <a href="/knowledge/security/dlp">
-    <small>Data</small>
-    <strong>Which data can be used?</strong>
-    <span>Are sensitivity labels, DLP policies and Microsoft 365 data boundaries ready?</span>
+    <small>데이터</small>
+    <strong>어떤 데이터를 사용할 수 있나요?</strong>
+    <span>민감도 레이블, DLP 정책과 Microsoft 365 데이터 경계가 준비되었나요?</span>
   </a>
   <a href="/knowledge/copilot/adoption-program">
-    <small>Adoption</small>
-    <strong>Which workflows matter?</strong>
-    <span>Which role-based scenarios justify long-running AI work instead of simple chat?</span>
+    <small>도입</small>
+    <strong>어떤 업무 흐름이 중요한가요?</strong>
+    <span>간단한 채팅 대신 장시간 AI 업무를 쓸 근거가 있는 역할별 시나리오는 무엇인가요?</span>
   </a>
   <a href="/knowledge/contact">
-    <small>Operating Model</small>
-    <strong>Who runs the program?</strong>
-    <span>Who reviews usage reports, approves expansion and retires low-value scenarios?</span>
+    <small>운영 모델</small>
+    <strong>누가 프로그램을 운영하나요?</strong>
+    <span>사용량 보고서를 검토하고, 확대를 승인하고, 가치가 낮은 시나리오를 종료하는 사람은 누구인가요?</span>
   </a>
 </div>
 
-## Recommended Adoption Pattern
+</ReadingSection>
 
-Start small, measure carefully, then expand. A strong first phase is not a full enterprise rollout. It is a controlled pilot with clear cost boundaries, selected users and measurable scenarios.
+<ReadingSection>
+<ReadingSummary>
 
-The pilot should answer three questions:
+## 권장 도입 방식 {/* #recommended-adoption-pattern */}
 
-1. Which workflows create meaningful business value?
-2. How much credit consumption does each workflow pattern create?
-3. What governance controls are required before scale-out?
+</ReadingSummary>
 
-Once these answers are available, the organization can move from technical enablement to a sustainable operating model.
+작게 시작해 신중하게 측정한 뒤 확대합니다. 첫 단계는 전사 배포가 아니라, 비용 경계와 대상 사용자, 측정 가능한 시나리오를 정한 통제된 파일럿으로 진행하세요.
 
-## References
+파일럿에서는 다음 세 가지 질문에 답해야 합니다.
+
+1. 어떤 업무 흐름이 의미 있는 업무 가치를 만드나요?
+2. 업무 흐름 유형별로 Credits를 얼마나 소비하나요?
+3. 확대 전에 어떤 거버넌스 통제가 필요한가요?
+
+이 답을 확보하면 기술적 활성화 단계에서 지속 가능한 운영 모델로 넘어갈 수 있습니다.
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 참고 자료 {/* #references */}
+
+</ReadingSummary>
 
 - [Copilot Cowork is now generally available](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/16/copilot-cowork-is-now-generally-available/)
-- [The workflow is the product: Copilot Cowork plugins change what AI can do for businesses](https://techcommunity.microsoft.com/blog/microsoft365copilotblog/the-workflow-is-the-product-copilot-cowork-plugins-change-what-ai-can-do-for-bus/4531933) — Microsoft 365 Copilot Blog, June 30, 2026; historical announcement; current controls are described in the linked Learn guidance.
+- [The workflow is the product: Copilot Cowork plugins change what AI can do for businesses](https://techcommunity.microsoft.com/blog/microsoft365copilotblog/the-workflow-is-the-product-copilot-cowork-plugins-change-what-ai-can-do-for-bus/4531933) — Microsoft 365 Copilot Blog, 2026년 6월 30일. 과거 발표이며, 현재 통제는 링크된 Learn 안내에서 설명합니다.
 - [Understand usage-based billing and cost management for Copilot Credits](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits)
 - [Power Platform Admin in Cowork (preview)](https://learn.microsoft.com/en-us/power-platform/admin/power-platform-admin-cowork)
 - [Agentic governance with Power Platform Admin in Cowork (preview)](https://learn.microsoft.com/en-us/power-platform/guidance/adoption/agentic-governance)
 - [Plugins at Microsoft Ignite 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/plugins-at-microsoft-ignite-2026/4569951)
 - [Manage plugins, skills, and MCP servers](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers)
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 검색 키워드
+
+</ReadingSummary>
 
 - Microsoft 365 Copilot
 - Copilot Cowork
@@ -511,7 +623,19 @@ Once these answers are available, the organization can move from technical enabl
 - Copilot 도입
 - AI 에이전트 운영 모델
 - 장기 실행 AI 업무
+- 사용량 기반 과금
+- Copilot 비용 관리
+- Copilot 거버넌스
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
+</ReadingSummary>
+
 <BriefingCTA />
+
+</ReadingSection>

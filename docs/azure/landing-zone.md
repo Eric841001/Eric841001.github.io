@@ -1,7 +1,7 @@
 ---
 title: "랜딩 존"
 toc_max_heading_level: 2
-description: Azure Landing Zone architecture guide for enterprise subscription governance, security baseline, networking, policy and cost control.
+description: Azure Landing Zone을 설계할 때 구독 거버넌스, 기본 보안 기준, 네트워크, Azure Policy, 비용 통제를 어떻게 정할지 설명하는 아키텍처 가이드입니다.
 sidebar_label: "랜딩 존"
 ---
 
@@ -10,34 +10,34 @@ sidebar_label: "랜딩 존"
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
     <span className="kc-eyebrow">AZURE LANDING ZONE BLUEPRINT</span>
-    <h2>Standardize the platform before workload teams arrive</h2>
-    <p>A landing zone gives enterprise teams a repeatable way to place subscriptions, policies, network, monitoring, security and cost control around every workload.</p>
+    <h2>워크로드 팀이 들어오기 전에 플랫폼 기준을 표준화합니다</h2>
+    <p>랜딩 존은 모든 워크로드에 구독, 정책, 네트워크, 모니터링, 보안, 비용 통제를 같은 방식으로 적용하는 기준을 제공합니다.</p>
   </div>
-  <div aria-label="Landing zone focus" className="kc-hero-metrics">
+  <div aria-label="랜딩 존 중점 영역" className="kc-hero-metrics">
     <div>
       <strong>MG</strong>
-      <span>Hierarchy</span>
+      <span>계층 구조</span>
     </div>
     <div>
       <strong>NET</strong>
-      <span>Topology</span>
+      <span>토폴로지</span>
     </div>
     <div>
       <strong>POL</strong>
-      <span>Policy</span>
+      <span>정책</span>
     </div>
     <div>
       <strong>OPS</strong>
-      <span>Run</span>
+      <span>운영</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-An Azure Landing Zone provides the foundation for scalable, governed and secure cloud adoption.
+Azure Landing Zone은 확장 가능하고, 거버넌스가 적용되고, 안전한 클라우드 도입을 위한 기반을 제공합니다.
 
-For enterprise customers, the landing zone is not only a network or subscription design. It defines how identity, policy, management groups, networking, security monitoring, cost control and operational ownership work together before workloads are deployed.
+엔터프라이즈 고객에게 랜딩 존은 네트워크나 구독 설계만 뜻하지 않습니다. 워크로드를 배포하기 전에 ID, 정책, 관리 그룹, 네트워킹, 보안 모니터링, 비용 통제, 운영 책임을 어떻게 함께 운영할지 정합니다.
 
 ## 한국어 요약
 
@@ -47,24 +47,24 @@ Azure Landing Zone을 설계할 때는 관리 그룹, 구독 구조, 이름과 �
 
 AI나 데이터 서비스를 구축하거나 기존 앱·서버를 이전한다면 필요한 보안 정책과 운영 기준을 Landing Zone에 먼저 반영하세요.
 
-## Business Scenario
+## 비즈니스 시나리오 {/* #business-scenario */}
 
-Common scenarios:
+주요 시나리오:
 
-- New Azure adoption program
-- Migration from on-premises infrastructure
-- Multi-subscription governance cleanup
-- Security baseline implementation
-- Separation of production, non-production and shared services
-- Preparing Azure foundations for AI, data or application modernization
+- 신규 Azure 도입 프로그램
+- 온프레미스 인프라에서 이전
+- 여러 구독의 거버넌스 정리
+- 기본 보안 기준 구현
+- 운영, 비운영, 공유 서비스 환경 분리
+- AI, 데이터, 애플리케이션 현대화를 위한 Azure 기반 준비
 
-For a manufacturing modernization plan, separate shared connectivity, workload subscriptions and security operations. Define routing, policy and monitoring standards before the workload pilot, then use the pilot results to decide whether the design supports the migration.
+제조업 현대화 계획이라면 공유 연결, 워크로드 구독, 보안 운영을 분리합니다. 워크로드 파일럿 전에 라우팅, 정책, 모니터링 기준을 정하고, 파일럿 결과를 보고 이 설계가 이전 작업을 지원할 수 있는지 판단합니다.
 
-## Architecture
+## 아키텍처 {/* #architecture */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>Landing zone architecture</span>
-  <strong>Platform controls to workload landing</strong>
+  <span>랜딩 존 아키텍처</span>
+  <strong>플랫폼 통제에서 워크로드 배치까지</strong>
 </div><ArchitectureFigure
   id="azure-landing-zone-architecture"
   title="랜딩 존 구성"
@@ -77,63 +77,63 @@ For a manufacturing modernization plan, separate shared connectivity, workload s
   ]}
 /></div>
 
-Core design areas:
+핵심 설계 영역:
 
-- Management group hierarchy
-- Subscription vending and naming standards
-- Identity and privileged access
-- Network topology: hub-spoke, vWAN or hybrid
-- Policy and compliance baseline
-- Logging, monitoring and SIEM integration
-- Cost management and tagging
+- 관리 그룹 계층 구조
+- 구독 발급(subscription vending)과 이름 지정 기준
+- ID와 권한 있는 액세스
+- 네트워크 토폴로지: 허브-스포크, vWAN 또는 하이브리드
+- 정책과 규정 준수 기본 기준
+- 로깅, 모니터링, SIEM 통합
+- 비용 관리와 태그 지정
 
-## Implementation
+## 구현 {/* #implementation */}
 
-Recommended implementation flow:
+권장 구현 순서:
 
-1. Define business units, environments and workload ownership.
-2. Design management group and subscription structure.
-3. Establish naming, tagging and resource organization standards.
-4. Configure identity, RBAC and privileged access model.
-5. Build network foundation and connectivity.
-6. Apply Azure Policy baseline and exemptions.
-7. Configure monitoring, logging and security posture management.
-8. Validate a pilot workload before broad adoption.
+1. 사업 단위, 환경, 워크로드 담당자를 정합니다.
+2. 관리 그룹과 구독 구조를 설계합니다.
+3. 이름 지정, 태그 지정, 리소스 구성 기준을 정합니다.
+4. ID, RBAC, 권한 있는 액세스 모델을 구성합니다.
+5. 네트워크 기반과 연결을 구축합니다.
+6. Azure Policy 기본 정책과 예외를 적용합니다.
+7. 모니터링, 로깅, 보안 상태 관리를 구성합니다.
+8. 전사 적용 전에 파일럿 워크로드로 검증합니다.
 
-## Licensing
+## 라이선스 {/* #licensing */}
 
-Azure Landing Zone itself is an architecture model, but implementation may require services such as Azure Policy, Log Analytics, Defender for Cloud, Azure Firewall, VPN/ExpressRoute and monitoring services. Cost impact should be included in the proposal and reviewed with customer finance or platform owners.
+Azure Landing Zone 자체는 아키텍처 모델이지만, 구현에는 Azure Policy, Log Analytics, Defender for Cloud, Azure Firewall, VPN/ExpressRoute, 모니터링 서비스 같은 서비스가 필요할 수 있습니다. 비용 영향은 제안서에 포함하고 고객 재무 담당자나 플랫폼 담당자와 함께 검토해야 합니다.
 
-## Security
+## 보안 {/* #security */}
 
-Security considerations:
+보안 고려 사항:
 
-- Least privilege RBAC
+- 최소 권한 RBAC
 - Privileged Identity Management
-- Centralized logging
-- Defender for Cloud posture management
-- Network segmentation
-- Policy-driven control enforcement
-- Approved exception process
+- 중앙 집중식 로깅
+- Defender for Cloud 보안 상태 관리
+- 네트워크 분할
+- 정책 기반 통제 적용
+- 승인된 예외 처리 절차
 
-## Best Practice
+## 모범 사례 {/* #best-practice */}
 
-- Keep the management group hierarchy simple enough to operate.
-- Define policy exemptions with owner, reason and expiry date.
-- Separate platform subscriptions from workload subscriptions.
-- Use tagging for cost, ownership and lifecycle reporting.
-- Validate network routing before workload migration.
+- 관리 그룹 계층 구조는 운영할 수 있을 만큼 단순하게 유지합니다.
+- 정책 예외에는 담당자, 사유, 만료일을 지정합니다.
+- 플랫폼 구독과 워크로드 구독을 분리합니다.
+- 비용, 소유권, 수명 주기 보고에 태그를 사용합니다.
+- 워크로드를 이전하기 전에 네트워크 라우팅을 검증합니다.
 
-## Troubleshooting
+## 문제 해결 {/* #troubleshooting */}
 
-- Policy blocks deployment: review assignment scope and exemption process.
-- Unexpected cost: check tagging, reservation usage and idle resources.
-- Network connectivity issue: validate route tables, DNS and firewall rules.
-- RBAC issue: confirm group assignment and propagation time.
+- 정책이 배포를 차단하는 경우: 할당 범위와 예외 처리 절차를 검토합니다.
+- 예상하지 못한 비용이 발생한 경우: 태그 지정, 예약 사용률, 유휴 리소스를 확인합니다.
+- 네트워크 연결 문제: 라우팅 테이블, DNS, 방화벽 규칙을 검증합니다.
+- RBAC 문제: 그룹 할당과 반영 시간을 확인합니다.
 
-## Lessons Learned
+## 운영 교훈 {/* #lessons-learned */}
 
-Validate the landing zone design with a representative workload before wider deployment. Record the pilot findings and turn the agreed design standards into operating procedures.
+더 넓게 배포하기 전에 대표 워크로드로 랜딩 존 설계를 검증합니다. 파일럿에서 확인한 내용을 기록하고, 합의한 설계 기준을 운영 절차로 만듭니다.
 
 ## 검색 키워드
 
@@ -150,6 +150,12 @@ Validate the landing zone design with a representative workload before wider dep
 - Azure security baseline
 - Azure cost management
 - Azure migration readiness
+- Azure 랜딩 존 설계
+- Azure 구독 구조
+- Azure 관리 그룹
+- 허브-스포크 네트워크
+- Azure 보안 기준
+- Azure 비용 관리
 
 ## 컨설팅 활용 사례
 
@@ -161,7 +167,7 @@ Validate the landing zone design with a representative workload before wider dep
 - Defender for Cloud와 Azure Policy 기반 기본 보안 정책 수립
 - AI·데이터 서비스 구축과 애플리케이션 개선에 필요한 클라우드 운영 기반 준비
 
-## References
+## 참고 자료 {/* #references */}
 
 
 - [Azure landing zones](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)

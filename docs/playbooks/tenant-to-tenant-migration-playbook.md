@@ -1,7 +1,7 @@
 ---
 id: tenant-to-tenant-migration-playbook
 title: "테넌트 간 마이그레이션 플레이북"
-description: "Tenant to Tenant Migration Playbook - Tenant to tenant migration is not a simple data transfer project."
+description: "Microsoft 365 테넌트 간 이전을 ID, 도메인, 메일, Teams, SharePoint, OneDrive, 보안 정책과 사용자 안내까지 하나의 전환 계획으로 준비하는 단계별 플레이북입니다."
 sidebar_label: "테넌트 이전"
 toc_max_heading_level: 2
 ---
@@ -13,54 +13,54 @@ toc_max_heading_level: 2
 <ReadingSection open>
 <ReadingSummary>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
 </ReadingSummary>
 
-Tenant-to-tenant migration is not a simple data transfer project.
+테넌트 간 마이그레이션은 데이터를 복사하는 작업만으로 끝나지 않습니다.
 
-It requires coordinated planning across identity, domain, mail flow, Teams, SharePoint, OneDrive, security, compliance, user communication and business cutover.
+ID, 도메인, 메일 흐름, Teams, SharePoint, OneDrive, 보안, 규정 준수, 사용자 안내와 업무 전환을 함께 계획해야 합니다.
 
-This playbook provides a structured delivery model for Microsoft 365 tenant migration programs.
+이 플레이북은 Microsoft 365 테넌트 이전 프로그램을 단계별로 수행하는 방법을 정리합니다.
 
-> **Executive lens:** Tenant migration succeeds when identity, mail, collaboration, security and user communication are treated as one business cutover program rather than separate technical workstreams.
+> **경영진 관점:** ID, 메일, 협업, 보안과 사용자 안내를 각각의 기술 작업으로 나누지 말고 하나의 업무 전환 프로그램으로 운영할 때 테넌트 이전이 성공합니다.
 
-<div aria-label="Tenant migration executive operating model" className="kc-context-panel">
+<div aria-label="테넌트 이전 경영진 운영 모델" className="kc-context-panel">
   <div className="kc-context-panel__lead">
-    <small>Executive Operating Model</small>
-    <strong>Use the coordination model to assign owners, dependencies, recovery decisions and service-continuity tests.</strong>
-    <span>Migration success depends on synchronized decision-making across identity, mail, collaboration, security, communication and support.</span>
+    <small>경영진 운영 모델</small>
+    <strong>이 조정 모델로 담당자, 선후 관계, 복구 결정과 서비스 연속성 테스트를 배정합니다.</strong>
+    <span>이전 성공 여부는 ID, 메일, 협업, 보안, 안내, 지원 영역이 같은 시점에 의사결정을 내리는지에 달려 있습니다.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="#identity-migration">
-      <small>Identity</small>
-      <strong>Access and mapping</strong>
-      <span>Users, groups, domains, admin roles and cross-tenant access.</span>
+      <small>ID</small>
+      <strong>접근 권한과 매핑</strong>
+      <span>사용자, 그룹, 도메인, 관리자 역할과 테넌트 간 접근.</span>
     </a>
     <a href="#exchange-online-migration">
-      <small>Mail</small>
+      <small>메일</small>
       <strong>Exchange Online</strong>
-      <span>Mailboxes, routing, shared resources, DNS and validation.</span>
+      <span>사서함, 라우팅, 공유 리소스, DNS와 검증.</span>
     </a>
     <a href="#teams-migration">
-      <small>Collaboration</small>
+      <small>협업</small>
       <strong>Teams, SharePoint, OneDrive</strong>
-      <span>Content, channels, permissions, sharing links and ownership.</span>
+      <span>콘텐츠, 채널, 권한, 공유 링크와 소유권.</span>
     </a>
     <a href="#security-and-compliance-migration">
-      <small>Security</small>
-      <strong>Policy continuity</strong>
-      <span>Conditional Access, Defender, Purview, DLP, labels and audit.</span>
+      <small>보안</small>
+      <strong>정책 연속성</strong>
+      <span>Conditional Access, Defender, Purview, DLP, 레이블과 감사.</span>
     </a>
     <a href="#communication-plan">
-      <small>Change</small>
-      <strong>User communication</strong>
-      <span>Preparation guide, pilot notice, cutover instructions and hypercare.</span>
+      <small>변화 관리</small>
+      <strong>사용자 안내</strong>
+      <span>준비 가이드, 파일럿 공지, 전환 절차 안내와 하이퍼케어.</span>
     </a>
     <a href="#success-criteria">
-      <small>Outcome</small>
-      <strong>Validated cutover</strong>
-      <span>Service continuity, supported users, clean issues and closure evidence.</span>
+      <small>결과</small>
+      <strong>검증된 전환</strong>
+      <span>서비스 연속성, 사용자 지원, 이슈 정리와 종료 증빙.</span>
     </a>
   </div>
 </div>
@@ -76,53 +76,53 @@ This playbook provides a structured delivery model for Microsoft 365 tenant migr
 
 </ReadingSummary>
 
-<section aria-label="Tenant-to-tenant migration playbook hero" className="kc-topic-hero">
+<section aria-label="테넌트 간 마이그레이션 플레이북 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Microsoft 365 Tenant Migration Control Tower</span>
-    <h2>Run tenant migration as a business cutover program</h2>
-    <p>Tenant-to-tenant migration is not a simple data transfer. It requires coordinated planning across identity, domains, Exchange Online, Teams, SharePoint, OneDrive, security, compliance, communication and hypercare.</p>
-    <div aria-label="Tenant migration signals" className="kc-hero-signal-row">
-      <span>Identity</span>
-      <span>Mail</span>
-      <span>Data</span>
-      <span>Cutover</span>
+    <span className="kc-topic-hero__eyebrow">Microsoft 365 테넌트 이전 관제 센터</span>
+    <h2>테넌트 이전을 업무 전환 프로그램으로 운영하기</h2>
+    <p>테넌트 간 마이그레이션은 데이터 복사만으로 끝나지 않습니다. ID, 도메인, Exchange Online, Teams, SharePoint, OneDrive, 보안, 규정 준수, 사용자 안내와 하이퍼케어를 함께 계획해야 합니다.</p>
+    <div aria-label="테넌트 이전 주요 영역" className="kc-hero-signal-row">
+      <span>ID</span>
+      <span>메일</span>
+      <span>데이터</span>
+      <span>전환</span>
     </div>
-    <div aria-label="Tenant migration related pages" className="kc-topic-hero__actions">
-      <a href="/knowledge/migration/tenant-to-tenant" className="kc-topic-button kc-topic-button--primary">Tenant Migration</a>
-      <a href="/knowledge/migration/global-tenant-consolidation-framework" className="kc-topic-button">Global Consolidation</a>
-      <a href="/knowledge/contact" className="kc-topic-button">Request Migration Assets</a>
+    <div aria-label="테넌트 이전 관련 페이지" className="kc-topic-hero__actions">
+      <a href="/knowledge/migration/tenant-to-tenant" className="kc-topic-button kc-topic-button--primary">테넌트 이전</a>
+      <a href="/knowledge/migration/global-tenant-consolidation-framework" className="kc-topic-button">글로벌 테넌트 통합</a>
+      <a href="/knowledge/contact" className="kc-topic-button">이전 자료 요청</a>
     </div>
   </div>
-  <div aria-label="Tenant migration control tower visual" className="kc-factory-panel">
+  <div aria-label="테넌트 이전 관제 센터 구성" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Control Tower</span>
-      <strong>Cutover without surprises</strong>
+      <span>관제 센터</span>
+      <strong>예상하지 못한 문제 없이 전환하기</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#migration-scope" className="kc-factory-card">
         <small>01</small>
-        <strong>Scope</strong>
-        <span>Users, mailboxes, Teams, SharePoint, OneDrive, domains and policies.</span>
+        <strong>범위</strong>
+        <span>사용자, 사서함, Teams, SharePoint, OneDrive, 도메인과 정책.</span>
       </a>
       <a href="#phase-3-migration-design" className="kc-factory-card">
         <small>02</small>
-        <strong>Design</strong>
-        <span>Identity mapping, domain plan, coexistence, pilot and rollback.</span>
+        <strong>설계</strong>
+        <span>ID 매핑, 도메인 계획, 공존 방식, 파일럿과 롤백.</span>
       </a>
       <a href="#production-cutover" className="kc-factory-card">
         <small>03</small>
-        <strong>Cutover</strong>
-        <span>DNS, mail flow, workload validation, executive confirmation and comms.</span>
+        <strong>전환</strong>
+        <span>DNS, 메일 흐름, 워크로드 검증, 경영진 확인과 안내.</span>
       </a>
       <a href="#hypercare" className="kc-factory-card">
         <small>04</small>
-        <strong>Hypercare</strong>
-        <span>Support, issue triage, reporting, user confidence and closure evidence.</span>
+        <strong>하이퍼케어</strong>
+        <span>지원, 이슈 분류, 보고, 사용자 신뢰 확보와 종료 증빙.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Migration rule</strong>
-      <span>Identity, mail, collaboration, security and user communication must be operated as one cutover rhythm, not separate technical tracks.</span>
+      <strong>이전 원칙</strong>
+      <span>ID, 메일, 협업, 보안과 사용자 안내를 별도 기술 트랙으로 나누지 말고 하나의 전환 일정에 맞춰 운영합니다.</span>
     </div>
   </div>
 </section>
@@ -132,23 +132,23 @@ This playbook provides a structured delivery model for Microsoft 365 tenant migr
 <ReadingSection>
 <ReadingSummary>
 
-## Migration Scope
+## 마이그레이션 범위 {/* #migration-scope */}
 
 </ReadingSummary>
 
-Typical tenant-to-tenant migration scope includes:
+일반적인 테넌트 간 마이그레이션 범위는 다음과 같습니다.
 
-- User accounts
-- Mailboxes
-- Shared mailboxes
-- Distribution groups
+- 사용자 계정
+- 사서함
+- 공유 사서함
+- 메일 그룹(Distribution group)
 - Microsoft Teams
-- SharePoint sites
-- OneDrive data
-- Domains and aliases
-- Security policies
-- Compliance policies
-- User communication and support
+- SharePoint 사이트
+- OneDrive 데이터
+- 도메인과 별칭
+- 보안 정책
+- 규정 준수 정책
+- 사용자 안내와 지원
 
 ---
 
@@ -157,38 +157,38 @@ Typical tenant-to-tenant migration scope includes:
 <ReadingSection>
 <ReadingSummary>
 
-## Migration Architecture
+## 마이그레이션 아키텍처 {/* #migration-architecture */}
 
 </ReadingSummary>
 
 <div className="kc-factory-panel">
   <div className="kc-panel-header">
-    <span>Tenant-to-tenant migration architecture</span>
-    <strong>Source to target with controlled cutover</strong>
+    <span>테넌트 간 마이그레이션 아키텍처</span>
+    <strong>통제된 전환으로 원본에서 대상으로 이동</strong>
   </div>
-  <div className="kc-journey-map" aria-label="Tenant migration architecture">
+  <div className="kc-journey-map" aria-label="테넌트 이전 아키텍처">
     <div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Discovery and assessment</strong>
-  <span>Inventory identities, Exchange, Teams, SharePoint, OneDrive, policies and dependencies.</span>
+  <strong>현황 조사와 평가</strong>
+  <span>ID, Exchange, Teams, SharePoint, OneDrive, 정책과 의존성을 목록으로 정리합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>02</small>
-  <strong>Migration design</strong>
-  <span>Map source to target, define coexistence, tooling, batch plan, DNS and rollback assumptions.</span>
+  <strong>마이그레이션 설계</strong>
+  <span>원본과 대상을 매핑하고 공존 방식, 도구, 배치 계획, DNS와 롤백 전제를 정합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>03</small>
-  <strong>Pilot and cutover</strong>
-  <span>Validate representative users, perform production cutover and stabilize mail flow and access.</span>
+  <strong>파일럿과 전환</strong>
+  <span>대표 사용자로 검증하고 운영 전환을 수행한 뒤 메일 흐름과 접근을 안정화합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Validation and hypercare</strong>
-  <span>Confirm workloads, permissions, mobile, Outlook, Teams, SharePoint and business process continuity.</span>
+  <strong>검증과 하이퍼케어</strong>
+  <span>워크로드, 권한, 모바일, Outlook, Teams, SharePoint와 업무 프로세스 연속성을 확인합니다.</span>
 </div>
   </div>
 </div>
@@ -200,45 +200,45 @@ Typical tenant-to-tenant migration scope includes:
 <ReadingSection>
 <ReadingSummary>
 
-## Migration Lifecycle
+## 마이그레이션 수명 주기 {/* #migration-lifecycle */}
 
 </ReadingSummary>
 
-<div aria-label="Tenant migration lifecycle" className="kc-journey-map">
+<div aria-label="테넌트 이전 수명 주기" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Migration Lifecycle</span>
-    <strong>Discover to controlled closure</strong>
+    <span>마이그레이션 수명 주기</span>
+    <strong>현황 조사부터 통제된 종료까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Discover</strong>
-      <span>Scope, dependency, volume, stakeholder and risk discovery.</span>
+      <strong>조사</strong>
+      <span>범위, 의존성, 규모, 이해관계자와 위험을 파악합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Assess</strong>
-      <span>Identity, Exchange, Teams, SharePoint, OneDrive, domains and security.</span>
+      <strong>평가</strong>
+      <span>ID, Exchange, Teams, SharePoint, OneDrive, 도메인과 보안.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Design</strong>
-      <span>Migration strategy, mapping, coexistence, pilot and rollback plan.</span>
+      <strong>설계</strong>
+      <span>이전 전략, 매핑, 공존 방식, 파일럿과 롤백 계획.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Pilot</strong>
-      <span>Representative users, validation checklist and issue backlog.</span>
+      <strong>파일럿</strong>
+      <span>대표 사용자, 검증 체크리스트와 이슈 목록.</span>
     </div>
     <div className="kc-journey-node">
       <small>05</small>
-      <strong>Cutover</strong>
-      <span>Production wave, DNS/mail flow, workload validation and communications.</span>
+      <strong>전환</strong>
+      <span>운영 이전 차수, DNS·메일 흐름, 워크로드 검증과 사용자 안내.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>06</small>
-      <strong>Hypercare</strong>
-      <span>Support, executive reporting, stabilization and closure evidence.</span>
+      <strong>하이퍼케어</strong>
+      <span>지원, 경영진 보고, 안정화와 종료 증빙.</span>
     </div>
   </div>
 </div>
@@ -250,31 +250,31 @@ Typical tenant-to-tenant migration scope includes:
 <ReadingSection>
 <ReadingSummary>
 
-## Phase 1. Discovery
+## 1단계. 현황 조사 {/* #phase-1-discovery */}
 
 </ReadingSummary>
 
-### Objectives
+### 목표 {/* #objectives */}
 
-- Understand the source tenant environment
-- Identify migration scope
-- Validate business requirements
-- Identify dependencies and risks
-- Define stakeholder and communication model
+- 원본 테넌트 환경 파악
+- 이전 범위 확인
+- 업무 요구 사항 검증
+- 의존성과 위험 식별
+- 이해관계자와 안내 체계 정의
 
-### Discovery Areas
+### 조사 영역 {/* #discovery-areas */}
 
-| Area | Key Questions |
+| 영역 | 핵심 질문 |
 |---|---|
-| Tenant | How many tenants are involved? |
-| Users | How many users and mailboxes are in scope? |
-| Domains | Which domains and aliases are used? |
-| Mail | Are there hybrid or mail relay dependencies? |
-| Teams | Are Teams, channels and chats in scope? |
-| SharePoint | How many sites and how much data? |
-| OneDrive | How many users and how much data? |
-| Security | Are policies required in target tenant? |
-| Compliance | Are retention, DLP or audit requirements present? |
+| 테넌트 | 관련된 테넌트는 몇 개입니까? |
+| 사용자 | 범위에 포함된 사용자와 사서함은 몇 개입니까? |
+| 도메인 | 어떤 도메인과 별칭을 사용합니까? |
+| 메일 | 하이브리드나 메일 릴레이 의존성이 있습니까? |
+| Teams | 팀, 채널, 채팅이 범위에 포함됩니까? |
+| SharePoint | 사이트 수와 데이터 용량은 얼마입니까? |
+| OneDrive | 사용자 수와 데이터 용량은 얼마입니까? |
+| 보안 | 대상 테넌트에 필요한 정책이 있습니까? |
+| 규정 준수 | 보존, DLP, 감사 요구 사항이 있습니까? |
 
 ---
 
@@ -283,22 +283,22 @@ Typical tenant-to-tenant migration scope includes:
 <ReadingSection>
 <ReadingSummary>
 
-## Phase 2. Assessment
+## 2단계. 평가 {/* #phase-2-assessment */}
 
 </ReadingSummary>
 
-### Assessment Checklist
+### 평가 체크리스트 {/* #assessment-checklist */}
 
-| Workload | Assessment Item |
+| 워크로드 | 평가 항목 |
 |---|---|
-| Identity | User mapping, guest users, admin roles |
-| Exchange | Mailbox size, shared mailboxes, mail flow |
-| Teams | Teams inventory, owners, guests, channels |
-| SharePoint | Site inventory, permissions, external sharing |
-| OneDrive | Storage size, sharing links, ownership |
-| Domain | MX, SPF, DKIM, DMARC, aliases |
-| Security | CA, Defender, DLP, labels |
-| Operations | Help desk, escalation, communication |
+| ID | 사용자 매핑, 게스트 사용자, 관리자 역할 |
+| Exchange | 사서함 크기, 공유 사서함, 메일 흐름 |
+| Teams | 팀 목록, 소유자, 게스트, 채널 |
+| SharePoint | 사이트 목록, 권한, 외부 공유 |
+| OneDrive | 저장 용량, 공유 링크, 소유권 |
+| 도메인 | MX, SPF, DKIM, DMARC, 별칭 |
+| 보안 | CA, Defender, DLP, 레이블 |
+| 운영 | 헬프데스크, 에스컬레이션, 사용자 안내 |
 
 ---
 
@@ -307,33 +307,33 @@ Typical tenant-to-tenant migration scope includes:
 <ReadingSection>
 <ReadingSummary>
 
-## Phase 3. Migration Design
+## 3단계. 마이그레이션 설계 {/* #phase-3-migration-design */}
 
 </ReadingSummary>
 
-### Design Components
+### 설계 구성 요소 {/* #design-components */}
 
-- Migration strategy
-- Identity mapping
-- Domain strategy
-- Mail flow strategy
-- Coexistence strategy
-- Data migration sequence
-- Pilot scope
-- Cutover plan
-- Rollback plan
-- Hypercare model
+- 이전 전략
+- ID 매핑
+- 도메인 전략
+- 메일 흐름 전략
+- 공존 전략
+- 데이터 이전 순서
+- 파일럿 범위
+- 전환 계획
+- 롤백 계획
+- 하이퍼케어 운영 방식
 
-### Recommended Design Outputs
+### 권장 설계 산출물 {/* #recommended-design-outputs */}
 
-| Output | Description |
+| 산출물 | 설명 |
 |---|---|
-| Migration Architecture | Source and target tenant design |
-| User Mapping | Source to target identity mapping |
-| Domain Plan | Domain release and verification plan |
-| Cutover Runbook | Step-by-step cutover procedure |
-| Rollback Plan | Recovery and fallback approach |
-| Communication Plan | User and executive communication |
+| 마이그레이션 아키텍처 | 원본·대상 테넌트 설계 |
+| 사용자 매핑 | 원본에서 대상으로의 ID 매핑 |
+| 도메인 계획 | 도메인 해제와 확인 계획 |
+| 전환 런북 | 단계별 전환 절차 |
+| 롤백 계획 | 복구와 대체 방안 |
+| 안내 계획 | 사용자와 경영진 대상 안내 |
 
 ---
 
@@ -342,30 +342,30 @@ Typical tenant-to-tenant migration scope includes:
 <ReadingSection>
 <ReadingSummary>
 
-## Identity Migration
+## ID 마이그레이션 {/* #identity-migration */}
 
 </ReadingSummary>
 
-### Key Considerations
+### 주요 고려 사항 {/* #key-considerations */}
 
-- Source user principal name
-- Target user principal name
-- Immutable ID dependencies
-- Guest users
-- Admin accounts
-- MFA state
+- 원본 사용자 계정 이름(UPN)
+- 대상 사용자 계정 이름(UPN)
+- Immutable ID 의존성
+- 게스트 사용자
+- 관리자 계정
+- MFA 상태
 - Conditional Access
-- Licensing assignment
+- 라이선스 할당
 
-### Recommended Approach
+### 권장 방식 {/* #recommended-approach */}
 
-| Area | Recommendation |
+| 영역 | 권장 사항 |
 |---|---|
-| User Mapping | Freeze mapping before pilot |
-| Admin Accounts | Separate admin accounts from user migration |
-| MFA | Revalidate after target tenant sign-in |
-| Guest Users | Reinvite or recreate where needed |
-| Licensing | Assign before workload validation |
+| 사용자 매핑 | 파일럿 전에 매핑을 확정합니다 |
+| 관리자 계정 | 사용자 이전과 분리해 관리자 계정을 다룹니다 |
+| MFA | 대상 테넌트에 로그인한 뒤 다시 검증합니다 |
+| 게스트 사용자 | 필요하면 다시 초대하거나 새로 만듭니다 |
+| 라이선스 | 워크로드 검증 전에 할당합니다 |
 
 ---
 
@@ -374,50 +374,50 @@ Typical tenant-to-tenant migration scope includes:
 <ReadingSection>
 <ReadingSummary>
 
-## Domain Migration
+## 도메인 마이그레이션 {/* #domain-migration */}
 
 </ReadingSummary>
 
-### Key Considerations
+### 주요 고려 사항 {/* #key-considerations-1 */}
 
-- Domain removal from source tenant
-- Domain verification in target tenant
-- MX record update
+- 원본 테넌트에서 도메인 제거
+- 대상 테넌트에서 도메인 확인
+- MX 레코드 변경
 - Autodiscover
 - SPF, DKIM, DMARC
-- Alias continuity
-- SMTP relay dependencies
+- 별칭 유지
+- SMTP 릴레이 의존성
 
-### Domain Cutover Sequence
+### 도메인 전환 순서 {/* #domain-cutover-sequence */}
 
 <div className="kc-factory-panel">
   <div className="kc-panel-header">
-    <span>Domain cutover sequence</span>
-    <strong>Lower risk before DNS changes</strong>
+    <span>도메인 전환 순서</span>
+    <strong>DNS 변경 전에 위험을 줄입니다</strong>
   </div>
-  <div className="kc-journey-map" aria-label="Domain cutover sequence">
+  <div className="kc-journey-map" aria-label="도메인 전환 순서">
     <div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Prepare source tenant</strong>
-  <span>Remove domain dependencies, aliases, mail flow blockers and workload references.</span>
+  <strong>원본 테넌트 준비</strong>
+  <span>도메인 의존성, 별칭, 메일 흐름 차단 요소와 워크로드 참조를 제거합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>02</small>
-  <strong>Prepare DNS</strong>
-  <span>Lower TTL and confirm MX, SPF, DKIM, DMARC, Autodiscover and relay dependencies.</span>
+  <strong>DNS 준비</strong>
+  <span>TTL을 낮추고 MX, SPF, DKIM, DMARC, Autodiscover와 릴레이 의존성을 확인합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>03</small>
-  <strong>Verify target tenant</strong>
-  <span>Add and verify the domain in the target tenant, then activate target mail routing.</span>
+  <strong>대상 테넌트 확인</strong>
+  <span>대상 테넌트에 도메인을 추가해 확인한 뒤 대상 쪽 메일 라우팅을 활성화합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>User validation</strong>
-  <span>Confirm sign-in, Outlook, mobile access, internal and external mail flow after cutover.</span>
+  <strong>사용자 검증</strong>
+  <span>전환 후 로그인, Outlook, 모바일 접근, 내부·외부 메일 흐름을 확인합니다.</span>
 </div>
   </div>
 </div>
@@ -429,34 +429,34 @@ Typical tenant-to-tenant migration scope includes:
 <ReadingSection>
 <ReadingSummary>
 
-## Exchange Online Migration
+## Exchange Online 마이그레이션 {/* #exchange-online-migration */}
 
 </ReadingSummary>
 
-For [native cross-tenant mailbox moves](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-mailbox-migration), any hold blocks the move. A successful move deletes the source mailbox; it is no longer discoverable there. Prepare preservation requirements and a method-specific recovery plan before cutover. Do not assume the migration leaves a reversible source copy.
+[기본 제공 테넌트 간 사서함 이동](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-mailbox-migration)에서는 보존(hold)이 하나라도 걸려 있으면 이동이 차단됩니다. 이동에 성공하면 원본 사서함이 삭제되어 원본 쪽에서는 더 이상 검색할 수 없습니다. 전환 전에 보존 요구 사항과 이전 방식별 복구 계획을 준비하세요. 이전 후에도 되돌릴 수 있는 원본 사본이 남는다고 가정하지 마세요.
 
-### Scope Items
+### 범위 항목 {/* #scope-items */}
 
-- User mailboxes
-- Shared mailboxes
-- Resource mailboxes
-- Distribution groups
-- Mail contacts
-- Mail flow rules
-- SMTP relay
-- Mobile access
-- Outlook profile impact
+- 사용자 사서함
+- 공유 사서함
+- 리소스 사서함
+- 메일 그룹(Distribution group)
+- 메일 연락처
+- 메일 흐름 규칙
+- SMTP 릴레이
+- 모바일 접근
+- Outlook 프로필 영향
 
-### Validation Checklist
+### 검증 체크리스트 {/* #validation-checklist */}
 
-| Item | Validation |
+| 항목 | 검증 내용 |
 |---|---|
-| Mailbox Access | User can access mailbox |
-| Mail Flow | Internal and external mail flow works |
-| Calendar | Calendar data visible |
-| Shared Mailbox | Delegation works |
-| Mobile | Mobile profile reconfigured |
-| Outlook | Outlook profile recreated or reconnected |
+| 사서함 접근 | 사용자가 사서함에 접근할 수 있음 |
+| 메일 흐름 | 내부·외부 메일 흐름이 정상 동작함 |
+| 일정 | 일정 데이터가 보임 |
+| 공유 사서함 | 위임 권한이 동작함 |
+| 모바일 | 모바일 프로필을 다시 구성함 |
+| Outlook | Outlook 프로필을 다시 만들거나 다시 연결함 |
 
 ---
 
@@ -465,29 +465,29 @@ For [native cross-tenant mailbox moves](https://learn.microsoft.com/en-us/micros
 <ReadingSection>
 <ReadingSummary>
 
-## Teams Migration
+## Teams 마이그레이션 {/* #teams-migration */}
 
 </ReadingSummary>
 
-### Scope Items
+### 범위 항목 {/* #scope-items-1 */}
 
-- Teams
-- Channels
-- Membership
-- Owners
-- Guest users
-- Files
-- Tabs and apps
-- Meeting policies
+- 팀
+- 채널
+- 구성원
+- 소유자
+- 게스트 사용자
+- 파일
+- 탭과 앱
+- 모임 정책
 
-### Key Risks
+### 주요 위험 {/* #key-risks */}
 
-| Risk | Mitigation |
+| 위험 | 완화 방안 |
 |---|---|
-| Chat history limitations | Confirm migration tool capability |
-| Private channel complexity | Validate during pilot |
-| Guest user mismatch | Reinvite or remap guests |
-| App and tab limitations | Document unsupported items |
+| 채팅 기록 이전 제한 | 이전 도구의 지원 기능을 확인합니다 |
+| 비공개 채널의 복잡성 | 파일럿에서 검증합니다 |
+| 게스트 사용자 불일치 | 게스트를 다시 초대하거나 다시 매핑합니다 |
+| 앱과 탭 제한 | 지원되지 않는 항목을 문서로 남깁니다 |
 
 ---
 
@@ -496,31 +496,31 @@ For [native cross-tenant mailbox moves](https://learn.microsoft.com/en-us/micros
 <ReadingSection>
 <ReadingSummary>
 
-## SharePoint Migration
+## SharePoint 마이그레이션 {/* #sharepoint-migration */}
 
 </ReadingSummary>
 
-### Scope Items
+### 범위 항목 {/* #scope-items-2 */}
 
-- Site collections
-- Libraries
-- Lists
-- Permissions
-- Metadata
-- Sharing links
-- Version history
-- Retention requirements
+- 사이트 모음
+- 라이브러리
+- 목록
+- 권한
+- 메타데이터
+- 공유 링크
+- 버전 기록
+- 보존 요구 사항
 
-### Validation Checklist
+### 검증 체크리스트 {/* #validation-checklist-1 */}
 
-| Item | Validation |
+| 항목 | 검증 내용 |
 |---|---|
-| Site Access | Owners and members can access |
-| Permissions | Permission model is preserved |
-| Files | Files and folders migrated |
-| Metadata | Metadata preserved where required |
-| Sharing | External sharing reviewed |
-| Search | Content searchable after indexing |
+| 사이트 접근 | 소유자와 구성원이 접근할 수 있음 |
+| 권한 | 권한 구조가 유지됨 |
+| 파일 | 파일과 폴더가 이전됨 |
+| 메타데이터 | 필요한 메타데이터가 유지됨 |
+| 공유 | 외부 공유를 검토함 |
+| 검색 | 인덱싱 후 콘텐츠가 검색됨 |
 
 ---
 
@@ -529,28 +529,28 @@ For [native cross-tenant mailbox moves](https://learn.microsoft.com/en-us/micros
 <ReadingSection>
 <ReadingSummary>
 
-## OneDrive Migration
+## OneDrive 마이그레이션 {/* #onedrive-migration */}
 
 </ReadingSummary>
 
-### Scope Items
+### 범위 항목 {/* #scope-items-3 */}
 
-- User OneDrive data
-- Folder structure
-- Sharing links
-- Ownership
-- Deleted user data
-- Large file constraints
+- 사용자 OneDrive 데이터
+- 폴더 구조
+- 공유 링크
+- 소유권
+- 삭제된 사용자의 데이터
+- 대용량 파일 제약
 
-### Validation Checklist
+### 검증 체크리스트 {/* #validation-checklist-2 */}
 
-| Item | Validation |
+| 항목 | 검증 내용 |
 |---|---|
-| User Access | User can access OneDrive |
-| Data Count | File and folder count validated |
-| Sharing | Sharing links reviewed |
-| Sync | OneDrive sync works |
-| Ownership | Ownership mapped correctly |
+| 사용자 접근 | 사용자가 OneDrive에 접근할 수 있음 |
+| 데이터 수량 | 파일·폴더 수를 대조함 |
+| 공유 | 공유 링크를 검토함 |
+| 동기화 | OneDrive 동기화가 동작함 |
+| 소유권 | 소유권이 올바르게 매핑됨 |
 
 ---
 
@@ -559,26 +559,26 @@ For [native cross-tenant mailbox moves](https://learn.microsoft.com/en-us/micros
 <ReadingSection>
 <ReadingSummary>
 
-## Security and Compliance Migration
+## 보안·규정 준수 마이그레이션 {/* #security-and-compliance-migration */}
 
 </ReadingSummary>
 
-### Assessment Areas
+### 평가 영역 {/* #assessment-areas */}
 
 - Conditional Access
 - MFA
-- Defender policies
-- DLP policies
-- Sensitivity labels
-- Retention policies
-- Audit settings
-- eDiscovery requirements
+- Defender 정책
+- DLP 정책
+- 민감도 레이블
+- 보존 정책
+- 감사 설정
+- eDiscovery 요구 사항
 
-### Recommendation
+### 권장 사항 {/* #recommendation */}
 
-Security and compliance policies should not be blindly copied.
+보안·규정 준수 정책을 그대로 복사하지 마세요.
 
-They should be reviewed, rationalized and redesigned for the target tenant operating model.
+대상 테넌트의 운영 방식에 맞춰 정책을 검토하고 정리한 뒤 다시 설계합니다.
 
 ---
 
@@ -587,26 +587,26 @@ They should be reviewed, rationalized and redesigned for the target tenant opera
 <ReadingSection>
 <ReadingSummary>
 
-## Pilot Migration
+## 파일럿 마이그레이션 {/* #pilot-migration */}
 
 </ReadingSummary>
 
-### Pilot Objectives
+### 파일럿 목표 {/* #pilot-objectives */}
 
-- Validate migration tools
-- Test cutover process
-- Identify user impact
-- Confirm support readiness
-- Validate rollback assumptions
+- 이전 도구 검증
+- 전환 절차 테스트
+- 사용자 영향 파악
+- 지원 준비 상태 확인
+- 롤백 전제 검증
 
-### Recommended Pilot Scope
+### 권장 파일럿 범위 {/* #recommended-pilot-scope */}
 
-| User Group | Purpose |
+| 사용자 그룹 | 목적 |
 |---|---|
-| IT Users | Technical validation |
-| Business Champions | Business process validation |
-| Executive Assistant | Executive calendar and mailbox validation |
-| Security Team | Policy and access validation |
+| IT 사용자 | 기술 검증 |
+| 현업 챔피언 | 업무 프로세스 검증 |
+| 임원 비서 | 임원 일정과 사서함 검증 |
+| 보안팀 | 정책과 접근 검증 |
 
 ---
 
@@ -615,34 +615,34 @@ They should be reviewed, rationalized and redesigned for the target tenant opera
 <ReadingSection>
 <ReadingSummary>
 
-## Production Cutover
+## 운영 전환 {/* #production-cutover */}
 
 </ReadingSummary>
 
-### Cutover Preparation
+### 전환 준비 {/* #cutover-preparation */}
 
-- Final user mapping confirmed
-- Communication sent
-- Migration tool ready
-- DNS access confirmed
-- Support team staffed
-- Rollback plan approved
-- Executive contacts identified
+- 최종 사용자 매핑 확정
+- 사용자 안내 발송
+- 이전 도구 준비 완료
+- DNS 변경 권한 확인
+- 지원 인력 배치
+- 롤백 계획 승인
+- 경영진 연락 담당자 지정
 
-### Cutover Activities
+### 전환 작업 {/* #cutover-activities */}
 
-This is a planning sequence, not a universal migration procedure. Native [cross-tenant SharePoint moves](https://learn.microsoft.com/en-us/microsoft-365/enterprise/cross-tenant-sharepoint-migration) are a one-time move and do not support incremental or delta passes. Define the freeze and final-transfer procedure separately for each workload and tool. For this native SharePoint move, keep the source site in **Read/Write** mode; setting it to Read-only causes migration failure. Plan how to stop user edits without changing the source to Read-only.
+아래는 계획 수립용 순서이며 모든 이전에 그대로 쓰는 절차는 아닙니다. 기본 제공 [테넌트 간 SharePoint 이동](https://learn.microsoft.com/en-us/microsoft-365/enterprise/cross-tenant-sharepoint-migration)은 한 번만 수행하는 이동이며 증분(델타) 이전을 지원하지 않습니다. 변경 동결과 최종 이전 절차는 워크로드와 도구별로 따로 정하세요. 이 기본 SharePoint 이동에서는 원본 사이트를 **Read/Write** 모드로 유지해야 하며, Read-only로 설정하면 이전이 실패합니다. 원본을 Read-only로 바꾸지 않고 사용자 편집을 멈추는 방법을 계획하세요.
 
-| Step | Activity |
+| 단계 | 작업 |
 |---|---|
-| 1 | Stop source changes |
-| 2 | Complete the final supported transfer and reconcile content; use a delta pass only when the selected method supports it |
-| 3 | Domain removal from source |
-| 4 | Domain verification in target |
-| 5 | DNS update |
-| 6 | Mail flow validation |
-| 7 | User access validation |
-| 8 | Executive confirmation |
+| 1 | 원본 변경 중지 |
+| 2 | 지원되는 최종 이전을 마치고 콘텐츠를 대조합니다. 선택한 방식이 지원할 때만 델타 이전을 사용합니다 |
+| 3 | 원본에서 도메인 제거 |
+| 4 | 대상에서 도메인 확인 |
+| 5 | DNS 변경 |
+| 6 | 메일 흐름 검증 |
+| 7 | 사용자 접근 검증 |
+| 8 | 경영진 확인 |
 
 ---
 
@@ -651,30 +651,30 @@ This is a planning sequence, not a universal migration procedure. Native [cross-
 <ReadingSection>
 <ReadingSummary>
 
-## Hypercare
+## 하이퍼케어 {/* #hypercare */}
 
 </ReadingSummary>
 
-### Hypercare Scope
+### 하이퍼케어 범위 {/* #hypercare-scope */}
 
-- Mailbox access issues
-- Outlook profile issues
-- Mobile access issues
-- Teams access issues
-- SharePoint permission issues
-- OneDrive sync issues
-- External sharing issues
-- Executive support
+- 사서함 접근 문제
+- Outlook 프로필 문제
+- 모바일 접근 문제
+- Teams 접근 문제
+- SharePoint 권한 문제
+- OneDrive 동기화 문제
+- 외부 공유 문제
+- 경영진 지원
 
-### Hypercare Reporting
+### 하이퍼케어 보고 {/* #hypercare-reporting */}
 
-| Report | Frequency |
+| 보고서 | 주기 |
 |---|---|
-| Issue Summary | Daily |
-| Executive Status | Daily or as required |
-| Risk Register | Daily |
-| User Impact Report | Daily |
-| Closure Report | End of hypercare |
+| 이슈 요약 | 매일 |
+| 경영진 현황 | 매일 또는 필요 시 |
+| 위험 관리 대장 | 매일 |
+| 사용자 영향 보고서 | 매일 |
+| 종료 보고서 | 하이퍼케어 종료 시 |
 
 ---
 
@@ -683,18 +683,18 @@ This is a planning sequence, not a universal migration procedure. Native [cross-
 <ReadingSection>
 <ReadingSummary>
 
-## Risk Register
+## 위험 관리 대장 {/* #risk-register */}
 
 </ReadingSummary>
 
-| ID | Risk | Impact | Mitigation |
+| ID | 위험 | 영향 | 완화 방안 |
 |---|---|---|---|
-| R-001 | Domain release delay | Mail cutover delay | Pre-check domain dependencies |
-| R-002 | User mapping mismatch | Access failure | Freeze mapping before pilot |
-| R-003 | Teams migration limitation | User experience impact | Validate tool capability |
-| R-004 | Permission mismatch | Data access issue | Pilot and permission review |
-| R-005 | Executive disruption | Business escalation | Dedicated executive migration wave |
-| R-006 | DNS update issue | Mail flow impact | Lower TTL and prepare rollback |
+| R-001 | 도메인 해제 지연 | 메일 전환 지연 | 도메인 의존성을 사전 점검합니다 |
+| R-002 | 사용자 매핑 불일치 | 접근 실패 | 파일럿 전에 매핑을 확정합니다 |
+| R-003 | Teams 이전 제한 | 사용자 경험 저하 | 도구 지원 기능을 검증합니다 |
+| R-004 | 권한 불일치 | 데이터 접근 문제 | 파일럿과 권한 검토를 수행합니다 |
+| R-005 | 경영진 업무 중단 | 업무 에스컬레이션 | 경영진 전용 이전 차수를 둡니다 |
+| R-006 | DNS 변경 문제 | 메일 흐름 영향 | TTL을 낮추고 롤백을 준비합니다 |
 
 ---
 
@@ -703,29 +703,29 @@ This is a planning sequence, not a universal migration procedure. Native [cross-
 <ReadingSection>
 <ReadingSummary>
 
-## Communication Plan
+## 안내 계획 {/* #communication-plan */}
 
 </ReadingSummary>
 
-### Communication Audiences
+### 안내 대상 {/* #communication-audiences */}
 
-- Executive sponsors
-- IT administrators
-- End users
-- Help desk
-- Security and compliance teams
-- External partners
+- 경영진 후원자
+- IT 관리자
+- 최종 사용자
+- 헬프데스크
+- 보안·규정 준수 팀
+- 외부 협력사
 
-### Communication Timeline
+### 안내 일정 {/* #communication-timeline */}
 
-| Timing | Communication |
+| 시점 | 안내 내용 |
 |---|---|
-| T-4 weeks | Project announcement |
-| T-2 weeks | Migration preparation guide |
-| T-1 week | User impact notice |
-| T-1 day | Final reminder |
-| Cutover day | Support channel notice |
-| T+1 day | Known issue and support guide |
+| T-4주 | 프로젝트 공지 |
+| T-2주 | 이전 준비 가이드 |
+| T-1주 | 사용자 영향 공지 |
+| T-1일 | 최종 알림 |
+| 전환 당일 | 지원 채널 안내 |
+| T+1일 | 알려진 문제와 지원 가이드 |
 
 ---
 
@@ -734,22 +734,22 @@ This is a planning sequence, not a universal migration procedure. Native [cross-
 <ReadingSection>
 <ReadingSummary>
 
-## Deliverables
+## 산출물 {/* #deliverables */}
 
 </ReadingSummary>
 
-Tenant migration projects should produce:
+테넌트 이전 프로젝트에서는 다음 산출물을 작성합니다.
 
-- Discovery Report
-- Migration Assessment
-- User Mapping
-- Domain Migration Plan
-- Workload Migration Plan
-- Cutover Runbook
-- Rollback Plan
-- Communication Plan
-- Hypercare Report
-- Final Closure Report
+- 현황 조사 보고서
+- 마이그레이션 평가서
+- 사용자 매핑
+- 도메인 이전 계획
+- 워크로드 이전 계획
+- 전환 런북
+- 롤백 계획
+- 안내 계획
+- 하이퍼케어 보고서
+- 최종 종료 보고서
 
 ---
 
@@ -758,19 +758,19 @@ Tenant migration projects should produce:
 <ReadingSection>
 <ReadingSummary>
 
-## Success Criteria
+## 성공 기준 {/* #success-criteria */}
 
 </ReadingSummary>
 
-The migration is considered successful when:
+다음 조건을 충족하면 이전이 성공한 것으로 봅니다.
 
-- Target tenant sign-in works
-- Mail flow is operational
-- Required data is migrated
-- Executive users are validated
-- Critical business workloads are operational
-- Hypercare issues are within acceptable threshold
-- Customer accepts migration closure
+- 대상 테넌트 로그인이 동작함
+- 메일 흐름이 정상 운영됨
+- 필요한 데이터가 이전됨
+- 경영진 사용자 검증을 마침
+- 핵심 업무 워크로드가 정상 운영됨
+- 하이퍼케어 이슈가 허용 기준 안에 있음
+- 고객이 이전 종료를 승인함
 
 ---
 
@@ -779,192 +779,192 @@ The migration is considered successful when:
 <ReadingSection>
 <ReadingSummary>
 
-## Advanced Tenant Consolidation Considerations
+## 테넌트 통합 심화 고려 사항 {/* #advanced-tenant-consolidation-considerations */}
 
 </ReadingSummary>
 
-### Mail Coexistence with Legacy Mail Systems
+### 기존 메일 시스템과의 메일 공존 {/* #mail-coexistence-with-legacy-mail-systems */}
 
-Tenant consolidation may require mail coexistence when the headquarters and regional entities use different mail platforms.
+본사와 지역 법인이 서로 다른 메일 플랫폼을 쓰는 경우 테넌트 통합 과정에서 메일 공존이 필요할 수 있습니다.
 
-Typical scenarios include:
+일반적인 시나리오는 다음과 같습니다.
 
-- Legacy mail platform and Exchange Online coexistence
-- Multiple Microsoft 365 tenants
-- Shared SMTP domain
-- Regional mail domain transition
-- Staged mailbox migration
+- 기존 메일 플랫폼과 Exchange Online 공존
+- 여러 Microsoft 365 테넌트
+- 공유 SMTP 도메인
+- 지역 메일 도메인 전환
+- 단계별 사서함 이전
 
-#### Recommended Design
+#### 권장 설계 {/* #recommended-design */}
 
-| Area | Recommendation |
+| 영역 | 권장 사항 |
 |---|---|
-| Primary SMTP | Preserve user-facing address where possible |
-| Alternate SMTP | Use routing address for coexistence |
-| Mail Contacts | Represent users from the other system |
-| Forwarding | Configure temporary forwarding where required |
-| Mail Flow | Validate both inbound and outbound routing |
-| Cutover | Prepare rollback and validation checklist |
+| Primary SMTP | 가능하면 사용자에게 보이는 주소를 유지합니다 |
+| Alternate SMTP | 공존 기간에는 라우팅용 주소를 사용합니다 |
+| 메일 연락처 | 다른 시스템의 사용자를 메일 연락처로 표시합니다 |
+| 전달 | 필요한 경우 임시 전달을 구성합니다 |
+| 메일 흐름 | 수신·발신 라우팅을 모두 검증합니다 |
+| 전환 | 롤백과 검증 체크리스트를 준비합니다 |
 
 ---
 
-### Shared Domain and Subdomain Routing
+### 공유 도메인과 하위 도메인 라우팅 {/* #shared-domain-and-subdomain-routing */}
 
-A custom domain can be verified in only one Microsoft 365 tenant at a time. Mail coexistence with a legacy system is different from verifying the same domain in two Microsoft 365 tenants. Design alternate routing addresses, source dependency removal, domain release and target verification before cutover.
+사용자 지정 도메인은 한 번에 하나의 Microsoft 365 테넌트에서만 확인할 수 있습니다. 기존 시스템과의 메일 공존은 같은 도메인을 두 Microsoft 365 테넌트에서 확인하는 것과 다릅니다. 전환 전에 대체 라우팅 주소, 원본 의존성 제거, 도메인 해제와 대상 확인 절차를 설계하세요.
 
-Recommended options:
+권장 옵션:
 
-| Option | Use Case |
+| 옵션 | 사용 사례 |
 |---|---|
-| Subdomain routing | Long-term coexistence or phased transition |
-| Alternate address routing | User-level coexistence |
-| Mail contact routing | Represent non-migrated users |
-| Full domain cutover | Final consolidation into target tenant |
+| 하위 도메인 라우팅 | 장기 공존 또는 단계적 전환 |
+| 대체 주소 라우팅 | 사용자 단위 공존 |
+| 메일 연락처 라우팅 | 아직 이전하지 않은 사용자 표시 |
+| 전체 도메인 전환 | 대상 테넌트로 최종 통합 |
 
 ---
 
-### Domain Transfer Impact
+### 도메인 이전의 영향 {/* #domain-transfer-impact */}
 
-Moving a domain from one tenant to another can affect:
+도메인을 다른 테넌트로 옮기면 다음 항목에 영향을 줄 수 있습니다.
 
-- User sign-in
-- Mail reception
-- Teams identity
-- Guest access
-- External collaboration
-- Mobile mail profile
-- Outlook profile
+- 사용자 로그인
+- 메일 수신
+- Teams ID
+- 게스트 접근
+- 외부 협업
+- 모바일 메일 프로필
+- Outlook 프로필
 
-#### Required Controls
+#### 필수 통제 항목 {/* #required-controls */}
 
-- Lower DNS TTL before cutover
-- Freeze proxy address changes
-- Validate all aliases
-- Prepare domain removal checklist
-- Prepare target tenant verification
-- Validate MX, SPF, DKIM and DMARC
-- Communicate user sign-in impact
-- Prepare rollback plan
+- 전환 전 DNS TTL 낮추기
+- 프록시 주소 변경 동결
+- 모든 별칭 검증
+- 도메인 제거 체크리스트 준비
+- 대상 테넌트 확인 절차 준비
+- MX, SPF, DKIM, DMARC 검증
+- 사용자 로그인 영향 안내
+- 롤백 계획 준비
 
 ---
 
-### Purview and Sensitivity Label Migration
+### Purview와 민감도 레이블 이전 {/* #purview-and-sensitivity-label-migration */}
 
-If documents are protected by Microsoft Purview Information Protection, migration requires additional planning.
+문서가 Microsoft Purview Information Protection으로 보호되어 있다면 이전 계획을 추가로 세워야 합니다.
 
-Key considerations:
+주요 고려 사항:
 
-| Area | Consideration |
+| 영역 | 고려 사항 |
 |---|---|
-| Sensitivity Labels | Source tenant labels may not directly map to target tenant labels |
-| Encryption | Encrypted files may require decryption or relabeling |
-| DLP | Target tenant DLP policies must be reviewed |
-| Retention | Retention policies may need redesign |
-| Access Validation | Sample protected documents must be tested after migration |
+| 민감도 레이블 | 원본 테넌트 레이블이 대상 테넌트 레이블과 바로 대응되지 않을 수 있습니다 |
+| 암호화 | 암호화된 파일은 암호화 해제나 레이블 재지정이 필요할 수 있습니다 |
+| DLP | 대상 테넌트의 DLP 정책을 검토해야 합니다 |
+| 보존 | 보존 정책을 다시 설계해야 할 수 있습니다 |
+| 접근 검증 | 이전 후 보호된 샘플 문서로 테스트해야 합니다 |
 
-#### Recommended Approach
+#### 권장 방식 {/* #recommended-approach-1 */}
 
-1. Inventory sensitivity labels and protected files.
-2. Identify encrypted or restricted documents.
-3. Define source-to-target label mapping.
-4. Validate sample migration.
-5. Reapply target tenant labels where required.
-6. Confirm user access after migration.
+1. 민감도 레이블과 보호된 파일 목록을 만듭니다.
+2. 암호화되었거나 접근이 제한된 문서를 식별합니다.
+3. 원본과 대상 레이블의 매핑을 정의합니다.
+4. 샘플 이전으로 검증합니다.
+5. 필요한 경우 대상 테넌트 레이블을 다시 적용합니다.
+6. 이전 후 사용자 접근을 확인합니다.
 
 ---
 
-### Regional Policy Separation in a Single Tenant
+### 단일 테넌트에서 지역별 정책 분리 {/* #regional-policy-separation-in-a-single-tenant */}
 
-A single Microsoft 365 tenant can still support different policies by region or business unit.
+하나의 Microsoft 365 테넌트에서도 지역이나 사업부별로 다른 정책을 적용할 수 있습니다.
 
-The recommended design is **group-based policy assignment**, not domain-based policy assignment.
+정책은 도메인 기준이 아닌 **그룹 기준**으로 할당하는 방식을 권장합니다.
 
-| Policy Area | Recommended Scope |
+| 정책 영역 | 권장 적용 범위 |
 |---|---|
-| Conditional Access | User or security group |
-| Intune | User group or device group |
-| Defender | User, device or policy group |
-| DLP | User, group or workload scope |
-| Sensitivity Labels | Label policy assignment |
-| SharePoint Download Restriction | Applicable site controls and Conditional Access scope; test exceptions against both |
+| Conditional Access | 사용자 또는 보안 그룹 |
+| Intune | 사용자 그룹 또는 기기 그룹 |
+| Defender | 사용자, 기기 또는 정책 그룹 |
+| DLP | 사용자, 그룹 또는 워크로드 범위 |
+| 민감도 레이블 | 레이블 정책 할당 |
+| SharePoint 다운로드 제한 | 해당 사이트 통제와 Conditional Access 범위. 예외는 두 가지 모두에 대해 테스트합니다 |
 
 ---
 
-### Administrative Units for Regional Delegation
+### 지역별 관리 위임을 위한 Administrative Units {/* #administrative-units-for-regional-delegation */}
 
-Microsoft Entra Administrative Units can provide limited regional administration.
+Microsoft Entra Administrative Units로 지역별 관리 권한을 제한적으로 위임할 수 있습니다.
 
-Use cases:
+사용 사례:
 
-- Regional password reset
-- Regional user management
-- Help desk delegation
-- Limited device administration
+- 지역별 암호 재설정
+- 지역별 사용자 관리
+- 헬프데스크 위임
+- 제한된 기기 관리
 
-Important limitation:
+중요한 제한 사항:
 
-Administrative Units scope supported Entra directory roles to users, groups and devices. They do not scope Intune device-management permissions or hide all directory objects. Use Intune RBAC and scope tags for Intune administration, and retain separate tenant-isolation decisions. See [Administrative Units](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/administrative-units).
+Administrative Units는 지원되는 Entra 디렉터리 역할의 범위를 사용자, 그룹, 기기로 한정합니다. Intune 기기 관리 권한의 범위를 정하거나 모든 디렉터리 개체를 숨기지는 않습니다. Intune 관리에는 Intune RBAC와 범위 태그를 사용하고, 테넌트 격리 여부는 별도로 결정하세요. [Administrative Units](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/administrative-units) 문서를 참고하세요.
 
 ---
 
-### Download Restriction and SharePoint Limited Access
+### 다운로드 제한과 SharePoint 제한된 접근 {/* #download-restriction-and-sharepoint-limited-access */}
 
-For SharePoint and OneDrive content, Conditional Access and configured SharePoint unmanaged-device controls can provide limited web access. The result depends on policy scope, device state and supported clients; being a guest or an employee does not set it automatically. Other workloads require their own access design. See [unmanaged-device access controls](https://learn.microsoft.com/en-us/sharepoint/control-access-from-unmanaged-devices).
+SharePoint와 OneDrive 콘텐츠는 Conditional Access와 SharePoint 비관리 기기 통제를 구성해 제한된 웹 접근만 허용할 수 있습니다. 결과는 정책 범위, 기기 상태와 지원 클라이언트에 따라 달라지며, 게스트인지 직원인지만으로 자동 결정되지 않습니다. 다른 워크로드는 각각 접근 설계가 필요합니다. [비관리 기기 접근 통제](https://learn.microsoft.com/en-us/sharepoint/control-access-from-unmanaged-devices) 문서를 참고하세요.
 
-Example model:
+예시 모델:
 
-| Scenario | Access design to configure and test |
+| 시나리오 | 구성하고 테스트할 접근 설계 |
 |---|---|
-| Guest or internal user on an unmanaged device | Limited browser access without file download, print or sync when the applicable policy requires it |
-| User on a managed device | Access follows permissions and other policies; verify the supported browser and operating system |
-| Regional exception | Define and approve policy scope explicitly; regional membership alone grants no exception |
-| Privileged user | Administrative privilege alone is not a download exception |
+| 비관리 기기를 쓰는 게스트 또는 내부 사용자 | 해당 정책이 요구하면 파일 다운로드, 인쇄, 동기화 없이 브라우저로만 제한 접근 |
+| 관리 기기를 쓰는 사용자 | 권한과 다른 정책에 따라 접근. 지원되는 브라우저와 운영 체제를 확인합니다 |
+| 지역별 예외 | 정책 범위를 명시적으로 정의하고 승인합니다. 지역 소속만으로는 예외가 주어지지 않습니다 |
+| 권한 있는 사용자 | 관리자 권한만으로는 다운로드 예외가 되지 않습니다 |
 
 ---
 
-### Tenant Consolidation Readiness Checklist
+### 테넌트 통합 준비 체크리스트 {/* #tenant-consolidation-readiness-checklist */}
 
-Before executing tenant consolidation, validate:
+테넌트 통합을 실행하기 전에 다음을 검증합니다.
 
-- Domain ownership
-- DNS control
-- SMTP proxy addresses
-- Mail coexistence routing
-- User identity mapping
-- Guest access impact
-- Teams collaboration impact
-- Purview label and encryption impact
-- Conditional Access policy scope
-- Regional policy exceptions
-- Administrative Unit requirements
-- User communication plan
-- Hypercare support model
+- 도메인 소유권
+- DNS 관리 권한
+- SMTP 프록시 주소
+- 메일 공존 라우팅
+- 사용자 ID 매핑
+- 게스트 접근 영향
+- Teams 협업 영향
+- Purview 레이블과 암호화 영향
+- Conditional Access 정책 범위
+- 지역별 정책 예외
+- Administrative Unit 요구 사항
+- 사용자 안내 계획
+- 하이퍼케어 지원 체계
 
 </ReadingSection>
 
 <ReadingSection>
 <ReadingSummary>
 
-## References
+## 참고 자료 {/* #references */}
 
 </ReadingSummary>
 
 - Microsoft Learn
-- Microsoft Exchange Online Migration Guidance
-- Microsoft SharePoint Migration Guidance
-- Microsoft Teams Migration Considerations
-- Microsoft Entra Documentation
+- Microsoft Exchange Online 마이그레이션 가이드
+- Microsoft SharePoint 마이그레이션 가이드
+- Microsoft Teams 마이그레이션 고려 사항
+- Microsoft Entra 설명서
 
 </ReadingSection>
 
 <ReadingSection>
 <ReadingSummary>
 
-## Global Tenant Consolidation Considerations
+## 글로벌 테넌트 통합 고려 사항 {/* #global-tenant-consolidation-considerations */}
 
 </ReadingSummary>
 
-### Mail Coexistence Strategy
+### 메일 공존 전략 {/* #mail-coexistence-strategy */}
 
 테넌트 통합을 시작하기 전에 이전 기간의 메일 송수신 경로를 정합니다.
 
@@ -972,135 +972,135 @@ Before executing tenant consolidation, validate:
 
 - Notes + Exchange Online
 - Google Workspace + Exchange Online
-- Multiple Exchange Online Tenants
-- Shared SMTP Domain Environment
+- 여러 Exchange Online 테넌트
+- 공유 SMTP 도메인 환경
 
-#### Key Design Principles
+#### 핵심 설계 원칙 {/* #key-design-principles */}
 
 - Primary SMTP 유지
 - Alternate SMTP 설계
-- Mail Forwarding 구성
-- Mail Contact 활용
-- Mail Routing 검증
+- 메일 전달 구성
+- 메일 연락처 활용
+- 메일 라우팅 검증
 
 ---
 
-### Shared Domain Migration
+### 공유 도메인 이전 {/* #shared-domain-migration */}
 
 같은 SMTP 도메인을 대상 테넌트로 옮길 때는 계정·그룹·별칭의 도메인 사용 현황과 제거 조건을 먼저 확인합니다. 다음은 작업 순서를 요약한 것으로, 실제 전환 전에는 복구 조건과 사용자 영향을 별도로 검토하세요.
 
-#### Current State
+#### 현재 상태 {/* #current-state */}
 
-Tenant A
-
-user@company.com
-
-#### Target State
-
-Tenant B
+테넌트 A
 
 user@company.com
 
-#### Migration Procedure
+#### 목표 상태 {/* #target-state */}
 
-1. Source Tenant Domain 제거
-2. Target Tenant Domain 추가
-3. User SMTP Reassignment
-4. Mail Flow Validation
-5. Teams Federation Validation
+테넌트 B
 
-#### Risks
+user@company.com
 
-- Mail Delivery Failure
-- Teams Chat Failure
-- Guest Access Loss
-- Login UPN Change
+#### 이전 절차 {/* #migration-procedure */}
+
+1. 원본 테넌트에서 도메인 제거
+2. 대상 테넌트에 도메인 추가
+3. 사용자 SMTP 주소 재할당
+4. 메일 흐름 검증
+5. Teams 페더레이션 검증
+
+#### 위험 {/* #risks */}
+
+- 메일 전달 실패
+- Teams 채팅 실패
+- 게스트 접근 상실
+- 로그인 UPN 변경
 
 ---
 
-### Teams Identity Impact
+### Teams ID 영향 {/* #teams-identity-impact */}
 
 테넌트를 옮길 때 다음 정보가 그대로 유지된다고 가정하지 마세요. 선택한 이전 도구의 지원 범위와 대상 계정으로 접속한 결과를 확인합니다.
 
-#### User Impact
+#### 사용자 영향 {/* #user-impact */}
 
-- Teams Chat History
-- Teams Membership
-- Private Channel Membership
-- Shared Channel Membership
-- Guest Invitations
+- Teams 채팅 기록
+- 팀 구성원
+- 비공개 채널 구성원
+- 공유 채널 구성원
+- 게스트 초대
 
-#### Recommendation
+#### 권장 사항 {/* #recommendation-1 */}
 
 기존 테넌트를 유지하면서 협업만 연결할지, 사용자 자료를 실제로 옮길지 먼저 결정하세요. 동기화는 자료 이전을 대신하지 않습니다.
 
 ---
 
-### Sensitivity Label Migration
+### 민감도 레이블 이전 {/* #sensitivity-label-migration */}
 
 Microsoft Migration Orchestrator는 메일, OneDrive, Teams 채팅·모임을 함께 옮길 수 있습니다. 계정 자체와 SharePoint 사이트·Teams 채널은 별도로 준비해야 합니다. [지원 범위와 선행 조건](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview?view=o365-worldwide)을 확인하세요.
 
 Purview Information Protection으로 보호된 자료는 이전 전에 레이블과 암호화 정책을 검토합니다.
 
-#### Considerations
+#### 고려 사항 {/* #considerations */}
 
-- Label Mapping
-- Encryption Removal
-- Rights Migration
-- Label Reassignment
+- 레이블 매핑
+- 암호화 해제
+- 권한(Rights) 이전
+- 레이블 재할당
 
-#### Risk
+#### 위험 {/* #risk */}
 
 암호화된 문서의 이전 가능 여부는 도구와 암호화 방식에 따라 다릅니다. 파일을 옮긴 뒤에도 대상 계정이 열 수 있는지, 원본 테넌트의 키와 권한에 계속 의존하는지 시험하세요. 암호화 해제나 레이블 변경이 필요하다면 자료 소유자와 보안 담당자의 승인을 먼저 받습니다.
 
 ---
 
-### Regional Security Policy
+### 지역별 보안 정책 {/* #regional-security-policy */}
 
 하나의 테넌트에서도 사용자·기기 그룹에 따라 지역별 정책을 다르게 적용할 수 있습니다. 제품별 할당 범위와 예외 처리 방식을 확인하세요.
 
-#### Supported Controls
+#### 지원되는 통제 {/* #supported-controls */}
 
 - Conditional Access
-- Intune Policy
+- Intune 정책
 - DLP
-- Sensitivity Labels
-- Defender Policies
-- SharePoint Access Control
+- 민감도 레이블
+- Defender 정책
+- SharePoint 접근 통제
 
-#### Design Principle
+#### 설계 원칙 {/* #design-principle */}
 
 정책을 사용자·기기 그룹에 할당하고 담당자가 그룹 구성원과 예외를 관리합니다. 도메인 이름만으로 조직의 정책 경계가 만들어지지는 않습니다.
 
 ---
 
-### Administrative Units
+### Administrative Units {/* #administrative-units */}
 
 Administrative Units로 일부 사용자·그룹·기기의 관리 권한을 지역별로 위임할 수 있습니다. 테넌트 전체를 격리하는 기능은 아니므로 지원되는 역할과 작업 범위를 확인하세요.
 
-#### Example
+#### 예시 {/* #example */}
 
-Korea Admin
+한국 관리자
 
-- Password Reset
-- User Management
+- 암호 재설정
+- 사용자 관리
 
-Myanmar Admin
+미얀마 관리자
 
-- Password Reset
-- Device Management
+- 암호 재설정
+- 기기 관리
 
-HQ Admin
+본사 관리자
 
 - Global Administrator
 
 ---
 
-### Download Restriction Model
+### 다운로드 제한 모델 {/* #download-restriction-model */}
 
 Conditional Access와 SharePoint의 제한된 웹 접근 설정으로 비관리 기기의 다운로드를 제한할 수 있습니다. 게스트나 관리자라는 이유만으로 허용·차단이 결정되는 것은 아닙니다.
 
-#### Typical Scenario
+#### 일반적인 시나리오 {/* #typical-scenario */}
 
 | 대상 | 확인할 접근 조건 |
 |---|---|
@@ -1111,20 +1111,20 @@ Conditional Access와 SharePoint의 제한된 웹 접근 설정으로 비관리 
 
 ---
 
-### Migration Readiness Checklist
+### 이전 준비 체크리스트 {/* #migration-readiness-checklist */}
 
-Before Migration
+이전 전 확인 항목
 
-- Domain Ownership Review
-- SMTP Routing Validation
-- Mail Coexistence Design
-- Teams Impact Assessment
-- Guest Access Assessment
-- Sensitivity Label Review
-- Conditional Access Review
-- Administrative Unit Design
-- Data Migration Validation
-- User Communication Plan
+- 도메인 소유권 검토
+- SMTP 라우팅 검증
+- 메일 공존 설계
+- Teams 영향 평가
+- 게스트 접근 평가
+- 민감도 레이블 검토
+- Conditional Access 검토
+- Administrative Unit 설계
+- 데이터 이전 검증
+- 사용자 안내 계획
 
 </ReadingSection>
 
@@ -1142,6 +1142,9 @@ Before Migration
 - change management playbook
 - Microsoft 365 구축 방법론
 - Copilot 도입 방법론
+- 보안 현대화 플레이북
+- 테넌트 이전 플레이북
+- 변화 관리 플레이북
 
 </ReadingSection>
 

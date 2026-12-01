@@ -1,6 +1,6 @@
 ---
 title: "OneDrive"
-description: OneDrive enterprise architecture guide for personal work files, sync governance, sharing control, retention, DLP, migration and Copilot readiness.
+description: "OneDrive에서 개인 업무 파일, 동기화, 공유 통제, 보존, DLP, 마이그레이션과 Copilot 준비를 엔터프라이즈 기준으로 설계하는 방법을 정리했습니다."
 sidebar_label: "OneDrive"
 ---
 
@@ -9,36 +9,36 @@ sidebar_label: "OneDrive"
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
     <span className="kc-eyebrow">ONEDRIVE ENTERPRISE GOVERNANCE</span>
-    <h2>Govern personal work files as part of the collaboration architecture</h2>
-    <p>OneDrive affects sync, external sharing, retention, DLP, user departure, migration and Copilot readiness, so it should be designed with enterprise controls.</p>
+    <h2>개인 업무 파일도 협업 아키텍처의 일부로 관리합니다</h2>
+    <p>OneDrive는 동기화, 외부 공유, 보존, DLP, 퇴사자 처리, 마이그레이션, Copilot 준비에 영향을 주므로 엔터프라이즈 통제를 갖춰 설계해야 합니다.</p>
   </div>
-  <div aria-label="OneDrive governance focus" className="kc-hero-metrics">
+  <div aria-label="OneDrive 거버넌스 관점" className="kc-hero-metrics">
     <div>
-      <strong>Sync</strong>
-      <span>Device</span>
+      <strong>동기화</strong>
+      <span>장치</span>
     </div>
     <div>
-      <strong>Share</strong>
-      <span>Control</span>
+      <strong>공유</strong>
+      <span>통제</span>
     </div>
     <div>
       <strong>DLP</strong>
-      <span>Data</span>
+      <span>데이터</span>
     </div>
     <div>
       <strong>AI</strong>
-      <span>Ready</span>
+      <span>준비</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-OneDrive provides personal work file storage, synchronization and sharing in Microsoft 365.
+OneDrive는 Microsoft 365에서 개인 업무 파일의 저장, 동기화, 공유 기능을 제공합니다.
 
-In enterprise design, OneDrive should be governed as part of the collaboration and data protection architecture. It affects external sharing, device sync, retention, DLP, migration and Copilot readiness.
+엔터프라이즈 설계에서는 OneDrive를 협업·데이터 보호 아키텍처의 일부로 관리해야 합니다. OneDrive 설정은 외부 공유, 장치 동기화, 보존, DLP, 마이그레이션, Copilot 준비에 영향을 줍니다.
 
-For regulated collaboration boundaries, OneDrive should also be reviewed with Microsoft Purview Information Barriers. Segment-based policies can affect file sharing, direct link access and search behavior when users belong to separated business groups.
+규제 때문에 협업 범위를 나눠야 한다면 Microsoft Purview Information Barriers와 함께 OneDrive를 검토하세요. 사용자가 서로 분리된 사업 그룹에 속해 있으면 Segment 기반 정책이 파일 공유, 직접 링크 접근, 검색 동작에 영향을 줄 수 있습니다.
 
 ## 한국어 요약
 
@@ -46,45 +46,45 @@ OneDrive의 동기화, 외부 공유, 데이터 보존과 퇴사자 파일 처�
 
 폴더 이동과 공유 정책을 적용하기 전에 대상 사용자, 파일 소유자와 예외 처리 방법을 정하고 데이터 보호 정책을 확인하세요.
 
-## Business Scenario
+## 업무 시나리오 {/* #business-scenario */}
 
-- Replace local user folders and personal network drives
-- Enable secure file access from managed devices
-- Support known folder move for Windows users
-- Govern external sharing and sensitive files
-- Prepare personal work content for Copilot
+- 사용자 로컬 폴더와 개인 네트워크 드라이브 대체
+- 관리되는 장치에서 안전하게 파일에 접근
+- Windows 사용자의 Known Folder Move 지원
+- 외부 공유와 민감한 파일 관리
+- 개인 업무 콘텐츠를 Copilot 사용에 맞게 정리
 
-## Architecture
+## 아키텍처 {/* #architecture */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>OneDrive governance architecture</span>
-  <strong>Personal work files under enterprise controls</strong>
-</div><div aria-label="OneDrive governance architecture" className="kc-journey-map"><div className="kc-journey-node is-source">
+  <span>OneDrive 거버넌스 아키텍처</span>
+  <strong>엔터프라이즈 통제 아래의 개인 업무 파일</strong>
+</div><div aria-label="OneDrive 거버넌스 아키텍처" className="kc-journey-map"><div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>User and device</strong>
-  <span>Users access work files from managed devices with sync and compliance controls.</span>
+  <strong>사용자와 장치</strong>
+  <span>사용자는 동기화·규정 준수 통제가 적용된 관리 장치에서 업무 파일에 접근합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>02</small>
   <strong>OneDrive</strong>
-  <span>Known Folder Move, sync, sharing and lifecycle rules govern personal work content.</span>
+  <span>Known Folder Move, 동기화, 공유, 수명 주기 규칙으로 개인 업무 콘텐츠를 관리합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>03</small>
-  <strong>Intune and Purview</strong>
-  <span>Configure device access, DLP, labels and retention for the required scope, and verify activity records separately.</span>
+  <strong>Intune과 Purview</strong>
+  <span>필요한 범위에 장치 접근, DLP, 레이블, 보존을 구성하고 활동 기록은 따로 확인합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Copilot readiness</strong>
-  <span>Permissions, sharing and sensitive data posture are reviewed before AI rollout.</span>
+  <strong>Copilot 준비</strong>
+  <span>AI를 배포하기 전에 권한, 공유 상태, 민감한 데이터 현황을 검토합니다.</span>
 </div></div></div>
 
-## Implementation
+## 구현 {/* #implementation */}
 
-1. Configure sharing policy and sync restrictions.
-2. Enable known folder move where appropriate.
-3. Apply retention and DLP controls.
-4. Define migration approach for personal drives.
-5. Pilot with representative user groups.
-6. Monitor sync health and support issues.
+1. 공유 정책과 동기화 제한을 구성합니다.
+2. 필요한 대상에 Known Folder Move를 사용하도록 설정합니다.
+3. 보존과 DLP 통제를 적용합니다.
+4. 개인 드라이브의 마이그레이션 방식을 정합니다.
+5. 대표 사용자 그룹으로 파일럿을 진행합니다.
+6. 동기화 상태와 지원 요청을 모니터링합니다.
 
 ### Windows에서 회사 계정만 동기화하려면
 
@@ -101,46 +101,46 @@ OneDrive의 동기화, 외부 공유, 데이터 보존과 퇴사자 파일 처�
 
 [Microsoft의 OneDrive 동기화 정책](https://learn.microsoft.com/en-us/sharepoint/use-group-policy)
 
-## Security
+## 보안 {/* #security */}
 
-- Restrict sync to managed devices if required.
-- Review anonymous and external sharing.
-- Apply sensitivity labels and DLP.
-- Validate Information Barriers behavior for Segment-based sharing restrictions where required.
-- Use retention for user departure scenarios.
-- Monitor risky sharing and oversharing.
+- 필요하면 동기화를 관리되는 장치로 제한합니다.
+- 익명 공유와 외부 공유를 검토합니다.
+- 민감도 레이블과 DLP를 적용합니다.
+- Segment 기반 공유 제한이 필요한 경우 Information Barriers 동작을 확인합니다.
+- 퇴사자 처리에는 보존 정책을 사용합니다.
+- 위험한 공유와 과다 공유를 모니터링합니다.
 
-## Decision Checklist
+## 결정 체크리스트 {/* #decision-checklist */}
 
-| Decision | Recommended Question |
+| 결정 항목 | 확인할 질문 |
 |---|---|
-| Sync policy | Can users sync to unmanaged or personal devices? |
-| Sharing | Which external sharing options are allowed? |
-| Information Barriers | Are any users restricted from sharing with other business Segments? |
-| Migration | Which personal drives or local folders move to OneDrive? |
-| Retention | What happens to OneDrive data after user departure? |
-| Copilot readiness | Which personal work files need cleanup or labeling? |
+| 동기화 정책 | 사용자가 관리되지 않는 장치나 개인 장치에 동기화할 수 있습니까? |
+| 공유 | 어떤 외부 공유 옵션을 허용합니까? |
+| Information Barriers | 다른 사업 Segment와 공유가 제한되는 사용자가 있습니까? |
+| 마이그레이션 | 어떤 개인 드라이브나 로컬 폴더를 OneDrive로 옮깁니까? |
+| 보존 | 사용자가 퇴사하면 OneDrive 데이터는 어떻게 처리됩니까? |
+| Copilot 준비 | 정리하거나 레이블을 붙여야 하는 개인 업무 파일은 무엇입니까? |
 
-## Delivery Artifacts
+## 제공 산출물 {/* #delivery-artifacts */}
 
-- OneDrive governance policy
-- Known Folder Move rollout plan
-- Sync and sharing configuration matrix
-- OneDrive migration plan
-- Retention and user departure procedure
-- Copilot data readiness checklist
+- OneDrive 거버넌스 정책
+- Known Folder Move 배포 계획
+- 동기화·공유 구성 매트릭스
+- OneDrive 마이그레이션 계획
+- 보존과 퇴사자 처리 절차
+- Copilot 데이터 준비 체크리스트
 
-## Customer Success Pattern
+## 고객 성공 패턴 {/* #customer-success-pattern */}
 
-| Industry | Scenario | Pattern |
+| 산업 | 시나리오 | 패턴 |
 |---|---|---|
-| Manufacturing | Personal drive modernization | Known Folder Move and managed device sync policy |
-| Finance | Sensitive user files | DLP, retention and restricted external sharing |
-| Retail | Distributed workforce | OneDrive adoption with support and sync health monitoring |
+| 제조 | 개인 드라이브 현대화 | Known Folder Move와 관리 장치 동기화 정책 |
+| 금융 | 민감한 사용자 파일 | DLP, 보존, 외부 공유 제한 |
+| 유통 | 분산된 근무 인력 | 지원 체계와 동기화 상태 모니터링을 갖춘 OneDrive 도입 |
 
-## Lessons Learned
+## 교훈 {/* #lessons-learned */}
 
-Explain which files belong in OneDrive and which belong in shared Teams or SharePoint workspaces. Use pilot feedback and support requests to test whether the guidance is clear.
+어떤 파일을 OneDrive에 두고 어떤 파일을 공유 Teams나 SharePoint 작업 공간에 둘지 사용자에게 설명하세요. 파일럿 피드백과 지원 요청을 보고 안내가 명확한지 확인합니다.
 
 ## 퇴사자·미할당 계정의 보관 조건 {/* #unlicensed-retention */}
 
@@ -158,10 +158,11 @@ Explain which files belong in OneDrive and which belong in shared Teams or Share
 
 보존 정책이나 법적 보류만으로 미납 저장소가 계속 유지된다고 가정하지 마세요. 계정 상태, 적격 라이선스 또는 유료 저장·보관 옵션과 필요한 자료 이전을 함께 검토하세요. [OneDrive 보존·삭제 절차](https://learn.microsoft.com/en-us/sharepoint/retention-and-deletion)와 [미할당 계정의 현재 처리 일정](https://learn.microsoft.com/en-us/sharepoint/unlicensed-onedrive-accounts)을 참고하세요.
 
-## References
+## 참고 자료 {/* #references */}
 
 - [OneDrive overview](https://learn.microsoft.com/en-us/sharepoint/onedrive-overview)
 - [Control access from unmanaged devices](https://learn.microsoft.com/en-us/sharepoint/control-access-from-unmanaged-devices)
+
 ## 검색 키워드
 
 - OneDrive enterprise governance
@@ -170,23 +171,27 @@ Explain which files belong in OneDrive and which belong in shared Teams or Share
 - OneDrive DLP retention
 - Copilot data readiness
 - OneDrive 거버넌스
+- OneDrive 폴더 이동
+- OneDrive 외부 공유
+- OneDrive 보존 정책
+- Copilot 데이터 준비
 
-## Validation Evidence
+## 검증 근거 {/* #validation-evidence */}
 
-| Evidence | Purpose |
+| 근거 자료 | 용도 |
 |---|---|
-| Sync policy configuration | Confirms managed device and sync restrictions |
-| Known Folder Move pilot result | Verifies user impact and support readiness |
-| Sharing report | Shows external sharing and anonymous link exposure |
-| Retention and user departure procedure | Confirms lifecycle handling after account changes |
+| 동기화 정책 구성 | 관리 장치 조건과 동기화 제한을 확인합니다 |
+| Known Folder Move 파일럿 결과 | 사용자 영향과 지원 준비 상태를 확인합니다 |
+| 공유 보고서 | 외부 공유와 익명 링크 노출 현황을 보여 줍니다 |
+| 보존과 퇴사자 처리 절차 | 계정 변경 후 수명 주기 처리를 확인합니다 |
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
 - [SharePoint](./sharepoint)
-- [Microsoft 365 Overview](./overview)
+- [Microsoft 365 개요](./overview)
 - [Purview Information Protection](../security/purview-information-protection)
-- [Copilot Readiness](../copilot/readiness)
-- [Contact and Asset Request](../contact)
+- [Copilot 준비도 진단](../copilot/readiness)
+- [문의와 자료 요청](../contact)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

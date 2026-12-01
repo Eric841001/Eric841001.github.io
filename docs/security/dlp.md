@@ -1,7 +1,7 @@
 ---
 title: "데이터 손실 방지(DLP)"
 toc_max_heading_level: 2
-description: Microsoft Purview Data Loss Prevention guide for policy design, sensitive information types, endpoint DLP, user coaching, exceptions and Copilot data protection.
+description: Microsoft Purview DLP 정책 설계, 민감한 정보 유형, Endpoint DLP, 사용자 안내, 예외 승인과 Copilot 데이터 보호를 함께 정리한 운영 가이드입니다.
 sidebar_label: "데이터 손실 방지"
 ---
 
@@ -19,48 +19,48 @@ sidebar_label: "데이터 손실 방지"
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
     <span className="kc-eyebrow">PURVIEW DLP CONTROL MODEL</span>
-    <h2>Protect sensitive work without breaking business flow</h2>
-    <p>DLP succeeds when protected data, policy mode, user coaching, exception approval and alert tuning are treated as one adoption journey.</p>
+    <h2>업무 흐름을 유지하면서 중요한 자료 보호하기</h2>
+    <p>보호할 데이터, 정책 모드, 사용자 안내, 예외 승인, 경보 조정을 하나의 도입 과정으로 묶어 운영해야 DLP가 정착합니다.</p>
   </div>
-  <div aria-label="DLP operating focus" className="kc-hero-metrics">
+  <div aria-label="DLP 운영 중점 항목" className="kc-hero-metrics">
     <div>
-      <strong>Data</strong>
-      <span>Scope</span>
+      <strong>데이터</strong>
+      <span>범위</span>
     </div>
     <div>
-      <strong>Policy</strong>
-      <span>Mode</span>
+      <strong>정책</strong>
+      <span>모드</span>
     </div>
     <div>
-      <strong>User</strong>
-      <span>Coaching</span>
+      <strong>사용자</strong>
+      <span>안내</span>
     </div>
     <div>
-      <strong>Audit</strong>
-      <span>Evidence</span>
+      <strong>감사</strong>
+      <span>근거 자료</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Data Loss Prevention helps organizations prevent sensitive information from being shared through inappropriate channels such as email, Teams, SharePoint, OneDrive, endpoint copy actions or external collaboration.
+데이터 손실 방지(DLP)는 메일, Teams, SharePoint, OneDrive, 기기에서의 복사, 외부 공동 작업처럼 적절하지 않은 경로로 중요한 정보가 공유되는 것을 막습니다.
 
-DLP should be designed as a business control, not only a security rule. The strongest programs combine sensitive information types, user coaching, exception workflow and measurable policy tuning.
+DLP는 보안 규칙과 함께 업무 통제 수단으로 설계해야 합니다. 민감한 정보 유형, 사용자 안내, 예외 처리 절차, 측정 가능한 정책 조정을 함께 운영하는 조직에서 효과가 가장 큽니다.
 
-## Business Scenario
+## 업무 시나리오 {/* #business-scenario */}
 
-- Prevent accidental sharing of personal, financial or contractual data
-- Control external sharing from SharePoint and OneDrive
-- Reduce data leakage risk before Copilot adoption
-- Establish evidence for audit and compliance
-- Govern endpoint copy, print and upload behavior
+- 개인정보, 재무 정보, 계약 정보가 실수로 공유되지 않도록 막기
+- SharePoint와 OneDrive의 외부 공유 통제
+- Copilot 도입 전에 데이터 유출 위험 줄이기
+- 감사와 규정 준수를 위한 근거 자료 확보
+- 기기에서의 복사, 인쇄, 업로드 동작 관리
 
-## Architecture
+## 아키텍처 {/* #architecture */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>DLP adoption loop</span>
-  <strong>Audit before enforcement</strong>
+  <span>DLP 도입 순환 과정</span>
+  <strong>적용 전에 감사부터</strong>
 </div><ArchitectureFigure
   id="dlp-policy-architecture"
   title="DLP 정책 설계"
@@ -73,14 +73,14 @@ DLP should be designed as a business control, not only a security rule. The stro
   ]}
 /></div>
 
-## Implementation
+## 구현 절차 {/* #implementation */}
 
-1. Define protected data categories with business owners.
-2. Select sensitive information types and trainable classifiers where needed.
-3. Start with simulation mode; use Audit only when testing a supported endpoint activity action.
-4. Review false positives and tune thresholds.
-5. Move high-confidence scenarios to warning or block.
-6. Define exception request and approval process.
+1. 업무 부서의 데이터 소유자와 함께 보호할 데이터 범주를 정합니다.
+2. 민감한 정보 유형을 선택하고, 필요하면 학습 가능한 분류자를 추가합니다.
+3. 시뮬레이션 모드로 시작합니다. Audit은 지원되는 기기 활동 동작을 시험할 때만 사용합니다.
+4. 오탐을 검토하고 기준값을 조정합니다.
+5. 정확도가 높은 시나리오부터 경고 또는 차단으로 전환합니다.
+6. 예외 요청과 승인 절차를 정합니다.
 
 ## FTP·SFTP 전송과 네트워크 보호 {/* #ftp-sftp-전송과-네트워크-보호 */}
 
@@ -127,89 +127,89 @@ Microsoft Defender for Cloud Apps의 **파일 정책은 2027년 1월 6일 종료
 
 `Devices` 위치의 정책은 **사용자와 기기가 모두 대상에 포함되어야** 적용됩니다. 기기 온보딩만 완료하고 사용자 범위를 빠뜨리지 않았는지 확인하세요. 로컬 기기에 한 번도 저장하지 않은 데이터는 Endpoint DLP가 파일로 검사·분류할 수 없습니다. 예를 들어 Word에서 만든 문서를 로컬 저장 없이 USB에 바로 저장하는 동작은 이 방식으로 검사하거나 차단하지 못합니다. [사용자·기기 범위와 저장하지 않은 파일의 제한](https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about)을 참고하세요.
 
-## Licensing
+## 라이선스 {/* #licensing */}
 
-Advanced DLP across Microsoft 365 workloads and endpoints may require higher compliance licensing. Confirm workload coverage before committing policy scope in a proposal.
+Microsoft 365 워크로드와 기기 전반에 고급 DLP를 적용하려면 상위 규정 준수 라이선스가 필요할 수 있습니다. 제안서에 정책 범위를 확정하기 전에 워크로드별 적용 범위를 확인하세요.
 
-## Security
+## 보안 {/* #security */}
 
-- Use separate policies for high-risk and medium-risk data.
-- Apply stricter controls to unmanaged devices and external recipients.
-- Route alerts to a named review owner.
-- Keep policy exceptions time-bound and auditable.
+- 고위험 데이터와 중간 위험 데이터에는 정책을 따로 만듭니다.
+- 관리되지 않는 기기와 외부 수신자에게는 더 엄격한 통제를 적용합니다.
+- 경보는 이름이 지정된 검토 담당자에게 전달합니다.
+- 정책 예외에는 기한을 두고 감사할 수 있도록 기록합니다.
 
-## Decision Checklist
+## 의사 결정 체크리스트 {/* #decision-checklist */}
 
-| Decision | Recommended Question |
+| 결정 항목 | 확인할 질문 |
 |---|---|
-| Data scope | Which sensitive data categories require DLP protection? |
-| Workload scope | Should policies cover Exchange, Teams, SharePoint, OneDrive and endpoint? |
-| Enforcement mode | Which scenarios start in audit, warn or block mode? |
-| Exception model | Who approves temporary exceptions and how are they reviewed? |
-| User coaching | What policy tip explains the business reason to users? |
-| Alert review | Who reviews DLP alerts and tunes false positives? |
+| 데이터 범위 | 어떤 민감한 데이터 범주에 DLP 보호가 필요한가? |
+| 워크로드 범위 | 정책을 Exchange, Teams, SharePoint, OneDrive, 기기까지 적용할 것인가? |
+| 적용 모드 | 어떤 시나리오를 감사, 경고, 차단 모드로 시작할 것인가? |
+| 예외 모델 | 임시 예외는 누가 승인하고 어떻게 검토하는가? |
+| 사용자 안내 | 업무상 이유를 사용자에게 설명하는 정책 팁은 무엇인가? |
+| 경보 검토 | DLP 경보를 누가 검토하고 오탐을 조정하는가? |
 
-## Anti-Patterns
+## 피해야 할 방식 {/* #anti-patterns */}
 
-- Starting with broad block policies before audit evidence exists
-- Designing DLP without business data owners
-- Ignoring user education and policy tips
-- Treating false positives as a reason to abandon DLP instead of tuning
-- Separating DLP design from Copilot data protection planning
+- 감사 근거가 쌓이기 전에 넓은 범위의 차단 정책부터 적용하기
+- 업무 부서의 데이터 소유자 없이 DLP 설계하기
+- 사용자 교육과 정책 팁을 소홀히 하기
+- 오탐을 조정하지 않고 DLP를 포기하는 이유로 삼기
+- DLP 설계를 Copilot 데이터 보호 계획과 따로 진행하기
 
-## Delivery Artifacts
+## 산출물 {/* #delivery-artifacts */}
 
-- DLP policy design matrix
-- Sensitive information type mapping
-- Endpoint DLP scenario plan
-- Exception and approval workflow
-- Alert review and tuning runbook
-- Copilot data protection readiness summary
+- DLP 정책 설계 매트릭스
+- 민감한 정보 유형 매핑표
+- Endpoint DLP 시나리오 계획
+- 예외 및 승인 절차
+- 경보 검토와 조정 운영 절차서
+- Copilot 데이터 보호 준비 상태 요약
 
-## Frequently Asked Questions
+## 자주 묻는 질문 {/* #frequently-asked-questions */}
 
-### Should DLP start in block mode?
+### DLP를 차단 모드로 시작해야 하나요? {/* #should-dlp-start-in-block-mode */}
 
-Usually no. Start with simulation mode for priority scenarios, review false positives and user impact, then enable the supported warning or blocking actions.
+대개는 그렇지 않습니다. 우선순위가 높은 시나리오를 시뮬레이션 모드로 시작해 오탐과 사용자 영향을 검토한 뒤, 지원되는 경고 또는 차단 동작을 켭니다.
 
-### How does DLP relate to Copilot?
+### DLP는 Copilot과 어떤 관계가 있나요? {/* #how-does-dlp-relate-to-copilot */}
 
-Copilot can surface content that users already have access to. DLP helps reduce accidental sharing and exfiltration risk, while Purview labels and permission cleanup help define safer data boundaries.
+Copilot은 사용자가 이미 접근할 수 있는 콘텐츠를 찾아 보여 줄 수 있습니다. DLP는 실수로 인한 공유와 외부 유출 위험을 줄이고, Purview 레이블과 권한 정리는 더 안전한 데이터 경계를 정하는 데 도움이 됩니다.
 
-### What makes a DLP policy usable?
+### 실제로 운영할 수 있는 DLP 정책의 조건은 무엇인가요? {/* #what-makes-a-dlp-policy-usable */}
 
-A usable DLP policy has a clear data owner, meaningful condition logic, user coaching text, exception process, alert owner and tuning cadence.
+데이터 소유자가 분명하고, 조건 논리가 업무에 맞으며, 사용자 안내 문구, 예외 절차, 경보 담당자, 정기 조정 주기가 정해져 있어야 합니다.
 
-### What evidence should be captured?
+### 어떤 근거 자료를 남겨야 하나요? {/* #what-evidence-should-be-captured */}
 
-Capture policy scope, test results, false positive review, exception approvals, alert triage records and final enforcement decision.
+정책 범위, 시험 결과, 오탐 검토, 예외 승인, 경보 분류 기록, 최종 적용 결정을 남깁니다.
 
-## Evidence Checklist
+## 근거 자료 체크리스트 {/* #evidence-checklist */}
 
-| Evidence | Purpose |
+| 근거 자료 | 목적 |
 |---|---|
-| Data category map | connect sensitive information types to business data owners |
-| Simulation report | record policy matches and expected impact before enforcement |
-| False positive log | show tuning decisions and threshold changes |
-| Exception register | keep temporary exceptions approved and auditable |
-| User coaching text | explain business reason behind warning or block |
-| Copilot readiness note | connect DLP scope to AI data protection concerns |
+| 데이터 범주 맵 | 민감한 정보 유형과 업무 부서의 데이터 소유자를 연결 |
+| 시뮬레이션 보고서 | 적용 전 정책 일치 결과와 예상 영향을 기록 |
+| 오탐 기록 | 조정 결정과 기준값 변경 내역을 기록 |
+| 예외 대장 | 임시 예외의 승인 여부를 관리하고 감사할 수 있도록 유지 |
+| 사용자 안내 문구 | 경고나 차단의 업무상 이유를 설명 |
+| Copilot 준비 메모 | DLP 범위를 AI 데이터 보호 과제와 연결 |
 
-## Customer Success Pattern
+## 고객 적용 사례 유형 {/* #customer-success-pattern */}
 
-| Industry | Scenario | Pattern |
+| 업종 | 시나리오 | 적용 방식 |
 |---|---|---|
-| Financial Services | Customer data protection | Audit-first rollout, high-confidence block policy and exception workflow |
-| Manufacturing | Intellectual property protection | Endpoint DLP and SharePoint external sharing review |
-| Retail | Personal data control | Policy tips, user education and staged enforcement |
+| 금융 | 고객 데이터 보호 | 감사 우선 배포, 정확도가 높은 조건의 차단 정책, 예외 처리 절차 |
+| 제조 | 지식 재산 보호 | Endpoint DLP와 SharePoint 외부 공유 검토 |
+| 유통 | 개인정보 통제 | 정책 팁, 사용자 교육, 단계적 적용 |
 
-## Lessons Learned
+## 운영에서 얻은 교훈 {/* #lessons-learned */}
 
-Explain the protected data and expected user actions before enforcing a policy. Use pilot results, policy tips and support feedback to adjust the rollout and measure its impact.
+정책을 적용하기 전에 보호 대상 데이터와 사용자가 해야 할 행동을 먼저 설명하세요. 파일럿 결과, 정책 팁, 지원 문의 내용을 바탕으로 배포 방식을 조정하고 효과를 측정합니다.
 
-## References
+## 참고 자료 {/* #references */}
 
-- [Microsoft Purview DLP overview](https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp)
+- [Microsoft Purview DLP 개요](https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp)
 ## 검색 키워드
 
 - Microsoft Purview DLP
@@ -219,13 +219,15 @@ Explain the protected data and expected user actions before enforcing a policy. 
 - Copilot data protection
 - Microsoft 365 데이터 유출 방지
 - DLP 정책 설계
+- 엔드포인트 DLP
+- Copilot 데이터 보호
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
 - [Purview](./purview)
 - [Purview Information Protection](./purview-information-protection)
-- [Data Lifecycle Management](./data-lifecycle)
-- [Copilot Architecture](../architecture/copilot-architecture)
+- [데이터 수명 주기 관리(Data Lifecycle Management)](./data-lifecycle)
+- [Copilot 아키텍처](../architecture/copilot-architecture)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
