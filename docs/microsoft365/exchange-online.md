@@ -556,7 +556,7 @@ Microsoft의 일정 안내(2026-01-29 개정 3.0)에 따르면 **2026년 12월 �
 복합기·스캐너, 업무 시스템의 알림 메일, 오래된 스크립트처럼 사용자 이름과 암호로 `smtp.office365.com`에 접속하는 장치·앱은 12월 말 이후 메일 발송에 실패할 수 있습니다.
 
 - **사용처 찾기:** 메일 발송 계정과 장치 목록을 담당 부서별로 정리하고, 메일 흐름 보고서와 로그인 로그에서 기본 인증으로 SMTP에 접속한 기록을 찾습니다. Microsoft의 일정 안내에는 사용처를 찾는 보고서가 따로 적혀 있지 않습니다.
-- **전환:** 앱은 OAuth로 바꾸고, OAuth를 지원하지 않는 장치는 커넥터를 이용한 직접 전송이나 사내 릴레이 같은 다른 발송 방식을 검토합니다.
+- **전환:** 앱은 OAuth로 바꾸고, OAuth를 지원하지 않는 장치는 커넥터를 이용한 직접 전송이나 사내 릴레이 같은 다른 발송 방식을 검토합니다. 이때 [Reject Direct Send](#reject-direct-send)를 켜거나 켤 예정이라면, 새 발송 경로가 인증된 커넥터로 인식되는지 먼저 시험하세요. 그렇지 않으면 장치가 보낸 메일이 거부될 수 있습니다.
 - **임시 재활성화:** Microsoft는 다시 켤 수 있다고만 밝혔고, 2026년 12월 1일 기준 정확한 설정 절차는 공개하지 않았습니다. 다시 켜는 것은 전환이 끝날 때까지의 임시 조치로만 쓰고, 담당자와 종료 시점을 정해 두세요.
 
 출처: [Updated Exchange Online SMTP AUTH Basic Authentication deprecation timeline](https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835).
@@ -576,7 +576,7 @@ Exchange Online의 EWS(Exchange Web Services)는 **2026년 10월부터 모든 �
 
 ## Reject Direct Send 정식 제공 {/* #reject-direct-send */}
 
-2026년 11월 16일부터 Exchange Online 전 세계 테넌트에서 **Reject Direct Send가 정식 제공**됩니다. GCC High·DoD 환경에서는 아직 사용할 수 없습니다. 이 설정을 켜면 조직의 도메인을 보낸 사람(봉투 발신자, P1 MAIL FROM)으로 쓰면서 인증된 경로를 거치지 않은 메일을 거부합니다. 하위 도메인은 `MatchSubDomains`가 True일 때 함께 적용됩니다.
+Microsoft는 2026년 11월 16일 Exchange Online 전 세계 테넌트에 **Reject Direct Send를 정식 제공**한다고 발표했습니다. GCC High·DoD 환경에서는 아직 사용할 수 없습니다. 이 설정을 켜면 조직의 도메인을 보낸 사람(봉투 발신자, P1 MAIL FROM)으로 쓰면서 인증된 경로를 거치지 않은 메일을 거부합니다. 하위 도메인은 `MatchSubDomains`가 True일 때 함께 적용됩니다.
 
 - **기본값:** 새 테넌트에서는 기본으로 켜지고 끌 수 없습니다. 기존 테넌트에서는 기본으로 꺼져 있어 관리자가 직접 켜야 합니다.
 - **켜기 전에:** 복합기, 외부 발송 서비스, 업무 시스템처럼 조직 도메인으로 직접 메일을 보내는 정상 발송원을 찾습니다. `Reports > Mail flow > Change Optics Report`에서 Direct Send 수신 사례를 볼 수 있고, SPF 레코드에 등록된 발송원도 출발점이 됩니다.
