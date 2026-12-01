@@ -1944,6 +1944,14 @@ body.kc-diagram-modal-open {
     overflow-x: hidden;
   }
 
+  /* hidden on html+body (height:100%) turns body into an 844px scroll container,
+     so browsers cannot scroll to a direct-loaded #fragment. clip hides the same
+     horizontal overflow without creating a scroll container. */
+  html,
+  body {
+    overflow-x: clip;
+  }
+
   .theme-doc-markdown table {
     display: block;
     width: 100%;
