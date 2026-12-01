@@ -1,7 +1,7 @@
 ---
 id: zero-trust-framework
 title: "Zero Trust 참조 아키텍처"
-description: "Zero Trust Reference Architecture - It is an enterprise security architecture based on continuous verification, least privilege access, device trust,..."
+description: "Microsoft 클라우드에서 Zero Trust를 설계할 때 필요한 ID, 기기, 접근 제어, 데이터 보호, 위협 방어 통제와 단계별 도입 순서, 위험 관리 항목을 정리했습니다."
 sidebar_label: "Zero Trust"
 toc_max_heading_level: 2
 ---
@@ -17,75 +17,75 @@ toc_max_heading_level: 2
   ]}
 />
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Zero Trust is not a single product implementation.
+Zero Trust는 제품 하나를 설치해서 끝나는 작업이 아닙니다.
 
-It is an enterprise security architecture based on continuous verification, least privilege access, device trust, data protection and security monitoring.
+지속적인 검증, 최소 권한 접근, 기기 신뢰, 데이터 보호와 보안 모니터링을 바탕으로 한 전사 보안 아키텍처입니다.
 
-For Microsoft cloud environments, Zero Trust should be designed across Microsoft Entra ID, Conditional Access, Intune, Defender, Purview and Microsoft 365 workloads.
+Microsoft 클라우드 환경에서는 Microsoft Entra ID, Conditional Access, Intune, Defender, Purview와 Microsoft 365 워크로드 전반에 걸쳐 Zero Trust를 설계해야 합니다.
 
-<section className="kc-topic-hero" aria-label="Zero Trust hero">
+<section className="kc-topic-hero" aria-label="Zero Trust 소개">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Zero Trust Reference Architecture</span>
-    <h2>Verify access, protect data and operate response continuously</h2>
-    <div className="kc-topic-hero__lede">Zero Trust becomes practical when identity, device trust, Conditional Access, Defender, Purview, Microsoft 365 workloads and operations evidence are designed together.</div>
-    <div className="kc-hero-signal-row" aria-label="Zero Trust signals">
-      <span>Verify</span>
-      <span>Limit</span>
-      <span>Protect</span>
-      <span>Respond</span>
+    <span className="kc-topic-hero__eyebrow">Zero Trust 참조 아키텍처</span>
+    <h2>접근을 검증하고 데이터를 보호하며 대응을 지속적으로 운영하기</h2>
+    <div className="kc-topic-hero__lede">ID, 기기 신뢰, Conditional Access, Defender, Purview, Microsoft 365 워크로드와 운영 증적을 함께 설계해야 Zero Trust를 실제로 운영할 수 있습니다.</div>
+    <div className="kc-hero-signal-row" aria-label="Zero Trust 핵심 단계">
+      <span>검증</span>
+      <span>제한</span>
+      <span>보호</span>
+      <span>대응</span>
     </div>
   </div>
-  <div className="kc-factory-panel" aria-label="Zero Trust operating model">
+  <div className="kc-factory-panel" aria-label="Zero Trust 운영 모델">
     <div className="kc-factory-panel__header">
-      <span>Security Control Plane</span>
-      <strong>Identity to operations evidence</strong>
+      <span>보안 컨트롤 플레인</span>
+      <strong>ID에서 운영 증적까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#identity-security" className="kc-factory-card">
         <small>01</small>
-        <strong>Identity</strong>
-        <span>Enforce MFA, Conditional Access, privileged access and guest lifecycle controls.</span>
+        <strong>ID</strong>
+        <span>MFA, Conditional Access, 권한 있는 접근과 게스트 수명 주기 통제를 적용합니다.</span>
       </a>
       <a href="#device-trust" className="kc-factory-card">
         <small>02</small>
-        <strong>Device</strong>
-        <span>Use Intune compliance, security baseline and Defender for Endpoint signals.</span>
+        <strong>기기</strong>
+        <span>Intune 규정 준수, 보안 기준선과 Defender for Endpoint 신호를 활용합니다.</span>
       </a>
       <a href="#data-protection" className="kc-factory-card">
         <small>03</small>
-        <strong>Data</strong>
-        <span>Classify, label, retain and protect information with Microsoft Purview.</span>
+        <strong>데이터</strong>
+        <span>Microsoft Purview로 정보를 분류하고 레이블을 붙이고 보존하며 보호합니다.</span>
       </a>
       <a href="#threat-protection" className="kc-factory-card">
         <small>04</small>
-        <strong>Operate</strong>
-        <span>Correlate incidents, tune alerts, define response process and review evidence.</span>
+        <strong>운영</strong>
+        <span>인시던트를 연관 분석하고, 경보를 조정하고, 대응 절차를 정하고, 증적을 검토합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Zero Trust rule</strong>
-      <span>Do not treat Zero Trust as a product rollout. Treat it as a phased control and evidence operating model.</span>
+      <strong>Zero Trust 원칙</strong>
+      <span>Zero Trust는 제품 배포 일정으로 관리하지 말고, 통제와 증적을 단계적으로 갖추는 운영 모델로 관리하세요.</span>
     </div>
   </div>
 </section>
 
 ---
 
-## Zero Trust Principles
+## Zero Trust 원칙 {/* #zero-trust-principles */}
 
-| Principle | Description |
+| 원칙 | 설명 |
 |---|---|
-| Verify Explicitly | Always authenticate and authorize based on available signals |
-| Use Least Privilege | Limit user and administrator access to the minimum required |
-| Assume Compromise (formerly Assume Breach) | Design detection, response, containment and recovery capabilities |
+| 명시적으로 검증(Verify Explicitly) | 사용 가능한 신호를 바탕으로 항상 인증하고 권한을 부여합니다 |
+| 최소 권한 사용(Use Least Privilege) | 사용자와 관리자의 접근을 필요한 최소한으로 제한합니다 |
+| 침해 가정(Assume Compromise, 이전 명칭 Assume Breach) | 탐지, 대응, 격리와 복구 능력을 설계합니다 |
 
 ---
 
-Microsoft’s [current Zero Trust principles](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview#zero-trust-principles) use **Assume compromise**, previously called **Assume breach**. The principle includes limiting impact and preparing detection, response and recovery.
+Microsoft의 [현재 Zero Trust 원칙](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview#zero-trust-principles)은 이전에 **Assume breach**라고 부르던 원칙을 **Assume compromise**로 표기합니다. 이 원칙에는 영향 범위를 줄이고 탐지, 대응, 복구를 준비하는 일이 포함됩니다.
 
-## Reference Architecture
+## 참조 아키텍처 {/* #reference-architecture */}
 
 <ArchitectureFigure
   id="zero-trust-reference-architecture"
@@ -102,274 +102,274 @@ Microsoft’s [current Zero Trust principles](https://learn.microsoft.com/en-us/
 
 ---
 
-## Architecture Domains
+## 아키텍처 영역 {/* #architecture-domains */}
 
-| Domain | Microsoft Capability | Purpose |
+| 영역 | Microsoft 기능 | 목적 |
 |---|---|---|
-| Identity | Microsoft Entra ID | Authentication and authorization |
-| Access | Conditional Access | Risk-based access control |
-| Endpoint | Microsoft Intune | Device compliance and management |
-| Threat Protection | Microsoft Defender | Detection and response |
-| Data Protection | Microsoft Purview | Classification, DLP and compliance |
-| Collaboration | Microsoft 365 | Secure productivity platform |
-| Operations | Defender XDR / Sentinel | Monitoring and response |
+| ID | Microsoft Entra ID | 인증과 권한 부여 |
+| 접근 | Conditional Access | 위험 기반 접근 제어 |
+| 엔드포인트 | Microsoft Intune | 기기 규정 준수와 관리 |
+| 위협 방어 | Microsoft Defender | 탐지와 대응 |
+| 데이터 보호 | Microsoft Purview | 분류, DLP와 규정 준수 |
+| 협업 | Microsoft 365 | 안전한 업무 플랫폼 |
+| 운영 | Defender XDR / Sentinel | 모니터링과 대응 |
 
 ---
 
-## Identity Security
+## ID 보안 {/* #identity-security */}
 
-### Objectives
+### 목표 {/* #objectives */}
 
-- Enforce strong authentication
-- Reduce identity attack surface
-- Protect privileged access
-- Govern external identities
-- Detect risky sign-ins
+- 강력한 인증 적용
+- ID 공격 표면 축소
+- 권한 있는 접근 보호
+- 외부 ID 관리
+- 위험한 로그인 탐지
 
-### Recommended Controls
+### 권장 통제 {/* #recommended-controls */}
 
-| Control | Recommendation |
+| 통제 | 권장 사항 |
 |---|---|
 | MFA | 일반 사용자 MFA 적용 및 긴급 계정 별도 보호 |
-| Conditional Access | Apply risk-based policies |
-| PIM | Use just-in-time privileged access |
-| Legacy Authentication | Block legacy authentication |
-| Guest Access | Apply lifecycle and access review |
+| Conditional Access | 위험 기반 정책 적용 |
+| PIM | 필요할 때만 부여하는(Just-In-Time) 권한 있는 접근 사용 |
+| 레거시 인증 | 레거시 인증 차단 |
+| 게스트 접근 | 수명 주기 관리와 액세스 검토 적용 |
 
 ---
 
-## Device Trust
+## 기기 신뢰 {/* #device-trust */}
 
-### Objectives
+### 목표 {/* #objectives-1 */}
 
-- Allow access based on device health
-- Enforce compliance policies
-- Protect corporate data on endpoints
-- Reduce unmanaged device exposure
+- 기기 상태에 따라 접근 허용
+- 규정 준수 정책 적용
+- 엔드포인트의 회사 데이터 보호
+- 관리되지 않는 기기의 노출 감소
 
-### Recommended Controls
+### 권장 통제 {/* #recommended-controls-1 */}
 
-| Control | Recommendation |
+| 통제 | 권장 사항 |
 |---|---|
-| Intune Enrollment | Enroll corporate devices |
-| Compliance Policy | Evaluate device configuration and report compliance status |
-| Conditional Access | Require compliant devices for selected sensitive resources |
-| Configuration Profile | Apply security baseline |
-| Endpoint Protection | Deploy Defender for Endpoint |
-| Mobile Access | Apply app protection where needed |
+| Intune 등록 | 회사 기기 등록 |
+| 규정 준수 정책 | 기기 구성을 평가하고 규정 준수 상태 보고 |
+| Conditional Access | 선택한 민감 리소스에 규정 준수 기기 요구 |
+| 구성 프로필 | 보안 기준선 적용 |
+| 엔드포인트 보호 | Defender for Endpoint 배포 |
+| 모바일 접근 | 필요한 곳에 앱 보호 적용 |
 
 Intune 규정 준수 정책은 기기 상태를 평가합니다. 해당 상태로 업무 리소스 접근을 제한하려면 조건부 액세스 정책을 연결해야 합니다. 이 구성에서는 규정 준수 정책이 할당되지 않은 기기를 **Not compliant**로 처리하도록 설정도 확인하세요. [규정 준수 정책과 조건부 액세스](https://learn.microsoft.com/en-us/intune/device-security/compliance/overview)를 참고합니다.
 
 ---
 
-## Access Control
+## 접근 제어 {/* #access-control */}
 
-### Conditional Access Strategy
+### Conditional Access 전략 {/* #conditional-access-strategy */}
 
-Conditional Access should evaluate:
+Conditional Access에서 평가할 항목:
 
-- User identity
-- Device compliance
-- Location
-- Application
-- Sign-in risk
-- User risk
-- Session control
+- 사용자 ID
+- 기기 규정 준수
+- 위치
+- 애플리케이션
+- 로그인 위험
+- 사용자 위험
+- 세션 제어
 
-### Policy Baseline
+### 정책 기준선 {/* #policy-baseline */}
 
-This table is a proposed deployment baseline. Confirm licensing, app dependencies and emergency-access exclusions before enforcement; risk-based policies require the applicable Identity Protection entitlement. Start with report-only evaluation and pilot users.
+아래 표는 배포 기준선 제안입니다. 적용 전에 라이선스, 앱 의존성과 긴급 액세스 계정 제외를 확인하세요. 위험 기반 정책에는 해당하는 Identity Protection 사용 권한이 필요합니다. 보고 전용(report-only) 평가와 파일럿 사용자부터 시작하세요.
 
-| Policy | Recommendation |
+| 정책 | 권장 사항 |
 |---|---|
-| Block Legacy Authentication | Prioritize after identifying and migrating dependent clients |
-| Require MFA for Admins | Prioritize; handle emergency access separately |
-| Require MFA for All Users | Recommended |
-| Require Compliant Device | Recommended for sensitive apps |
-| Block High-Risk Sign-ins | Recommended |
-| Session Control | Apply for unmanaged devices |
+| Block Legacy Authentication | 의존하는 클라이언트를 찾아 전환한 뒤 우선 적용 |
+| Require MFA for Admins | 우선 적용, 긴급 액세스는 별도로 처리 |
+| Require MFA for All Users | 권장 |
+| Require Compliant Device | 민감한 앱에 권장 |
+| Block High-Risk Sign-ins | 권장 |
+| Session Control | 관리되지 않는 기기에 적용 |
 
 ---
 
-## Data Protection
+## 데이터 보호 {/* #data-protection */}
 
-### Objectives
+### 목표 {/* #objectives-2 */}
 
-- Classify sensitive information
-- Prevent data leakage
-- Control external sharing
-- Support compliance requirements
-- Protect information across Microsoft 365
+- 민감한 정보 분류
+- 데이터 유출 방지
+- 외부 공유 통제
+- 규정 준수 요구 사항 지원
+- Microsoft 365 전반의 정보 보호
 
-### Recommended Controls
+### 권장 통제 {/* #recommended-controls-2 */}
 
-| Control | Recommendation |
+| 통제 | 권장 사항 |
 |---|---|
-| Sensitivity Labels | Define label taxonomy |
-| DLP | Apply policies for sensitive data |
-| Retention | Align with legal and business requirements |
-| External Sharing | Restrict by sensitivity |
-| Audit | Ensure audit visibility |
+| 민감도 레이블 | 레이블 체계 정의 |
+| DLP | 민감한 데이터에 정책 적용 |
+| 보존 | 법적·업무 요구 사항에 맞춤 |
+| 외부 공유 | 민감도에 따라 제한 |
+| 감사 | 감사 기록을 확인할 수 있게 구성 |
 
 ---
 
-## Threat Protection
+## 위협 방어 {/* #threat-protection */}
 
-### Objectives
+### 목표 {/* #objectives-3 */}
 
-- Detect threats across email, endpoint, identity and cloud apps
-- Correlate security incidents
-- Support security operations
-- Reduce response time
+- 메일, 엔드포인트, ID와 클라우드 앱 전반의 위협 탐지
+- 보안 인시던트 연관 분석
+- 보안 운영 지원
+- 대응 시간 단축
 
-### Recommended Controls
+### 권장 통제 {/* #recommended-controls-3 */}
 
-| Area | Recommendation |
+| 영역 | 권장 사항 |
 |---|---|
-| Email | Defender for Office 365 |
-| Endpoint | Defender for Endpoint |
-| Identity | Entra ID risk signals |
-| XDR | Defender XDR incident correlation |
-| SIEM | Microsoft Sentinel where required |
+| 메일 | Defender for Office 365 |
+| 엔드포인트 | Defender for Endpoint |
+| ID | Entra ID 위험 신호 |
+| XDR | Defender XDR 인시던트 연관 분석 |
+| SIEM | 필요한 경우 Microsoft Sentinel |
 
 ---
 
-## Zero Trust Maturity Model
+## Zero Trust 성숙도 모델 {/* #zero-trust-maturity-model */}
 
-The five levels below are a planning example for this guide, not a Microsoft certification or official scoring scale.
+아래 5단계는 이 가이드에서 계획 수립용으로 든 예이며, Microsoft 인증이나 공식 평가 척도가 아닙니다.
 
-| Level | Description |
+| 단계 | 설명 |
 |---|---|
-| Level 1 | Basic identity and MFA controls |
-| Level 2 | Conditional Access and device compliance |
-| Level 3 | Defender and Purview integrated controls |
-| Level 4 | XDR, automation and risk-based operations |
-| Level 5 | Continuous optimization and governance |
+| 1단계 | 기본 ID와 MFA 통제 |
+| 2단계 | Conditional Access와 기기 규정 준수 |
+| 3단계 | Defender와 Purview 통합 통제 |
+| 4단계 | XDR, 자동화와 위험 기반 운영 |
+| 5단계 | 지속적인 최적화와 관리 |
 
 ---
 
-## Implementation Roadmap
+## 도입 로드맵 {/* #implementation-roadmap */}
 
-<div className="kc-journey-map" aria-label="Zero Trust implementation roadmap">
+<div className="kc-journey-map" aria-label="Zero Trust 도입 로드맵">
   <div className="kc-journey-map__header">
-    <span>Implementation Roadmap</span>
-    <strong>Phase controls by dependency, risk and adoption impact</strong>
+    <span>도입 로드맵</span>
+    <strong>의존성, 위험과 사용자 영향에 따라 통제를 단계별로 적용합니다</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Identity foundation</strong>
-      <span>MFA, legacy authentication review, Conditional Access baseline and privileged access.</span>
+      <strong>ID 기반</strong>
+      <span>MFA, 레거시 인증 검토, Conditional Access 기준선과 권한 있는 접근.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Device trust</strong>
-      <span>Enrollment strategy, compliance policy, platform baseline and endpoint protection.</span>
+      <strong>기기 신뢰</strong>
+      <span>등록 전략, 규정 준수 정책, 플랫폼 기준선과 엔드포인트 보호.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Data protection</strong>
-      <span>Sensitivity labels, DLP priority policy, retention and external sharing control.</span>
+      <strong>데이터 보호</strong>
+      <span>민감도 레이블, 우선순위 DLP 정책, 보존과 외부 공유 통제.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Threat protection</strong>
-      <span>Defender review, XDR incident process, alert tuning and response ownership.</span>
+      <strong>위협 방어</strong>
+      <span>Defender 검토, XDR 인시던트 절차, 경보 조정과 대응 책임자 지정.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Governance</strong>
-      <span>Operating model, exception register, metrics, evidence pack and executive review.</span>
+      <strong>관리 체계</strong>
+      <span>운영 모델, 예외 대장, 지표, 증적 자료와 경영진 검토.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## Risk Register
+## 위험 관리 대장 {/* #risk-register */}
 
-| Risk | Impact | Mitigation |
+| 위험 | 영향 | 대응 |
 |---|---|---|
-| MFA not fully enforced | Account compromise risk | Apply staged MFA rollout |
-| Legacy authentication enabled | Credential attack exposure | Block legacy authentication |
-| Unmanaged devices allowed | Data leakage risk | Require compliant devices |
-| Excessive SharePoint sharing | Oversharing exposure | Review external sharing and permissions |
-| DLP not configured | Sensitive data leakage | Deploy priority DLP policies |
-| No incident process | Slow response | Define security operations model |
+| MFA 미적용 사용자 존재 | 계정 탈취 위험 | MFA 단계적 적용 |
+| 레거시 인증 허용 | 자격 증명 공격 노출 | 레거시 인증 차단 |
+| 관리되지 않는 기기 허용 | 데이터 유출 위험 | 규정 준수 기기 요구 |
+| 과도한 SharePoint 공유 | 과잉 공유 노출 | 외부 공유와 권한 검토 |
+| DLP 미구성 | 민감한 데이터 유출 | 우선순위 DLP 정책 배포 |
+| 인시던트 절차 부재 | 대응 지연 | 보안 운영 모델 정의 |
 
 ---
 
-## Executive Decision Points
+## 경영진 결정 사항 {/* #executive-decision-points */}
 
-Before implementing Zero Trust, leadership should confirm:
+Zero Trust를 도입하기 전에 경영진이 확정해야 할 사항:
 
-- Target security maturity level
-- Required compliance controls
-- Device management scope
-- External sharing risk tolerance
-- Security monitoring model
-- Required licensing model
-- Phased implementation timeline
-
----
-
-## Recommended Deliverables
-
-Zero Trust engagement should produce:
-
-- Current State Security Assessment
-- Zero Trust Gap Analysis
-- Conditional Access Design
-- Intune Compliance Baseline
-- Defender Deployment Plan
-- Purview and DLP Design
-- Risk Register
-- Executive Roadmap
+- 목표 보안 성숙도 단계
+- 필요한 규정 준수 통제
+- 기기 관리 범위
+- 외부 공유 위험 허용 수준
+- 보안 모니터링 모델
+- 필요한 라이선스 모델
+- 단계별 도입 일정
 
 ---
 
-## Frequently Asked Questions
+## 권장 산출물 {/* #recommended-deliverables */}
 
-### What is the practical starting point for Zero Trust?
+Zero Trust 프로젝트에서 만들어야 할 산출물:
 
-Start with identity and device trust. MFA, legacy authentication blocking, Conditional Access, privileged access and device compliance create the foundation for the rest of the program.
+- 현재 보안 상태 평가
+- Zero Trust 격차 분석
+- Conditional Access 설계
+- Intune 규정 준수 기준선
+- Defender 배포 계획
+- Purview와 DLP 설계
+- 위험 관리 대장
+- 경영진 보고용 로드맵
 
-### Is Zero Trust a single project?
+---
 
-No. Zero Trust is an operating model. It should be implemented in phases across identity, endpoint, data, threat protection, application access and governance.
+## 자주 묻는 질문 {/* #frequently-asked-questions */}
 
-### How does Zero Trust support Copilot and AI adoption?
+### Zero Trust는 실제로 어디서부터 시작해야 하나요? {/* #what-is-the-practical-starting-point-for-zero-trust */}
 
-Microsoft 365 Copilot respects the current user’s permissions when accessing organizational data. Individual agents also require review of their authentication, connected resources and permissions; they do not all inherit the same Microsoft 365 access boundary. Copilot Studio supports unauthenticated agents as well as authenticated configurations. See [Copilot data access](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy) and [agent authentication options](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configuration-end-user-authentication).
+ID와 기기 신뢰부터 시작하세요. MFA, 레거시 인증 차단, Conditional Access, 권한 있는 접근과 기기 규정 준수가 나머지 작업의 기반이 됩니다.
 
-### What should executives approve?
+### Zero Trust는 한 번의 프로젝트로 끝나나요? {/* #is-zero-trust-a-single-project */}
 
-Executives should approve target maturity, risk tolerance, device scope, external sharing posture, monitoring model, licensing assumptions and phased roadmap.
+아닙니다. Zero Trust는 운영 모델입니다. ID, 엔드포인트, 데이터, 위협 방어, 애플리케이션 접근과 관리 체계에 걸쳐 단계적으로 도입해야 합니다.
 
-## Evidence Checklist
+### Zero Trust는 Copilot과 AI 도입에 어떻게 도움이 되나요? {/* #how-does-zero-trust-support-copilot-and-ai-adoption */}
 
-| Evidence | Purpose |
+Microsoft 365 Copilot은 조직 데이터에 접근할 때 현재 사용자의 권한을 따릅니다. 개별 에이전트는 인증 방식, 연결된 리소스와 권한을 따로 검토해야 합니다. 모든 에이전트가 같은 Microsoft 365 접근 범위를 물려받지는 않습니다. Copilot Studio는 인증을 구성한 에이전트뿐 아니라 인증 없는 에이전트도 지원합니다. [Copilot 데이터 접근](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy)과 [에이전트 인증 옵션](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configuration-end-user-authentication)을 참고하세요.
+
+### 경영진은 무엇을 승인해야 하나요? {/* #what-should-executives-approve */}
+
+경영진은 목표 성숙도, 위험 허용 수준, 기기 관리 범위, 외부 공유 방침, 모니터링 모델, 라이선스 전제와 단계별 로드맵을 승인해야 합니다.
+
+## 증적 점검표 {/* #evidence-checklist */}
+
+| 증적 | 목적 |
 |---|---|
-| Current-state assessment | establish identity, endpoint, data and threat baseline |
-| Zero Trust gap analysis | explain priority gaps and business risk |
-| Roadmap | sequence implementation by impact, dependency and adoption risk |
-| Control owner map | assign accountable owners for each control layer |
-| Risk register | track implementation, exception and operational risks |
-| Executive decision log | preserve leadership decisions and accepted risk |
+| 현재 상태 평가 | ID, 엔드포인트, 데이터와 위협 방어의 기준 상태 파악 |
+| Zero Trust 격차 분석 | 우선 해결할 격차와 업무 위험 설명 |
+| 로드맵 | 영향, 의존성과 사용자 영향 위험에 따라 도입 순서 결정 |
+| 통제 책임자 표 | 통제 계층마다 책임자 지정 |
+| 위험 관리 대장 | 도입, 예외와 운영 위험 추적 |
+| 경영진 결정 기록 | 경영진의 결정과 수용한 위험 보존 |
 
 ---
 
 긴급 액세스 계정은 일반 사용자의 차단·제한 조건부 액세스 정책에서 제외합니다. MFA를 없애는 대신 평소 관리자와 다른 피싱 방지 인증 수단을 준비하고 로그인 경보와 정기 접속 시험을 운영하세요. [Microsoft 긴급 액세스 계정 지침](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)을 따릅니다.
 
-## References
+## 참고 자료 {/* #references */}
 
-- [Microsoft Zero Trust guidance](https://learn.microsoft.com/en-us/security/zero-trust/)
+- [Microsoft Zero Trust 가이드](https://learn.microsoft.com/en-us/security/zero-trust/)
 - [Microsoft Entra Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview)
-- Microsoft Zero Trust Guidance
-- Microsoft Entra Documentation
-- Microsoft Intune Documentation
-- Microsoft Defender Documentation
-- Microsoft Purview Documentation
+- Microsoft Zero Trust 가이드
+- Microsoft Entra 문서
+- Microsoft Intune 문서
+- Microsoft Defender 문서
+- Microsoft Purview 문서
 ## 검색 키워드
 
 - Microsoft security architecture
@@ -379,6 +379,8 @@ Executives should approve target maturity, risk tolerance, device scope, externa
 - Conditional Access
 - Microsoft 365 보안
 - 보안 아키텍처
+- 제로 트러스트
+- 조건부 액세스
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

@@ -2,63 +2,63 @@
 id: case-study-retail-m365-security-policy
 title: "유통 기업 Microsoft 365 보안 정책 현대화 사례"
 sidebar_label: "유통 M365 보안 정책 사례"
-description: Anonymized retail Microsoft 365 security policy modernization case study covering Entra ID, Conditional Access, Intune, Defender, Purview, Power Platform and collaboration governance.
+description: 유통 기업의 Microsoft 365 보안 정책 현대화 사례를 익명으로 정리했습니다. Entra ID, Conditional Access, Intune, Defender, Purview, Power Platform과 협업 거버넌스를 다룹니다.
 ---
 
 # 유통 기업 Microsoft 365 보안 정책 현대화 사례
 
-<section aria-label="Retail Microsoft 365 security policy case study landing" className="kc-topic-hero">
+<section aria-label="유통 Microsoft 365 보안 정책 사례 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Anonymized Customer Success Pattern</span>
-    <h2>Retail Microsoft 365 security policy modernization without exposing customer identity</h2>
-    <p>This reference summarizes a retail-industry Microsoft 365 security and policy modernization pattern across identity, access, collaboration, endpoint, data protection and Power Platform governance. Customer names, domains, user counts and commercial details are intentionally excluded.</p>
-    <div aria-label="Retail case study actions" className="kc-topic-hero__actions">
-      <a href="/knowledge/search/microsoft-365-security" className="kc-topic-button kc-topic-button--primary">Security Landing</a>
-      <a href="/knowledge/projects/customer-success-reference-patterns" className="kc-topic-button">Reference Patterns</a>
-      <a href="/knowledge/contact" className="kc-topic-button">Request Sanitized Assets</a>
+    <span className="kc-topic-hero__eyebrow">익명 고객 사례 패턴</span>
+    <h2>고객 정보를 공개하지 않고 정리한 유통 기업 Microsoft 365 보안 정책 현대화</h2>
+    <p>유통 업종에서 ID, 접근, 협업, 엔드포인트, 데이터 보호, Power Platform 거버넌스 전반의 Microsoft 365 보안·정책을 현대화한 패턴을 요약합니다. 고객명, 도메인, 사용자 수, 계약 관련 세부 정보는 의도적으로 제외했습니다.</p>
+    <div aria-label="유통 사례 바로가기" className="kc-topic-hero__actions">
+      <a href="/knowledge/search/microsoft-365-security" className="kc-topic-button kc-topic-button--primary">보안 안내 페이지</a>
+      <a href="/knowledge/projects/customer-success-reference-patterns" className="kc-topic-button">참조 패턴</a>
+      <a href="/knowledge/contact" className="kc-topic-button">비식별 자료 요청</a>
     </div>
   </div>
-  <div aria-label="Retail M365 security case snapshot" className="kc-factory-panel">
+  <div aria-label="유통 M365 보안 사례 요약" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Reference Snapshot</span>
-      <strong>Public safe</strong>
+      <span>사례 요약</span>
+      <strong>공개 가능 범위</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#business-challenge" className="kc-factory-card">
         <small>01</small>
-        <strong>Challenge</strong>
-        <span>Security, collaboration, endpoint and data policies needed integrated review.</span>
+        <strong>과제</strong>
+        <span>보안, 협업, 엔드포인트, 데이터 정책을 함께 검토해야 했습니다.</span>
       </a>
       <a href="#consulting-scope" className="kc-factory-card">
         <small>02</small>
-        <strong>Scope</strong>
-        <span>License capability, current-state evidence, backlog and prerequisite roadmap.</span>
+        <strong>범위</strong>
+        <span>라이선스 기능, 현재 상태 근거, 개선 백로그, 선행 조건 로드맵.</span>
       </a>
       <a href="#delivery-pattern" className="kc-factory-card">
         <small>03</small>
-        <strong>Delivery</strong>
-        <span>Assess, analyze, prioritize, guide and hand over with owner and validation criteria.</span>
+        <strong>수행</strong>
+        <span>점검, 분석, 우선순위 결정, 가이드, 인계를 담당자와 검증 기준과 함께 진행합니다.</span>
       </a>
       <a href="#requestable-assets" className="kc-factory-card">
         <small>04</small>
-        <strong>Assets</strong>
-        <span>Security assessment, policy backlog, endpoint checklist and executive summary.</span>
+        <strong>자료</strong>
+        <span>보안 점검서, 정책 백로그, 엔드포인트 체크리스트, 경영진 요약.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>No customer-specific details are published</strong>
-      <span>The page exposes reusable consulting patterns only. Customer names, domains, user counts, internal files, architecture details and commercial terms are removed.</span>
+      <strong>고객별 세부 정보는 공개하지 않습니다</strong>
+      <span>이 페이지에는 재사용 가능한 컨설팅 패턴만 담았습니다. 고객명, 도메인, 사용자 수, 내부 파일, 아키텍처 세부 내용, 계약 조건은 제거했습니다.</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-A retail enterprise needed to review Microsoft 365 security and policy configuration across identity, access, collaboration, endpoint, data protection and Power Platform governance.
+한 유통 기업은 ID, 접근, 협업, 엔드포인트, 데이터 보호, Power Platform 거버넌스 전반에서 Microsoft 365 보안·정책 설정을 검토해야 했습니다.
 
-The engagement converted Microsoft 365 license capabilities and current-state findings into a practical security improvement backlog, prerequisite roadmap and implementation guidance.
+이 프로젝트에서는 Microsoft 365 라이선스 기능과 현재 상태 점검 결과를 실행 가능한 보안 개선 백로그, 선행 조건 로드맵, 구현 가이드로 정리했습니다.
 
-## Korean Summary
+## 한국어 요약 {/* #korean-summary */}
 
 유통 업종 고객은 Microsoft 365 환경에서 ID, 접근 권한, 협업, 엔드포인트, 데이터 보호, Power Platform 정책을 통합적으로 점검해야 했습니다.
 
@@ -66,338 +66,338 @@ The engagement converted Microsoft 365 license capabilities and current-state fi
 
 공개 사례에는 고객명, 실제 사용자 수, 도메인, 내부 부서명, 기존 솔루션명, 세부 일정, 내부 파일명은 포함하지 않습니다.
 
-## Business Challenge
+## 비즈니스 과제 {/* #business-challenge */}
 
-<div aria-label="Retail M365 security business challenge" className="kc-platform-fit">
+<div aria-label="유통 M365 보안 비즈니스 과제" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-    <small>Security posture</small>
-    <strong>Microsoft 365 security review</strong>
-    <span>Identify available, enabled and underused security capabilities across the tenant.</span>
+    <small>보안 상태</small>
+    <strong>Microsoft 365 보안 점검</strong>
+    <span>테넌트 전반에서 사용할 수 있는 기능, 켜져 있는 기능, 충분히 활용하지 않는 보안 기능을 파악합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Identity</small>
-    <strong>Identity and access governance</strong>
-    <span>Review admin roles, guest access, authentication and Conditional Access direction.</span>
+    <small>ID</small>
+    <strong>ID 및 접근 거버넌스</strong>
+    <span>관리자 역할, 게스트 접근, 인증 방식, Conditional Access 방향을 검토합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Collaboration</small>
-    <strong>Collaboration data protection</strong>
-    <span>Review SharePoint, OneDrive, Teams and Exchange policy posture.</span>
+    <small>협업</small>
+    <strong>협업 데이터 보호</strong>
+    <span>SharePoint, OneDrive, Teams, Exchange 정책 상태를 검토합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Endpoint</small>
-    <strong>Device governance prerequisites</strong>
-    <span>Define device classification, Intune enrollment and security policy rollout prerequisites.</span>
+    <small>엔드포인트</small>
+    <strong>기기 거버넌스 선행 조건</strong>
+    <span>기기 분류, Intune 등록, 보안 정책 배포의 선행 조건을 정합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Purview</small>
-    <strong>Document protection direction</strong>
-    <span>Evaluate Purview Information Protection, sensitivity labels and DLP adoption path.</span>
+    <strong>문서 보호 방향</strong>
+    <span>Purview Information Protection, 민감도 레이블, DLP 도입 경로를 평가합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Power Platform</small>
-    <strong>Low-code governance</strong>
-    <span>Review environment policy, connector control, DLP policy and lifecycle management.</span>
+    <strong>로우코드 거버넌스</strong>
+    <span>환경 정책, 커넥터 통제, DLP 정책, 수명 주기 관리를 검토합니다.</span>
   </div>
 </div>
 
 Power Platform 데이터 정책은 앱·흐름·에이전트의 커넥터 사용을 관리합니다. 문서의 민감도 레이블이나 내용에 적용하는 Purview DLP와는 설정 위치와 적용 범위가 다릅니다. [Power Platform 데이터 정책](https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention)에서 커넥터 유형별 지원 조건을 확인하세요.
 
-## Consulting Scope
+## 컨설팅 범위 {/* #consulting-scope */}
 
-<div aria-label="Retail M365 security consulting scope" className="kc-operating-model">
+<div aria-label="유통 M365 보안 컨설팅 범위" className="kc-operating-model">
   <div className="kc-operating-stage">
-    <small>License</small>
-    <strong>Capability review</strong>
-    <span>Map Microsoft 365 license families to usable security and management capabilities.</span>
+    <small>라이선스</small>
+    <strong>기능 검토</strong>
+    <span>Microsoft 365 라이선스 제품군별로 실제 사용할 수 있는 보안·관리 기능을 정리합니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Assessment</small>
-    <strong>Current-state review</strong>
-    <span>Review identity, mail, collaboration, endpoint, data protection and Power Platform policy posture.</span>
+    <small>점검</small>
+    <strong>현재 상태 검토</strong>
+    <span>ID, 메일, 협업, 엔드포인트, 데이터 보호, Power Platform 정책 상태를 검토합니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Backlog</small>
-    <strong>Improvement backlog</strong>
-    <span>Define improvement items by priority, prerequisite and execution owner model.</span>
+    <small>백로그</small>
+    <strong>개선 백로그</strong>
+    <span>개선 항목을 우선순위, 선행 조건, 실행 담당 모델별로 정의합니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Roadmap</small>
-    <strong>Implementation guidance</strong>
-    <span>Stage policy configuration, validation, operational handover and change-management impacts.</span>
+    <small>로드맵</small>
+    <strong>구현 가이드</strong>
+    <span>정책 설정, 검증, 운영 인계, 변화 관리 영향을 단계별로 나눕니다.</span>
   </div>
 </div>
 
-## Reference Architecture View
+## 참조 아키텍처 관점 {/* #reference-architecture-view */}
 
-<div aria-label="Retail Microsoft 365 security reference architecture" className="kc-journey-map">
+<div aria-label="유통 Microsoft 365 보안 참조 아키텍처" className="kc-journey-map">
   <div className="kc-journey-node kc-journey-node--demand">
     <small>01</small>
-    <strong>License and evidence</strong>
-    <span>Start from entitlement, enabled service plans and current policy evidence.</span>
+    <strong>라이선스와 근거</strong>
+    <span>보유 자격, 활성화된 서비스 플랜, 현재 정책 근거에서 시작합니다.</span>
   </div>
   <div className="kc-journey-node">
     <small>02</small>
-    <strong>Identity and access</strong>
-    <span>Admin role governance, authentication, guest access and Conditional Access.</span>
+    <strong>ID와 접근</strong>
+    <span>관리자 역할 거버넌스, 인증, 게스트 접근, Conditional Access.</span>
   </div>
   <div className="kc-journey-node">
     <small>03</small>
-    <strong>Endpoint and device</strong>
-    <span>Device ownership, Entra ID join, Intune readiness and compliance policy.</span>
+    <strong>엔드포인트와 기기</strong>
+    <span>기기 소유 구분, Entra ID join, Intune 준비 상태, 준수 정책.</span>
   </div>
   <div className="kc-journey-node">
     <small>04</small>
-    <strong>Collaboration controls</strong>
-    <span>SharePoint, OneDrive, Teams, Exchange Online and external sharing boundary.</span>
+    <strong>협업 통제</strong>
+    <span>SharePoint, OneDrive, Teams, Exchange Online과 외부 공유 범위.</span>
   </div>
   <div className="kc-journey-node kc-journey-node--control">
     <small>05</small>
-    <strong>Data and platform governance</strong>
-    <span>Purview, DLP, sensitivity labels, Power Platform environments and connectors.</span>
+    <strong>데이터 및 플랫폼 거버넌스</strong>
+    <span>Purview, DLP, 민감도 레이블, Power Platform 환경과 커넥터.</span>
   </div>
   <div className="kc-journey-node kc-journey-node--outcome">
     <small>06</small>
-    <strong>Improvement roadmap</strong>
-    <span>Prioritized backlog, prerequisites, owner model, validation criteria and executive actions.</span>
+    <strong>개선 로드맵</strong>
+    <span>우선순위 백로그, 선행 조건, 담당 모델, 검증 기준, 경영진 조치 사항.</span>
   </div>
 </div>
 
-## Improvement Themes
+## 개선 주제 {/* #improvement-themes */}
 
-<div aria-label="Retail M365 security improvement themes" className="kc-context-panel">
+<div aria-label="유통 M365 보안 개선 주제" className="kc-context-panel">
   <div className="kc-context-panel__lead">
-    <small>Reusable Pattern</small>
-    <strong>Security recommendations should be tied to entitlement, evidence and execution readiness.</strong>
-    <span>Strong recommendations separate what is available, what is enabled, what is risky, what requires prerequisites and who owns the next step.</span>
+    <small>재사용 패턴</small>
+    <strong>보안 권고는 라이선스 자격, 근거, 실행 준비 상태와 연결해야 합니다.</strong>
+    <span>좋은 권고는 사용할 수 있는 기능, 켜져 있는 기능, 위험한 부분, 선행 조건이 필요한 부분, 다음 단계 담당자를 구분해 제시합니다.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="/knowledge/security/conditional-access">
-      <small>Identity</small>
-      <strong>Conditional Access refinement</strong>
-      <span>Admin roles, guest users, authentication policy and exception model.</span>
+      <small>ID</small>
+      <strong>Conditional Access 정비</strong>
+      <span>관리자 역할, 게스트 사용자, 인증 정책, 예외 모델.</span>
     </a>
     <a href="/knowledge/knowledge-center/intune-ios-compliance">
-      <small>Endpoint</small>
-      <strong>Device policy rollout</strong>
-      <span>Device classification, Entra ID join strategy, Intune readiness and Windows baseline.</span>
+      <small>엔드포인트</small>
+      <strong>기기 정책 배포</strong>
+      <span>기기 분류, Entra ID join 전략, Intune 준비 상태, Windows 기준 설정.</span>
     </a>
     <a href="/knowledge/microsoft365/sharepoint">
-      <small>Collaboration</small>
-      <strong>Sharing boundary</strong>
-      <span>SharePoint, OneDrive, Teams and Exchange access policy review.</span>
+      <small>협업</small>
+      <strong>공유 범위</strong>
+      <span>SharePoint, OneDrive, Teams, Exchange 접근 정책 검토.</span>
     </a>
     <a href="/knowledge/security/purview-information-protection">
       <small>Information Protection</small>
-      <strong>Labels and DLP</strong>
-      <span>Sensitivity labels, MIP/Purview adoption path and document protection prerequisites.</span>
+      <strong>레이블과 DLP</strong>
+      <span>민감도 레이블, MIP/Purview 도입 경로, 문서 보호 선행 조건.</span>
     </a>
     <a href="/knowledge/security/defender-xdr">
       <small>Defender</small>
-      <strong>XDR readiness</strong>
-      <span>Endpoint signal, mail protection, monitoring and response ownership.</span>
+      <strong>XDR 준비 상태</strong>
+      <span>엔드포인트 신호, 메일 보호, 모니터링, 대응 담당.</span>
     </a>
     <a href="/knowledge/security/dlp">
       <small>Power Platform</small>
-      <strong>Connector governance</strong>
-      <span>Environment separation, connector restriction, DLP policy and lifecycle model.</span>
+      <strong>커넥터 거버넌스</strong>
+      <span>환경 분리, 커넥터 제한, DLP 정책, 수명 주기 모델.</span>
     </a>
   </div>
 </div>
 
-## Delivery Pattern
+## 수행 패턴 {/* #delivery-pattern */}
 
-<div aria-label="Retail M365 security delivery pattern" className="kc-maturity-ladder">
+<div aria-label="유통 M365 보안 수행 패턴" className="kc-maturity-ladder">
   <div className="kc-maturity-step">
-    <small>Assess</small>
-    <strong>Collect current-state evidence</strong>
-    <span>License capability, policy state, identity, endpoint, collaboration and data protection evidence.</span>
+    <small>점검</small>
+    <strong>현재 상태 근거 수집</strong>
+    <span>라이선스 기능, 정책 상태, ID, 엔드포인트, 협업, 데이터 보호 근거.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Analyze</small>
-    <strong>Compare against target posture</strong>
-    <span>Gap analysis, issue list, risk view and dependency identification.</span>
+    <small>분석</small>
+    <strong>목표 상태와 비교</strong>
+    <span>격차 분석, 이슈 목록, 위험 관점, 의존 관계 파악.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Prioritize</small>
-    <strong>Classify by impact and prerequisite</strong>
-    <span>Improvement backlog with priority, prerequisite, owner, impact and validation criteria.</span>
+    <small>우선순위</small>
+    <strong>영향과 선행 조건별 분류</strong>
+    <span>우선순위, 선행 조건, 담당자, 영향, 검증 기준을 담은 개선 백로그.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Guide</small>
-    <strong>Define implementation path</strong>
-    <span>Configuration approach, sequencing, user impact, pilot plan and operating considerations.</span>
+    <small>가이드</small>
+    <strong>구현 경로 정의</strong>
+    <span>설정 방식, 작업 순서, 사용자 영향, 파일럿 계획, 운영 고려 사항.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Handover</small>
-    <strong>Document ownership and follow-up</strong>
-    <span>Validation guide, handover note, roadmap and follow-up action list.</span>
+    <small>인계</small>
+    <strong>담당과 후속 조치 문서화</strong>
+    <span>검증 가이드, 인계 메모, 로드맵, 후속 조치 목록.</span>
   </div>
 </div>
 
-## Prerequisite Planning
+## 선행 조건 계획 {/* #prerequisite-planning */}
 
-<div aria-label="Retail M365 security prerequisites" className="kc-platform-fit">
+<div aria-label="유통 M365 보안 선행 조건" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-    <small>Device ownership</small>
-    <strong>Policy paths differ by device type</strong>
-    <span>Company-owned, shared, field and partner devices may require different control models.</span>
+    <small>기기 소유 구분</small>
+    <strong>기기 유형마다 정책 경로가 다릅니다</strong>
+    <span>회사 소유, 공용, 현장, 협력사 기기는 서로 다른 통제 모델이 필요할 수 있습니다.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Entra ID join</small>
-    <strong>Device identity affects access</strong>
-    <span>Check the supported device registration or join state for each selected access and compliance policy.</span>
+    <strong>기기 ID가 접근에 영향을 줍니다</strong>
+    <span>선택한 접근·준수 정책마다 지원되는 기기 등록 또는 조인 상태를 확인합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Intune</small>
-    <strong>Enrollment and ownership readiness</strong>
-    <span>For Intune managed-device compliance, confirm enrollment, supported platform and policy assignment, then test the Conditional Access integration.</span>
+    <strong>등록과 소유 구분 준비</strong>
+    <span>Intune 관리 기기 준수 상태를 쓰려면 등록, 지원 플랫폼, 정책 할당을 확인한 뒤 Conditional Access 연동을 테스트합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Licensing</small>
-    <strong>Capability feasibility</strong>
+    <small>라이선스</small>
+    <strong>기능 적용 가능성</strong>
     <span>새 도입 계획에서는 E3·E5·E7·F3와 추가 구독의 포함 기능을 비교합니다. 이 사례에서 E7을 사용했다는 뜻은 아닙니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Classification</small>
-    <strong>Business-approved data logic</strong>
-    <span>Information protection and DLP require classification logic the business can understand.</span>
+    <small>분류</small>
+    <strong>현업이 승인한 데이터 분류 기준</strong>
+    <span>Information Protection과 DLP에는 현업이 이해할 수 있는 분류 기준이 필요합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Change</small>
-    <strong>User impact planning</strong>
-    <span>Endpoint, authentication and document protection changes affect users directly.</span>
+    <small>변화 관리</small>
+    <strong>사용자 영향 계획</strong>
+    <span>엔드포인트, 인증, 문서 보호 변경은 사용자에게 직접 영향을 줍니다.</span>
   </div>
 </div>
 
-## Reusable Deliverables
+## 재사용 가능한 산출물 {/* #reusable-deliverables */}
 
-<div aria-label="Retail M365 security reusable deliverables" className="kc-entry-hub">
+<div aria-label="유통 M365 보안 재사용 산출물" className="kc-entry-hub">
   <a href="/knowledge/downloads/m365-assessment-workbook">
-    <small>Workbook</small>
-    <strong>License-to-capability analysis</strong>
-    <span>Map entitlement, enabled service plans and feasible controls.</span>
+    <small>워크북</small>
+    <strong>라이선스-기능 분석</strong>
+    <span>보유 자격, 활성화된 서비스 플랜, 적용 가능한 통제를 대응시킵니다.</span>
   </a>
   <a href="/knowledge/security/conditional-access">
-    <small>Identity</small>
-    <strong>Identity and access policy assessment</strong>
-    <span>Admin roles, guest access, MFA, Conditional Access and authentication posture.</span>
+    <small>ID</small>
+    <strong>ID 및 접근 정책 점검</strong>
+    <span>관리자 역할, 게스트 접근, MFA, Conditional Access, 인증 상태.</span>
   </a>
   <a href="/knowledge/knowledge-center/intune-usb-whitelist">
-    <small>Endpoint</small>
-    <strong>Intune policy roadmap</strong>
-    <span>Device ownership, enrollment, compliance, security baseline and rollout sequence.</span>
+    <small>엔드포인트</small>
+    <strong>Intune 정책 로드맵</strong>
+    <span>기기 소유 구분, 등록, 준수, 보안 기준, 배포 순서.</span>
   </a>
   <a href="/knowledge/security/purview-information-protection">
-    <small>Data</small>
-    <strong>Purview and DLP planning guide</strong>
-    <span>Sensitivity labels, DLP policy, external sharing and document protection prerequisites.</span>
+    <small>데이터</small>
+    <strong>Purview 및 DLP 계획 가이드</strong>
+    <span>민감도 레이블, DLP 정책, 외부 공유, 문서 보호 선행 조건.</span>
   </a>
   <a href="/knowledge/security/dlp">
-    <small>Platform</small>
-    <strong>Power Platform governance checklist</strong>
-    <span>Environment, connector, DLP, owner and lifecycle review items.</span>
+    <small>플랫폼</small>
+    <strong>Power Platform 거버넌스 체크리스트</strong>
+    <span>환경, 커넥터, DLP, 담당자, 수명 주기 검토 항목.</span>
   </a>
   <a href="/knowledge/downloads/risk-register-template">
-    <small>Roadmap</small>
-    <strong>Improvement backlog template</strong>
-    <span>Priority, prerequisite, impact, owner, validation and follow-up action structure.</span>
+    <small>로드맵</small>
+    <strong>개선 백로그 템플릿</strong>
+    <span>우선순위, 선행 조건, 영향, 담당자, 검증, 후속 조치 구조.</span>
   </a>
 </div>
 
-## Success Metrics
+## 성공 지표 {/* #success-metrics */}
 
-<div aria-label="Retail M365 security success metrics" className="kc-maturity-ladder">
+<div aria-label="유통 M365 보안 성공 지표" className="kc-maturity-ladder">
   <div className="kc-maturity-step">
-    <small>Capability</small>
-    <strong>Controls mapped to entitlement</strong>
-    <span>Recommendations are tied to actual license entitlement and enabled service plans.</span>
+    <small>기능</small>
+    <strong>통제와 라이선스 자격 연결</strong>
+    <span>권고가 실제 라이선스 자격과 활성화된 서비스 플랜에 연결되어 있습니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Backlog</small>
-    <strong>Actionable improvement items</strong>
-    <span>Backlog includes priority, prerequisite, owner, impact and validation criteria.</span>
+    <small>백로그</small>
+    <strong>실행 가능한 개선 항목</strong>
+    <span>백로그에 우선순위, 선행 조건, 담당자, 영향, 검증 기준이 들어 있습니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Identity</small>
-    <strong>Access readiness clarified</strong>
-    <span>Admin roles, guest access and authentication posture are reviewed.</span>
+    <small>ID</small>
+    <strong>접근 준비 상태 명확화</strong>
+    <span>관리자 역할, 게스트 접근, 인증 상태를 검토했습니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Endpoint</small>
-    <strong>Device prerequisites defined</strong>
-    <span>Device ownership, Entra ID join and Intune enrollment prerequisites are clarified.</span>
+    <small>엔드포인트</small>
+    <strong>기기 선행 조건 정의</strong>
+    <span>기기 소유 구분, Entra ID join, Intune 등록 선행 조건을 명확히 했습니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Data</small>
-    <strong>Purview path defined</strong>
-    <span>DLP, sensitivity labels and information protection path include user impact.</span>
+    <small>데이터</small>
+    <strong>Purview 경로 정의</strong>
+    <span>DLP, 민감도 레이블, Information Protection 경로에 사용자 영향이 포함되어 있습니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Executive</small>
-    <strong>Roadmap ready for decision</strong>
-    <span>Results report becomes phased roadmap and decision items.</span>
+    <small>경영진</small>
+    <strong>의사결정용 로드맵 준비</strong>
+    <span>결과 보고서가 단계별 로드맵과 의사결정 항목으로 정리됩니다.</span>
   </div>
 </div>
 
-## Lessons Learned
+## 운영 교훈 {/* #lessons-learned */}
 
-- Start from license entitlement and current-state evidence before recommending controls.
-- Separate prerequisites from implementation tasks so the roadmap is realistic.
-- Treat endpoint readiness and data classification as adoption blockers, not side topics.
-- Include Power Platform governance before uncontrolled app, connector and flow growth.
-- Keep public references anonymous and industry-level.
+- 통제를 권고하기 전에 라이선스 자격과 현재 상태 근거부터 확인합니다.
+- 로드맵이 현실적이도록 선행 조건과 구현 작업을 분리합니다.
+- 엔드포인트 준비 상태와 데이터 분류는 부수 주제로 미루지 말고 도입을 막는 요소로 다룹니다.
+- 앱, 커넥터, 흐름이 통제 없이 늘어나기 전에 Power Platform 거버넌스를 포함합니다.
+- 공개 사례는 익명으로, 업종 수준으로만 다룹니다.
 
-## Public Reference Positioning
+## 공개 사례 활용 범위 {/* #public-reference-positioning */}
 
-Use this reference when discussing:
+다음 주제를 논의할 때 이 사례를 참고하세요.
 
-- retail Microsoft 365 security policy modernization
-- license-based security capability review
-- Entra ID, Conditional Access and guest governance
-- Intune endpoint policy planning
-- Purview Information Protection and DLP readiness
-- Power Platform governance
-- Microsoft 365 security improvement backlog design
+- 유통 업종 Microsoft 365 보안 정책 현대화
+- 라이선스 기반 보안 기능 검토
+- Entra ID, Conditional Access, 게스트 거버넌스
+- Intune 엔드포인트 정책 계획
+- Purview Information Protection 및 DLP 준비 상태
+- Power Platform 거버넌스
+- Microsoft 365 보안 개선 백로그 설계
 
-## Requestable Assets
+## 요청 가능한 자료 {/* #requestable-assets */}
 
-Editable or customer-ready versions are not published publicly. Sanitized versions can be requested through [Contact and Asset Request](/knowledge/contact).
+편집 가능한 버전이나 고객용 버전은 공개하지 않습니다. 비식별 처리한 버전은 [문의 및 자료 요청](/knowledge/contact)으로 요청할 수 있습니다.
 
-<div aria-label="Retail M365 security requestable assets" className="kc-entry-hub">
+<div aria-label="유통 M365 보안 요청 가능 자료" className="kc-entry-hub">
   <a href="/knowledge/contact">
-    <small>Assessment</small>
-    <strong>M365 security policy assessment template</strong>
-    <span>Request a sanitized structure for identity, endpoint, collaboration and data protection review.</span>
+    <small>점검</small>
+    <strong>M365 보안 정책 점검 템플릿</strong>
+    <span>ID, 엔드포인트, 협업, 데이터 보호 검토용 비식별 구조를 요청합니다.</span>
   </a>
   <a href="/knowledge/contact">
-    <small>Workbook</small>
-    <strong>License-to-capability mapping workbook</strong>
-    <span>Request an editable workbook structure for entitlement and control feasibility review.</span>
+    <small>워크북</small>
+    <strong>라이선스-기능 매핑 워크북</strong>
+    <span>라이선스 자격과 통제 적용 가능성 검토용 편집 가능한 워크북 구조를 요청합니다.</span>
   </a>
   <a href="/knowledge/contact">
-    <small>Backlog</small>
-    <strong>Security improvement backlog template</strong>
-    <span>Request a backlog model with priority, prerequisite, owner, impact and validation fields.</span>
+    <small>백로그</small>
+    <strong>보안 개선 백로그 템플릿</strong>
+    <span>우선순위, 선행 조건, 담당자, 영향, 검증 항목이 있는 백로그 모델을 요청합니다.</span>
   </a>
   <a href="/knowledge/contact">
-    <small>Endpoint</small>
-    <strong>Intune rollout checklist</strong>
-    <span>Request a rollout checklist for device ownership, enrollment and compliance readiness.</span>
+    <small>엔드포인트</small>
+    <strong>Intune 배포 체크리스트</strong>
+    <span>기기 소유 구분, 등록, 준수 준비 상태를 확인하는 배포 체크리스트를 요청합니다.</span>
   </a>
   <a href="/knowledge/contact">
     <small>Purview</small>
-    <strong>Information protection checklist</strong>
-    <span>Request sensitivity label, DLP and user-impact planning structure.</span>
+    <strong>Information Protection 체크리스트</strong>
+    <span>민감도 레이블, DLP, 사용자 영향 계획 구조를 요청합니다.</span>
   </a>
   <a href="/knowledge/contact">
-    <small>Executive</small>
-    <strong>Results-report structure</strong>
-    <span>Request an executive summary and decision roadmap format.</span>
+    <small>경영진</small>
+    <strong>결과 보고서 구조</strong>
+    <span>경영진 요약과 의사결정 로드맵 형식을 요청합니다.</span>
   </a>
 </div>
 
-## Search Keywords
+## 검색 키워드 {/* #search-keywords */}
 
 - retail Microsoft 365 security policy
 - Microsoft 365 security assessment retail
@@ -409,38 +409,41 @@ Editable or customer-ready versions are not published publicly. Sanitized versio
 - Microsoft 365 security improvement backlog
 - 유통 Microsoft 365 보안 정책
 - Microsoft 365 보안 정책 컨설팅
+- Microsoft 365 보안 점검
+- Microsoft 365 정책 현대화
+- 보안 개선 백로그
 
-## Related Pages
+## 관련 페이지 {/* #related-pages */}
 
-<div aria-label="Retail M365 security related pages" className="kc-entry-hub">
+<div aria-label="유통 M365 보안 관련 페이지" className="kc-entry-hub">
   <a href="/knowledge/projects/customer-success-reference-patterns">
-    <small>Reference</small>
-    <strong>Customer Success Reference Patterns</strong>
-    <span>Additional anonymized customer success patterns by industry and scenario.</span>
+    <small>참조</small>
+    <strong>고객 성공 참조 패턴</strong>
+    <span>업종과 시나리오별 익명 고객 성공 패턴을 더 볼 수 있습니다.</span>
   </a>
   <a href="/knowledge/microsoft365/licensing">
-    <small>Licensing</small>
-    <strong>Microsoft 365 Licensing</strong>
-    <span>License planning and capability alignment for Microsoft 365 programs.</span>
+    <small>라이선스</small>
+    <strong>Microsoft 365 라이선스</strong>
+    <span>Microsoft 365 프로그램의 라이선스 계획과 기능 정렬.</span>
   </a>
   <a href="/knowledge/licensing/july-2026-microsoft-licensing-update">
-    <small>Licensing</small>
-    <strong>Microsoft Licensing Feature Update</strong>
-    <span>Current licensing feature context for Microsoft 365 security and governance planning.</span>
+    <small>라이선스</small>
+    <strong>Microsoft 라이선스 기능 업데이트</strong>
+    <span>Microsoft 365 보안·거버넌스 계획에 필요한 최신 라이선스 기능 정보.</span>
   </a>
   <a href="/knowledge/playbooks/security-modernization-playbook">
-    <small>Playbook</small>
-    <strong>Security Modernization Playbook</strong>
-    <span>Reusable security modernization delivery pattern.</span>
+    <small>플레이북</small>
+    <strong>보안 현대화 플레이북</strong>
+    <span>재사용 가능한 보안 현대화 수행 패턴.</span>
   </a>
   <a href="/knowledge/playbooks/m365-assessment-playbook">
-    <small>Assessment</small>
-    <strong>Microsoft 365 Assessment Playbook</strong>
-    <span>Assessment approach for current-state review and improvement planning.</span>
+    <small>점검</small>
+    <strong>Microsoft 365 점검 플레이북</strong>
+    <span>현재 상태 검토와 개선 계획을 위한 점검 방식.</span>
   </a>
   <a href="/knowledge/contact">
-    <small>Request</small>
-    <strong>Contact and Asset Request</strong>
-    <span>Request sanitized templates or discussion materials.</span>
+    <small>요청</small>
+    <strong>문의 및 자료 요청</strong>
+    <span>비식별 템플릿이나 논의 자료를 요청합니다.</span>
   </a>
 </div>

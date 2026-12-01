@@ -1,261 +1,261 @@
 ---
 id: change-management-playbook
 title: "변화 관리 플레이북"
-description: "Enterprise Change Management Playbook - Technology deployment does not guarantee business adoption."
+description: "Microsoft 365, Copilot, 보안 도입을 사용자 정착과 업무 성과로 연결하는 변화 관리 방법을 정리했습니다. 리더십, 커뮤니케이션, 교육, 챔피언, 지원, 측정을 다룹니다."
 sidebar_label: "변화 관리"
 toc_max_heading_level: 2
 ---
 
 # 변화 관리 플레이북
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Technology deployment does not guarantee business adoption.
+기술을 배포했다고 해서 업무 현장에서 바로 사용되는 것은 아닙니다.
 
-Plan leadership responsibilities, communication, training, support and feedback alongside the technical rollout.
+기술 배포와 함께 리더십의 역할, 커뮤니케이션, 교육, 지원, 피드백을 계획하세요.
 
-This playbook provides a framework for driving user adoption and realizing business value from Microsoft 365, Copilot, Security and Digital Workplace initiatives.
+이 플레이북은 Microsoft 365, Copilot, 보안, 디지털 업무 환경 과제에서 사용자 정착을 이끌고 업무 가치를 실현하는 프레임워크를 제공합니다.
 
-<section className="kc-topic-hero" aria-label="Change management hero">
+<section className="kc-topic-hero" aria-label="변화 관리 소개">
   <div className="kc-topic-hero__content">
     <span className="kc-topic-hero__eyebrow">Microsoft 365 Change Management</span>
-    <h2>Move from deployment to measurable adoption</h2>
-    <div className="kc-topic-hero__lede">Successful adoption connects leadership alignment, role-based communication, education, champion networks, office hours, support and continuous improvement.</div>
-    <div className="kc-hero-signal-row" aria-label="Change management signals">
-      <span>Leadership</span>
-      <span>Education</span>
-      <span>Champions</span>
-      <span>Analytics</span>
+    <h2>배포에서 측정 가능한 사용 정착으로 넘어갑니다</h2>
+    <div className="kc-topic-hero__lede">사용 정착에 성공하려면 리더십의 방향 합의, 역할별 커뮤니케이션, 교육, 챔피언 네트워크, 오피스 아워, 지원, 지속적인 개선을 함께 운영해야 합니다.</div>
+    <div className="kc-hero-signal-row" aria-label="변화 관리 핵심 요소">
+      <span>리더십</span>
+      <span>교육</span>
+      <span>챔피언</span>
+      <span>분석</span>
     </div>
   </div>
-  <div className="kc-factory-panel" aria-label="Change adoption operating model">
+  <div className="kc-factory-panel" aria-label="변화 정착 운영 모델">
     <div className="kc-factory-panel__header">
-      <span>Adoption Operating Model</span>
-      <strong>Business change to sustained usage</strong>
+      <span>사용 정착 운영 모델</span>
+      <strong>업무 변화에서 지속적인 사용까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#stakeholder-model" className="kc-factory-card">
         <small>01</small>
-        <strong>Align</strong>
-        <span>Set sponsorship, steering committee, business leader and champion responsibilities.</span>
+        <strong>합의</strong>
+        <span>후원자, 운영위원회, 현업 리더, 챔피언의 책임을 정합니다.</span>
       </a>
       <a href="#communication-strategy" className="kc-factory-card">
         <small>02</small>
-        <strong>Communicate</strong>
-        <span>Explain why the change matters and what each audience should do next.</span>
+        <strong>소통</strong>
+        <span>변화가 왜 필요한지, 대상별로 다음에 무엇을 해야 하는지 설명합니다.</span>
       </a>
       <a href="#education-framework" className="kc-factory-card">
         <small>03</small>
-        <strong>Enable</strong>
-        <span>Deliver role-based learning, prompt clinics, use case workshops and office hours.</span>
+        <strong>역량 강화</strong>
+        <span>역할별 교육, 프롬프트 클리닉, 사용 사례 워크숍, 오피스 아워를 운영합니다.</span>
       </a>
       <a href="#adoption-analytics" className="kc-factory-card">
         <small>04</small>
-        <strong>Measure</strong>
-        <span>Use usage, VOC, ticket, training and business outcome signals to improve.</span>
+        <strong>측정</strong>
+        <span>사용량, VOC, 지원 요청, 교육, 업무 성과 신호로 개선합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Adoption rule</strong>
-      <span>Do not measure success by license assignment alone. Measure behavior change, confidence, support demand and business outcomes.</span>
+      <strong>정착 원칙</strong>
+      <span>라이선스 할당만으로 성공을 판단하지 마세요. 행동 변화, 활용 자신감, 지원 수요, 업무 성과를 측정합니다.</span>
     </div>
   </div>
 </section>
 
 ---
 
-## Change Management Framework
+## 변화 관리 프레임워크 {/* #change-management-framework */}
 
-<div className="kc-journey-map" aria-label="Change management framework">
+<div className="kc-journey-map" aria-label="변화 관리 프레임워크">
   <div className="kc-journey-map__header">
-    <span>Change Management Framework</span>
-    <strong>Leadership signal to adoption improvement loop</strong>
+    <span>변화 관리 프레임워크</span>
+    <strong>리더십의 메시지에서 정착 개선 순환까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Leadership</strong>
-      <span>Confirm why change is needed, expected outcome and sponsorship behavior.</span>
+      <strong>리더십</strong>
+      <span>변화가 필요한 이유, 기대 성과, 후원자의 역할을 확정합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Communication</strong>
-      <span>Tailor message, timing, audience and channel by adoption phase.</span>
+      <strong>커뮤니케이션</strong>
+      <span>정착 단계에 맞춰 메시지, 시점, 대상, 채널을 조정합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Education</strong>
-      <span>Use role-based learning, hands-on practice and prompt coaching.</span>
+      <strong>교육</strong>
+      <span>역할별 교육, 실습, 프롬프트 코칭을 진행합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Champions</strong>
-      <span>Support departments, collect feedback and reinforce practical use cases.</span>
+      <strong>챔피언</strong>
+      <span>부서를 지원하고, 피드백을 모으고, 실무 사용 사례를 확산합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Improve</strong>
-      <span>Use adoption analytics, VOC, blockers and value signals to refresh the program.</span>
+      <strong>개선</strong>
+      <span>정착 분석, VOC, 장애 요인, 가치 신호로 프로그램을 갱신합니다.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## Objectives
+## 목표 {/* #objectives */}
 
-The program should achieve:
+프로그램은 다음을 달성해야 합니다.
 
-- User awareness
-- User engagement
-- Behavioral change
-- Productivity improvement
-- Business outcome realization
-- Sustainable adoption
+- 사용자 인지
+- 사용자 참여
+- 행동 변화
+- 생산성 향상
+- 업무 성과 실현
+- 지속 가능한 정착
 
 ---
 
-## Stakeholder Model
+## 이해관계자 모델 {/* #stakeholder-model */}
 
-| Stakeholder | Responsibility |
+| 이해관계자 | 책임 |
 |---|---|
-| Executive Sponsor | Strategic direction and sponsorship |
-| Steering Committee | Governance and decision making |
-| IT Team | Platform delivery |
-| Business Leaders | Department adoption |
-| Champions | Local advocacy |
-| End Users | Adoption and feedback |
+| 경영진 후원자 | 전략 방향 제시와 후원 |
+| 운영위원회 | 거버넌스와 의사 결정 |
+| IT 팀 | 플랫폼 제공 |
+| 현업 리더 | 부서별 정착 |
+| 챔피언 | 현장 확산 |
+| 최종 사용자 | 사용과 피드백 |
 
 ---
 
-## Executive Sponsorship
+## 경영진 후원 {/* #executive-sponsorship */}
 
-Assign an executive sponsor to communicate the business purpose, support adoption and resolve decisions that cross teams. See [Microsoft Teams adoption roles](https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-phase1).
+경영진 후원자를 지정해 업무상 목적을 알리고, 정착을 지원하고, 여러 팀에 걸친 결정을 해결하게 합니다. [Microsoft Teams adoption roles](https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-phase1)를 참고하세요.
 
-Key activities:
+주요 활동:
 
-- Executive announcements
-- Leadership communication
-- Adoption KPI review
-- Success story sharing
-- Department accountability
-
----
-
-## Communication Strategy
-
-### Phase 1 – Awareness
-
-Objectives:
-
-- Explain why change is required
-- Communicate business value
-- Set expectations
-
-Channels:
-
-- Town Hall
-- Leadership email
-- Intranet
-- Video messages
+- 경영진 공지
+- 리더십 커뮤니케이션
+- 정착 KPI 검토
+- 성공 사례 공유
+- 부서별 책임 관리
 
 ---
 
-### Phase 2 – Adoption
+## 커뮤니케이션 전략 {/* #communication-strategy */}
 
-Objectives:
+### 1단계 – 인지 {/* #phase-1--awareness */}
 
-- Encourage usage
-- Promote success stories
-- Increase confidence
+목표:
 
-Channels:
+- 변화가 필요한 이유 설명
+- 업무 가치 전달
+- 기대 수준 설정
 
-- Weekly newsletters
-- Use case campaigns
-- Community channels
-- Department briefings
+채널:
 
----
-
-### Phase 3 – Optimization
-
-Objectives:
-
-- Reinforce behaviors
-- Expand advanced use cases
-- Improve business outcomes
-
-Channels:
-
-- Monthly updates
-- Executive dashboards
-- Champion meetings
+- 타운홀
+- 리더십 이메일
+- 인트라넷
+- 영상 메시지
 
 ---
 
-## Education Framework
+### 2단계 – 사용 정착 {/* #phase-2--adoption */}
 
-### Executive Education
+목표:
 
-Topics:
+- 사용 독려
+- 성공 사례 홍보
+- 활용 자신감 향상
 
-- Business value
-- Strategic use cases
-- Governance
-- KPI interpretation
+채널:
 
-Duration:
-
-- 1~2 hours
-
----
-
-### End User Education
-
-Topics:
-
-- Daily productivity scenarios
-- Collaboration workflows
-- Best practices
-- Responsible usage
-
-Duration:
-
-- 2~4 hours
+- 주간 뉴스레터
+- 사용 사례 캠페인
+- 커뮤니티 채널
+- 부서별 설명회
 
 ---
 
-### Advanced User Education
+### 3단계 – 최적화 {/* #phase-3--optimization */}
 
-Topics:
+목표:
 
-- Department-specific use cases
-- Automation opportunities
-- Workflow redesign
+- 새로운 업무 습관 강화
+- 고급 사용 사례 확대
+- 업무 성과 개선
 
-Duration:
+채널:
 
-- 1~2 days
-
----
-
-## Champion Network
-
-### Objectives
-
-- Accelerate adoption
-- Provide local support
-- Collect feedback
-- Promote best practices
+- 월간 업데이트
+- 경영진 대시보드
+- 챔피언 회의
 
 ---
 
-### Recommended Scale
+## 교육 프레임워크 {/* #education-framework */}
 
-These staffing ranges are planning examples, not Microsoft requirements or measured optimum ratios. Adjust them for locations, languages, shift coverage and available support time.
+### 경영진 교육 {/* #executive-education */}
 
-| User Population | Champion Target |
+주제:
+
+- 업무 가치
+- 전략적 사용 사례
+- 거버넌스
+- KPI 해석
+
+시간:
+
+- 1~2시간
+
+---
+
+### 최종 사용자 교육 {/* #end-user-education */}
+
+주제:
+
+- 일상 업무 생산성 시나리오
+- 협업 워크플로
+- 모범 사례
+- 책임 있는 사용
+
+시간:
+
+- 2~4시간
+
+---
+
+### 고급 사용자 교육 {/* #advanced-user-education */}
+
+주제:
+
+- 부서별 사용 사례
+- 자동화 기회
+- 워크플로 재설계
+
+시간:
+
+- 1~2일
+
+---
+
+## 챔피언 네트워크 {/* #champion-network */}
+
+### 목표 {/* #objectives-1 */}
+
+- 정착 속도 향상
+- 현장 지원 제공
+- 피드백 수집
+- 모범 사례 확산
+
+---
+
+### 권장 규모 {/* #recommended-scale */}
+
+아래 인원 범위는 계획 수립용 예시이며, Microsoft의 요구 사항이나 측정으로 확인한 최적 비율이 아닙니다. 근무지, 언어, 교대 근무 범위, 지원에 쓸 수 있는 시간에 맞춰 조정하세요.
+
+| 사용자 규모 | 챔피언 목표 인원 |
 |---|---|
 | 500 | 10-20 |
 | 1,000 | 20-40 |
@@ -264,185 +264,186 @@ These staffing ranges are planning examples, not Microsoft requirements or measu
 
 ---
 
-### Champion Responsibilities
+### 챔피언 역할 {/* #champion-responsibilities */}
 
-- Peer support
-- Use case creation
-- Community participation
-- Feedback collection
-- Adoption advocacy
-
----
-
-## Adoption Support Model
-
-### Level 1
-
-User Support
-
-Examples:
-
-- How-to questions
-- Training requests
-- Usage guidance
+- 동료 지원
+- 사용 사례 발굴
+- 커뮤니티 참여
+- 피드백 수집
+- 정착 독려
 
 ---
 
-### Level 2
+## 정착 지원 모델 {/* #adoption-support-model */}
 
-Champion Support
+### 1단계 지원 {/* #level-1 */}
 
-Examples:
+사용자 지원
 
-- Department use cases
-- Workflow consultation
-- Adoption coaching
+예시:
 
----
-
-### Level 3
-
-Expert Support
-
-Examples:
-
-- Technical escalation
-- Security concerns
-- Governance decisions
+- 사용 방법 문의
+- 교육 요청
+- 사용 안내
 
 ---
 
-## Office Hours Program
+### 2단계 지원 {/* #level-2 */}
 
-Recommended sessions:
+챔피언 지원
 
-| Session | Purpose |
+예시:
+
+- 부서별 사용 사례
+- 워크플로 상담
+- 정착 코칭
+
+---
+
+### 3단계 지원 {/* #level-3 */}
+
+전문가 지원
+
+예시:
+
+- 기술 에스컬레이션
+- 보안 우려 사항
+- 거버넌스 결정
+
+---
+
+## 오피스 아워 프로그램 {/* #office-hours-program */}
+
+권장 세션:
+
+| 세션 | 목적 |
 |---|---|
-| Prompt Clinic | Improve prompt quality |
-| Use Case Workshop | Develop business scenarios |
-| Technical Q&A | Resolve technical issues |
-| Executive Advisory | Leadership coaching |
-| Community Forum | Knowledge sharing |
+| 프롬프트 클리닉 | 프롬프트 품질 개선 |
+| 사용 사례 워크숍 | 업무 시나리오 개발 |
+| 기술 Q&A | 기술 문제 해결 |
+| 경영진 자문 | 리더십 코칭 |
+| 커뮤니티 포럼 | 지식 공유 |
 
 ---
 
-## Adoption Analytics
+## 정착 분석 {/* #adoption-analytics */}
 
-Track:
+추적 항목:
 
-### Adoption
+### 사용 정착 {/* #adoption */}
 
-- Active users
-- Weekly usage
-- Monthly usage
+- 활성 사용자
+- 주간 사용량
+- 월간 사용량
 
-### Engagement
+### 참여 {/* #engagement */}
 
-- Feature utilization
-- Training attendance
-- Champion participation
+- 기능 활용도
+- 교육 참석률
+- 챔피언 참여
 
-### Business Outcomes
+### 업무 성과 {/* #business-outcomes */}
 
-- Time savings
-- Process improvements
-- User satisfaction
+- 절약 시간
+- 업무 절차 개선
+- 사용자 만족도
 
 ---
 
-## KPI Framework
+## KPI 프레임워크 {/* #kpi-framework */}
 
-| Category | KPI |
+| 분류 | KPI |
 |---|---|
-| Awareness | Communication reach |
-| Adoption | Active users |
-| Education | Training completion |
-| Support | Ticket volume |
-| Engagement | Community participation |
-| Business Value | Use case realization |
+| 인지 | 커뮤니케이션 도달 범위 |
+| 사용 정착 | 활성 사용자 |
+| 교육 | 교육 이수율 |
+| 지원 | 지원 요청 건수 |
+| 참여 | 커뮤니티 참여 |
+| 업무 가치 | 사용 사례 실현 |
 
 ---
 
-## Continuous Improvement Model
+## 지속적인 개선 모델 {/* #continuous-improvement-model */}
 
-<div className="kc-journey-map" aria-label="Continuous improvement model">
+<div className="kc-journey-map" aria-label="지속적인 개선 모델">
   <div className="kc-journey-map__header">
-    <span>Continuous Improvement Model</span>
-    <strong>Learning, usage and feedback refresh the adoption system</strong>
+    <span>지속적인 개선 모델</span>
+    <strong>교육, 사용, 피드백으로 정착 체계를 갱신합니다</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Education</strong>
-      <span>Role-based learning, scenario practice and prompt coaching.</span>
+      <strong>교육</strong>
+      <span>역할별 교육, 시나리오 실습, 프롬프트 코칭</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Usage</strong>
-      <span>Real work scenarios in meetings, documents, analysis and collaboration.</span>
+      <strong>사용</strong>
+      <span>회의, 문서, 분석, 협업에서의 실제 업무 시나리오</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Feedback</strong>
-      <span>VOC, ticket trends, champion input and office-hour questions.</span>
+      <strong>피드백</strong>
+      <span>VOC, 지원 요청 추세, 챔피언 의견, 오피스 아워 질문</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Insights</strong>
-      <span>Patterns, blockers, confidence gaps and use case opportunities.</span>
+      <strong>인사이트</strong>
+      <span>사용 패턴, 장애 요인, 자신감 부족 영역, 사용 사례 기회</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Optimization</strong>
-      <span>Refresh content, support model, governance messages and next wave plan.</span>
+      <strong>최적화</strong>
+      <span>콘텐츠, 지원 모델, 거버넌스 메시지, 다음 확산 단계 계획을 갱신합니다.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## Common Risks
+## 주요 위험 {/* #common-risks */}
 
-| Risk | Impact | Mitigation |
+| 위험 | 영향 | 완화 방안 |
 |---|---|---|
-| Weak sponsorship | Low adoption | Executive engagement |
-| Poor communication | User resistance | Communication plan |
-| Insufficient training | Low productivity | Structured education |
-| No champions | Slow adoption | Champion network |
-| No KPI tracking | Unclear ROI | Adoption analytics |
+| 약한 후원 | 낮은 정착률 | 경영진 참여 |
+| 부족한 커뮤니케이션 | 사용자 반발 | 커뮤니케이션 계획 |
+| 교육 부족 | 낮은 생산성 | 체계적인 교육 |
+| 챔피언 부재 | 느린 정착 | 챔피언 네트워크 |
+| KPI 미추적 | 불명확한 ROI | 정착 분석 |
 
 ---
 
-## Deliverables
+## 산출물 {/* #deliverables */}
 
-| Deliverable | Description |
+| 산출물 | 설명 |
 |---|---|
-| Change Management Strategy | Overall adoption framework |
-| Communication Plan | Stakeholder communications |
-| Education Plan | Training roadmap |
-| Champion Program | Champion operating model |
-| Adoption Dashboard | KPI measurement |
-| Support Model | Office Hours and Help Desk |
-| Continuous Improvement Plan | Long-term optimization |
+| 변화 관리 전략 | 전체 정착 프레임워크 |
+| 커뮤니케이션 계획 | 이해관계자별 커뮤니케이션 |
+| 교육 계획 | 교육 로드맵 |
+| 챔피언 프로그램 | 챔피언 운영 모델 |
+| 정착 대시보드 | KPI 측정 |
+| 지원 모델 | 오피스 아워와 헬프데스크 |
+| 지속적인 개선 계획 | 장기 최적화 |
 
 ---
 
-## Lessons Learned
+## 교훈 {/* #lessons-learned */}
 
-- Technology deployment is only the beginning
-- Leadership behavior influences adoption
-- Give champions time for peer support and measure whether adoption and task outcomes improve
-- Continuous education is required
-- Analytics should drive optimization
-- Business outcomes matter more than usage metrics
+- 기술 배포는 시작 단계일 뿐입니다.
+- 리더십의 행동이 정착에 영향을 줍니다.
+- 챔피언에게 동료 지원에 쓸 시간을 주고, 정착과 업무 성과가 개선되는지 측정하세요.
+- 교육은 계속 이어져야 합니다.
+- 분석 결과를 근거로 최적화해야 합니다.
+- 사용량 지표보다 업무 성과가 더 중요합니다.
 
 ---
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
 - Microsoft Copilot Adoption Framework
 - Prosci Change Management Methodology
+
 ## 검색 키워드
 
 - Microsoft 365 playbook
@@ -452,6 +453,9 @@ Track:
 - change management playbook
 - Microsoft 365 구축 방법론
 - Copilot 도입 방법론
+- 변화 관리 플레이북
+- 사용자 정착
+- 챔피언 프로그램
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

@@ -1,7 +1,7 @@
 ---
 id: exchange-online-message-recall-purge
 title: "Exchange Online 메일 검색과 삭제"
-description: "Exchange Online Message Search and Purge - This guide describes how to search and purge incorrectly sent or risky email messages from Exchange Online..."
+description: "잘못 발송했거나 위험한 메일을 Microsoft Purview 콘텐츠 검색과 PowerShell로 찾아 삭제하는 절차를 권한, 삭제 한도, 승인과 검증 기준까지 정리합니다."
 sidebar_label: "메일 검색·삭제"
 ---
 
@@ -9,113 +9,113 @@ sidebar_label: "메일 검색·삭제"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">EXCHANGE ONLINE INCIDENT OPERATION</span>
-    <h2>Search, validate and purge risky mail with approval evidence</h2>
-    <p>Message purge should be treated as a controlled incident response procedure because it can permanently remove content from user mailboxes.</p>
+    <span className="kc-eyebrow">EXCHANGE ONLINE 사고 대응 작업</span>
+    <h2>위험한 메일을 검색·검증한 뒤 승인 근거를 남기고 삭제하세요</h2>
+    <p>메일 삭제는 사용자 사서함에서 콘텐츠를 영구적으로 제거할 수 있으므로 통제된 사고 대응 절차로 다뤄야 합니다.</p>
   </div>
-  <div aria-label="Message purge focus" className="kc-hero-metrics">
+  <div aria-label="메일 삭제 핵심 단계" className="kc-hero-metrics">
     <div>
-      <strong>Find</strong>
-      <span>Query</span>
+      <strong>찾기</strong>
+      <span>검색식</span>
     </div>
     <div>
-      <strong>Check</strong>
-      <span>Result</span>
+      <strong>확인</strong>
+      <span>결과</span>
     </div>
     <div>
-      <strong>Approve</strong>
-      <span>Owner</span>
+      <strong>승인</strong>
+      <span>담당자</span>
     </div>
     <div>
-      <strong>Purge</strong>
-      <span>Report</span>
+      <strong>삭제</strong>
+      <span>보고</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-This guide describes how to search and purge incorrectly sent or risky email messages from Exchange Online mailboxes using Microsoft Purview compliance search and PowerShell.
+이 가이드는 Microsoft Purview 콘텐츠 검색(Compliance Search)과 PowerShell을 사용해 Exchange Online 사서함에서 잘못 발송되었거나 위험한 메일을 검색하고 삭제하는 방법을 설명합니다.
 
-This procedure should be treated as a controlled incident response operation because it can permanently delete messages from user mailboxes.
-
----
-
-## Business Scenario
-
-Organizations may need to remove messages when:
-
-- A confidential email was sent to the wrong recipients
-- A malicious message was delivered to multiple users
-- A phishing campaign bypassed initial controls
-- An internal mail was sent with incorrect attachment or content
-- Legal or compliance team requests controlled removal
+이 절차는 사용자 사서함의 메일을 영구 삭제할 수 있으므로 통제된 사고 대응 작업으로 다뤄야 합니다.
 
 ---
 
-## Important Warning
+## 업무 시나리오 {/* #business-scenario */}
 
-Message purge is a destructive operation.
+다음과 같은 경우 메일을 제거해야 할 수 있습니다.
 
-Before execution:
-
-- Obtain approval from authorized owner
-- Confirm legal and compliance position
-- Validate search query carefully
-- Use a pilot search before purge
-- Document all actions
+- 기밀 메일을 잘못된 수신자에게 보낸 경우
+- 악성 메일이 여러 사용자에게 전달된 경우
+- 피싱 공격이 초기 보안 통제를 우회한 경우
+- 사내 메일에 잘못된 첨부 파일이나 내용이 포함된 경우
+- 법무 또는 규정 준수 팀이 통제된 삭제를 요청한 경우
 
 ---
 
-## Process Overview
+## 중요 경고 {/* #important-warning */}
+
+메일 삭제는 되돌릴 수 없는 파괴적 작업입니다.
+
+실행 전에 다음을 확인하세요.
+
+- 권한 있는 담당자의 승인을 받습니다.
+- 법무·규정 준수 부서의 입장을 확인합니다.
+- 검색식을 신중하게 검증합니다.
+- 삭제 전에 시험 검색을 실행합니다.
+- 모든 작업을 기록합니다.
+
+---
+
+## 절차 개요 {/* #process-overview */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>Message purge control flow</span>
-  <strong>Validate before destructive action</strong>
-</div><div aria-label="Exchange Online message search and purge flow" className="kc-journey-map"><div className="kc-journey-node is-source">
+  <span>메일 삭제 통제 흐름</span>
+  <strong>파괴적 작업 전에 검증합니다</strong>
+</div><div aria-label="Exchange Online 메일 검색·삭제 흐름" className="kc-journey-map"><div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Incident reported</strong>
-  <span>Confirm business owner, risk type, sender, recipients and message identifiers.</span>
+  <strong>사고 접수</strong>
+  <span>업무 담당자, 위험 유형, 발신자, 수신자와 메시지 식별자를 확인합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>02</small>
-  <strong>Compliance search</strong>
-  <span>Define query, create search and validate matched items before purge.</span>
+  <strong>콘텐츠 검색</strong>
+  <span>검색식을 정의하고 검색을 만든 뒤, 삭제 전에 일치 항목을 검증합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>03</small>
-  <strong>Approval gate</strong>
-  <span>Obtain authorized approval because purge can permanently remove mailbox content.</span>
+  <strong>승인 단계</strong>
+  <span>삭제하면 사서함 콘텐츠가 영구 제거될 수 있으므로 권한 있는 승인을 받습니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Purge and report</strong>
-  <span>Execute controlled purge and document result, scope, timestamp and evidence.</span>
+  <strong>삭제와 보고</strong>
+  <span>통제된 방식으로 삭제를 실행하고 결과, 범위, 시각과 증적을 기록합니다.</span>
 </div></div></div>
 
 ---
 
-## Required Permissions
+## 필요 권한 {/* #required-permissions */}
 
-A search permission does not itself grant permission to delete. Confirm the **Compliance Search** / eDiscovery search permissions and the separate **Search And Purge** role in Microsoft Purview. Exchange Administrator alone is not a substitute for the purge role. Role-group names and assigned permissions must be checked in the actual tenant.
+검색 권한만으로는 삭제 권한이 생기지 않습니다. Microsoft Purview에서 **Compliance Search** / eDiscovery 검색 권한과 별도의 **Search And Purge** 역할을 확인하세요. Exchange Administrator 역할만으로는 삭제 역할을 대신할 수 없습니다. 역할 그룹 이름과 할당된 권한은 실제 테넌트에서 확인해야 합니다.
 
-### Current connection requirements
+### 현재 연결 요구 사항 {/* #current-connection-requirements */}
 
-For interactive eDiscovery PowerShell, use ExchangeOnlineManagement **3.9.0 or later** and a search-only session:
+대화형 eDiscovery PowerShell에는 ExchangeOnlineManagement **3.9.0 이상**과 검색 전용 세션을 사용합니다.
 
 ```powershell
 Import-Module ExchangeOnlineManagement
 Connect-IPPSSession -UserPrincipalName '<authorized-admin-UPN>' -EnableSearchOnlySession
 ```
 
-This example connects; it does not run a search or purge. App-only authentication for eDiscovery cmdlets in Security & Compliance PowerShell is **unsupported**. Existing certificate-based examples do not change that status. Use supported Microsoft Graph APIs for unattended automation where available, and check which operations the API covers. See [eDiscovery app-only support status](https://learn.microsoft.com/en-us/purview/edisc-permissions#configure-app-only-authentication-for-ediscovery-powershell). See [current connection requirements](https://learn.microsoft.com/en-us/powershell/exchange/connect-to-scc-powershell).
+이 예제는 연결만 하며 검색이나 삭제를 실행하지 않습니다. Security & Compliance PowerShell의 eDiscovery cmdlet에 대한 앱 전용(App-only) 인증은 **지원되지 않습니다**. 기존 인증서 기반 예제가 있어도 이 상태는 바뀌지 않습니다. 무인 자동화에는 가능한 경우 지원되는 Microsoft Graph API를 사용하고, API가 어떤 작업을 지원하는지 확인하세요. [eDiscovery 앱 전용 인증 지원 상태](https://learn.microsoft.com/en-us/purview/edisc-permissions#configure-app-only-authentication-for-ediscovery-powershell)와 [현재 연결 요구 사항](https://learn.microsoft.com/en-us/powershell/exchange/connect-to-scc-powershell)을 참고하세요.
 
-### Choose the supported purge method
+### 지원되는 삭제 방법 선택 {/* #choose-the-supported-purge-method */}
 
-| Case and method | Current documented limit and boundary |
+| 사례와 방법 | 현재 문서상 한도와 경계 |
 |---|---|
-| Non-premium eDiscovery / PowerShell | Up to **10 items per mailbox/location** in a purge action; intended for incident response, not bulk mailbox cleanup |
-| Premium-enabled case / Microsoft Graph | Up to **100 items per location**. Premium cases configured in Graph or the Purview portal require Graph for purge |
-| Mixed methods | Do not combine PowerShell and Graph purge methods for the same process; follow the method supported by the case |
+| 비프리미엄 eDiscovery / PowerShell | 삭제 작업 1회에 **사서함·위치당 최대 10개 항목**. 사고 대응용이며 대량 사서함 정리용이 아님 |
+| 프리미엄 기능을 켠 사례 / Microsoft Graph | **위치당 최대 100개 항목**. Graph 또는 Purview 포털에서 구성한 프리미엄 사례는 삭제에 Graph를 사용해야 함 |
+| 방법 혼용 | 같은 절차에서 PowerShell 삭제와 Graph 삭제를 섞지 말고, 사례가 지원하는 방법을 따름 |
 
-[Find and delete email in eDiscovery](https://learn.microsoft.com/en-us/purview/edisc-search-mailbox-data) explains the case and method restrictions. A single completed action does not prove every matching item was removed. Review counts, scope, action results, unindexed items and remaining matches. Holds, retention and Recoverable Items affect final removal; HardDelete is not a promise of immediate physical erasure.
+[Find and delete email in eDiscovery](https://learn.microsoft.com/en-us/purview/edisc-search-mailbox-data)에서 사례 유형과 방법별 제한을 설명합니다. 삭제 작업 하나가 완료되었다고 해서 일치하는 모든 항목이 제거되었다는 뜻은 아닙니다. 건수, 범위, 작업 결과, 인덱싱되지 않은 항목과 남은 일치 항목을 검토하세요. 보류, 보존과 Recoverable Items가 최종 제거에 영향을 주며, HardDelete가 즉시 물리적으로 지워진다는 보장은 아닙니다.
 
 ---
 
@@ -123,23 +123,23 @@ This example connects; it does not run a search or purge. App-only authenticatio
 
 `New-ComplianceSearchAction -Purge`는 **인덱싱되지 않은 항목과 Teams 메시지를 삭제하지 않습니다**. 검색 결과에 포함됐다는 사실만으로 삭제 대상이라고 판단하지 마세요. Litigation Hold가 걸린 사서함은 이 검색·삭제 절차의 지원 대상이 아니며, 사용자 화면에서 10개 항목이 사라져도 영구 삭제된 것은 아닙니다. 보류와 보존 조건을 먼저 확인하고, 삭제 한도를 넘기려고 명령을 계속 반복하지 마세요. [삭제 지원 범위와 제한](https://learn.microsoft.com/en-us/purview/edisc-search-mailbox-data)을 참고하세요.
 
-## Step 1. Define Search Criteria
+## 1단계. 검색 조건 정의 {/* #step-1-define-search-criteria */}
 
-Search criteria may include:
+검색 조건에는 다음 항목이 포함될 수 있습니다.
 
-| Criteria | Example |
+| 조건 | 예시 |
 |---|---|
-| Subject | Specific mail subject |
-| Sender | Sender email address |
-| Date | Sent date |
-| Recipient Scope | All mailboxes or selected mailboxes |
-| Keywords | Unique message content |
+| 제목 | 특정 메일 제목 |
+| 보낸 사람 | 발신자 메일 주소 |
+| 날짜 | 보낸 날짜 |
+| 수신자 범위 | 전체 사서함 또는 선택한 사서함 |
+| 키워드 | 해당 메일에만 있는 고유한 내용 |
 
 ---
 
-## Step 2. Create Compliance Search
+## 2단계. 콘텐츠 검색 만들기 {/* #step-2-create-compliance-search */}
 
-Example structure:
+예제 구조:
 
 ```powershell
 New-ComplianceSearch `
@@ -161,25 +161,25 @@ New-ComplianceSearch `
 
 ---
 
-## Step 3. Start Search
+## 3단계. 검색 시작 {/* #step-3-start-search */}
 
 ```powershell
 Start-ComplianceSearch -Identity "Search-Message-Removal"
 ```
 
-Check status:
+상태 확인:
 
 ```powershell
 Get-ComplianceSearch -Identity "Search-Message-Removal"
 ```
 
-Proceed only after the search status is completed and results are validated.
+검색 상태가 완료로 바뀌고 결과를 검증한 뒤에만 다음 단계로 진행합니다.
 
 ---
 
-## Step 4. Purge Message
+## 4단계. 메일 삭제 {/* #step-4-purge-message */}
 
-Hard delete example:
+HardDelete 예제:
 
 ```powershell
 New-ComplianceSearchAction `
@@ -188,57 +188,57 @@ New-ComplianceSearchAction `
   -PurgeType HardDelete
 ```
 
-Use HardDelete only when approved.
+HardDelete는 승인을 받은 경우에만 사용합니다.
 
 ---
 
-## Validation
+## 검증 {/* #validation */}
 
-Validate that:
+다음을 확인합니다.
 
-- Review action status, item counts and remaining matches; do not infer complete removal from action completion alone
-- Validate the expected mailbox visibility and Recoverable Items / hold / retention behavior
-- Recoverable Items behavior is understood
-- Search action completed successfully
-- Incident record is updated
+- 작업 상태, 항목 수와 남은 일치 항목을 검토합니다. 작업이 완료되었다는 사실만으로 전부 제거되었다고 판단하지 마세요.
+- 예상한 사서함 표시 상태와 Recoverable Items / 보류 / 보존 동작을 검증합니다.
+- Recoverable Items 동작을 이해하고 있습니다.
+- 검색 작업이 정상적으로 완료되었습니다.
+- 사고 기록을 갱신했습니다.
 
 ---
 
-## Operational Controls
+## 운영 통제 {/* #operational-controls */}
 
-| Control | Description |
+| 통제 | 설명 |
 |---|---|
-| Approval | Legal, compliance or security approval required |
-| Query Review | Peer review search query before purge |
-| Pilot Search | Validate against small scope if possible |
-| Audit Record | Maintain PowerShell command history and approval |
-| Communication | Notify stakeholders only as required |
+| 승인 | 법무, 규정 준수 또는 보안 승인이 필요함 |
+| 검색식 검토 | 삭제 전에 다른 담당자가 검색식을 검토함 |
+| 시험 검색 | 가능하면 좁은 범위에서 먼저 검증함 |
+| 감사 기록 | PowerShell 명령 기록과 승인 내역을 보관함 |
+| 커뮤니케이션 | 필요한 이해관계자에게만 알림 |
 
 ---
 
-## Risk and Mitigation
+## 위험과 완화 방안 {/* #risk-and-mitigation */}
 
-| Risk | Impact | Mitigation |
+| 위험 | 영향 | 완화 방안 |
 |---|---|---|
-| Wrong query | Wrong messages deleted | Peer review and test search |
-| No approval | Compliance issue | Require written approval |
-| User impact | Business record removed | Validate legal retention requirements |
-| Delayed action | Risk message remains accessible | Define incident SLA |
+| 잘못된 검색식 | 엉뚱한 메일 삭제 | 동료 검토와 시험 검색 |
+| 승인 누락 | 규정 준수 문제 | 서면 승인 필수 |
+| 사용자 영향 | 업무 기록 삭제 | 법적 보존 요구 사항 확인 |
+| 조치 지연 | 위험한 메일에 계속 접근 가능 | 사고 대응 SLA 정의 |
 
 ---
 
-## Recommended Deliverables
+## 권장 산출물 {/* #recommended-deliverables */}
 
-- Incident Request
-- Search Query Evidence
-- Approval Record
-- Purge Execution Log
-- Validation Result
-- Final Incident Summary
+- 사고 요청서
+- 검색식 증적
+- 승인 기록
+- 삭제 실행 로그
+- 검증 결과
+- 최종 사고 요약
 
 ---
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Find and delete messages in eDiscovery](https://learn.microsoft.com/en-us/purview/edisc-search-mailbox-data)
 - [Connect to Security & Compliance PowerShell](https://learn.microsoft.com/en-us/powershell/exchange/connect-to-scc-powershell)
@@ -258,6 +258,8 @@ Exchange Online에서 잘못 발송했거나 보안 사고와 관련된 메일�
 - email incident response
 - Exchange Online 메일 삭제
 - Purview 콘텐츠 검색
+- 메일 회수
+- 메일 사고 대응
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

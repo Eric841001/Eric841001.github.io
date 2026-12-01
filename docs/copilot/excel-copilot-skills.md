@@ -1,150 +1,150 @@
 ---
 id: excel-copilot-skills
 title: "Excel Copilot 스킬과 Frontier Finance"
-description: "Excel Copilot Skills and Frontier Finance - Microsoft has introduced Skills for Excel Copilot, enabling reusable task specific capabilities that extend..."
+description: "Excel Copilot 스킬로 재무 분석·보고 작업을 재사용 가능한 지시로 만들고, 통합 문서 규칙, 변경 추적, 사용자 지정 스킬 관리와 검증 방법을 설명합니다."
 sidebar_label: "Excel Copilot 스킬"
 toc_max_heading_level: 2
 ---
 
 # Excel Copilot 스킬과 Frontier Finance
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Microsoft has introduced Skills for Excel Copilot, enabling reusable task-specific capabilities that extend beyond traditional prompt-based interactions.
+Microsoft는 Excel Copilot에 스킬(Skills)을 도입했습니다. 스킬은 기존의 프롬프트 기반 상호작용을 넘어, 특정 작업에 맞춘 기능을 재사용할 수 있게 합니다.
 
-Skills store reusable instructions for analysis and reporting. Validate financial assumptions, permissions and change records separately before using the output.
+스킬은 분석과 보고에 반복해서 쓰는 지시를 저장합니다. 결과를 사용하기 전에 재무 가정, 권한, 변경 기록을 따로 검증하세요.
 
-This guide combines documented Excel capabilities with author-proposed finance workflows. The architecture and finance scenarios are design examples, not a separate Microsoft product or a guarantee of financial accuracy.
+이 가이드는 문서로 확인된 Excel 기능과 이 문서에서 제안하는 재무 작업 흐름을 함께 다룹니다. 아키텍처와 재무 시나리오는 설계 예시이며, 별도의 Microsoft 제품이나 재무 정확성을 보장하는 것이 아닙니다.
 
-The [official Excel Skills guide](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-skills) describes both Microsoft-managed and custom skills. Its current instructions do not state an English-only display-language requirement. Confirm the account entitlement, app build, language support and available menus before rollout; skill-builder is still rolling out.
+[공식 Excel Skills 가이드](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-skills)는 Microsoft가 관리하는 스킬과 사용자 지정 스킬을 모두 설명합니다. 현재 안내에는 표시 언어가 영어여야 한다는 요건이 명시되어 있지 않습니다. 배포 전에 계정 사용 권한, 앱 빌드, 언어 지원, 사용할 수 있는 메뉴를 확인하세요. skill-builder는 아직 순차 배포 중입니다.
 
-<section aria-label="Excel Copilot Skills hero" className="kc-topic-hero kc-topic-hero--agent">
+<section aria-label="Excel Copilot 스킬 소개" className="kc-topic-hero kc-topic-hero--agent">
   <div className="kc-topic-hero__content">
     <span className="kc-topic-hero__eyebrow">Excel Copilot Skills</span>
-    <h2>Standardize finance work with reusable Copilot skills</h2>
-    <div className="kc-topic-hero__lede">Excel Copilot Skills move finance AI from one-off prompts to reusable analysis patterns with governed data, workbook rules, traceability and reviewable outputs.</div>
-    <div aria-label="Excel Copilot Skills signals" className="kc-hero-signal-row">
-      <span>Skill</span>
-      <span>Data</span>
-      <span>Model</span>
-      <span>Evidence</span>
+    <h2>재사용할 수 있는 Copilot 스킬로 재무 업무를 표준화합니다</h2>
+    <div className="kc-topic-hero__lede">Excel Copilot 스킬은 재무 AI 활용을 일회성 프롬프트에서 재사용 가능한 분석 패턴으로 옮깁니다. 이 패턴에는 관리되는 데이터, 통합 문서 규칙, 추적성, 검토할 수 있는 결과물이 포함됩니다.</div>
+    <div aria-label="Excel Copilot 스킬 구성 요소" className="kc-hero-signal-row">
+      <span>스킬</span>
+      <span>데이터</span>
+      <span>모델</span>
+      <span>증거</span>
     </div>
   </div>
-  <div aria-label="Excel Copilot Skills operating model" className="kc-factory-panel">
+  <div aria-label="Excel Copilot 스킬 운영 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Finance AI Operating Model</span>
-      <strong>Skill definition to validated workbook output</strong>
+      <span>재무 AI 운영 모델</span>
+      <strong>스킬 정의에서 검증된 통합 문서 결과까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#what-is-a-skill" className="kc-factory-card">
         <small>01</small>
-        <strong>Define</strong>
-        <span>Package repeatable analysis tasks such as variance, forecast, DCF and close review.</span>
+        <strong>정의</strong>
+        <span>차이 분석, 예측, DCF, 결산 검토 같은 반복 분석 작업을 스킬로 만듭니다.</span>
       </a>
       <a href="#data-connectors" className="kc-factory-card">
         <small>02</small>
-        <strong>Connect</strong>
-        <span>Use trusted financial data sources, workbook rules and enterprise context.</span>
+        <strong>연결</strong>
+        <span>신뢰할 수 있는 재무 데이터 원본, 통합 문서 규칙, 기업 맥락을 사용합니다.</span>
       </a>
       <a href="#traceability-and-governance" className="kc-factory-card">
         <small>03</small>
-        <strong>Govern</strong>
-        <span>Review planned changes, show changes, validate assumptions and keep audit trail.</span>
+        <strong>관리</strong>
+        <span>계획된 변경을 검토하고, 변경 내용을 표시하고, 가정을 검증하고, 감사 기록을 남깁니다.</span>
       </a>
       <a href="#strategic-impact" className="kc-factory-card">
         <small>04</small>
-        <strong>Scale</strong>
-        <span>Turn individual productivity into finance operating model improvement.</span>
+        <strong>확대</strong>
+        <span>개인 생산성 향상을 재무 운영 모델 개선으로 연결합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Finance AI rule</strong>
-      <span>Do not automate financial analysis without source traceability, approval boundaries and workbook change evidence.</span>
+      <strong>재무 AI 원칙</strong>
+      <span>원본 추적성, 승인 범위, 통합 문서 변경 증거 없이 재무 분석을 자동화하지 않습니다.</span>
     </div>
   </div>
 </section>
 
 ---
 
-## Why Skills Matter
+## 스킬이 필요한 이유 {/* #why-skills-matter */}
 
-When evaluating prompts or skills, test these potential problems:
+프롬프트나 스킬을 평가할 때 다음 문제가 생기는지 시험합니다.
 
-- Inconsistent output
-- User dependency
-- Difficult governance
-- Limited repeatability
+- 결과가 일관되지 않음
+- 특정 사용자에게 의존함
+- 거버넌스가 어려움
+- 반복 실행이 제한적임
 
-Skills package reusable instructions; they do not make model output deterministic.
+스킬은 재사용할 지시를 묶어 둘 뿐이며, 모델 출력을 항상 같은 결과로 만들지는 않습니다.
 
-<div aria-label="Excel skill execution model" className="kc-journey-map">
+<div aria-label="Excel 스킬 실행 모델" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Skill Execution Model</span>
-    <strong>User request to validated finance output</strong>
+    <span>스킬 실행 모델</span>
+    <strong>사용자 요청에서 검증된 재무 결과까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>User request</strong>
-      <span>Analyst asks for variance, forecast, valuation, close review or reporting support.</span>
+      <strong>사용자 요청</strong>
+      <span>분석가가 차이 분석, 예측, 가치 평가, 결산 검토, 보고 지원을 요청합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Excel skill</strong>
-      <span>Reusable task definition applies controlled finance logic and output structure.</span>
+      <strong>Excel 스킬</strong>
+      <span>재사용 가능한 작업 정의가 통제된 재무 로직과 출력 구조를 적용합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Financial data</strong>
-      <span>Workbook data, connector data, assumptions and model rules provide context.</span>
+      <strong>재무 데이터</strong>
+      <span>통합 문서 데이터, 커넥터 데이터, 가정, 모델 규칙이 맥락을 제공합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Review</strong>
-      <span>Plan with Copilot, show changes and workbook rules support validation.</span>
+      <strong>검토</strong>
+      <span>Plan with Copilot, Show Changes, 통합 문서 규칙으로 검증을 지원합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Output</strong>
-      <span>Approved analysis, report, model update or executive finance package.</span>
+      <strong>결과</strong>
+      <span>승인된 분석, 보고서, 모델 업데이트 또는 경영진용 재무 자료.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## What Is a Skill
+## 스킬이란 {/* #what-is-a-skill */}
 
-A Skill is a reusable task definition for Copilot.
+스킬은 Copilot이 재사용하는 작업 정의입니다.
 
-Examples:
+예시:
 
-- DCF Valuation
-- Variance Analysis
-- Forecast Refresh
-- Monthly Closing Review
-- Financial Statement Validation
-- Portfolio Analysis
-- Investment Screening
+- DCF 가치 평가
+- 차이 분석
+- 예측 갱신
+- 월간 결산 검토
+- 재무제표 검증
+- 포트폴리오 분석
+- 투자 선별
 
 ---
 
-## Enterprise Benefits
+## 기업에서 기대하는 효과 {/* #enterprise-benefits */}
 
-These are pilot evaluation goals, not guaranteed outcomes from enabling a skill. Compare results with the existing process and retain human review of calculations.
+아래 항목은 파일럿에서 평가할 목표이며, 스킬을 켜기만 하면 보장되는 결과가 아닙니다. 기존 프로세스와 결과를 비교하고, 계산 검토는 사람이 계속 맡습니다.
 
-| Evaluation goal | What to measure |
+| 평가 목표 | 측정할 내용 |
 |----------|----------|
-| Repeatability | Variation and errors across repeated financial tasks |
-| Governance | Whether approved instructions, access and review steps are followed |
-| Auditability | Review supported change evidence alongside version history and approval records |
-| Transparency | Whether reviewers can trace inputs, formulas and assumptions |
-| Productivity | Total completion time, including checking and rework |
-| Standardization | Adherence to the agreed method across users |
+| 반복 가능성 | 반복되는 재무 작업에서 생기는 편차와 오류 |
+| 거버넌스 | 승인된 지시, 액세스, 검토 단계를 지키는지 여부 |
+| 감사 가능성 | 지원되는 변경 증거를 버전 기록, 승인 기록과 함께 검토 |
+| 투명성 | 검토자가 입력값, 수식, 가정을 추적할 수 있는지 여부 |
+| 생산성 | 확인과 재작업을 포함한 전체 완료 시간 |
+| 표준화 | 사용자들이 합의한 방법을 따르는 정도 |
 
 ---
 
-## Frontier Finance Architecture
+## Frontier Finance 아키텍처 {/* #frontier-finance-architecture */}
 
 <ArchitectureFigure
   id="frontier-finance-architecture"
@@ -161,144 +161,144 @@ These are pilot evaluation goals, not guaranteed outcomes from enabling a skill.
 
 ---
 
-## Traceability and Governance
+## 추적성과 거버넌스 {/* #traceability-and-governance */}
 
-One of the most important requirements in finance is traceability.
+재무 업무에서 가장 중요한 요구사항 가운데 하나는 추적성입니다.
 
-Excel Copilot introduces:
+Excel Copilot은 다음 기능을 제공합니다.
 
 ### Plan with Copilot
 
-Review planned changes before execution.
+실행 전에 계획된 변경을 검토합니다.
 
 ### Show Changes
 
-Review the edits that the supported change-history features expose. Show Changes is not a complete, permanent audit log for every workbook operation. See [Show Changes scope](https://support.microsoft.com/en-us/excel/show-changes-that-were-made-in-a-workbook).
+지원되는 변경 기록 기능이 보여 주는 편집 내용을 검토합니다. Show Changes는 모든 통합 문서 작업을 기록하는 완전하고 영구적인 감사 로그가 아닙니다. [Show Changes 적용 범위](https://support.microsoft.com/en-us/excel/show-changes-that-were-made-in-a-workbook)를 참고하세요.
 
-As of the September 23, 2026 Current Channel release notes, Copilot responses can link directly to the sheets, tables, ranges, charts and shapes they changed. The Show Changes pane also identifies Copilot edits and suggestions with attribution cards on Windows, Mac and the web.
+2026년 9월 23일 Current Channel 릴리스 노트 기준으로, Copilot 응답에서 변경한 시트, 표, 범위, 차트, 도형으로 바로 이동하는 링크를 제공할 수 있습니다. Show Changes 창도 Windows, Mac, 웹에서 귀속 카드(attribution card)로 Copilot의 편집과 제안을 구분해 표시합니다.
 
-Use both views during review: follow response links to inspect the affected workbook objects, then use Show Changes to distinguish Copilot activity from manual edits before approval or downstream financial use.
+검토할 때는 두 화면을 함께 사용합니다. 응답 링크를 따라가 영향을 받은 통합 문서 개체를 확인하고, 승인이나 후속 재무 활용 전에 Show Changes로 Copilot 작업과 수동 편집을 구분합니다.
 
-### Workbook Rules
+### 통합 문서 규칙 {/* #workbook-rules */}
 
-Put workbook-specific instructions in **column A** of a visible worksheet named **`.Rules`**. Copilot does not use a hidden `.Rules` sheet. The rules travel with the workbook when it is shared. If a rule uses a formula, Copilot reads the recalculated result on the next prompt. See [workbook rule requirements](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-rules).
+통합 문서별 지시는 이름이 **`.Rules`**인 표시된 워크시트의 **A열**에 넣습니다. Copilot은 숨겨진 `.Rules` 시트를 사용하지 않습니다. 통합 문서를 공유하면 규칙도 함께 전달됩니다. 규칙에 수식을 쓰면 Copilot은 다음 프롬프트에서 다시 계산된 결과를 읽습니다. [통합 문서 규칙 요구사항](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-rules)을 참고하세요.
 
-### Personalization
+### 개인 설정 {/* #personalization */}
 
-Support analyst-specific preferences.
-
----
-
-## Supported Financial Scenarios
-
-### Python Analysis with Edit with Copilot
-
-As of the August 25, 2026 Current Channel release notes, Edit with Copilot can execute Python in Excel for advanced statistics, simulations, visualizations, data cleaning and transformation on Windows, Mac and the web.
-
-Treat generated Python as reviewable workbook logic: inspect the code and output, retain the source-data lineage, test important assumptions and preserve the organization's existing security and execution controls before relying on results for financial decisions.
-
-### Variance Analysis
-
-Compare actual versus budget.
-
-### Forecast Refresh
-
-Update assumptions and projections.
-
-### DCF Modeling
-
-Generate discounted cash flow models.
-
-### Comparable Company Analysis
-
-Automate valuation benchmarking.
-
-### Portfolio Review
-
-Analyze investment performance.
-
-### Risk Assessment
-
-Evaluate exposure and risk trends.
-
-### Quarterly Close
-
-Support month-end and quarter-end activities.
+분석가별 선호 설정을 지원합니다.
 
 ---
 
-## Data Connectors
+## 지원되는 재무 시나리오 {/* #supported-financial-scenarios */}
 
-Financial data integration depends on the specific provider, connector and environment. A provider name is not proof of included entitlement or an enabled Excel connector. Verify current availability, separate data subscriptions, permitted uses, authentication, administrator approval and refresh behavior before designing the workflow. This guide does not certify a connector catalog or third-party commercial terms.
+### Edit with Copilot을 사용한 Python 분석 {/* #python-analysis-with-edit-with-copilot */}
 
----
+2026년 8월 25일 Current Channel 릴리스 노트 기준으로, Edit with Copilot은 Windows, Mac, 웹에서 고급 통계, 시뮬레이션, 시각화, 데이터 정리와 변환을 위해 Python in Excel을 실행할 수 있습니다.
 
-## Custom Skills
+생성된 Python은 검토 대상인 통합 문서 로직으로 다룹니다. 재무 의사결정에 결과를 활용하기 전에 코드와 출력을 확인하고, 원본 데이터 계보를 유지하고, 중요한 가정을 시험하고, 조직의 기존 보안·실행 통제를 유지하세요.
 
-Use the current [official custom skills procedure](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-skills): open the Copilot pane **Settings** menu (**…**), select **Manage plugins → Custom skills**, create the OneDrive skills folder if needed, then open the folder from the provided link. Do not assume a fixed localized OneDrive path.
+### 차이 분석 {/* #variance-analysis */}
 
-Each custom skill has its own folder containing `SKILL.md`, with required `name` and `description` frontmatter and instructions in the body. The folder name must match the `name` value; Copilot skips folders that do not match. After adding or renaming a skill in OneDrive, select **Refresh** in the Custom skills dialog. Review its data access, instructions and outputs before enabling it. Skill-builder is rolling out; the manual folder procedure is a distinct option.
+실적과 예산을 비교합니다.
 
----
+### 예측 갱신 {/* #forecast-refresh */}
 
-### Skill permissions and execution
+가정과 전망치를 업데이트합니다.
 
-A skill can supply scripts and other resources, but it does not grant extra tool permissions or add a separate code-execution mechanism. Execution uses the tools already available to Copilot in Excel within approved environments. Review the [Excel skills security explanation](https://support.microsoft.com/en-us/excel/copilot/frequently-asked-questions-about-copilot-in-excel) when evaluating an organization's custom skills.
+### DCF 모델링 {/* #dcf-modeling */}
 
-## Example Enterprise Skills
+현금흐름할인(DCF) 모델을 생성합니다.
 
-### Revenue Forecast Update
+### 유사 기업 비교 분석 {/* #comparable-company-analysis */}
 
-When the skill is invoked, update the forecast from approved inputs and review the assumptions and formulas it changes. This example does not configure unattended or scheduled refresh. See [how Excel skills are invoked](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-skills).
+가치 평가 벤치마킹을 자동화합니다.
 
-### Investment Evaluation
+### 포트폴리오 검토 {/* #portfolio-review */}
 
-Generate investment analysis.
+투자 성과를 분석합니다.
 
-### Financial Validation
+### 위험 평가 {/* #risk-assessment */}
 
-Validate financial model integrity.
+위험 노출과 위험 추세를 평가합니다.
 
-### Executive Reporting
+### 분기 결산 {/* #quarterly-close */}
 
-Prepare management reporting packages.
-
-### Budget Review
-
-Perform budget variance analysis.
+월말과 분기말 작업을 지원합니다.
 
 ---
 
-## Enterprise Architecture Perspective
+## 데이터 커넥터 {/* #data-connectors */}
 
-Skills provide a middle layer between:
-
-- User Prompts
-- Enterprise Data
-- Business Process
-- Financial Governance
-
-Measure whether the shared instructions reduce repeated setup and review effort.
+재무 데이터 통합은 특정 공급자, 커넥터, 환경에 따라 달라집니다. 공급자 이름이 있다고 해서 사용 권한이 포함되어 있거나 Excel 커넥터가 활성화되어 있다는 뜻은 아닙니다. 작업 흐름을 설계하기 전에 현재 제공 여부, 별도 데이터 구독, 허용된 용도, 인증, 관리자 승인, 새로 고침 동작을 확인하세요. 이 가이드는 커넥터 카탈로그나 타사 상업 조건을 보증하지 않습니다.
 
 ---
 
-## Future Roadmap
+## 사용자 지정 스킬 {/* #custom-skills */}
 
-### Available Today
+현재 [공식 사용자 지정 스킬 절차](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-skills)를 따릅니다. Copilot 창의 **Settings** 메뉴(**…**)를 열고 **Manage plugins → Custom skills**를 선택합니다. 필요하면 OneDrive 스킬 폴더를 만든 뒤 제공된 링크로 폴더를 엽니다. 지역화된 OneDrive 경로가 고정되어 있다고 가정하지 마세요.
 
-The support guide documents selecting skills, managing them and creating custom skills manually in OneDrive. To use a skill, type `@` followed by the skill name, or select **Add → Choose plugins** and pick it; turn skills on or off under **Settings (…) → Manage plugins**. Skill-builder is rolling out separately. Turning a skill off stops automatic use; a direct @mention can still invoke it, so this toggle is not a security block.
-
-### Upcoming
-
-Treat any future marketplace or partner-finance integration as a separate availability check. This guide does not establish a delivery date or entitlement for a provider's data or connector.
+각 사용자 지정 스킬은 `SKILL.md`가 들어 있는 자체 폴더를 가집니다. 이 파일에는 필수 `name`, `description` frontmatter와 본문의 지시가 들어갑니다. 폴더 이름은 `name` 값과 같아야 하며, 일치하지 않는 폴더는 Copilot이 건너뜁니다. OneDrive에서 스킬을 추가하거나 이름을 바꾼 뒤에는 Custom skills 대화 상자에서 **Refresh**를 선택합니다. 사용하도록 설정하기 전에 데이터 액세스, 지시, 출력을 검토하세요. skill-builder는 순차 배포 중이며, 수동 폴더 절차는 별개의 방법입니다.
 
 ---
 
-## Strategic Impact
+### 스킬 권한과 실행 {/* #skill-permissions-and-execution */}
 
-Excel Copilot Skills represent a shift from AI-assisted spreadsheets toward AI-enabled financial operating models.
+스킬은 스크립트와 기타 리소스를 제공할 수 있지만, 추가 도구 권한을 부여하거나 별도의 코드 실행 방식을 더하지는 않습니다. 실행은 승인된 환경 안에서 Copilot in Excel이 이미 사용할 수 있는 도구로 이루어집니다. 조직의 사용자 지정 스킬을 평가할 때 [Excel 스킬 보안 설명](https://support.microsoft.com/en-us/excel/copilot/frequently-asked-questions-about-copilot-in-excel)을 검토하세요.
 
-Pilot a repeatable finance task, compare output quality and review effort, and confirm ownership and change evidence before expanding its use.
+## 기업용 스킬 예시 {/* #example-enterprise-skills */}
+
+### 매출 예측 업데이트 {/* #revenue-forecast-update */}
+
+스킬을 호출하면 승인된 입력값으로 예측을 업데이트하고, 스킬이 바꾼 가정과 수식을 검토합니다. 이 예시는 무인 실행이나 예약 새로 고침을 구성하지 않습니다. [Excel 스킬 호출 방법](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-skills)을 참고하세요.
+
+### 투자 평가 {/* #investment-evaluation */}
+
+투자 분석을 생성합니다.
+
+### 재무 검증 {/* #financial-validation */}
+
+재무 모델의 무결성을 검증합니다.
+
+### 경영진 보고 {/* #executive-reporting */}
+
+경영 보고 자료를 준비합니다.
+
+### 예산 검토 {/* #budget-review */}
+
+예산 차이 분석을 수행합니다.
+
+---
+
+## 엔터프라이즈 아키텍처 관점 {/* #enterprise-architecture-perspective */}
+
+스킬은 다음 요소 사이의 중간 계층 역할을 합니다.
+
+- 사용자 프롬프트
+- 기업 데이터
+- 비즈니스 프로세스
+- 재무 거버넌스
+
+공유된 지시가 반복 준비 작업과 검토 부담을 줄이는지 측정합니다.
+
+---
+
+## 향후 로드맵 {/* #future-roadmap */}
+
+### 현재 제공 {/* #available-today */}
+
+지원 가이드는 스킬 선택, 스킬 관리, OneDrive에서 사용자 지정 스킬을 수동으로 만드는 방법을 설명합니다. 스킬을 사용하려면 `@` 뒤에 스킬 이름을 입력하거나 **Add → Choose plugins**를 선택해 고릅니다. 스킬을 켜고 끄는 설정은 **Settings (…) → Manage plugins**에 있습니다. skill-builder는 별도로 순차 배포 중입니다. 스킬을 끄면 자동 사용은 멈추지만 @멘션으로 직접 호출할 수는 있으므로, 이 설정을 보안 차단 수단으로 쓰면 안 됩니다.
+
+### 예정 {/* #upcoming */}
+
+앞으로 나올 마켓플레이스나 파트너 재무 통합은 제공 여부를 따로 확인합니다. 이 가이드는 공급자 데이터나 커넥터의 제공 날짜나 사용 권한을 확정하지 않습니다.
+
+---
+
+## 전략적 영향 {/* #strategic-impact */}
+
+Excel Copilot 스킬은 AI가 보조하는 스프레드시트에서 AI를 활용하는 재무 운영 모델로 옮겨 가는 변화를 보여 줍니다.
+
+반복되는 재무 작업 하나를 파일럿으로 운영하고, 결과 품질과 검토 부담을 비교하고, 담당자와 변경 증거를 확인한 뒤 사용 범위를 넓힙니다.
 
 ---
 
@@ -310,12 +310,12 @@ Pilot a repeatable finance task, compare output quality and review effort, and c
 
 출처: [Microsoft 공식 안내](https://support.microsoft.com/en-gb/excel/copilot/copilot-in-excel-record-a-skill).
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Microsoft 365 Copilot release notes — September 23, 2026](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#september-23-2026)
 - [Microsoft 365 Copilot release notes — August 25, 2026](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-25-2026)
 - Microsoft 365 Blog
-- Copilot in Excel Skills Documentation
+- Copilot in Excel Skills 문서
 - Frontier Finance Initiative
 ## 한국어 요약
 
@@ -332,6 +332,8 @@ Excel Skills로 반복하는 분석·보고 작업의 지시와 출력 형식을
 - Microsoft 365 Copilot Excel
 - Excel Copilot 활용
 - 재무 분석 Copilot
+- 재무 AI 도우미
+- Excel 자동화 거버넌스
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

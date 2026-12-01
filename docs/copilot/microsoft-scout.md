@@ -1,322 +1,322 @@
 ---
 id: microsoft-scout
 title: "Microsoft Autopilot (구 Scout)"
-description: Microsoft Autopilot (formerly Scout), preview rollout and proactive personal-agent architecture with identity, permissions and governance boundaries.
+description: "Microsoft Autopilot(구 Scout)의 프리뷰 배포 현황과, ID·권한·거버넌스 경계 안에서 선제적으로 일하는 개인 에이전트의 아키텍처와 시범 도입 기준을 정리했습니다."
 sidebar_label: "Autopilot (구 Scout)"
 toc_max_heading_level: 2
 ---
 
 # Microsoft Autopilot (구 Scout)
 
-## Current name and availability — 2026-11-18 {/* #current-name-and-availability--2026-10-25 */}
+## 현재 이름과 제공 상태 — 2026-11-18 {/* #current-name-and-availability--2026-10-25 */}
 
-Microsoft announced **Autopilot, previously called Scout**, on 2026-09-25 as an expanded private preview. The [October 30 monthly update](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528) announced a November Frontier rollout, and the [November 17 update](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611) confirmed that rollout had started for eligible Frontier customers. This is not general availability or a guarantee that it is enabled in your tenant. Eligibility requires Frontier enrollment, a Copilot license, usage-based billing, and the required management and security capabilities. Existing Scout URLs and section anchors are retained for older links. The guide uses the current name while retaining earlier Scout URLs. Architectural patterns below are not a promise that every listed action is available in a production tenant.
+Microsoft는 2026-09-25에 **Autopilot**(이전 이름 Scout)을 확대된 비공개 프리뷰로 발표했습니다. [10월 30일 월간 업데이트](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528)에서 11월 Frontier 배포를 예고했고, [11월 17일 업데이트](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611)에서 자격을 갖춘 Frontier 고객에게 배포가 시작되었다고 확인했습니다. 일반 공급(GA)이 아니며, 우리 테넌트에서 사용 설정된다는 보장도 아닙니다. 자격 조건은 Frontier 등록, Copilot 라이선스, 사용량 기반 과금, 필수 관리·보안 기능입니다. 기존 링크를 위해 Scout URL과 섹션 앵커는 그대로 유지합니다. 이 가이드는 현재 이름을 사용하되 이전 Scout URL을 유지합니다. 아래 아키텍처 패턴은 나열된 모든 동작을 운영 테넌트에서 사용할 수 있다는 약속이 아닙니다.
 
-For a pilot, confirm eligibility, identity, permissions, approval boundaries, audit visibility and the current commercial/consumption terms. A proposed coordinator/specialist integration remains a design example until its actual connectors and runtime are validated.
+시범 도입 전에 자격, ID, 권한, 승인 경계, 감사 가시성, 현재 상업·사용량 조건을 확인하세요. 제안한 코디네이터/전문가 연동은 실제 커넥터와 실행 환경을 검증하기 전까지 설계 예시로만 봐야 합니다.
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Microsoft Autopilot is Microsoft's always-on personal agent concept introduced for the next stage of Microsoft 365 AI experiences.
+Microsoft Autopilot은 Microsoft 365 AI 경험의 다음 단계로 소개된, 항상 동작하는 개인 에이전트 개념입니다.
 
-Autopilot is a persistent personal-agent experience. Other Copilot experiences also support delegated or scheduled work; compare the specific experience and available permissions rather than treating all Copilot interactions as manual chat.
+Autopilot은 지속적으로 동작하는 개인 에이전트 경험입니다. 다른 Copilot 경험도 위임 작업이나 예약 작업을 지원하므로, 모든 Copilot 상호 작용을 수동 채팅으로 보지 말고 각 경험과 사용 가능한 권한을 구체적으로 비교하세요.
 
-<section className="kc-topic-hero kc-topic-hero--agent" aria-label="Microsoft Autopilot hero">
+<section className="kc-topic-hero kc-topic-hero--agent" aria-label="Microsoft Autopilot 소개">
   <div className="kc-topic-hero__content">
     <span className="kc-topic-hero__eyebrow">Microsoft Autopilot Concept</span>
-    <h2>From user-initiated Copilot to proactive work agents</h2>
-    <div className="kc-topic-hero__lede">Autopilot-style agents point toward always-on work assistance that prepares meetings, tracks commitments, coordinates follow-up and surfaces decisions inside Microsoft 365 governance boundaries.</div>
-    <div className="kc-hero-signal-row" aria-label="Microsoft Autopilot signals">
-      <span>Context</span>
-      <span>Commitments</span>
-      <span>Follow-up</span>
-      <span>Controls</span>
+    <h2>사용자가 시작하는 Copilot에서 선제적으로 일하는 업무 에이전트로</h2>
+    <div className="kc-topic-hero__lede">Autopilot 방식의 에이전트는 Microsoft 365 거버넌스 경계 안에서 회의를 준비하고, 약속한 일을 추적하고, 후속 조치를 조율하고, 결정할 사항을 알려 주는 상시 업무 지원을 지향합니다.</div>
+    <div className="kc-hero-signal-row" aria-label="Microsoft Autopilot 핵심 요소">
+      <span>맥락</span>
+      <span>약속한 일</span>
+      <span>후속 조치</span>
+      <span>통제</span>
     </div>
   </div>
-  <div className="kc-factory-panel" aria-label="Autopilot operating model">
+  <div className="kc-factory-panel" aria-label="Autopilot 운영 모델">
     <div className="kc-factory-panel__header">
-      <span>Personal Agent Operating Model</span>
-      <strong>Microsoft IQ to governed proactive assistance</strong>
+      <span>개인 에이전트 운영 모델</span>
+      <strong>Microsoft IQ에서 통제된 선제 지원까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#meeting-preparation" className="kc-factory-card">
         <small>01</small>
-        <strong>Prepare</strong>
-        <span>Review meetings, related emails, Teams context and required materials.</span>
+        <strong>준비</strong>
+        <span>회의, 관련 이메일, Teams 맥락, 필요한 자료를 검토합니다.</span>
       </a>
       <a href="#task-management" className="kc-factory-card">
         <small>02</small>
-        <strong>Track</strong>
-        <span>Monitor commitments, action items, follow-up requests and risks.</span>
+        <strong>추적</strong>
+        <span>약속한 일, 조치 항목, 후속 요청, 위험을 모니터링합니다.</span>
       </a>
       <a href="#work-iq-integration" className="kc-factory-card">
         <small>03</small>
-        <strong>Ground</strong>
-        <span>Use organizational context, relationships and enterprise knowledge safely.</span>
+        <strong>근거</strong>
+        <span>조직 맥락, 관계, 사내 지식을 안전하게 활용합니다.</span>
       </a>
       <a href="#security-and-compliance" className="kc-factory-card">
         <small>04</small>
-        <strong>Govern</strong>
-        <span>Validate permissions, audit coverage, approval rules and applicable security controls in the pilot.</span>
+        <strong>통제</strong>
+        <span>파일럿에서 권한, 감사 범위, 승인 규칙, 적용되는 보안 통제를 확인합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Agent rule</strong>
-      <span>Proactive agents need clear action boundaries, user control, audit trail and human approval for sensitive work.</span>
+      <strong>에이전트 원칙</strong>
+      <span>선제적으로 일하는 에이전트에는 명확한 동작 경계, 사용자 통제, 감사 기록, 민감한 작업에 대한 사람의 승인이 필요합니다.</span>
     </div>
   </div>
 </section>
 
 ---
 
-## What is Microsoft Autopilot {/* #what-is-microsoft-scout */}
+## Microsoft Autopilot이란 {/* #what-is-microsoft-scout */}
 
-Microsoft Autopilot is an autonomous personal work agent.
+Microsoft Autopilot은 자율적으로 동작하는 개인 업무 에이전트입니다.
 
-The announcement describes a cloud-hosted agent with its own identity, memory, computer and workspace in the tenant. A user supplies its role, goal and boundaries; examples include following channels, recurring work and supplier-review coordination. Access to a particular mailbox, application or action depends on the preview configuration and granted permissions.
+발표에 따르면 Autopilot은 테넌트 안에서 자체 ID, 메모리, 컴퓨터, 작업 공간을 갖는 클라우드 호스팅 에이전트입니다. 사용자가 역할, 목표, 경계를 지정하며, 채널 팔로우, 반복 작업, 공급업체 검토 조율 같은 예시가 소개되었습니다. 특정 사서함, 애플리케이션, 동작에 접근할 수 있는지는 프리뷰 구성과 부여된 권한에 따라 달라집니다.
 
 ---
 
-## Evolution of Microsoft AI
+## Microsoft AI의 발전 단계 {/* #evolution-of-microsoft-ai */}
 
-<div className="kc-journey-map" aria-label="Evolution of Microsoft AI">
+<div className="kc-journey-map" aria-label="Microsoft AI의 발전 단계">
   <div className="kc-journey-map__header">
-    <span>Evolution of Microsoft AI</span>
-    <strong>Assisted chat to proactive personal agents</strong>
+    <span>Microsoft AI의 발전 단계</span>
+    <strong>보조 채팅에서 선제적인 개인 에이전트까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
       <strong>Copilot Chat</strong>
-      <span>User asks, Copilot responds with grounded assistance.</span>
+      <span>사용자가 질문하면 Copilot이 근거를 바탕으로 답합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
       <strong>Copilot Studio</strong>
-      <span>Teams build business agents, workflows and governed skills.</span>
+      <span>팀이 업무용 에이전트, 워크플로, 통제된 스킬을 만듭니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
       <strong>AI Agents</strong>
-      <span>Agents work with memory, tools, business context and task boundaries.</span>
+      <span>에이전트가 메모리, 도구, 업무 맥락, 작업 경계를 갖고 일합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Autopilot pattern</strong>
-      <span>Personal agent monitors work context and prepares proactive assistance.</span>
+      <strong>Autopilot 패턴</strong>
+      <span>개인 에이전트가 업무 맥락을 모니터링하고 선제적으로 지원을 준비합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Governed work AI</strong>
-      <span>Human control, compliance, audit and measurable outcomes keep trust intact.</span>
+      <strong>통제된 업무 AI</strong>
+      <span>사람의 통제, 규정 준수, 감사, 측정 가능한 성과로 신뢰를 유지합니다.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## Copilot vs Autopilot {/* #copilot-vs-scout */}
+## Copilot과 Autopilot 비교 {/* #copilot-vs-scout */}
 
-| Area | Copilot experiences | Autopilot preview |
+| 영역 | Copilot 경험 | Autopilot 프리뷰 |
 |---|---|---|
-| Starting work | Interactive chat, delegated tasks or configured schedules, depending on the experience | User-defined role, goal and boundaries for persistent work |
-| Scheduled work | [Scheduled tasks](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts) support recurring Copilot interactions | Recurring work is included in the announcement’s examples |
-| Persistence | Depends on Chat, Cowork and other capabilities | Own identity, memory, computer and workspace described in the announcement |
-| Availability and cost | License, feature rollout and usage terms vary | Frontier rollout for eligible customers; Copilot license, usage-based billing and required management·security capabilities apply |
+| 작업 시작 | 경험에 따라 대화형 채팅, 위임 작업, 구성한 일정으로 시작 | 지속 작업을 위해 사용자가 정한 역할, 목표, 경계 |
+| 예약 작업 | [예약 작업(Scheduled tasks)](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts)으로 반복되는 Copilot 상호 작용 지원 | 발표의 예시에 반복 작업이 포함됨 |
+| 지속성 | Chat, Cowork 등 기능에 따라 다름 | 발표에서 설명한 자체 ID, 메모리, 컴퓨터, 작업 공간 |
+| 제공 범위와 비용 | 라이선스, 기능 배포, 사용 조건이 다름 | 자격을 갖춘 고객 대상 Frontier 배포. Copilot 라이선스, 사용량 기반 과금, 필수 관리·보안 기능이 적용됨 |
 
-**Scheduled tasks and legacy prompts have different controls.** New scheduled tasks require a Microsoft Copilot license, support up to 10 active and 50 total schedules per user, and keep task data within the Microsoft 365 compliance boundary. They do not use Power Platform and are not controlled by the Office connected-experiences policy. [Current administrator guidance](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts).
+**예약 작업과 기존(레거시) 예약 프롬프트는 통제 방식이 다릅니다.** 새 예약 작업에는 Microsoft Copilot 라이선스가 필요하고, 사용자당 활성 일정 10개, 전체 일정 50개까지 지원하며, 작업 데이터를 Microsoft 365 규정 준수 경계 안에 보관합니다. Power Platform을 사용하지 않으며 Office 연결된 환경(connected experiences) 정책의 통제를 받지 않습니다. [현재 관리자 안내](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts)를 참고하세요.
 
-The [current user guide](https://support.microsoft.com/en-us/microsoft-365-copilot/schedule-your-most-used-copilot-prompts) places management in **Task Hub → Scheduled** and limits the initial release to Copilot on the web and desktop; Teams, Outlook and mobile are not included. Home is still rolling out, so the visible interface can differ. Older Work IQ-tab instructions should not be used as the navigation for the new Task Hub experience.
+[현재 사용자 가이드](https://support.microsoft.com/en-us/microsoft-365-copilot/schedule-your-most-used-copilot-prompts)는 관리 위치를 **Task Hub → Scheduled**로 안내하고, 초기 릴리스를 웹과 데스크톱용 Copilot으로 제한합니다. Teams, Outlook, 모바일은 포함되지 않습니다. Home은 아직 배포 중이므로 화면 구성이 다를 수 있습니다. 새 Task Hub 경험에서는 예전 Work IQ 탭 기준의 안내를 메뉴 경로로 사용하지 마세요.
 
-**Legacy Power Platform scheduled prompts retire on December 31, 2026.** Recreate schedules that must continue as new scheduled tasks before that date. Earlier responses remain in chat history. The connected-experiences setting still applies to legacy prompts until retirement: disabling it hides their management UI but does not immediately stop existing schedules. It does not disable new scheduled tasks.
-
----
-
-## Core Capabilities
-
-The sections below are proposed pilot workflows. The announcement demonstrates meeting preparation and follow-up as part of a supplier-review process; it does not guarantee every calendar, mail or task action listed here in every preview tenant. Confirm the required tools and approval behavior before assigning each workflow.
-
-## Meeting Preparation
-
-A meeting-preparation pilot could:
-
-- Review meeting context
-- Read related emails
-- Review Teams conversations
-- Generate preparation materials
+**기존 Power Platform 예약 프롬프트는 2026년 12월 31일에 사용 중지됩니다.** 계속 실행해야 하는 일정은 그 전에 새 예약 작업으로 다시 만드세요. 이전 응답은 채팅 기록에 남습니다. 사용 중지 전까지 연결된 환경 설정은 기존 프롬프트에 계속 적용됩니다. 이 설정을 끄면 관리 화면은 숨겨지지만 기존 일정이 즉시 멈추지는 않습니다. 새 예약 작업은 이 설정으로 꺼지지 않습니다.
 
 ---
 
-## Calendar Coordination
+## 핵심 기능 {/* #core-capabilities */}
 
-A configured pilot could:
+아래 섹션은 제안하는 파일럿 워크플로입니다. 발표에서는 공급업체 검토 과정의 일부로 회의 준비와 후속 조치를 시연했으며, 여기 나열한 일정·메일·작업 동작이 모든 프리뷰 테넌트에서 제공된다고 보장하지 않습니다. 각 워크플로를 맡기기 전에 필요한 도구와 승인 동작을 확인하세요.
 
-- Detect scheduling conflicts
-- Coordinate across time zones
-- Suggest optimal meeting times
+## 회의 준비 {/* #meeting-preparation */}
 
----
+회의 준비 파일럿에서는 다음 작업을 시험할 수 있습니다.
 
-## Task Management
-
-A configured pilot could:
-
-- Track commitments
-- Monitor action items
-- Generate follow-up reminders
+- 회의 맥락 검토
+- 관련 이메일 확인
+- Teams 대화 검토
+- 준비 자료 생성
 
 ---
 
-## Email Assistance
+## 일정 조율 {/* #calendar-coordination */}
 
-An email-assistance pilot could review permitted sources such as:
+구성된 파일럿에서는 다음 작업을 시험할 수 있습니다.
 
-- Important emails
-- Escalations
-- Outstanding requests
-
-and highlight items requiring attention.
+- 일정 충돌 감지
+- 여러 시간대에 걸친 조율
+- 적절한 회의 시간 제안
 
 ---
 
-## Work IQ Integration
+## 작업 관리 {/* #task-management */}
 
-Microsoft describes Autopilot as built on Microsoft IQ. Work IQ supplies work context within that broader platform. Relevant context can include:
+구성된 파일럿에서는 다음 작업을 시험할 수 있습니다.
 
-- Organizational context
-- User behavior understanding
-- Enterprise knowledge grounding
-- Business relationship mapping
-
-This enables Autopilot-like agent experiences to understand not only data but also business context.
+- 약속한 일 추적
+- 조치 항목 모니터링
+- 후속 조치 알림 생성
 
 ---
 
-## Enterprise Use Cases
+## 이메일 지원 {/* #email-assistance */}
 
-These are candidate workflows for discovery, rather than a list of preconfigured product features.
+이메일 지원 파일럿에서는 다음과 같이 허용된 자료를 검토하고
 
-## Executive Assistant
+- 중요한 이메일
+- 에스컬레이션
+- 처리되지 않은 요청
 
-- Calendar optimization
-- Meeting preparation
-- Follow-up tracking
-
----
-
-## Sales Manager
-
-- Opportunity follow-up
-- Customer meeting preparation
-- Pipeline reminders
+주의가 필요한 항목을 표시할 수 있습니다.
 
 ---
 
-## Project Manager
+## Work IQ 연동 {/* #work-iq-integration */}
 
-- Action tracking
-- Risk escalation
-- Stakeholder communication
+Microsoft는 Autopilot이 Microsoft IQ를 기반으로 만들어졌다고 설명합니다. Work IQ는 이 플랫폼 안에서 업무 맥락을 제공합니다. 관련 맥락에는 다음이 포함될 수 있습니다.
 
----
+- 조직 맥락
+- 사용자 행동 이해
+- 사내 지식 기반 근거
+- 업무 관계 매핑
 
-## Consulting Engagement
-
-- Meeting coordination
-- Deliverable tracking
-- Proposal preparation
+이를 통해 Autopilot 같은 에이전트 경험이 데이터와 함께 업무 맥락도 파악할 수 있습니다.
 
 ---
 
-## Governance Model
+## 엔터프라이즈 사용 사례 {/* #enterprise-use-cases */}
 
-<div className="kc-journey-map" aria-label="Autopilot governance model">
+아래는 미리 구성된 제품 기능 목록이 아니라, 진단 단계에서 검토할 후보 워크플로입니다.
+
+## 경영진 비서 업무 {/* #executive-assistant */}
+
+- 일정 최적화
+- 회의 준비
+- 후속 조치 추적
+
+---
+
+## 영업 관리자 {/* #sales-manager */}
+
+- 영업 기회 후속 조치
+- 고객 회의 준비
+- 파이프라인 알림
+
+---
+
+## 프로젝트 관리자 {/* #project-manager */}
+
+- 조치 항목 추적
+- 위험 에스컬레이션
+- 이해관계자 커뮤니케이션
+
+---
+
+## 컨설팅 프로젝트 {/* #consulting-engagement */}
+
+- 회의 조율
+- 산출물 추적
+- 제안서 준비
+
+---
+
+## 거버넌스 모델 {/* #governance-model */}
+
+<div className="kc-journey-map" aria-label="Autopilot 거버넌스 모델">
   <div className="kc-journey-map__header">
-    <span>Governance Model</span>
-    <strong>User control, Microsoft 365 context and compliance boundaries</strong>
+    <span>거버넌스 모델</span>
+    <strong>사용자 통제, Microsoft 365 맥락, 규정 준수 경계</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>User</strong>
-      <span>Owns preferences, permissions, sensitive decisions and final approval.</span>
+      <strong>사용자</strong>
+      <span>선호 설정, 권한, 민감한 결정, 최종 승인을 맡습니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Autopilot agent</strong>
-      <span>Coordinates context, commitments, meetings, tasks and proactive suggestions.</span>
+      <strong>Autopilot 에이전트</strong>
+      <span>맥락, 약속한 일, 회의, 작업, 선제 제안을 조율합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
       <strong>Microsoft 365</strong>
-      <span>Outlook, Teams, Calendar, SharePoint, OneDrive and tasks provide work signals.</span>
+      <span>Outlook, Teams, Calendar, SharePoint, OneDrive, 작업 기능이 업무 신호를 제공합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
       <strong>Work IQ</strong>
-      <span>Evaluate responses against organizational context and permitted relationship signals.</span>
+      <span>조직 맥락과 허용된 관계 신호에 비추어 응답을 평가합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Compliance</strong>
-      <span>Test applicable Purview, Defender, audit, policy and approval coverage.</span>
+      <strong>규정 준수</strong>
+      <span>적용되는 Purview, Defender, 감사, 정책, 승인 범위를 시험합니다.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## Security and Compliance
+## 보안과 규정 준수 {/* #security-and-compliance */}
 
-Microsoft positions Autopilot as an enterprise-grade agent.
+Microsoft는 Autopilot을 엔터프라이즈 수준의 에이전트로 소개합니다.
 
-Validate the applicable controls and their coverage during the pilot:
+파일럿 기간에 적용되는 통제와 그 범위를 확인하세요.
 
 - Microsoft Purview
 - Microsoft Defender
-- Policy Enforcement
-- Audit Logging
-- Enterprise Compliance Controls
+- 정책 적용
+- 감사 로그
+- 엔터프라이즈 규정 준수 통제
 
-Autopilot-style enterprise agents should run within Microsoft security boundaries and governance frameworks.
+Autopilot 방식의 엔터프라이즈 에이전트는 Microsoft 보안 경계와 거버넌스 프레임워크 안에서 실행되어야 합니다.
 
 ---
 
-## Strategic Impact
+## 전략적 영향 {/* #strategic-impact */}
 
-Evaluate Autopilot against recurring tasks, review effort, completion quality and usage costs.
+Autopilot은 반복 작업, 검토에 드는 노력, 완료 품질, 사용 비용을 기준으로 평가하세요.
 
-Traditional model:
+기존 모델:
 
 User -> AI
 
-Future model:
+향후 모델:
 
 AI -> User
 
-The announced design supports persistent work within user-defined boundaries. Test when the preview requests input and how it reports failures or incomplete work.
+발표된 설계는 사용자가 정한 경계 안에서 지속적으로 일하는 방식을 지원합니다. 프리뷰가 언제 사용자 입력을 요청하는지, 실패나 미완료 작업을 어떻게 보고하는지 시험하세요.
 
 ---
 
-## Future Outlook
+## 향후 전망 {/* #future-outlook */}
 
-Possible design directions to evaluate, rather than announced delivery commitments:
+다음은 발표된 제공 약속이 아니라 평가해 볼 만한 설계 방향입니다.
 
-- Multi-Agent Collaboration
-- Persistent Memory
-- Cross-Application Automation
-- Autonomous Business Processes
-- Enterprise Digital Assistants
+- 멀티 에이전트 협업(Multi-Agent Collaboration)
+- 지속 메모리(Persistent Memory)
+- 애플리케이션 간 자동화(Cross-Application Automation)
+- 자율 업무 프로세스(Autonomous Business Processes)
+- 엔터프라이즈 디지털 비서(Enterprise Digital Assistants)
 
-These directions do not establish general availability or support for a specific integration.
+이 방향이 일반 공급이나 특정 연동 지원을 뜻하지는 않습니다.
 
 ---
 
-## Related Articles
+## 관련 글 {/* #related-articles */}
 
-- Copilot Readiness Assessment
-- Copilot Adoption Program
-- Excel Copilot Skills
-- Microsoft 365 Copilot Governance
+- Copilot 준비도 진단
+- Copilot 도입 프로그램
+- Excel Copilot 스킬
+- Microsoft 365 Copilot 거버넌스
 
 ---
 
@@ -326,25 +326,25 @@ Microsoft는 Scout의 이름을 Autopilot으로 바꾸고, 2026년 11월 17일�
 
 시범 도입 자격과 비용을 확인하고, 에이전트가 읽을 자료와 실행할 작업, 담당자 승인과 기록 보관 방법을 정합니다.
 
-## Enterprise Readiness Checklist
+## 엔터프라이즈 준비 체크리스트 {/* #enterprise-readiness-checklist */}
 
-| Area | Question |
+| 영역 | 질문 |
 |---|---|
 | 업무 자료 | 일정, 메일, Teams, SharePoint, CRM과 프로젝트 자료 중 어디까지 접근을 허용할 것인가? |
-| Action boundary | 알림, 초안 작성, 작업 생성과 승인 요청 중 어디까지 에이전트가 수행할 수 있는가? |
-| Privacy | 개인 업무 지원과 조직 모니터링 사이의 경계를 어떻게 설명할 것인가? |
-| Governance | 에이전트 담당자, 변경·폐기 절차, 접근 권한과 감사 로그를 누가 관리할 것인가? |
-| Adoption | 사용자에게 어떤 업무 시나리오부터 보여줄 것인가? |
+| 동작 범위 | 알림, 초안 작성, 작업 생성과 승인 요청 중 어디까지 에이전트가 수행할 수 있는가? |
+| 개인정보 | 개인 업무 지원과 조직 모니터링 사이의 경계를 어떻게 설명할 것인가? |
+| 거버넌스 | 에이전트 담당자, 변경·폐기 절차, 접근 권한과 감사 로그를 누가 관리할 것인가? |
+| 사용 정착 | 사용자에게 어떤 업무 시나리오부터 보여줄 것인가? |
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
-- [Copilot Overview](./overview)
-- [Copilot Studio 2026 Platform Update](./copilot-studio-2026-platform-update)
-- [Multi-Agent Framework](./multi-agent-framework)
-- [Agent Factory Operating Model](./agent-factory-operating-model)
-- [Contact and Asset Request](../contact)
+- [Copilot 개요](./overview)
+- [Copilot Studio 2026 플랫폼 업데이트](./copilot-studio-2026-platform-update)
+- [멀티 에이전트 프레임워크](./multi-agent-framework)
+- [에이전트 팩토리 운영 모델](./agent-factory-operating-model)
+- [문의와 자료 요청](../contact)
 
-## Search Keywords
+## 검색 키워드 {/* #search-keywords */}
 
 관련 검색어입니다.
 
@@ -357,6 +357,8 @@ Microsoft는 Scout의 이름을 Autopilot으로 바꾸고, 2026년 11월 17일�
 - Microsoft Scout란
 - Microsoft 365 AI Agent
 - Copilot 개인 비서
+- Microsoft 365 에이전트
+- 에이전트형 AI
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

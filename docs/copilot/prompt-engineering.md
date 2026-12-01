@@ -1,106 +1,106 @@
 ---
 id: prompt-engineering
 title: "기업용 프롬프트 설계 프레임워크"
-description: "Enterprise Prompt Engineering Framework - This guide covers prompt design, reuse and review as part of a Microsoft Copilot adoption program."
+description: "Microsoft Copilot 도입 과정에서 업무용 프롬프트를 설계하고 재사용하고 검토하는 방법, R-T-C-O-C 템플릿, 프롬프트 라이브러리와 관리 체계를 정리했습니다."
 sidebar_label: "프롬프트 설계"
 toc_max_heading_level: 2
 ---
 
 # 기업용 프롬프트 설계 프레임워크
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-This guide covers prompt design, reuse and review as part of a Microsoft Copilot adoption program.
+이 가이드는 Microsoft Copilot 도입 프로그램의 일부로 프롬프트를 설계하고 재사용하고 검토하는 방법을 다룹니다.
 
-Teams can improve consistency by maintaining reusable prompts and checking results. This guide proposes:
+팀이 재사용할 프롬프트를 관리하고 결과를 점검하면 답변 품질을 더 일정하게 유지할 수 있습니다. 이 가이드에서 제안하는 항목은 다음과 같습니다.
 
-- Prompt Standards
-- Prompt Libraries
-- Prompt Governance
-- Prompt Review Processes
-- Prompt-to-Agent Development Models
+- 프롬프트 표준
+- 프롬프트 라이브러리
+- 프롬프트 관리 체계
+- 프롬프트 검토 절차
+- 프롬프트에서 에이전트로 발전시키는 개발 모델
 
-Prompt design combines technical knowledge with an understanding of the business task, data access and review requirements.
+프롬프트를 설계하려면 기술 지식과 함께 업무 내용, 데이터 접근 범위와 검토 요건을 이해해야 합니다.
 
-<section className="kc-topic-hero kc-topic-hero--agent" aria-label="Prompt engineering hero">
+<section className="kc-topic-hero kc-topic-hero--agent" aria-label="프롬프트 설계 소개">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Enterprise Prompt Engineering</span>
-    <h2>Turn better prompts into governed AI work patterns</h2>
-    <div className="kc-topic-hero__lede">Prompt Engineering should connect business intent, trusted context, reusable output patterns, validation and the path from Copilot prompt to Copilot Studio agent.</div>
-    <div className="kc-hero-signal-row" aria-label="Prompt engineering signals">
-      <span>Intent</span>
-      <span>Context</span>
-      <span>Output</span>
-      <span>Governance</span>
+    <span className="kc-topic-hero__eyebrow">기업용 프롬프트 설계</span>
+    <h2>잘 만든 프롬프트를 관리되는 AI 업무 방식으로 만들기</h2>
+    <div className="kc-topic-hero__lede">프롬프트 설계에서는 업무 의도, 신뢰할 수 있는 맥락, 재사용할 결과 형식, 검증 방법을 정하고, Copilot 프롬프트를 Copilot Studio 에이전트로 발전시키는 경로까지 연결해야 합니다.</div>
+    <div className="kc-hero-signal-row" aria-label="프롬프트 설계 핵심 요소">
+      <span>의도</span>
+      <span>맥락</span>
+      <span>결과</span>
+      <span>관리</span>
     </div>
   </div>
-  <div className="kc-factory-panel" aria-label="Prompt operating model">
+  <div className="kc-factory-panel" aria-label="프롬프트 운영 모델">
     <div className="kc-factory-panel__header">
-      <span>Prompt Operating Model</span>
-      <strong>Reusable prompts to governed agents</strong>
+      <span>프롬프트 운영 모델</span>
+      <strong>재사용 프롬프트에서 관리되는 에이전트까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#r-t-c-o-c-model" className="kc-factory-card">
         <small>01</small>
-        <strong>Design</strong>
-        <span>Define role, task, context, output and constraints before asking Copilot to act.</span>
+        <strong>설계</strong>
+        <span>Copilot에 요청하기 전에 역할, 할 일, 맥락, 결과 형식과 제약 조건을 정합니다.</span>
       </a>
       <a href="#executive-prompt-library" className="kc-factory-card">
         <small>02</small>
-        <strong>Reuse</strong>
-        <span>Package proven prompts for executive, architecture, security, adoption and proposal work.</span>
+        <strong>재사용</strong>
+        <span>효과가 확인된 프롬프트를 경영진 보고, 아키텍처, 보안, 도입, 제안 업무용으로 묶어 둡니다.</span>
       </a>
       <a href="#prompt-quality-framework" className="kc-factory-card">
         <small>03</small>
-        <strong>Review</strong>
-        <span>Check clarity, context, structure, constraints, output and repeatability.</span>
+        <strong>검토</strong>
+        <span>명확성, 맥락, 구조, 제약 조건, 결과 형식과 반복 가능성을 확인합니다.</span>
       </a>
       <a href="#prompt-governance" className="kc-factory-card">
         <small>04</small>
-        <strong>Govern</strong>
-        <span>Assign owners, reviewers, approval path, library lifecycle and adoption measurement.</span>
+        <strong>관리</strong>
+        <span>소유자, 검토자, 승인 경로, 라이브러리 수명 주기와 활용도 측정 방법을 정합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Prompt rule</strong>
-      <span>Do not publish enterprise prompts without an owner, validation criteria, sensitive-data boundary and reuse purpose.</span>
+      <strong>프롬프트 운영 원칙</strong>
+      <span>소유자, 검증 기준, 민감 데이터 범위와 재사용 목적이 정해지지 않은 업무용 프롬프트는 게시하지 마세요.</span>
     </div>
   </div>
 </section>
 
 ---
 
-## Why Prompt Engineering Matters
+## 프롬프트 설계가 중요한 이유 {/* #why-prompt-engineering-matters */}
 
-## Common Failure Patterns
+## 자주 나타나는 실패 유형 {/* #common-failure-patterns */}
 
-Organizations often experience:
+조직에서 자주 겪는 문제:
 
-- Inconsistent outputs
-- Low quality responses
-- Hallucinated content
-- User frustration
-- Low adoption rates
+- 결과가 매번 다름
+- 응답 품질이 낮음
+- 사실이 아닌 내용 생성(환각)
+- 사용자 불만
+- 낮은 사용률
 
-Unclear prompts can contribute to these issues. Model limitations, missing or inaccessible sources, outdated information and unsuitable tools also affect results. A well-written prompt does not guarantee factual accuracy; verify important claims against the original sources.
+불명확한 프롬프트가 이런 문제의 원인이 될 수 있습니다. 모델의 한계, 원본 자료가 없거나 접근할 수 없는 경우, 오래된 정보, 맞지 않는 도구도 결과에 영향을 줍니다. 프롬프트를 잘 써도 사실 정확성이 보장되지는 않으므로, 중요한 내용은 원본 자료와 대조해 확인하세요.
 
 ---
 
-## Enterprise Prompt Maturity Model
+## 기업 프롬프트 성숙도 모델 {/* #enterprise-prompt-maturity-model */}
 
-The five levels below are an author-proposed planning model, rather than a Microsoft certification or measured adoption scale.
+아래 5단계는 이 글에서 계획 수립용으로 제안하는 모델이며, Microsoft 인증이나 실측한 도입 척도가 아닙니다.
 
-| Level | Description |
+| 단계 | 설명 |
 |---------|------------|
-| Level 1 | Ad-Hoc Prompting |
-| Level 2 | Personal Prompt Library |
-| Level 3 | Team Standards |
-| Level 4 | Enterprise Prompt Catalog |
-| Level 5 | Prompt Operating Model |
+| 1단계 | 그때그때 작성하는 프롬프트 |
+| 2단계 | 개인 프롬프트 라이브러리 |
+| 3단계 | 팀 표준 |
+| 4단계 | 전사 프롬프트 카탈로그 |
+| 5단계 | 프롬프트 운영 모델 |
 
 ---
 
-## Enterprise Prompt Architecture
+## 기업 프롬프트 아키텍처 {/* #enterprise-prompt-architecture */}
 
 <ArchitectureFigure
   id="enterprise-prompt-architecture"
@@ -117,76 +117,76 @@ The five levels below are an author-proposed planning model, rather than a Micro
 
 ---
 
-## Recommended Prompt Framework
+## 권장 프롬프트 프레임워크 {/* #recommended-prompt-framework */}
 
-## R-T-C-O-C Model
+## R-T-C-O-C 모델 {/* #r-t-c-o-c-model */}
 
-This guide uses Role, Task, Context, Output and Constraints as a workshop template. Microsoft’s [prompting guidance](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot) instead describes Goal, Context, Source and Expectations; only a clear goal is required. Add a role or other detail when it helps the task, and identify the source documents explicitly.
+이 가이드는 역할(Role), 할 일(Task), 맥락(Context), 결과(Output), 제약 조건(Constraints)을 워크숍 템플릿으로 사용합니다. Microsoft의 [프롬프트 작성 안내](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot)는 목표(Goal), 맥락(Context), 출처(Source), 기대 사항(Expectations)으로 설명하며, 이 중 꼭 필요한 것은 명확한 목표뿐입니다. 작업에 도움이 될 때 역할이나 다른 세부 정보를 추가하고, 참고할 원본 문서는 명시하세요.
 
-### Role
+### 역할 {/* #role */}
 
-Describe the perspective or expertise the response should use.
+답변이 어떤 관점이나 전문성을 바탕으로 해야 하는지 적습니다.
 
-Example:
+예:
 
-Act as a Microsoft Security Architect.
-
----
-
-### Task
-
-Define what must be completed.
-
-Example:
-
-Create a Conditional Access design.
+Microsoft 보안 아키텍트로서 답변해 줘.
 
 ---
 
-### Context
+### 할 일 {/* #task */}
 
-Provide business and technical information.
+완료해야 할 작업을 정합니다.
 
-Example:
+예:
 
-Customer has 12,000 users.
-
-Microsoft 365 E5.
-
-Hybrid Identity.
-
-Global operations.
+Conditional Access 설계안을 만들어 줘.
 
 ---
 
-### Output
+### 맥락 {/* #context */}
 
-Specify the expected deliverable.
+업무와 기술 정보를 제공합니다.
 
-Example:
+예:
 
-Provide:
+고객사 사용자는 12,000명이야.
 
-- Executive Summary
-- Architecture
-- Risks
-- Recommendations
+Microsoft 365 E5를 사용해.
 
----
+하이브리드 ID 환경이야.
 
-### Constraints
-
-Define limitations.
-
-Example:
-
-Follow Microsoft best practices.
-
-Do not assume unsupported features.
+여러 나라에서 사업을 운영해.
 
 ---
 
-## Enterprise Prompt Template
+### 결과 {/* #output */}
+
+기대하는 산출물을 지정합니다.
+
+예:
+
+다음 항목을 포함해 줘.
+
+- 핵심 요약
+- 아키텍처
+- 위험
+- 권장 사항
+
+---
+
+### 제약 조건 {/* #constraints */}
+
+제한 사항을 정합니다.
+
+예:
+
+Microsoft 모범 사례를 따라 줘.
+
+지원되지 않는 기능을 전제로 하지 마.
+
+---
+
+## 업무용 프롬프트 템플릿 {/* #enterprise-prompt-template */}
 
 ```text
 Role:
@@ -202,9 +202,9 @@ Constraints:
 
 ---
 
-## Executive Prompt Library
+## 경영진 보고용 프롬프트 모음 {/* #executive-prompt-library */}
 
-## Executive Briefing
+## 경영진 브리핑 {/* #executive-briefing */}
 
 ```text
 Act as a senior management consultant.
@@ -228,7 +228,7 @@ Next Actions
 
 ---
 
-## Microsoft 365 Architect Prompt
+## Microsoft 365 아키텍트 프롬프트 {/* #microsoft-365-architect-prompt */}
 
 ```text
 Act as a Microsoft 365 Enterprise Architect.
@@ -248,7 +248,7 @@ Roadmap
 
 ---
 
-## Security Architect Prompt
+## 보안 아키텍트 프롬프트 {/* #security-architect-prompt */}
 
 ```text
 Act as a Microsoft Security Architect.
@@ -269,7 +269,7 @@ Provide phased implementation guidance.
 
 ---
 
-## Copilot Readiness Prompt
+## Copilot 도입 준비 평가 프롬프트 {/* #copilot-readiness-prompt */}
 
 ```text
 Act as a Microsoft Copilot Readiness Consultant.
@@ -293,7 +293,7 @@ Remediation Plan
 
 ---
 
-## Copilot Adoption Prompt
+## Copilot 사용 확산 프롬프트 {/* #copilot-adoption-prompt */}
 
 ```text
 Act as a Change Management Consultant.
@@ -312,7 +312,7 @@ Communication Plan
 
 ---
 
-## Proposal Development Prompt
+## 제안서 작성 프롬프트 {/* #proposal-development-prompt */}
 
 ```text
 Act as a Microsoft Consulting Director.
@@ -334,7 +334,7 @@ Next Steps
 
 ---
 
-## Presales Discovery Prompt
+## 프리세일즈 사전 조사 프롬프트 {/* #presales-discovery-prompt */}
 
 ```text
 Generate discovery workshop questions.
@@ -352,7 +352,7 @@ Governance
 
 ---
 
-## Executive Interview Prompt
+## 경영진 인터뷰 프롬프트 {/* #executive-interview-prompt */}
 
 ```text
 Generate executive interview questions.
@@ -368,7 +368,7 @@ Expected Outcomes
 
 ---
 
-## Project Management Prompt
+## 프로젝트 관리 프롬프트 {/* #project-management-prompt */}
 
 ```text
 Act as a Senior Project Manager.
@@ -385,190 +385,190 @@ Project Timeline
 
 ---
 
-## Copilot Studio Prompt Design
+## Copilot Studio 프롬프트 설계 {/* #copilot-studio-prompt-design */}
 
-## Prompt → Skill → Agent
+## 프롬프트 → 스킬 → 에이전트 {/* #prompt--skill--agent */}
 
-The sequence below is a possible development approach. A prompt does not automatically become a skill or an agent: implementation also requires tool definitions, permissions, execution logic, tests and an owner.
+아래 순서는 가능한 개발 방식 중 하나입니다. 프롬프트가 저절로 스킬이나 에이전트가 되지는 않습니다. 구현하려면 도구 정의, 권한, 실행 로직, 시험과 소유자도 필요합니다.
 
-Traditional Model:
+기존 방식:
 
-Prompt
-→ Response
+프롬프트
+→ 응답
 
-Modern Model:
+현재 방식:
 
-Prompt
-→ Skill
-→ Agent
-→ Multi-Agent Workflow
-
----
-
-## Agent Design Principles
-
-Effective agents require:
-
-- Clear Role Definition
-- Structured Context
-- Business Rules
-- Process Boundaries
-- Output Validation
+프롬프트
+→ 스킬
+→ 에이전트
+→ 다중 에이전트 워크플로
 
 ---
 
-## Prompt Quality Framework
+## 에이전트 설계 원칙 {/* #agent-design-principles */}
 
-Evaluate prompts using:
+효과적인 에이전트에 필요한 요소:
 
-| Dimension | Description |
+- 명확한 역할 정의
+- 구조화된 맥락
+- 업무 규칙
+- 프로세스 범위
+- 결과 검증
+
+---
+
+## 프롬프트 품질 기준 {/* #prompt-quality-framework */}
+
+다음 기준으로 프롬프트를 평가합니다.
+
+| 기준 | 설명 |
 |-----------|------------|
-| Clarity | Objective is clear |
-| Context | Sufficient information |
-| Structure | Organized request |
-| Constraints | Defined boundaries |
-| Output | Expected result defined |
-| Repeatability | Measure variation across repeated runs; identical prompts can produce different responses |
+| 명확성 | 목표가 분명함 |
+| 맥락 | 필요한 정보가 충분함 |
+| 구조 | 요청이 정리되어 있음 |
+| 제약 조건 | 범위가 정해져 있음 |
+| 결과 | 기대하는 결과가 정의되어 있음 |
+| 반복 가능성 | 여러 번 실행했을 때의 차이를 측정합니다. 같은 프롬프트도 다른 응답을 낼 수 있습니다 |
 
 ---
 
-## Prompt Review Checklist
+## 프롬프트 검토 점검표 {/* #prompt-review-checklist */}
 
-Before publishing enterprise prompts:
+업무용 프롬프트를 게시하기 전에 확인할 항목:
 
-- Business objective defined
-- Audience identified
-- Context included
-- Output specified
-- Constraints defined
-- Security reviewed
-- Reusable format verified
+- 업무 목표 정의
+- 대상 독자 확인
+- 맥락 포함
+- 결과 형식 지정
+- 제약 조건 정의
+- 보안 검토
+- 재사용 가능한 형식인지 확인
 
 ---
 
-## Enterprise Prompt Library Structure
+## 전사 프롬프트 라이브러리 구성 {/* #enterprise-prompt-library-structure */}
 
-Recommended categories:
+권장 분류:
 
-| Category | Examples |
+| 분류 | 예 |
 |-----------|----------|
-| Executive | Executive Briefing |
-| Architecture | Solution Design |
-| Security | Zero Trust |
-| Copilot | Readiness, Adoption |
-| Proposal | Proposal Development |
-| Project | PM Deliverables |
-| Operations | Runbooks |
-| Training | Learning Content |
+| 경영진 | 경영진 브리핑 |
+| 아키텍처 | 솔루션 설계 |
+| 보안 | Zero Trust |
+| Copilot | 도입 준비, 사용 확산 |
+| 제안 | 제안서 작성 |
+| 프로젝트 | 프로젝트 관리 산출물 |
+| 운영 | 런북 |
+| 교육 | 학습 콘텐츠 |
 
 ---
 
-## Prompt Governance
+## 프롬프트 관리 체계 {/* #prompt-governance */}
 
-## Ownership Model
+## 소유 모델 {/* #ownership-model */}
 
-Every enterprise prompt should have:
+모든 업무용 프롬프트에는 다음 담당자가 있어야 합니다.
 
-- Business Owner
-- Technical Reviewer
-- Governance Reviewer
+- 업무 소유자
+- 기술 검토자
+- 관리 체계 검토자
 
 ---
 
-## Lifecycle
+## 수명 주기 {/* #lifecycle */}
 
-<div className="kc-journey-map" aria-label="Prompt lifecycle">
+<div className="kc-journey-map" aria-label="프롬프트 수명 주기">
   <div className="kc-journey-map__header">
-    <span>Prompt Lifecycle</span>
-    <strong>Create, review, publish, measure and improve</strong>
+    <span>프롬프트 수명 주기</span>
+    <strong>작성, 검토, 게시, 측정과 개선</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Create</strong>
-      <span>Draft prompt with business purpose, audience, context and expected output.</span>
+      <strong>작성</strong>
+      <span>업무 목적, 대상 독자, 맥락과 기대 결과를 담아 프롬프트 초안을 씁니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Review</strong>
-      <span>Check quality, security, privacy, compliance and repeatability.</span>
+      <strong>검토</strong>
+      <span>품질, 보안, 개인정보, 규정 준수와 반복 가능성을 확인합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Approve</strong>
-      <span>Confirm owner, usage boundary, publication channel and change process.</span>
+      <strong>승인</strong>
+      <span>소유자, 사용 범위, 게시 채널과 변경 절차를 확정합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Publish</strong>
-      <span>Release into prompt library, training material or Copilot Studio backlog.</span>
+      <strong>게시</strong>
+      <span>프롬프트 라이브러리, 교육 자료 또는 Copilot Studio 백로그에 올립니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Improve</strong>
-      <span>Use feedback, telemetry and quality review to update the prompt pattern.</span>
+      <strong>개선</strong>
+      <span>피드백, 사용 데이터와 품질 검토 결과로 프롬프트 패턴을 고칩니다.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## Prompt Center of Excellence
+## 프롬프트 전문 조직(CoE) {/* #prompt-center-of-excellence */}
 
-Recommended responsibilities:
+권장 역할:
 
-- Prompt Standards
-- Prompt Reviews
-- Prompt Library Management
-- Champion Enablement
-- Quality Assurance
-- Adoption Analytics
-
----
-
-## Future State
-
-The following is an author-proposed direction for teams that need greater automation, rather than a Microsoft product roadmap or a required progression:
-
-Prompt
-
-↓
-
-Skill
-
-↓
-
-Agent
-
-↓
-
-Multi-Agent System
-
-↓
-
-Enterprise AI Operating System
+- 프롬프트 표준 수립
+- 프롬프트 검토
+- 프롬프트 라이브러리 관리
+- 챔피언 지원
+- 품질 보증
+- 활용도 분석
 
 ---
 
-## Executive Recommendations
+## 향후 방향 {/* #future-state */}
 
-1. Standardize Prompt Design.
-2. Build Enterprise Prompt Libraries.
-3. Train Business Champions.
-4. Govern Prompt Quality.
-5. Measure Prompt Effectiveness.
-6. Convert High-Value Prompts into Agents.
-7. Establish a Prompt Center of Excellence.
-8. Integrate Prompt Engineering into AI Governance.
+다음은 자동화를 더 늘려야 하는 팀을 위해 이 글에서 제안하는 방향입니다. Microsoft 제품 로드맵이 아니며, 반드시 거쳐야 하는 단계도 아닙니다.
+
+프롬프트
+
+↓
+
+스킬
+
+↓
+
+에이전트
+
+↓
+
+다중 에이전트 시스템
+
+↓
+
+전사 AI 운영 체계
 
 ---
 
-## References
+## 경영진 권고 사항 {/* #executive-recommendations */}
 
-- [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
-- [Microsoft Copilot release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
+1. 프롬프트 설계 방식을 표준화합니다.
+2. 전사 프롬프트 라이브러리를 만듭니다.
+3. 현업 챔피언을 교육합니다.
+4. 프롬프트 품질을 관리합니다.
+5. 프롬프트의 효과를 측정합니다.
+6. 가치가 큰 프롬프트를 에이전트로 전환합니다.
+7. 프롬프트 전문 조직(CoE)을 만듭니다.
+8. 프롬프트 설계를 AI 관리 체계에 포함합니다.
+
+---
+
+## 참고 자료 {/* #references */}
+
+- [Microsoft Copilot 도입과 온보딩](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
+- [Microsoft Copilot 릴리스 정보](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 - Microsoft Copilot Adoption Framework
-- Enterprise Prompt Engineering Best Practices
+- 기업 프롬프트 설계 모범 사례
 ## 검색 키워드
 
 - Microsoft 365 Copilot
@@ -577,6 +577,8 @@ Enterprise AI Operating System
 - Copilot adoption
 - Copilot readiness
 - Copilot 도입
+- Copilot 도입 준비
+- 프롬프트 엔지니어링
 - AI 에이전트 운영 모델
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}

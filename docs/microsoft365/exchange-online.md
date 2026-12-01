@@ -1,178 +1,178 @@
 ---
 id: exchange-online
 title: "Exchange Online 아키텍처와 마이그레이션"
-description: "Exchange Online Architecture and Migration Guide - Exchange Online is Microsoft's enterprise cloud messaging platform and serves as the foundation for..."
+description: "Exchange Online 도입과 마이그레이션에 필요한 ID 구성, 메일 흐름, 도메인 전략, 이전 방식, 보안·규정 준수 통제와 운영 모델, 점검 항목을 정리했습니다."
 sidebar_label: "Exchange Online"
 toc_max_heading_level: 2
 ---
 
 # Exchange Online 아키텍처와 마이그레이션
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Exchange Online is Microsoft's enterprise cloud messaging platform and serves as the foundation for modern communication and collaboration.
+Exchange Online은 Microsoft의 기업용 클라우드 메일 플랫폼이며, 조직의 커뮤니케이션과 협업을 받치는 기반입니다.
 
-A successful Exchange Online deployment requires more than mailbox migration.
+Exchange Online을 성공적으로 도입하려면 사서함 이전 외에도 확인할 것이 많습니다.
 
-Organizations must evaluate:
+조직에서 검토해야 할 항목은 다음과 같습니다.
 
-- Identity architecture
-- Mail routing design
-- SMTP relay requirements
-- Security controls
-- Compliance requirements
-- Hybrid coexistence
-- Global subsidiary requirements
+- ID 아키텍처
+- 메일 라우팅 설계
+- SMTP 릴레이 요구 사항
+- 보안 통제
+- 규정 준수 요구 사항
+- 하이브리드 공존
+- 해외 자회사 요구 사항
 
-The objective is to establish a secure, resilient and globally scalable messaging platform.
+목표는 안전하고 장애에 강하며 전 세계로 확장할 수 있는 메일 플랫폼을 갖추는 것입니다.
 
-<section className="kc-topic-hero" aria-label="Exchange Online architecture hero">
+<section className="kc-topic-hero" aria-label="Exchange Online 아키텍처 소개">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Exchange Online Architecture</span>
-    <h2>Modernize messaging with secure mail flow and controlled migration</h2>
-    <div className="kc-topic-hero__lede">Exchange Online architecture should connect identity, domains, mail routing, SMTP relay, security controls, coexistence, migration waves and operations handover.</div>
-    <div className="kc-hero-signal-row" aria-label="Exchange Online signals">
-      <span>Identity</span>
-      <span>Mail Flow</span>
-      <span>Security</span>
-      <span>Migration</span>
+    <span className="kc-topic-hero__eyebrow">Exchange Online 아키텍처</span>
+    <h2>안전한 메일 흐름과 통제된 마이그레이션으로 메일 환경 현대화하기</h2>
+    <div className="kc-topic-hero__lede">Exchange Online 아키텍처는 ID, 도메인, 메일 라우팅, SMTP 릴레이, 보안 통제, 공존, 단계별 이전과 운영 인수인계를 하나로 연결해 설계해야 합니다.</div>
+    <div className="kc-hero-signal-row" aria-label="Exchange Online 핵심 영역">
+      <span>ID</span>
+      <span>메일 흐름</span>
+      <span>보안</span>
+      <span>마이그레이션</span>
     </div>
   </div>
-  <div className="kc-factory-panel" aria-label="Exchange Online operating model">
+  <div className="kc-factory-panel" aria-label="Exchange Online 운영 모델">
     <div className="kc-factory-panel__header">
-      <span>Messaging Control Tower</span>
-      <strong>Current estate to stable cloud messaging</strong>
+      <span>메일 전환 관제</span>
+      <strong>현재 환경에서 안정적인 클라우드 메일로</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#identity-architecture" className="kc-factory-card">
         <small>01</small>
-        <strong>Identity</strong>
-        <span>Confirm cloud-only or hybrid identity, domains, DNS and accepted domain model.</span>
+        <strong>ID</strong>
+        <span>클라우드 전용 또는 하이브리드 ID, 도메인, DNS와 허용 도메인(accepted domain) 구성을 확정합니다.</span>
       </a>
       <a href="#mail-flow-architecture" className="kc-factory-card">
         <small>02</small>
-        <strong>Flow</strong>
-        <span>Design MX, connectors, hybrid routing, SMTP relay and external dependency handling.</span>
+        <strong>메일 흐름</strong>
+        <span>MX, 커넥터, 하이브리드 라우팅, SMTP 릴레이와 외부 의존성 처리 방식을 설계합니다.</span>
       </a>
       <a href="#security-architecture" className="kc-factory-card">
         <small>03</small>
-        <strong>Secure</strong>
-        <span>Apply MFA, legacy auth block, Defender, SPF, DKIM, DMARC and transport policy.</span>
+        <strong>보안</strong>
+        <span>MFA, 레거시 인증 차단, Defender, SPF, DKIM, DMARC와 전송 정책을 적용합니다.</span>
       </a>
       <a href="#migration-checklist" className="kc-factory-card">
         <small>04</small>
-        <strong>Migrate</strong>
-        <span>Run discovery, pilot, production waves, validation, rollback and handover.</span>
+        <strong>이전</strong>
+        <span>사전 조사, 파일럿, 운영 이전 차수, 검증, 롤백과 인수인계를 진행합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Mail rule</strong>
-      <span>Do not cut over DNS before mail flow, identity, security policy, rollback and user communication are validated.</span>
+      <strong>메일 전환 원칙</strong>
+      <span>메일 흐름, ID, 보안 정책, 롤백 방법과 사용자 안내를 검증하기 전에는 DNS를 전환하지 마세요.</span>
     </div>
   </div>
 </section>
 
-<div className="kc-journey-map" aria-label="Exchange Online architecture flow">
+<div className="kc-journey-map" aria-label="Exchange Online 아키텍처 흐름">
   <div className="kc-journey-map__header">
-    <span>Architecture Flow</span>
-    <strong>Current messaging estate to governed cloud operations</strong>
+    <span>아키텍처 흐름</span>
+    <strong>현재 메일 환경에서 관리되는 클라우드 운영까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Source estate</strong>
-      <span>Exchange, Google, multi-tenant or hybrid messaging environment.</span>
+      <strong>원본 환경</strong>
+      <span>Exchange, Google, 다중 테넌트 또는 하이브리드 메일 환경.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Identity and domains</strong>
-      <span>Entra ID, DNS, accepted domains, aliases and address book design.</span>
+      <strong>ID와 도메인</strong>
+      <span>Entra ID, DNS, 허용 도메인, 별칭과 주소록 설계.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Mail flow</strong>
-      <span>MX, EOP, connectors, SMTP relay, hybrid routing and transport rules.</span>
+      <strong>메일 흐름</strong>
+      <span>MX, EOP, 커넥터, SMTP 릴레이, 하이브리드 라우팅과 전송 규칙.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Security and migration</strong>
-      <span>Defender controls, authentication baseline, pilot migration and wave execution.</span>
+      <strong>보안과 이전</strong>
+      <span>Defender 통제, 인증 기준선, 파일럿 이전과 차수별 이전 실행.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Operations</strong>
-      <span>Monitoring, compliance, admin runbook, support handover and hypercare closure.</span>
+      <strong>운영</strong>
+      <span>모니터링, 규정 준수, 관리자 런북, 지원 인수인계와 집중 지원(hypercare) 종료.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## Business Scenario
+## 업무 시나리오 {/* #business-scenario */}
 
-Common customer scenarios:
+자주 접하는 고객 시나리오는 다음과 같습니다.
 
-### Scenario 1
+### 시나리오 1 {/* #scenario-1 */}
 
-Exchange Server to Exchange Online
+Exchange Server에서 Exchange Online으로 이전
 
-Examples:
+예:
 
 - Exchange Server Subscription Edition (SE)
-- Legacy Exchange 2013, 2016 or 2019 estates requiring a supported transition plan
+- 지원되는 전환 계획이 필요한 기존 Exchange 2013, 2016 또는 2019 환경
 
-[Exchange 2013](https://learn.microsoft.com/en-us/lifecycle/products/exchange-server-2013) reached end of support on April 11, 2023; Exchange 2016 and 2019 reached end of support on October 14, 2025. Treat them as legacy migration sources, not a current supported deployment baseline. See the [Exchange lifecycle guidance](https://learn.microsoft.com/en-us/troubleshoot/exchange/administration/exchange-2019-2016-end-of-support).
+[Exchange 2013](https://learn.microsoft.com/en-us/lifecycle/products/exchange-server-2013)은 2023년 4월 11일에 지원이 종료되었고, Exchange 2016과 2019는 2025년 10월 14일에 지원이 종료되었습니다. 이 버전들은 현재 지원되는 배포 기준이 아니라 이전해야 할 레거시 원본으로 다루세요. [Exchange 수명 주기 안내](https://learn.microsoft.com/en-us/troubleshoot/exchange/administration/exchange-2019-2016-end-of-support)를 참고하세요.
 
-Goal:
+목표:
 
-Modernize messaging platform and reduce infrastructure dependency.
-
----
-
-### Scenario 2
-
-Google Workspace to Microsoft 365
-
-Goal:
-
-Unify collaboration and messaging platform.
+메일 플랫폼을 현대화하고 인프라 의존도를 줄입니다.
 
 ---
 
-### Scenario 3
+### 시나리오 2 {/* #scenario-2 */}
 
-Tenant-to-Tenant Migration
+Google Workspace에서 Microsoft 365로 이전
 
-Examples:
+목표:
 
-- M&A
-- Divestiture
-- Group consolidation
-
-Goal:
-
-Consolidate users, domains and messaging systems.
+협업과 메일 플랫폼을 하나로 통합합니다.
 
 ---
 
-### Scenario 4
+### 시나리오 3 {/* #scenario-3 */}
 
-Global Mail Consolidation
+테넌트 간 마이그레이션
 
-Examples:
+예:
 
-- Headquarters and subsidiaries
-- Multi-domain environment
+- 인수합병(M&A)
+- 사업 분할(divestiture)
+- 그룹사 통합
 
-Goal:
+목표:
 
-Centralized governance with localized operations.
+사용자, 도메인과 메일 시스템을 통합합니다.
 
 ---
 
-## Architecture Overview
+### 시나리오 4 {/* #scenario-4 */}
 
-### Standard Cloud Architecture
+글로벌 메일 통합
+
+예:
+
+- 본사와 자회사
+- 다중 도메인 환경
+
+목표:
+
+관리는 중앙에서 하고 운영은 지역별로 합니다.
+
+---
+
+## 아키텍처 개요 {/* #architecture-overview */}
+
+### 표준 클라우드 아키텍처 {/* #standard-cloud-architecture */}
 
 ```text
 Internet
@@ -186,18 +186,18 @@ Outlook Mobile
 Outlook Web
 ```
 
-Benefits:
+장점:
 
-- High Availability
-- Global Service Delivery
-- Built-in Anti-Spam
-- Built-in Anti-Malware
+- 고가용성
+- 전 세계 서비스 제공
+- 기본 제공 스팸 방지
+- 기본 제공 맬웨어 방지
 
 ---
 
-## Identity Architecture
+## ID 아키텍처 {/* #identity-architecture */}
 
-### Cloud Only
+### 클라우드 전용 {/* #cloud-only */}
 
 ```text
 Users
@@ -207,14 +207,14 @@ Entra ID
 Exchange Online
 ```
 
-Suitable for:
+적합한 환경:
 
-- New Microsoft 365 customers
-- SMB environments
+- 새로 Microsoft 365를 도입하는 고객
+- 중소기업(SMB) 환경
 
 ---
 
-### Hybrid Identity
+### 하이브리드 ID {/* #hybrid-identity */}
 
 ```text
 Active Directory
@@ -226,16 +226,16 @@ Entra ID
 Exchange Online
 ```
 
-Suitable for:
+적합한 환경:
 
-- Existing Active Directory
-- Enterprise organizations
+- 기존 Active Directory가 있는 환경
+- 대기업 조직
 
 ---
 
-## Mail Flow Architecture
+## 메일 흐름 아키텍처 {/* #mail-flow-architecture */}
 
-### Inbound Mail
+### 수신 메일 {/* #inbound-mail */}
 
 ```text
 Internet
@@ -249,7 +249,7 @@ Exchange Online
 
 ---
 
-### Outbound Mail
+### 발신 메일 {/* #outbound-mail */}
 
 ```text
 Exchange Online
@@ -261,7 +261,7 @@ Internet
 
 ---
 
-### Hybrid Mail Flow
+### 하이브리드 메일 흐름 {/* #hybrid-mail-flow */}
 
 ```text
 Internet
@@ -273,15 +273,15 @@ Hybrid Connector
 Exchange Server
 ```
 
-Used during coexistence periods.
+공존 기간에 사용합니다.
 
 ---
 
-## Domain Strategy
+## 도메인 전략 {/* #domain-strategy */}
 
-### Single Domain
+### 단일 도메인 {/* #single-domain */}
 
-Example:
+예:
 
 ```text
 contoso.com
@@ -289,9 +289,9 @@ contoso.com
 
 ---
 
-### Multiple Domains
+### 다중 도메인 {/* #multiple-domains */}
 
-Example:
+예:
 
 ```text
 contoso.com
@@ -301,251 +301,251 @@ contoso.eu
 
 ---
 
-### Acquisition Scenario
+### 인수 시나리오 {/* #acquisition-scenario */}
 
-Example:
+예:
 
 ```text
 companyA.com
 companyB.com
 ```
 
-Recommended:
+권장:
 
-- Single Tenant
-- Shared Address Book
-- Alias Strategy
-
----
-
-## Migration Approaches
-
-### Cutover Migration
-
-Cutover moves the organization in one event. Microsoft documents a maximum of 2,000 mailboxes and recommends 150 or fewer for a manageable migration window. The 150 figure is a planning recommendation, not a technical hard limit. Confirm source-version prerequisites and directory synchronization constraints in the [cutover procedure](https://learn.microsoft.com/en-us/exchange/mailbox-migration/cutover-migration-to-office-365).
+- 단일 테넌트
+- 공유 주소록
+- 별칭 전략
 
 ---
 
-### Staged Migration
+## 마이그레이션 방식 {/* #migration-approaches */}
 
-Staged migration was the legacy method for **Exchange 2003 or 2007**. **Staged OutlookAnywhere onboarding retired on May 8, 2025**; do not select it for a new migration. Evaluate a supported migration path for the source environment, such as hybrid remote onboarding where its prerequisites are met. See [the retirement notice](https://learn.microsoft.com/en-us/exchange/mailbox-migration/perform-a-staged-migration/perform-a-staged-migration).
+### 일괄 전환(Cutover) 마이그레이션 {/* #cutover-migration */}
 
----
-
-### Hybrid Migration
-
-Use hybrid remote moves when the supported source configuration and coexistence requirements justify them. Validate the Hybrid Configuration Wizard prerequisites, identity synchronization, certificates, mail routing and free/busy before selecting the approach. Organization size alone does not determine the migration method. See [Exchange hybrid deployments](https://learn.microsoft.com/en-us/exchange/exchange-hybrid).
+일괄 전환은 조직 전체를 한 번에 옮깁니다. Microsoft 문서에 따르면 최대 2,000개 사서함까지 가능하며, 관리 가능한 이전 시간을 위해 150개 이하를 권장합니다. 150개는 계획상의 권장값이며 기술적인 상한은 아닙니다. 원본 버전 전제 조건과 디렉터리 동기화 제약은 [일괄 전환 절차](https://learn.microsoft.com/en-us/exchange/mailbox-migration/cutover-migration-to-office-365)에서 확인하세요.
 
 ---
 
-### Tenant-to-Tenant Migration
+### 단계적(Staged) 마이그레이션 {/* #staged-migration */}
 
-Suitable:
+단계적 마이그레이션은 **Exchange 2003 또는 2007**용 레거시 방식이었습니다. **Staged OutlookAnywhere 온보딩은 2025년 5월 8일에 종료되었으므로** 새 마이그레이션에서는 선택하지 마세요. 원본 환경에 맞는 지원 이전 경로를 검토하세요. 예를 들어 전제 조건을 충족하면 하이브리드 원격 온보딩을 쓸 수 있습니다. [종료 안내](https://learn.microsoft.com/en-us/exchange/mailbox-migration/perform-a-staged-migration/perform-a-staged-migration)를 참고하세요.
 
-- Merger
-- Acquisition
-- Divestiture
+---
 
-Tools:
+### 하이브리드 마이그레이션 {/* #hybrid-migration */}
 
-- Microsoft Migration Orchestrator for supported workloads
+지원되는 원본 구성과 공존 요구 사항이 있을 때 하이브리드 원격 이동을 사용하세요. 이 방식을 선택하기 전에 Hybrid Configuration Wizard 전제 조건, ID 동기화, 인증서, 메일 라우팅과 일정 공유(free/busy)를 검증하세요. 조직 규모만으로 마이그레이션 방식을 정하지는 않습니다. [Exchange 하이브리드 배포](https://learn.microsoft.com/en-us/exchange/exchange-hybrid)를 참고하세요.
+
+---
+
+### 테넌트 간 마이그레이션 {/* #tenant-to-tenant-migration */}
+
+적합한 경우:
+
+- 합병
+- 인수
+- 사업 분할
+
+도구:
+
+- 지원되는 워크로드용 Microsoft Migration Orchestrator
 - Quest
 - BitTitan
 - AvePoint Fly
 
 ---
 
-Microsoft Migration Orchestrator coordinates **Exchange mailboxes, OneDrive, Teams chats and Teams meetings**. It moves content, not identities; prepare identity mapping and the required user configuration separately. Teams meetings require both chats and mailbox migration in the batch. SharePoint sites, Teams channels, apps and device policies need separate migration plans. Check the per-user Cross Tenant User Data Migration add-on and workload exclusions in the [orchestrator documentation](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview?view=o365-worldwide).
+Microsoft Migration Orchestrator는 **Exchange 사서함, OneDrive, Teams 채팅과 Teams 모임**의 이전을 조정합니다. 콘텐츠를 옮길 뿐 ID는 옮기지 않으므로, ID 매핑과 필요한 사용자 구성은 따로 준비하세요. Teams 모임을 옮기려면 같은 배치에 채팅과 사서함 이전이 모두 포함되어야 합니다. SharePoint 사이트, Teams 채널, 앱과 장치 정책은 별도의 이전 계획이 필요합니다. 사용자별 Cross Tenant User Data Migration 추가 기능과 워크로드 제외 항목은 [Orchestrator 문서](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview?view=o365-worldwide)에서 확인하세요.
 
-## Security Architecture
+## 보안 아키텍처 {/* #security-architecture */}
 
-### Baseline Controls
+### 기본 통제 {/* #baseline-controls */}
 
-Required:
+필수:
 
 - MFA
 - Conditional Access
-- Legacy Authentication Block
-- External Forwarding Control
+- 레거시 인증 차단
+- 외부 자동 전달 통제
 
 ---
 
-### Recommended Controls
+### 권장 통제 {/* #recommended-controls */}
 
 - Defender for Office 365
 - Safe Links
 - Safe Attachments
-- Anti-Phishing Policy
+- 피싱 방지 정책
 - DKIM
 - SPF
 - DMARC
 
 ---
 
-## Compliance Considerations
+## 규정 준수 고려 사항 {/* #compliance-considerations */}
 
-Requirements frequently requested:
+자주 요청되는 요구 사항:
 
-### Retention
+### 보존 {/* #retention */}
 
-- Email Retention
+- 메일 보존
 - Litigation Hold
-- Retention Policy
+- 보존 정책
 
-### eDiscovery
+### eDiscovery {/* #ediscovery */}
 
 - Standard eDiscovery
 - Premium eDiscovery
 
-### Audit
+### 감사 {/* #audit */}
 
-- Unified Audit Log
-- Mailbox Audit
-
----
-
-## Operational Model
-
-### Level 1
-
-Help Desk
-
-Responsibilities:
-
-- Password Issues
-- Outlook Configuration
-- Mobile Setup
+- 통합 감사 로그(Unified Audit Log)
+- 사서함 감사
 
 ---
 
-### Level 2
+## 운영 모델 {/* #operational-model */}
 
-Messaging Administrator
+### 1단계 지원 {/* #level-1 */}
 
-Responsibilities:
+헬프데스크
 
-- Mail Flow
-- Transport Rules
-- Shared Mailboxes
+담당 업무:
 
----
-
-### Level 3
-
-Architect
-
-Responsibilities:
-
-- Hybrid Design
-- Security Design
-- Migration Strategy
+- 암호 문제
+- Outlook 설정
+- 모바일 설정
 
 ---
 
-## Global Deployment Considerations
+### 2단계 지원 {/* #level-2 */}
 
-Key lessons from multinational projects:
+메일 관리자
 
-### Time Zone
+담당 업무:
 
-Migration windows must align with local business hours.
-
----
-
-### Language
-
-User communication must be localized.
+- 메일 흐름
+- 전송 규칙
+- 공유 사서함
 
 ---
 
-### Compliance
+### 3단계 지원 {/* #level-3 */}
 
-Review:
+아키텍트
+
+담당 업무:
+
+- 하이브리드 설계
+- 보안 설계
+- 마이그레이션 전략
+
+---
+
+## 글로벌 배포 고려 사항 {/* #global-deployment-considerations */}
+
+다국적 프로젝트에서 얻은 주요 교훈:
+
+### 시간대 {/* #time-zone */}
+
+이전 작업 시간은 현지 업무 시간에 맞춰야 합니다.
+
+---
+
+### 언어 {/* #language */}
+
+사용자 안내는 현지 언어로 제공해야 합니다.
+
+---
+
+### 규정 준수 {/* #compliance */}
+
+검토 항목:
 
 - GDPR
-- Local Labor Regulations
-- Data Residency Requirements
+- 현지 노동 관련 규정
+- 데이터 상주(data residency) 요구 사항
 
 ---
 
-### Network
+### 네트워크 {/* #network */}
 
-Validate:
+검증 항목:
 
-- Internet Egress
-- Proxy Configuration
-- VPN Dependency
-
----
-
-## Migration Checklist
-
-### Discovery
-
-- Mailbox Count
-- Mailbox Size
-- Shared Mailbox Inventory
-- Distribution List Inventory
-
-### Assessment
-
-- Identity Review
-- Domain Review
-- Mail Flow Review
-
-### Design
-
-- Target Mail Flow
-- Security Policies
-- Coexistence Strategy
-
-### Migration
-
-- Pilot Migration
-- Production Migration
-- Validation
-
-### Handover
-
-- Documentation
-- Administrator Training
-- Hypercare
+- 인터넷 출구(egress)
+- 프록시 구성
+- VPN 의존성
 
 ---
 
-## Best Practice
+## 마이그레이션 점검표 {/* #migration-checklist */}
 
-- Use pilot migrations before production rollout
-- Validate mail flow before cutover
-- Disable legacy authentication
-- Implement MFA before migration
-- Review external forwarding policies
-- Establish rollback procedures
-- Communicate frequently with business users
+### 사전 조사 {/* #discovery */}
+
+- 사서함 수
+- 사서함 크기
+- 공유 사서함 목록
+- 메일 그룹(배포 목록) 목록
+
+### 평가 {/* #assessment */}
+
+- ID 검토
+- 도메인 검토
+- 메일 흐름 검토
+
+### 설계 {/* #design */}
+
+- 목표 메일 흐름
+- 보안 정책
+- 공존 전략
+
+### 이전 {/* #migration */}
+
+- 파일럿 이전
+- 운영 이전
+- 검증
+
+### 인수인계 {/* #handover */}
+
+- 문서화
+- 관리자 교육
+- 집중 지원(hypercare)
 
 ---
 
-## Troubleshooting
+## 권장 사항 {/* #best-practice */}
 
-| Issue | Possible Cause to Investigate | Check or Remediation |
+- 운영 이전 전에 파일럿 이전을 진행합니다
+- 전환 전에 메일 흐름을 검증합니다
+- 레거시 인증을 끕니다
+- 이전 전에 MFA를 적용합니다
+- 외부 자동 전달 정책을 검토합니다
+- 롤백 절차를 마련합니다
+- 현업 사용자에게 자주 안내합니다
+
+---
+
+## 문제 해결 {/* #troubleshooting */}
+
+| 문제 | 조사할 원인 | 확인 또는 조치 |
 |---------|---------|---------|
-| Mail flow failure | DNS configuration | Verify MX and connectors |
-| Outlook login failure | Identity synchronization issue | Review Entra Connect |
-| Missing mailbox permissions | Migration tool limitation | Reapply permissions |
-| Autodiscover issue | DNS misconfiguration | Validate records |
-| External mail blocked | Transport policy | Review mail flow rules |
-| Hybrid free/busy failure | Federation issue | Validate Hybrid Configuration |
+| 메일 흐름 실패 | DNS 구성 | MX와 커넥터 확인 |
+| Outlook 로그인 실패 | ID 동기화 문제 | Entra Connect 검토 |
+| 사서함 권한 누락 | 마이그레이션 도구 제한 | 권한 다시 적용 |
+| Autodiscover 문제 | DNS 설정 오류 | 레코드 검증 |
+| 외부 메일 차단 | 전송 정책 | 메일 흐름 규칙 검토 |
+| 하이브리드 일정 공유(free/busy) 실패 | 페더레이션 문제 | 하이브리드 구성 검증 |
 
 ---
 
-## Lessons Learned
+## 얻은 교훈 {/* #lessons-learned */}
 
-- Mail migration is primarily a business project, not a technical project
-- Plan user communication alongside the migration tooling and cutover tasks
-- Test coexistence mail flow, calendar access and client behavior with pilot users
-- Document DNS changes, propagation checks and the rollback decision before cutover
-- Security controls should be implemented before migration
-- Global deployments require regional coordination
+- 메일 이전은 기술 작업이기 전에 업무 프로젝트로 다뤄야 합니다
+- 사용자 안내 계획을 마이그레이션 도구 준비, 전환 작업과 함께 세웁니다
+- 공존 상태의 메일 흐름, 일정 접근과 클라이언트 동작을 파일럿 사용자와 시험합니다
+- 전환 전에 DNS 변경, 전파 확인 방법과 롤백 판단 기준을 문서로 남깁니다
+- 보안 통제는 이전 전에 적용해야 합니다
+- 글로벌 배포에는 지역 간 조율이 필요합니다
 
 ---
 
@@ -595,10 +595,10 @@ Microsoft는 2026년 11월 16일 Exchange Online 전 세계 테넌트에 **Rejec
 
 11월 24일 기준 공식 안내는 Outlook·Exchange Online을 **업데이트 배포 완료(Updates have been released)** 상태로 분류하고, 관리자에게 Exchange Online PowerShell cmdlet으로 회의를 보정하도록 안내합니다. 보정 후에는 단일·반복 회의 모두 참석자 화면의 시간을 확인하고, 적용 절차는 [현재 공식 안내](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes)에서 확인하세요.
 
-## References
+## 참고 자료 {/* #references */}
 
-- [Exchange Online documentation](https://learn.microsoft.com/en-us/exchange/exchange-online)
-- [Choose a migration path](https://learn.microsoft.com/en-us/exchange/mailbox-migration/decide-on-a-migration-path)
+- [Exchange Online 문서](https://learn.microsoft.com/en-us/exchange/exchange-online)
+- [마이그레이션 경로 선택](https://learn.microsoft.com/en-us/exchange/mailbox-migration/decide-on-a-migration-path)
 ## 검색 키워드
 
 - Microsoft 365 architecture
@@ -608,6 +608,9 @@ Microsoft는 2026년 11월 16일 Exchange Online 전 세계 테넌트에 **Rejec
 - Microsoft 365 security
 - Microsoft 365 컨설팅
 - Microsoft 365 운영 모델
+- Microsoft 365 아키텍처
+- Exchange Online 마이그레이션
+- 메일 흐름
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

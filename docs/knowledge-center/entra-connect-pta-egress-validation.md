@@ -1,7 +1,7 @@
 ---
 id: entra-connect-pta-egress-validation
 title: "Entra Connect·PTA 외부 통신 검증"
-description: "A validation-led method for designing restricted egress rules for Microsoft Entra Connect Sync and Pass-through Authentication without treating every proxy deny as a required endpoint."
+description: "프록시 차단 기록을 모두 필수 엔드포인트로 보지 않고, 검증 테스트를 거쳐 Microsoft Entra Connect Sync와 통과 인증(PTA)의 송신 허용 규칙을 설계하는 방법입니다."
 sidebar_label: "Entra Connect·PTA 통신"
 toc_max_heading_level: 3
 ---
@@ -10,37 +10,37 @@ toc_max_heading_level: 3
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">HYBRID IDENTITY · RESTRICTED EGRESS</span>
-    <h2>Prove each dependency before changing the production allowlist</h2>
-    <p>Separate Microsoft Entra Connect Sync, Pass-through Authentication and operating-system traffic, then validate observed endpoints with Microsoft documentation and repeatable positive and negative tests.</p>
+    <span className="kc-eyebrow">하이브리드 ID · 제한된 송신 통신</span>
+    <h2>운영 허용 목록을 바꾸기 전에 의존성을 하나씩 증명하세요</h2>
+    <p>Microsoft Entra Connect Sync, Pass-through Authentication, 운영 체제 트래픽을 나눈 뒤, 관찰된 엔드포인트를 Microsoft 문서와 반복 가능한 허용·차단 테스트로 검증합니다.</p>
   </div>
-  <div className="kc-hero-metrics" aria-label="Egress validation focus">
+  <div className="kc-hero-metrics" aria-label="송신 통신 검증 중점">
     <div>
-  <strong>Source</strong>
-  <span>Isolate</span>
+  <strong>출발지</strong>
+  <span>분리</span>
 </div>
     <div>
   <strong>FQDN</strong>
-  <span>Classify</span>
+  <span>분류</span>
 </div>
     <div>
-  <strong>Test</strong>
-  <span>Prove</span>
+  <strong>테스트</strong>
+  <span>증명</span>
 </div>
     <div>
-  <strong>Rule</strong>
-  <span>Review</span>
+  <strong>규칙</strong>
+  <span>검토</span>
 </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-A proxy deny log is evidence that a connection was attempted. It is not, by itself, evidence that the destination is required by Microsoft Entra Connect Sync or Pass-through Authentication (PTA).
+프록시 차단 로그는 연결 시도가 있었다는 증거입니다. 그 기록만으로 해당 대상이 Microsoft Entra Connect Sync나 통과 인증(Pass-through Authentication, PTA)에 꼭 필요하다는 증거가 되지는 않습니다.
 
-In a restricted-egress environment, collect traffic separately for the Connect server, each PTA agent and test clients. Classify every candidate endpoint, verify it against current Microsoft documentation, and prove functional dependency by allowing only that candidate and then blocking it again. This avoids adding browser, Windows, tenant-specific and third-party traffic to a production identity allowlist.
+송신 통신이 제한된 환경에서는 Connect 서버, 각 PTA 에이전트, 테스트 클라이언트의 트래픽을 따로 수집하세요. 후보 엔드포인트를 모두 분류하고, 현재 Microsoft 문서와 대조한 뒤, 해당 후보 하나만 허용했다가 다시 차단해 기능 의존성을 증명합니다. 이렇게 하면 브라우저, Windows, 테넌트별 트래픽, 타사 트래픽이 운영 환경의 ID 허용 목록에 섞여 들어가지 않습니다.
 
-Microsoft currently documents outbound TCP 443 for PTA feature operations and TCP 80 for certificate revocation checks. TCP 8080 is optional for agent status reporting when 443 is unavailable and is not used for user sign-ins. Older Connect or PTA agent versions can require additional ports, so installed versions must be recorded before a firewall decision is made.
+현재 Microsoft 문서에 따르면 PTA 기능 동작에는 송신 TCP 443을, 인증서 폐기 확인에는 TCP 80을 사용합니다. TCP 8080은 443을 사용할 수 없을 때 에이전트 상태 보고용으로 선택적으로 사용하며 사용자 로그인에는 쓰이지 않습니다. 이전 버전의 Connect나 PTA 에이전트는 추가 포트가 필요할 수 있으므로 방화벽 결정을 내리기 전에 설치된 버전을 기록해야 합니다.
 
 ---
 
@@ -52,27 +52,27 @@ PTA는 기능 통신에 TCP 443, 인증서 폐기 확인에 TCP 80을 사용합�
 
 ---
 
-## Scope and Decision Principles
+## 범위와 판단 원칙 {/* #scope-and-decision-principles */}
 
-This guide covers:
+이 가이드는 다음 항목을 다룹니다.
 
-- Microsoft Entra Connect Sync outbound connectivity
-- Microsoft Entra Pass-through Authentication agents
-- Microsoft Entra Connect Health where it is installed
-- explicit outbound proxy and firewall allowlist validation
+- Microsoft Entra Connect Sync의 송신 연결
+- Microsoft Entra Pass-through Authentication 에이전트
+- 설치된 경우 Microsoft Entra Connect Health
+- 명시적 송신 프록시와 방화벽 허용 목록 검증
 
-It does not convert a lab observation into a universal Microsoft endpoint list. Sovereign clouds, optional Connect features, tenant configuration and agent versions can change the required destinations.
+실험실에서 관찰한 결과를 모든 환경에 적용되는 Microsoft 엔드포인트 목록으로 바꾸지는 않습니다. 소버린 클라우드, Connect의 선택 기능, 테넌트 구성, 에이전트 버전에 따라 필요한 대상이 달라질 수 있습니다.
 
-Use these decision rules:
+다음 판단 규칙을 따르세요.
 
-1. Record source IP, hostname, component, agent version, test window and tested function.
-2. Rotate or isolate proxy logs before each test.
-3. Exclude client, browser and unrelated Windows traffic from the identity-component decision.
-4. Treat Microsoft documentation as the baseline, not the final proof for a specific deployment.
-5. Require functional recovery and a repeatable negative test before adding an observed-only endpoint.
-6. Review rules after agent upgrades and Microsoft documentation changes.
+1. 출발지 IP, 호스트 이름, 구성 요소, 에이전트 버전, 테스트 시간대, 테스트한 기능을 기록합니다.
+2. 테스트마다 프록시 로그를 새로 시작하거나 분리합니다.
+3. 클라이언트, 브라우저, 관련 없는 Windows 트래픽은 ID 구성 요소 판단에서 제외합니다.
+4. Microsoft 문서는 기준선으로 사용하고, 특정 배포의 최종 증명으로 보지 않습니다.
+5. 관찰만 된 엔드포인트를 추가하려면 기능 복구와 반복 가능한 차단 테스트 결과가 있어야 합니다.
+6. 에이전트를 업그레이드하거나 Microsoft 문서가 바뀌면 규칙을 다시 검토합니다.
 
-## Reference Architecture
+## 참조 아키텍처 {/* #reference-architecture */}
 
 ```mermaid
 flowchart LR
@@ -96,49 +96,49 @@ flowchart LR
     PROXY -->|"validated FQDN and port only"| ENTRA
 ```
 
-The management plane and direct Internet path should be controlled separately. A lab must prove that the tested servers cannot bypass the proxy through another gateway or network adapter.
+관리 경로와 인터넷 직접 연결 경로는 따로 통제해야 합니다. 실험실에서는 테스트 대상 서버가 다른 게이트웨이나 네트워크 어댑터를 통해 프록시를 우회할 수 없다는 점을 증명해야 합니다.
 
-## Endpoint Classification
+## 엔드포인트 분류 {/* #endpoint-classification */}
 
-| Classification | Meaning | Production treatment |
+| 분류 | 의미 | 운영 환경 처리 |
 |---|---|---|
-| Microsoft documented-required | Current Microsoft documentation explicitly requires it for the installed component or feature | Candidate for approval after environment validation |
-| Lab-observed and validated | Recovery and negative tests prove a functional dependency | Add with evidence, owner and review date |
-| Observed but not validated | Appears in logs but dependency is not proven | Keep blocked or test in isolation |
-| OS/security dependency | Windows Update, certificate trust, Defender, NCSI or similar | Govern under the server platform baseline |
-| Tenant-specific | Custom domains or tenant services | Validate with the tenant and application owner |
-| Third-party/noise | Browser, telemetry, advertising or unrelated software | Exclude from the identity allowlist |
+| Microsoft 문서상 필수 | 현재 Microsoft 문서가 설치된 구성 요소나 기능에 필요하다고 명시함 | 환경 검증 후 승인 후보 |
+| 실험실 관찰 후 검증됨 | 복구 테스트와 차단 테스트로 기능 의존성이 증명됨 | 증거, 담당자, 검토일과 함께 추가 |
+| 관찰되었으나 검증되지 않음 | 로그에 나타났지만 의존성이 증명되지 않음 | 차단을 유지하거나 분리된 환경에서 테스트 |
+| OS·보안 의존성 | Windows Update, 인증서 신뢰, Defender, NCSI 등 | 서버 플랫폼 기준 정책에서 관리 |
+| 테넌트별 대상 | 사용자 지정 도메인이나 테넌트 서비스 | 테넌트·애플리케이션 담당자와 검증 |
+| 타사·불필요한 트래픽 | 브라우저, 원격 분석, 광고, 관련 없는 소프트웨어 | ID 허용 목록에서 제외 |
 
-## Microsoft-Documented PTA Baseline
+## Microsoft 문서 기준 PTA 기준선 {/* #microsoft-documented-pta-baseline */}
 
-| Destination or purpose | Port | Notes |
+| 대상 또는 용도 | 포트 | 참고 |
 |---|---:|---|
-| PTA feature communication | TCP 443 | All outbound feature operations |
-| Certificate revocation lists | TCP 80 | TLS certificate validation |
-| Agent status fallback | TCP 8080 | Optional when 443 is unavailable; not used for sign-ins |
-| `*.msappproxy.net` | TCP 443 | PTA cloud communication |
-| `*.servicebus.windows.net` | TCP 443 | PTA cloud communication |
-| `login.windows.net` and `login.microsoftonline.com` | TCP 443 | Initial agent registration |
-| `autologon.microsoftazuread-sso.com` | Through the outbound HTTP proxy | Required when Seamless SSO is used; Microsoft says to list it explicitly |
-| Microsoft-documented CRL and OCSP destinations | TCP 80 | Use the current list in the PTA quickstart |
+| PTA 기능 통신 | TCP 443 | 모든 송신 기능 동작 |
+| 인증서 폐기 목록(CRL) | TCP 80 | TLS 인증서 검증 |
+| 에이전트 상태 보고 대체 경로 | TCP 8080 | 443을 사용할 수 없을 때 선택 사항이며 로그인에는 사용하지 않음 |
+| `*.msappproxy.net` | TCP 443 | PTA 클라우드 통신 |
+| `*.servicebus.windows.net` | TCP 443 | PTA 클라우드 통신 |
+| `login.windows.net`, `login.microsoftonline.com` | TCP 443 | 에이전트 최초 등록 |
+| `autologon.microsoftazuread-sso.com` | 송신 HTTP 프록시 경유 | Seamless SSO를 사용할 때 필요하며, Microsoft는 이 주소를 명시적으로 목록에 넣으라고 안내함 |
+| Microsoft 문서에 나온 CRL·OCSP 대상 | TCP 80 | PTA 빠른 시작 문서의 최신 목록 사용 |
 
-Older versions can require TCP `5671`, `8080`, `9090–9091`, `9350`, `9352` and `10100–10120`. Do not permanently allow or block these ports based only on a generic table. Record the installed Entra Connect, PTA and Connect Health versions, then apply the documentation that matches those versions.
+이전 버전에서는 TCP `5671`, `8080`, `9090–9091`, `9350`, `9352`, `10100–10120`이 필요할 수 있습니다. 일반적인 표만 보고 이 포트를 영구적으로 허용하거나 차단하지 마세요. 설치된 Entra Connect, PTA, Connect Health 버전을 기록하고 해당 버전에 맞는 문서를 적용하세요.
 
-> **TLS inspection exception:** Avoid inline inspection and TLS termination on outbound TLS traffic between the PTA agent and Microsoft Entra endpoints. Apply the exception narrowly to the documented agent traffic rather than disabling security monitoring broadly.
+> **TLS 검사 예외:** PTA 에이전트와 Microsoft Entra 엔드포인트 사이의 송신 TLS 트래픽에는 인라인 검사와 TLS 종료를 적용하지 마세요. 보안 모니터링을 넓게 해제하지 말고, 문서에 나온 에이전트 트래픽에만 예외를 좁게 적용합니다.
 
-## Proxy Configuration Boundaries
+## 프록시 구성 범위 {/* #proxy-configuration-boundaries */}
 
-Connect Sync also has an authentication migration deadline: upgrade to **2.6.84.0 or later** and configure **application-based authentication by April 7, 2027**. Microsoft warns that synchronization stops after that date if both requirements are not met. This is a Connect Sync requirement, not a PTA agent version number. Include the authentication path and registration/update traffic in the egress tests; see [current Connect prerequisites](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-prerequisites).
+Connect Sync에는 인증 방식 전환 기한도 있습니다. **2.6.84.0 이상**으로 업그레이드하고 **2027년 4월 7일까지 애플리케이션 기반 인증**을 구성해야 합니다. Microsoft는 두 요구 사항을 모두 충족하지 않으면 그 날짜 이후 동기화가 중지된다고 경고합니다. 이 버전 번호는 Connect Sync 요구 사항이며 PTA 에이전트 버전이 아닙니다. 송신 통신 테스트에 인증 경로와 등록·업데이트 트래픽을 포함하세요. [현재 Connect 사전 요구 사항](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-prerequisites)을 참고하세요.
 
-Microsoft Entra Connect installation and Sync are .NET applications. Microsoft documents the machine-level `.NET Framework` `machine.config` proxy setting for these components. Back up the file, validate its XML, restart the relevant service in a controlled window, and recheck the setting after change management.
+Microsoft Entra Connect 설치 프로그램과 Sync는 .NET 애플리케이션입니다. Microsoft는 이 구성 요소에 대해 컴퓨터 수준의 `.NET Framework` `machine.config` 프록시 설정을 안내합니다. 파일을 백업하고, XML 형식을 검증하고, 통제된 작업 시간에 관련 서비스를 다시 시작한 뒤, 변경 관리 절차가 끝나면 설정을 다시 확인하세요.
 
-For Connect Sync, set the proxy connection idle timeout to **at least 6 minutes**. Microsoft Entra ID can take up to 5 minutes to answer a directory-synchronization request. A shorter proxy timeout can interrupt that request even when the destination is allowed; check this separately from firewall denies. See [Connect connectivity prerequisites](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-prerequisites#connectivity).
+Connect Sync에서는 프록시 연결 유휴 시간 제한을 **6분 이상**으로 설정하세요. Microsoft Entra ID가 디렉터리 동기화 요청에 응답하는 데 최대 5분이 걸릴 수 있습니다. 프록시 시간 제한이 더 짧으면 대상이 허용되어 있어도 요청이 중단될 수 있으므로 방화벽 차단과 따로 확인하세요. [Connect 연결 사전 요구 사항](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-prerequisites#connectivity)을 참고하세요.
 
-The PTA agent runs as a Windows service and can require its own service configuration when WPAD is not available. Do not assume that a user-level browser proxy or WinHTTP setting automatically covers the PTA service context.
+PTA 에이전트는 Windows 서비스로 실행되며, WPAD를 사용할 수 없으면 별도의 서비스 구성이 필요할 수 있습니다. 사용자 수준 브라우저 프록시나 WinHTTP 설정이 PTA 서비스 컨텍스트에 자동으로 적용된다고 가정하지 마세요.
 
-For an authenticated Connect Sync proxy, the service account must be a domain account configured through custom installation. The installation wizard normally uses the signed-in user's credentials, while the Configure page and sync engine use the service account. A successful browser test therefore does not establish that synchronization can authenticate to the proxy. See [Connect proxy authentication requirements](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-prerequisites#connectivity).
+인증이 필요한 프록시를 Connect Sync에서 사용하려면, 서비스 계정은 사용자 지정 설치로 구성한 도메인 계정이어야 합니다. 설치 마법사는 보통 로그인한 사용자의 자격 증명을 사용하지만, Configure 페이지와 동기화 엔진은 서비스 계정을 사용합니다. 따라서 브라우저 테스트가 성공했다고 해서 동기화가 프록시 인증을 통과한다는 뜻은 아닙니다. [Connect 프록시 인증 요구 사항](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-prerequisites#connectivity)을 참고하세요.
 
-The XML below follows the [PTA service proxy example](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-pta-faq#can-the-pass-through-authentication-agents-communicate-over-an-outbound-web-proxy-server-). Apply it to the documented agent service configuration; do not assume that editing the Connect Sync machine.config also configures PTA. Use placeholders in operational documentation:
+아래 XML은 [PTA 서비스 프록시 예시](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-pta-faq#can-the-pass-through-authentication-agents-communicate-over-an-outbound-web-proxy-server-)를 따릅니다. 문서에 나온 에이전트 서비스 구성 파일에 적용하세요. Connect Sync의 machine.config를 수정해도 PTA가 함께 구성된다고 가정하지 마세요. 운영 문서에는 자리 표시자를 사용하세요.
 
 ```xml
 <system.net>
@@ -152,51 +152,51 @@ The XML below follows the [PTA service proxy example](https://learn.microsoft.co
 </system.net>
 ```
 
-Never publish real proxy addresses, internal hostnames, tenant domains or credentials in shared runbooks.
+공유 런북에는 실제 프록시 주소, 내부 호스트 이름, 테넌트 도메인, 자격 증명을 절대 기재하지 마세요.
 
-## Validation Workflow
+## 검증 절차 {/* #validation-workflow */}
 
-| Phase | Action | Required evidence |
+| 단계 | 작업 | 필요한 증거 |
 |---|---|---|
-| 1. Baseline | Block all non-approved egress and prove that no direct path exists | Route, adapter, DNS and firewall test results |
-| 2. Isolate | Test one source and one function in a defined window | Source, component, version and timestamps |
-| 3. Observe | Collect proxy allow and deny events | Sanitized FQDN, port, method and count |
-| 4. Classify | Separate identity, OS, tenant and third-party traffic | Classification and rationale |
-| 5. Validate | Allow only one candidate and repeat the failed function | Functional recovery evidence |
-| 6. Negative test | Block the candidate again and repeat | Same function fails in the expected way |
-| 7. Approve | Add the minimum rule | Owner, approver, expiry or review date |
-| 8. Monitor | Recheck after upgrade or feature change | Drift report and updated matrix |
+| 1. 기준선 | 승인되지 않은 모든 송신 통신을 차단하고 직접 경로가 없음을 증명 | 라우팅, 어댑터, DNS, 방화벽 테스트 결과 |
+| 2. 분리 | 정해진 시간대에 출발지 하나와 기능 하나만 테스트 | 출발지, 구성 요소, 버전, 타임스탬프 |
+| 3. 관찰 | 프록시 허용·차단 이벤트 수집 | 민감 정보를 제거한 FQDN, 포트, 메서드, 횟수 |
+| 4. 분류 | ID, OS, 테넌트, 타사 트래픽 분리 | 분류 결과와 근거 |
+| 5. 검증 | 후보 하나만 허용하고 실패했던 기능을 다시 실행 | 기능 복구 증거 |
+| 6. 차단 테스트 | 후보를 다시 차단하고 반복 실행 | 같은 기능이 예상한 방식으로 실패 |
+| 7. 승인 | 최소한의 규칙만 추가 | 담당자, 승인자, 만료일 또는 검토일 |
+| 8. 모니터링 | 업그레이드나 기능 변경 후 다시 확인 | 변경 사항 보고서와 갱신된 매트릭스 |
 
-### Identify the agent that processed the sign-in
+### 로그인을 처리한 에이전트 확인 {/* #identify-the-agent-that-processed-the-sign-in */}
 
-Multiple PTA agents provide availability, not deterministic load balancing. Another agent can process a request while the agent under test is blocked. In an isolated test environment, correlate the sign-in log's **Authentication Method Detail** PTA AgentId with the installed agent's ID before deciding whether the blocked endpoint is unnecessary. The [PTA FAQ](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-pta-faq#how-do-i-capture-the-pta-agent-id-from-microsoft-entra-sign-in-logs-and-the-pta-server-to-validate-which-pta-server-was-used-for-a-sign-in-event-) documents this comparison.
+PTA 에이전트를 여러 대 두는 것은 가용성을 위한 것이며, 요청을 정해진 규칙대로 분산하지는 않습니다. 테스트 중인 에이전트가 차단된 동안 다른 에이전트가 요청을 처리할 수 있습니다. 분리된 테스트 환경에서는 차단한 엔드포인트가 불필요하다고 판단하기 전에 로그인 로그의 **Authentication Method Detail**에 있는 PTA AgentId와 설치된 에이전트의 ID를 대조하세요. 이 대조 방법은 [PTA FAQ](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-pta-faq#how-do-i-capture-the-pta-agent-id-from-microsoft-entra-sign-in-logs-and-the-pta-server-to-validate-which-pta-server-was-used-for-a-sign-in-event-)에 나와 있습니다.
 
-Do not disconnect all production agents to run a negative test. Password hash synchronization does not automatically take over when PTA becomes unavailable. Keep the test environment and production authentication path separate.
+차단 테스트를 하려고 운영 에이전트를 모두 끊지 마세요. PTA를 사용할 수 없게 되어도 암호 해시 동기화가 자동으로 대신 인증하지 않습니다. 테스트 환경과 운영 인증 경로는 분리해 두세요.
 
-## Production Egress Rule Matrix
+## 운영 송신 규칙 매트릭스 {/* #production-egress-rule-matrix */}
 
-The final rule set should contain, at minimum:
+최종 규칙 세트에는 최소한 다음 항목이 있어야 합니다.
 
-| Field | Purpose |
+| 필드 | 목적 |
 |---|---|
-| Source and component | Identifies Connect Sync, PTA or Connect Health |
-| FQDN or documented wildcard | Defines the narrow destination scope |
-| Protocol and port | Prevents broad any-port rules |
-| Phase | Installation, registration, runtime, update or recovery |
-| Microsoft evidence | Current official documentation URL and review date |
-| Observed evidence | Sanitized proxy event and test window |
-| Dependency result | Recovery and negative-test outcome |
-| TLS inspection policy | Explicit exception where Microsoft requires it |
-| Owner and review date | Supports lifecycle management |
+| 출발지와 구성 요소 | Connect Sync, PTA, Connect Health 중 무엇인지 식별 |
+| FQDN 또는 문서에 나온 와일드카드 | 대상 범위를 좁게 정의 |
+| 프로토콜과 포트 | 모든 포트를 여는 광범위한 규칙 방지 |
+| 단계 | 설치, 등록, 런타임, 업데이트, 복구 |
+| Microsoft 근거 | 현재 공식 문서 URL과 검토일 |
+| 관찰 근거 | 민감 정보를 제거한 프록시 이벤트와 테스트 시간대 |
+| 의존성 판단 결과 | 복구 테스트와 차단 테스트 결과 |
+| TLS 검사 정책 | Microsoft가 요구하는 경우의 명시적 예외 |
+| 담당자와 검토일 | 수명 주기 관리 |
 
-## Common Failure Modes
+## 자주 발생하는 실패 유형 {/* #common-failure-modes */}
 
-- Mixing client and server traffic, then treating every domain as an identity dependency
-- Allowing a domain because it appeared frequently in deny logs
-- Using expiring screenshot links as operational evidence
+- 클라이언트 트래픽과 서버 트래픽을 섞은 뒤 모든 도메인을 ID 의존성으로 취급하는 경우
+- 차단 로그에 자주 나타났다는 이유로 도메인을 허용하는 경우
+- 만료되는 스크린샷 링크를 운영 증거로 사용하는 경우
 
 
-## Microsoft References
+## Microsoft 참고 문서 {/* #microsoft-references */}
 
-- [Microsoft Entra pass-through authentication quickstart](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-pta-quick-start)
-- [Microsoft Entra Connect prerequisites](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-prerequisites)
+- [Microsoft Entra 통과 인증 빠른 시작](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-pta-quick-start)
+- [Microsoft Entra Connect 사전 요구 사항](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-prerequisites)

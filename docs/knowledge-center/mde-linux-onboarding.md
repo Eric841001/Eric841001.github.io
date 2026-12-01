@@ -1,7 +1,7 @@
 ---
 id: mde-linux-onboarding
 title: "Defender for Endpoint Linux 온보딩"
-description: "Microsoft Defender for Endpoint Linux Onboarding - This guide describes Linux onboarding procedures for Microsoft Defender for Endpoint."
+description: "Linux 서버에 Microsoft Defender for Endpoint를 설치하고 온보딩하는 절차를 배포판 지원 확인, 패키지 저장소 구성, 연결 테스트, 인수인계 기준까지 단계별로 정리했습니다."
 sidebar_label: "Linux 온보딩"
 ---
 
@@ -9,41 +9,41 @@ sidebar_label: "Linux 온보딩"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">MDE LINUX ONBOARDING</span>
-    <h2>Extend Defender visibility to Linux servers and workloads</h2>
-    <p>Linux onboarding should validate distribution support, connectivity, package deployment, sensor health and Defender portal visibility before operational handover.</p>
+    <span className="kc-eyebrow">MDE LINUX 온보딩</span>
+    <h2>Linux 서버와 워크로드까지 Defender 가시성 넓히기</h2>
+    <p>운영 인계 전에 배포판 지원, 연결, 패키지 배포, 센서 상태와 Defender 포털 표시 여부를 검증합니다.</p>
   </div>
-  <div aria-label="Linux onboarding focus" className="kc-hero-metrics">
+  <div aria-label="Linux 온보딩 중점 항목" className="kc-hero-metrics">
     <div>
       <strong>Linux</strong>
-      <span>Server</span>
+      <span>서버</span>
     </div>
     <div>
-      <strong>Agent</strong>
+      <strong>에이전트</strong>
       <span>MDE</span>
     </div>
     <div>
-      <strong>Portal</strong>
-      <span>Signal</span>
+      <strong>포털</strong>
+      <span>신호</span>
     </div>
     <div>
-      <strong>Ops</strong>
-      <span>Owner</span>
+      <strong>운영</strong>
+      <span>담당자</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-This guide describes Linux onboarding procedures for Microsoft Defender for Endpoint.
+이 가이드는 Microsoft Defender for Endpoint의 Linux 온보딩 절차를 설명합니다.
 
-Linux onboarding enables endpoint visibility, threat detection and vulnerability management for Linux servers and workloads.
+Linux를 온보딩하면 Linux 서버와 워크로드에서 엔드포인트 가시성, 위협 탐지, 취약점 관리를 사용할 수 있습니다.
 
 ---
 
-## Supported Distributions
+## 지원 배포판 {/* #supported-distributions */}
 
-Support depends on the **distribution, exact version, architecture and Defender build**, not the distribution name alone. Use the current [Linux requirements matrix](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites) and [release notes](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases). Record `/etc/os-release`, kernel/architecture and installed `mdatp` version in deployment evidence. Do not infer support for an end-of-life CentOS or other release from a generic “Yes” row.
+지원 여부는 배포판 이름만으로 정해지지 않으며 **배포판, 정확한 버전, 아키텍처, Defender 빌드**에 따라 달라집니다. 최신 [Linux 요구 사항 표](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites)와 [릴리스 정보](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases)를 기준으로 확인하세요. 배포 증빙에는 `/etc/os-release`, 커널·아키텍처, 설치된 `mdatp` 버전을 기록합니다. 일반적인 “Yes” 행만 보고 지원이 종료된 CentOS나 다른 릴리스도 지원된다고 판단하지 마세요.
 
 ---
 
@@ -73,40 +73,40 @@ mdatp health --field antivirus_enforcement_level
 
 근거: [Defender 10월 변경](https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint#october-2026), [Linux 백신 모드와 조회 명령](https://learn.microsoft.com/en-us/defender-endpoint/linux-preferences#enforcement-level-for-microsoft-defender-antivirus).
 
-## Prerequisites
+## 사전 요구 사항 {/* #prerequisites */}
 
-Required:
+필수 항목:
 
-- Python for the Python-based onboarding script; follow the chosen deployment method's requirements
-- Internet Connectivity
-- Root Access
-- Supported Linux Version
+- Python 기반 온보딩 스크립트를 쓸 경우 Python. 선택한 배포 방식의 요구 사항을 따르세요
+- 인터넷 연결
+- root 권한
+- 지원되는 Linux 버전
 
-Before onboarding, confirm whether the server is internet-connected, proxy-routed or isolated. Before installation, check package repository access, TLS inspection exceptions and outbound firewall rules. Defender for Endpoint on Linux supports static or transparent proxies; PAC, WPAD and authenticated proxies are not supported. Treat these checks as part of the deployment readiness review, not as post-install troubleshooting.
+온보딩 전에 서버가 인터넷에 직접 연결되는지, 프록시를 거치는지, 격리되어 있는지 확인하세요. 설치 전에는 패키지 저장소 접근, TLS 검사 예외, 아웃바운드 방화벽 규칙을 점검합니다. Linux용 Defender for Endpoint는 정적 프록시와 투명 프록시를 지원하며 PAC, WPAD, 인증 프록시는 지원하지 않습니다. 이 점검은 설치 후 문제 해결 단계로 미루지 말고 배포 준비 검토에서 수행하세요.
 
 ---
 
-## Architecture
+## 아키텍처 {/* #architecture */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>Linux onboarding architecture</span>
-  <strong>Server signal to Defender portal</strong>
-</div><div aria-label="Linux Defender onboarding architecture" className="kc-journey-map"><div className="kc-journey-node is-source">
+  <span>Linux 온보딩 아키텍처</span>
+  <strong>서버 신호에서 Defender 포털까지</strong>
+</div><div aria-label="Linux Defender 온보딩 아키텍처" className="kc-journey-map"><div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Linux server</strong>
-  <span>Supported Linux workload is selected for Defender for Endpoint onboarding.</span>
+  <strong>Linux 서버</strong>
+  <span>Defender for Endpoint에 온보딩할 지원 Linux 워크로드를 선정합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>02</small>
-  <strong>Prerequisite check</strong>
-  <span>Confirm distribution, package manager, onboarding-script dependencies, connectivity and proxy requirements.</span>
+  <strong>사전 요구 사항 점검</strong>
+  <span>배포판, 패키지 관리자, 온보딩 스크립트 의존성, 연결과 프록시 요구 사항을 확인합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>03</small>
-  <strong>Defender agent</strong>
-  <span>Install, onboard and validate sensor health and telemetry flow.</span>
+  <strong>Defender 에이전트</strong>
+  <span>설치와 온보딩 후 센서 상태와 원격 분석 데이터 전송을 검증합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Defender portal</strong>
-  <span>Confirm device inventory, alerting, vulnerability data and operational ownership.</span>
+  <strong>Defender 포털</strong>
+  <span>기기 인벤토리, 경고, 취약점 데이터와 운영 담당자를 확인합니다.</span>
 </div></div></div>
 
 ---
@@ -115,21 +115,21 @@ Before onboarding, confirm whether the server is internet-connected, proxy-route
 <span id="import-microsoft-key" />
 <span id="install-defender" />
 
-## Installation Workflow
+## 설치 절차 {/* #installation-workflow */}
 
-This section describes manual installation. Microsoft now recommends the [Defender deployment tool](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites#installation-methods-and-tools); choose the method that fits your deployment process.
+이 섹션은 수동 설치를 설명합니다. 현재 Microsoft는 [Defender 배포 도구](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites#installation-methods-and-tools)를 권장하므로 조직의 배포 절차에 맞는 방법을 선택하세요.
 
-Use the [official distribution-specific installation procedure](https://learn.microsoft.com/en-us/defender-endpoint/linux-install-manually). Repository configuration and package signing-key registration differ across Debian/Ubuntu, RHEL-family and SUSE; one generic command sequence is not portable.
+[배포판별 공식 설치 절차](https://learn.microsoft.com/en-us/defender-endpoint/linux-install-manually)를 따르세요. 저장소 구성과 패키지 서명 키 등록 방법은 Debian/Ubuntu, RHEL 계열, SUSE마다 다르므로 하나의 공통 명령 순서를 그대로 옮겨 쓸 수 없습니다.
 
-Before installing:
+설치 전 순서:
 
-1. Read `cat /etc/os-release` and `uname -m`, then match the exact supported distribution/version.
-2. Configure the official production repository for that distribution and version using the linked procedure.
-3. Register Microsoft's package-signing key in the format and keyring location prescribed for that package manager. Downloading or printing the key alone does not register trust.
-4. Refresh repository metadata, install `mdatp` with the matching package manager, and record the selected package version.
-5. Apply the tenant-specific onboarding package, then validate health and cloud connectivity.
+1. `cat /etc/os-release`와 `uname -m` 결과를 읽고 지원되는 배포판·버전과 정확히 대조합니다.
+2. 링크된 절차에 따라 해당 배포판과 버전의 공식 프로덕션 저장소를 구성합니다.
+3. 패키지 관리자가 요구하는 형식과 키링 위치에 Microsoft 패키지 서명 키를 등록합니다. 키를 내려받거나 출력하기만 해서는 신뢰가 등록되지 않습니다.
+4. 저장소 메타데이터를 새로 고치고 해당 패키지 관리자로 `mdatp`를 설치한 뒤 선택한 패키지 버전을 기록합니다.
+5. 테넌트 전용 온보딩 패키지를 적용한 뒤 상태와 클라우드 연결을 검증합니다.
 
-The following commands are **read-only preflight checks**, not a standalone installer:
+다음 명령은 단독 설치 프로그램이 아닌 **읽기 전용 사전 점검**입니다.
 
 ```bash
 cat /etc/os-release
@@ -137,7 +137,7 @@ uname -m
 command -v python3
 ```
 
-For Debian/Ubuntu the final package-install command is `sudo apt-get install mdatp`, **after** repository/key configuration and metadata refresh. RHEL/SUSE use their respective package-manager instructions. Follow the official repository instructions instead of inventing a download URL or reusing a different distribution's configuration.
+Debian/Ubuntu의 최종 패키지 설치 명령은 `sudo apt-get install mdatp`이며, 저장소·키 구성과 메타데이터 새로 고침을 마친 **뒤에** 실행합니다. RHEL/SUSE는 각 패키지 관리자 안내를 따릅니다. 다운로드 URL을 임의로 만들거나 다른 배포판의 구성을 재사용하지 말고 공식 저장소 안내를 따르세요.
 
 ---
 
@@ -149,9 +149,9 @@ For Debian/Ubuntu the final package-install command is `sudo apt-get install mda
 
 근거: [11월 12일 패키지 의존성 공지](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#linux--november-12-2026--update-for-version-101260910003-new-package-dependencies), [수동 설치의 OS·채널 변경 조건](https://learn.microsoft.com/en-us/defender-endpoint/linux-install-manually).
 
-## Onboarding
+## 온보딩 {/* #onboarding */}
 
-Download the Linux Server / Local Script onboarding package from the intended tenant’s Defender portal, extract it and copy the script to the target device. The following example uses Python 3; follow the [distribution-specific interpreter requirement](https://learn.microsoft.com/en-us/defender-endpoint/linux-install-manually#client-configuration) rather than assuming every supported older distribution provides the same interpreter.
+대상 테넌트의 Defender 포털에서 Linux Server / Local Script 온보딩 패키지를 내려받아 압축을 풀고 스크립트를 대상 기기에 복사합니다. 다음 예시는 Python 3을 사용합니다. 지원되는 오래된 배포판이 모두 같은 인터프리터를 제공한다고 가정하지 말고 [배포판별 인터프리터 요구 사항](https://learn.microsoft.com/en-us/defender-endpoint/linux-install-manually#client-configuration)을 따르세요.
 
 ```bash
 sudo python3 MicrosoftDefenderATPOnboardingLinuxServer.py
@@ -159,29 +159,29 @@ sudo python3 MicrosoftDefenderATPOnboardingLinuxServer.py
 
 ---
 
-## Validation
+## 검증 {/* #validation */}
 
-Check status.
+상태를 확인합니다.
 
 ```bash
 mdatp health
 ```
 
-Test service connectivity separately from the health summary.
+상태 요약과 별도로 서비스 연결을 테스트합니다.
 
 ```bash
 mdatp connectivity test
 ```
 
-The health summary and a nonempty organization ID alone do not prove every service endpoint is reachable. See the [Linux connectivity test](https://learn.microsoft.com/en-us/defender-endpoint/linux-support-connectivity) and [command reference](https://learn.microsoft.com/en-us/defender-endpoint/linux-resources).
+상태 요약과 비어 있지 않은 조직 ID만으로는 모든 서비스 엔드포인트에 연결된다는 것이 증명되지 않습니다. [Linux 연결 테스트](https://learn.microsoft.com/en-us/defender-endpoint/linux-support-connectivity)와 [명령 참조](https://learn.microsoft.com/en-us/defender-endpoint/linux-resources)를 참고하세요.
 
-Check Org ID.
+조직 ID를 확인합니다.
 
 ```bash
 mdatp health --field org_id
 ```
 
-Enable real-time protection only after checking compatibility with existing security software. [Microsoft’s Linux prerequisites](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites) do not support active Defender alongside another Fanotify-based blocking security solution; use the documented passive-mode coexistence configuration where applicable. The documented exception is FAPolicyD on RHEL/Fedora when `mdatp health` reports a healthy state. Confirm the intended centrally managed policy before running this local configuration command.
+실시간 보호는 기존 보안 소프트웨어와의 호환성을 확인한 뒤에만 켭니다. [Microsoft Linux 사전 요구 사항](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites)에 따르면 Fanotify 기반 차단 보안 솔루션과 활성 모드 Defender를 함께 쓰는 구성은 지원되지 않습니다. 해당되는 경우 문서화된 수동 모드 공존 구성을 사용하세요. 문서에 명시된 예외는 `mdatp health`가 정상 상태를 보고하는 RHEL/Fedora의 FAPolicyD입니다. 이 로컬 구성 명령을 실행하기 전에 중앙에서 관리하려는 정책을 확인하세요.
 
 ```bash
 sudo mdatp config real-time-protection --value enabled
@@ -193,36 +193,36 @@ Linux 에이전트 버전은 출시 후 9개월이 지나면 만료됩니다. �
 mdatp health --field product_expiration
 ```
 
-## Operational Acceptance Criteria
+## 운영 인수 기준 {/* #operational-acceptance-criteria */}
 
-Use the following criteria before marking the onboarding as complete:
+온보딩 완료로 표시하기 전에 다음 기준을 확인합니다.
 
-- the device appears in Microsoft Defender XDR with the expected hostname and operating system
-- `mdatp health` reports the expected protection and organization state, and `mdatp connectivity test` verifies the required service connectivity
-- vulnerability management data is visible for the onboarded server
-- alert routing to the SOC or operations team has been validated
-- proxy and update paths are documented for future patching or incident response
+- 기기가 예상한 호스트 이름과 운영 체제로 Microsoft Defender XDR에 표시됨
+- `mdatp health`가 예상한 보호·조직 상태를 보고하고, `mdatp connectivity test`로 필요한 서비스 연결을 확인함
+- 온보딩한 서버의 취약점 관리 데이터가 보임
+- SOC 또는 운영팀으로의 경고 라우팅을 검증함
+- 향후 패치와 인시던트 대응을 위해 프록시와 업데이트 경로를 문서화함
 
-For production Linux servers, capture a validation screenshot or command output as handover evidence. Record the installation, onboarding, protection and connectivity results separately so the handover states what was actually tested.
-
----
-
-## Security Best Practices
-
-- Enable RTP after validating coexistence; preserve the documented passive configuration when another security solution requires it
-- Enable Vulnerability Management
-- Monitor Health Status
-- Integrate with SIEM
-- Enable Alerting
+운영 Linux 서버는 검증 화면이나 명령 출력을 인수인계 증빙으로 남기세요. 설치, 온보딩, 보호, 연결 결과를 각각 기록해 인수인계 문서에 실제로 테스트한 항목이 드러나게 합니다.
 
 ---
 
-## Deliverables
+## 보안 모범 사례 {/* #security-best-practices */}
 
-- Linux Onboarding Guide
-- Validation Report
-- Security Baseline
-- Monitoring Guide
+- 공존 여부를 검증한 뒤 RTP를 켭니다. 다른 보안 솔루션 때문에 필요하면 문서화된 수동 모드 구성을 유지합니다
+- 취약점 관리 사용
+- 상태 모니터링
+- SIEM 연동
+- 경고 사용
+
+---
+
+## 산출물 {/* #deliverables */}
+
+- Linux 온보딩 가이드
+- 검증 보고서
+- 보안 기준
+- 모니터링 가이드
 
 ---
 
@@ -232,25 +232,25 @@ Linux 서버에 Defender for Endpoint를 설치하고 조직에 등록하는 절
 
 배포판과 버전, 패키지 저장소, 네트워크와 라이선스 조건을 확인한 뒤 설치합니다. 완료 후에는 기기의 보호 상태와 포털 등록 결과를 함께 확인하세요.
 
-## Field Checklist
+## 현장 체크리스트 {/* #field-checklist */}
 
-| Area | What to Confirm |
+| 영역 | 확인할 내용 |
 |---|---|
-| OS support | 배포판과 버전이 Microsoft Defender for Endpoint 지원 범위에 있는가? |
-| Network path | 프록시, SSL 검사, 방화벽, 패키지 저장소 접근이 가능한가? |
-| Onboarding package | 테넌트에 맞는 온보딩 패키지를 사용했는가? |
-| Health validation | `mdatp health`, 클라우드 연결, 조직 ID, 실시간 보호 상태가 정상인가? |
+| OS 지원 | 배포판과 버전이 Microsoft Defender for Endpoint 지원 범위에 있는가? |
+| 네트워크 경로 | 프록시, SSL 검사, 방화벽, 패키지 저장소 접근이 가능한가? |
+| 온보딩 패키지 | 테넌트에 맞는 온보딩 패키지를 사용했는가? |
+| 상태 검증 | `mdatp health`, 클라우드 연결, 조직 ID, 실시간 보호 상태가 정상인가? |
 | SOC 운영 | 경고 전달 대상, 사고 처리 책임자와 상위 담당자에게 보고할 기준이 정해져 있는가? |
 | 인수인계 자료 | 명령 실행 결과, 포털 화면과 검증 점검표가 남아 있는가? |
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
-- [Defender Endpoint Operations](./mde-windows-offboarding)
-- [Microsoft Defender Validation with Atomic Red Team](./mde-atomic-red-team)
+- [Defender for Endpoint 운영](./mde-windows-offboarding)
+- [Atomic Red Team으로 Microsoft Defender 검증](./mde-atomic-red-team)
 - [Defender for Endpoint](../security/defender-for-endpoint)
-- [Security Modernization Program](../projects/security-modernization-program)
+- [보안 현대화 프로그램](../projects/security-modernization-program)
 
-## Search Keywords
+## 검색 키워드 {/* #search-keywords */}
 
 관련 검색어입니다.
 
@@ -262,6 +262,9 @@ Linux 서버에 Defender for Endpoint를 설치하고 조직에 등록하는 절
 - Microsoft Defender for Endpoint Linux 설치
 - MDE Linux 온보딩
 - Linux 서버 보안 모니터링
+- mdatp health 검증
+- Defender XDR Linux 서버
+- Microsoft Defender Linux 프록시 구성
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

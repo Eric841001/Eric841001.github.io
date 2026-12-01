@@ -156,147 +156,147 @@ Warn 모드의 **Unblock**은 영구 예외가 아닌 24시간 임시 해제입�
 
 근거: [ASR 요구 사항과 모드별 동작](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview).
 
-## Deployment Journey
+## 배포 단계 {/* #deployment-journey */}
 
-Audit behavior depends on the control. For example, [web content filtering](https://learn.microsoft.com/en-us/defender-endpoint/web-content-filtering) can collect category activity with no categories selected for blocking; its Network Protection prerequisites still apply. This is different from turning every web-protection component to audit mode.
+감사 동작은 통제 기능마다 다릅니다. 예를 들어 [웹 콘텐츠 필터링](https://learn.microsoft.com/en-us/defender-endpoint/web-content-filtering)은 차단할 범주를 하나도 선택하지 않은 상태로 범주별 활동을 수집할 수 있으며, 이때도 Network Protection 선행 조건은 그대로 적용됩니다. 이는 모든 웹 보호 구성 요소를 감사 모드로 바꾸는 것과 다릅니다.
 
 <div className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Deployment Journey</span>
-    <strong>Audit first, then enforce</strong>
+    <span>배포 단계</span>
+    <strong>먼저 감사하고 그다음 적용</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node">
       <small>01</small>
-      <strong>Scope</strong>
-      <span>Confirm device types, ownership, privileged endpoints, exclusions and onboarding method.</span>
+      <strong>범위</strong>
+      <span>기기 유형, 소유 형태, 권한 있는 엔드포인트, 제외 대상과 온보딩 방법을 확인합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Pilot</strong>
-      <span>Onboard a controlled pilot group and validate sensor health, inventory and alerts.</span>
+      <strong>파일럿</strong>
+      <span>통제된 파일럿 그룹을 온보딩하고 센서 상태, 인벤토리와 경고를 검증합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Audit</strong>
-      <span>Use supported audit settings for selected controls; validate platform behavior and existing blocking policies before rollout.</span>
+      <strong>감사</strong>
+      <span>선택한 통제에 지원되는 감사 설정을 사용하고, 배포 전에 플랫폼 동작과 기존 차단 정책을 검증합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>04</small>
-      <strong>Enforce</strong>
-      <span>Move rules into block mode by ring, workload sensitivity and exception maturity.</span>
+      <strong>적용</strong>
+      <span>배포 링, 워크로드 민감도, 예외 관리 성숙도에 따라 규칙을 차단 모드로 옮깁니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>05</small>
-      <strong>Operate</strong>
-      <span>Track alerts, vulnerability backlog, exceptions, device risk and response actions.</span>
+      <strong>운영</strong>
+      <span>경고, 취약점 처리 목록, 예외, 기기 위험과 대응 조치를 추적합니다.</span>
     </div>
   </div>
 </div>
 
-## Operations Model
+## 운영 모델 {/* #operations-model */}
 
 <div className="kc-operating-model">
   <div className="kc-operating-stage">
-    <small>Endpoint Owner</small>
-    <strong>Onboarding and health</strong>
-    <span>Owns device coverage, sensor health, OS support, MDM alignment and offboarding control.</span>
+    <small>엔드포인트 담당자</small>
+    <strong>온보딩과 상태 관리</strong>
+    <span>기기 적용 범위, 센서 상태, OS 지원, MDM 정합성과 오프보딩 통제를 책임집니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Security Architect</small>
-    <strong>Policy and exception design</strong>
-    <span>Defines ASR rings, tamper protection, device groups, sensitive device tiers and exception criteria.</span>
+    <small>보안 아키텍트</small>
+    <strong>정책과 예외 설계</strong>
+    <span>ASR 배포 링, 변조 방지, 기기 그룹, 민감 기기 등급과 예외 기준을 정합니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>SOC Analyst</small>
-    <strong>Investigation and response</strong>
-    <span>Uses device timeline, alert evidence, automated investigation and isolation workflow.</span>
+    <small>SOC 분석가</small>
+    <strong>조사와 대응</strong>
+    <span>기기 타임라인, 경고 증거, 자동 조사와 격리 절차를 사용합니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Service Desk</small>
-    <strong>User impact handling</strong>
-    <span>Manages policy impact, false positive intake, communication and remediation coordination.</span>
+    <small>서비스 데스크</small>
+    <strong>사용자 영향 처리</strong>
+    <span>정책 영향, 오탐 접수, 사용자 안내와 조치 조율을 담당합니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Executive Owner</small>
-    <strong>Risk and funding</strong>
-    <span>Reviews coverage, exposure score, unresolved critical vulnerabilities and incident trends.</span>
+    <small>경영진 책임자</small>
+    <strong>위험과 예산</strong>
+    <span>적용 범위, 노출 점수, 미해결 심각 취약점과 인시던트 추세를 검토합니다.</span>
   </div>
 </div>
 
-## Implementation Checklist
+## 구현 체크리스트 {/* #implementation-checklist */}
 
-| Area | What to confirm |
+| 영역 | 확인할 내용 |
 |---|---|
-| Licensing | Required Defender for Endpoint capability, Microsoft 365 plan, server coverage and add-on needs. |
-| Onboarding | Intune, Group Policy, script, Defender for Cloud or manual onboarding path by device type. |
-| Device groups | Sensitive users, privileged access devices, servers, kiosks, shared devices and exception groups. |
-| ASR rollout | Audit results, business impact, phased enforcement, exception owner and rollback plan. |
-| Vulnerability backlog | Critical software exposure, remediation owner, SLA, business exception and monthly review. |
-| Incident response | Isolation authority, escalation route, evidence capture, helpdesk notification and closure criteria. |
+| 라이선스 | 필요한 Defender for Endpoint 기능, Microsoft 365 플랜, 서버 적용 범위와 추가 구매 필요 여부. |
+| 온보딩 | 기기 유형별 온보딩 경로(Intune, Group Policy, 스크립트, Defender for Cloud 또는 수동). |
+| 기기 그룹 | 민감 사용자, 권한 있는 접근 기기, 서버, 키오스크, 공유 기기와 예외 그룹. |
+| ASR 배포 | 감사 결과, 업무 영향, 단계별 적용, 예외 담당자와 롤백 계획. |
+| 취약점 처리 목록 | 심각한 소프트웨어 노출, 조치 담당자, SLA, 업무상 예외와 월간 검토. |
+| 인시던트 대응 | 격리 권한, 에스컬레이션 경로, 증거 수집, 헬프데스크 통보와 종료 기준. |
 
-## Endpoint to XDR Reference Flow
+## 엔드포인트에서 XDR로 이어지는 참조 흐름 {/* #endpoint-to-xdr-reference-flow */}
 
 <div className="kc-context-panel">
   <div className="kc-context-panel__lead">
-    <small>Reference Flow</small>
-    <strong>Endpoint evidence should enrich the full attack story.</strong>
-    <span>Endpoint alerts become much stronger when identity, email, cloud app and data signals are reviewed through Defender XDR.</span>
+    <small>참조 흐름</small>
+    <strong>엔드포인트 증거를 전체 공격 흐름 분석에 함께 사용합니다.</strong>
+    <span>ID, 이메일, 클라우드 앱, 데이터 신호를 Defender XDR에서 함께 검토하면 엔드포인트 경고의 근거가 훨씬 강해집니다.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="./defender-xdr">
       <small>XDR</small>
-      <strong>Incident correlation</strong>
-      <span>Connect endpoint process activity to identity, email and cloud signals.</span>
+      <strong>인시던트 상관 분석</strong>
+      <span>엔드포인트 프로세스 활동을 ID, 이메일, 클라우드 신호와 연결합니다.</span>
     </a>
     <a href="./conditional-access">
-      <small>Access</small>
-      <strong>Device trust</strong>
-      <span>Use compliance and risk signals before granting sensitive access.</span>
+      <small>접근</small>
+      <strong>기기 신뢰</strong>
+      <span>민감한 접근을 허용하기 전에 준수 상태와 위험 신호를 사용합니다.</span>
     </a>
     <a href="../knowledge-center/mde-atomic-red-team">
-      <small>Validation</small>
-      <strong>Detection test</strong>
-      <span>Use controlled tests to prove alerts, incidents and routing work.</span>
+      <small>검증</small>
+      <strong>탐지 테스트</strong>
+      <span>통제된 테스트로 경고, 인시던트와 라우팅이 동작하는지 확인합니다.</span>
     </a>
   </div>
 </div>
 
-## Evidence and Metrics
+## 증거와 지표 {/* #evidence-and-metrics */}
 
 <div className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-  <small>Coverage</small>
-  <strong>Onboarding completeness</strong>
-  <span>Percentage of expected Windows, macOS, Linux and server endpoints reporting healthily.</span>
+  <small>적용 범위</small>
+  <strong>온보딩 완료율</strong>
+  <span>대상 Windows, macOS, Linux, 서버 엔드포인트 중 정상 보고하는 비율.</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Exposure</small>
-  <strong>Critical vulnerability backlog</strong>
-  <span>High-risk software and configuration findings by owner and SLA.</span>
+  <small>노출</small>
+  <strong>심각 취약점 처리 목록</strong>
+  <span>담당자와 SLA별 고위험 소프트웨어·구성 문제.</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Control</small>
-  <strong>ASR enforcement progress</strong>
-  <span>Audit findings, exceptions, enforcement rings and business impact trend.</span>
+  <small>통제</small>
+  <strong>ASR 적용 진행률</strong>
+  <span>감사 결과, 예외, 적용 링과 업무 영향 추세.</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Response</small>
-  <strong>Incident handling quality</strong>
-  <span>MTTA, MTTR, isolation decisions, false positive rate and closure evidence.</span>
+  <small>대응</small>
+  <strong>인시던트 처리 품질</strong>
+  <span>MTTA, MTTR, 격리 결정, 오탐률과 종료 증거.</span>
 </div>
 </div>
 
-## Common Mistakes
+## 자주 하는 실수 {/* #common-mistakes */}
 
-- Treating Defender for Endpoint as only antivirus replacement.
-- Enforcing ASR rules without audit results and exception ownership.
-- Onboarding devices without validating sensor health and alert generation.
-- Ignoring macOS, Linux and server coverage while reporting broad endpoint readiness.
-- Connecting device risk to Conditional Access before helpdesk and rollback processes are ready.
-- Reporting exposure score without a remediation owner and executive review cadence.
+- Defender for Endpoint를 백신 교체 수단으로만 다룹니다.
+- 감사 결과와 예외 담당자 없이 ASR 규칙을 적용합니다.
+- 센서 상태와 경고 생성을 검증하지 않고 기기를 온보딩합니다.
+- macOS, Linux, 서버 적용 범위를 빼놓고 엔드포인트 준비가 끝났다고 보고합니다.
+- 헬프데스크와 롤백 절차가 준비되기 전에 기기 위험을 Conditional Access에 연결합니다.
+- 조치 담당자와 경영진 검토 주기 없이 노출 점수만 보고합니다.
 
-## Search Keywords
+## 검색 키워드 {/* #search-keywords */}
 
 - Microsoft Defender for Endpoint deployment
 - Defender for Endpoint operating model
@@ -308,6 +308,10 @@ Audit behavior depends on the control. For example, [web content filtering](http
 - MDE 운영 모델
 - 엔드포인트 보안 기준
 - Defender for Endpoint 구축
+- 공격 표면 감소 규칙 단계별 적용
+- 엔드포인트 탐지 및 대응
+- 기기 위험 기반 조건부 액세스
+- Defender 취약점 관리
 
 ## 로컬 AI 에이전트 검색 {/* #local-ai-discovery */}
 
@@ -319,11 +323,11 @@ P2로 목록과 Advanced Hunting을 조회할 수 있지만, 위험 수준·위�
 
 출처: [Microsoft 공식 안내](https://learn.microsoft.com/en-us/defender-endpoint/discover-local-ai-agents).
 
-## References
+## 참고 자료 {/* #references */}
 
-- [Microsoft Defender for Endpoint documentation](https://learn.microsoft.com/en-us/defender-endpoint/)
-- [Onboard devices to Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/defender-endpoint/onboarding)
-- [Attack surface reduction rules overview](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction)
+- [Microsoft Defender for Endpoint 설명서](https://learn.microsoft.com/en-us/defender-endpoint/)
+- [Microsoft Defender for Endpoint에 기기 온보딩](https://learn.microsoft.com/en-us/defender-endpoint/onboarding)
+- [공격 표면 감소 규칙 개요](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

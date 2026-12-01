@@ -2,7 +2,7 @@
 id: microsoft-365-consulting
 title: "Microsoft 365 컨설팅"
 sidebar_label: "M365 컨설팅"
-description: Microsoft 365 consulting landing page for architecture, security, migration, governance, SOW, WBS and delivery asset requests.
+description: Microsoft 365 아키텍처, 보안, 마이그레이션, 거버넌스 컨설팅 자료와 SOW, WBS 등 딜리버리 자료 요청 경로를 한곳에서 안내합니다.
 keywords:
   - Microsoft 365 consulting
   - Microsoft 365 컨설팅
@@ -20,74 +20,74 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 
 
-<section aria-label="Microsoft 365 Consulting landing hero" className="kc-topic-hero">
+<section aria-label="Microsoft 365 컨설팅 안내" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Microsoft 365 Consulting Architecture</span>
-    <h2>Connect tenant decisions to security, adoption and delivery assets</h2>
-    <p>Microsoft 365 consulting should connect architecture, identity, collaboration, security, endpoint, Copilot readiness, migration, operating model and customer-ready delivery assets such as SOW, WBS and risk register.</p>
-    <div aria-label="Microsoft 365 consulting entry points" className="kc-topic-hero__actions">
-      <a href="../microsoft365/overview" className="kc-topic-button kc-topic-button--primary">M365 Overview</a>
-      <a href="../architecture/m365-reference-architecture" className="kc-topic-button">Reference Architecture</a>
-      <a href="../proposal/overview" className="kc-topic-button">Proposal Center</a>
+    <span className="kc-topic-hero__eyebrow">Microsoft 365 컨설팅 아키텍처</span>
+    <h2>테넌트 결정을 보안, 도입과 딜리버리 자료에 연결하기</h2>
+    <p>Microsoft 365 컨설팅에서는 아키텍처, ID, 협업, 보안, 엔드포인트, Copilot 준비도, 마이그레이션, 운영 모델과 SOW, WBS, 위험 관리 대장 같은 고객 전달용 딜리버리 자료를 서로 연결해야 합니다.</p>
+    <div aria-label="Microsoft 365 컨설팅 바로가기" className="kc-topic-hero__actions">
+      <a href="../microsoft365/overview" className="kc-topic-button kc-topic-button--primary">M365 개요</a>
+      <a href="../architecture/m365-reference-architecture" className="kc-topic-button">참조 아키텍처</a>
+      <a href="../proposal/overview" className="kc-topic-button">제안 센터</a>
     </div>
   </div>
-  <div aria-label="Microsoft 365 consulting delivery visual" className="kc-factory-panel">
+  <div aria-label="Microsoft 365 컨설팅 딜리버리 구성도" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Consulting Path</span>
-      <strong>Asset driven</strong>
+      <span>컨설팅 경로</span>
+      <strong>산출물 중심</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="../downloads/m365-assessment-workbook" className="kc-factory-card">
         <small>01</small>
-        <strong>Assess</strong>
-        <span>Tenant, identity, security, collaboration and operations</span>
+        <strong>진단</strong>
+        <span>테넌트, ID, 보안, 협업과 운영</span>
       </a>
       <a href="../architecture/m365-reference-architecture" className="kc-factory-card">
         <small>02</small>
-        <strong>Design</strong>
-        <span>Architecture decisions, governance and workload model</span>
+        <strong>설계</strong>
+        <span>아키텍처 결정, 거버넌스와 워크로드 모델</span>
       </a>
       <a href="../proposal/overview" className="kc-factory-card">
         <small>03</small>
-        <strong>Deliver</strong>
-        <span>SOW, WBS, risk register and handover guide</span>
+        <strong>딜리버리</strong>
+        <span>SOW, WBS, 위험 관리 대장과 인수인계 가이드</span>
       </a>
       <a href="../projects/m365-optimization-program" className="kc-factory-card">
         <small>04</small>
-        <strong>Optimize</strong>
-        <span>License value, Copilot readiness, security and adoption</span>
+        <strong>최적화</strong>
+        <span>라이선스 가치, Copilot 준비도, 보안과 도입</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Consulting quality is visible in the artifacts</strong>
-      <span>Good consulting leaves clear decisions, evidence, ownership, risk controls and reusable delivery assets behind.</span>
+      <strong>컨설팅 품질은 산출물에서 드러납니다</strong>
+      <span>컨설팅을 마치면 명확한 결정, 근거, 담당자, 위험 통제와 재사용 가능한 딜리버리 자료가 남아야 합니다.</span>
     </div>
   </div>
 </section>
 
-## 2026 Renewal Context
+## 2026 갱신 검토 배경 {/* #2026-renewal-context */}
 
-<div aria-label="Microsoft 365 renewal context" className="kc-context-panel">
+<div aria-label="Microsoft 365 갱신 검토 배경" className="kc-context-panel">
   <div className="kc-context-panel__lead">
-    <small>2026 Renewal Context</small>
-    <strong>Renewal review should connect license scope, security baseline, Copilot adoption, agents, storage, endpoint management and measurable value.</strong>
-    <span>For the current planning model, see <a href="../licensing/july-2026-microsoft-licensing-update">Microsoft Licensing Feature Update</a>.</span>
+    <small>2026 갱신 검토 배경</small>
+    <strong>갱신 검토에서는 라이선스 범위, 보안 기준선, Copilot 도입, 에이전트, 저장소, 엔드포인트 관리와 측정 가능한 가치를 함께 연결해야 합니다.</strong>
+    <span>현재 계획 모델은 <a href="../licensing/july-2026-microsoft-licensing-update">Microsoft 라이선스 기능 변경</a>을 참고하세요.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="./microsoft-365-security">
-      <small>Security</small>
-      <strong>Baseline and risk</strong>
-      <span>Review Defender, Purview, Conditional Access, Intune and Copilot data protection.</span>
+      <small>보안</small>
+      <strong>기준선과 위험</strong>
+      <span>Defender, Purview, 조건부 액세스, Intune과 Copilot 데이터 보호를 검토합니다.</span>
     </a>
     <a href="./how-to-use-ai-in-enterprise">
       <small>AI</small>
-      <strong>Copilot and agents</strong>
-      <span>Connect Copilot, available reasoning models, Copilot Studio, M365 Agents and Cowork.</span>
+      <strong>Copilot과 에이전트</strong>
+      <span>Copilot, 사용 가능한 추론 모델, Copilot Studio, M365 Agents와 Cowork를 연결합니다.</span>
     </a>
     <a href="../contact">
-      <small>Request</small>
-      <strong>Delivery assets</strong>
-      <span>Request assessment, SOW, WBS or architecture workshop templates.</span>
+      <small>요청</small>
+      <strong>딜리버리 자료</strong>
+      <span>진단, SOW, WBS 또는 아키텍처 워크숍 템플릿을 요청합니다.</span>
     </a>
   </div>
 </div>
@@ -98,186 +98,192 @@ Microsoft 365 컨설팅은 협업 서비스, 사용자·기기 관리, 데이터
 
 이 페이지에서 현황 진단, 설계, 이전과 운영 인수인계에 필요한 문서를 찾을 수 있습니다.
 
-## Consulting Journey Map
+## 컨설팅 진행 흐름 {/* #consulting-journey-map */}
 
-<div aria-label="Microsoft 365 consulting journey" className="kc-journey-map">
+<div aria-label="Microsoft 365 컨설팅 진행 흐름" className="kc-journey-map">
   <div className="kc-journey-node kc-journey-node--demand">
     <small>01</small>
-    <strong>Search Intent</strong>
-    <span>Microsoft 365 consulting, architecture, security or migration</span>
+    <strong>검색 목적</strong>
+    <span>Microsoft 365 컨설팅, 아키텍처, 보안 또는 마이그레이션</span>
   </div>
   <div className="kc-journey-node">
     <small>02</small>
-    <strong>Assessment</strong>
-    <span>Tenant, identity, collaboration, security and operations</span>
+    <strong>진단</strong>
+    <span>테넌트, ID, 협업, 보안과 운영</span>
   </div>
   <div className="kc-journey-node">
     <small>03</small>
-    <strong>Architecture</strong>
-    <span>Governance, workload model and decision records</span>
+    <strong>아키텍처</strong>
+    <span>거버넌스, 워크로드 모델과 의사결정 기록</span>
   </div>
   <div className="kc-journey-node kc-journey-node--control">
     <small>04</small>
-    <strong>Delivery Assets</strong>
-    <span>SOW, WBS, risk register, checklist and handover guide</span>
+    <strong>딜리버리 자료</strong>
+    <span>SOW, WBS, 위험 관리 대장, 체크리스트와 인수인계 가이드</span>
   </div>
   <div className="kc-journey-node">
     <small>05</small>
-    <strong>Optimization</strong>
-    <span>License, Copilot readiness, security and adoption value</span>
+    <strong>최적화</strong>
+    <span>라이선스, Copilot 준비도, 보안과 도입 가치</span>
   </div>
   <div className="kc-journey-node kc-journey-node--outcome">
     <small>06</small>
-    <strong>Asset Request</strong>
-    <span>Scenario-based sharing after confidentiality boundary is confirmed</span>
+    <strong>자료 요청</strong>
+    <span>기밀 유지 범위를 확인한 뒤 시나리오에 맞춰 공유</span>
   </div>
 </div>
 
-## Consulting Scope
+## 컨설팅 범위 {/* #consulting-scope */}
 
-<div aria-label="Microsoft 365 consulting scope" className="kc-platform-fit">
+<div aria-label="Microsoft 365 컨설팅 범위" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-    <small>Tenant</small>
-    <strong>Tenant Architecture</strong>
-    <span>Tenant structure, domain, admin role, workload ownership and lifecycle.</span>
+    <small>테넌트</small>
+    <strong>테넌트 아키텍처</strong>
+    <span>테넌트 구조, 도메인, 관리자 역할, 워크로드 담당과 수명 주기.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Identity</small>
-    <strong>Entra ID and access</strong>
-    <span>MFA, Conditional Access, privileged access and guest access.</span>
+    <small>ID</small>
+    <strong>Entra ID와 액세스</strong>
+    <span>MFA, 조건부 액세스, 권한 있는 액세스와 게스트 액세스.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Collaboration</small>
+    <small>협업</small>
     <strong>Teams, SharePoint, OneDrive</strong>
-    <span>External sharing, workspace lifecycle and ownership model.</span>
+    <span>외부 공유, 작업 공간 수명 주기와 소유 모델.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Security</small>
-    <strong>Defender and Purview</strong>
-    <span>DLP, audit, retention and Zero Trust control alignment.</span>
+    <small>보안</small>
+    <strong>Defender와 Purview</strong>
+    <span>DLP, 감사, 보존과 Zero Trust 통제 정렬.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Endpoint</small>
-    <strong>Intune governance</strong>
-    <span>Enrollment, compliance policy, app protection and device governance.</span>
+    <small>엔드포인트</small>
+    <strong>Intune 거버넌스</strong>
+    <span>등록, 규정 준수 정책, 앱 보호와 기기 거버넌스.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Copilot</small>
-    <strong>AI readiness and ROI</strong>
-    <span>Readiness, available reasoning models guidance, adoption, agent governance and ROI.</span>
+    <strong>AI 준비도와 ROI</strong>
+    <span>준비도, 사용 가능한 추론 모델 안내, 도입, 에이전트 거버넌스와 ROI.</span>
   </div>
 </div>
 
-## What Good Looks Like
+## 바람직한 운영 수준 {/* #what-good-looks-like */}
 
-<div aria-label="Microsoft 365 consulting maturity ladder" className="kc-maturity-ladder">
+<div aria-label="Microsoft 365 컨설팅 성숙도 단계" className="kc-maturity-ladder">
   <div className="kc-maturity-step">
-    <small>Level 1</small>
-    <strong>Issue-Based Support</strong>
-    <span>Work is handled as isolated requests without a target architecture.</span>
+    <small>1단계</small>
+    <strong>이슈 단위 지원</strong>
+    <span>목표 아키텍처 없이 요청을 하나씩 따로 처리합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Level 2</small>
-    <strong>Structured Assessment</strong>
-    <span>Tenant, identity, collaboration, security and operations are assessed together.</span>
+    <small>2단계</small>
+    <strong>체계적 진단</strong>
+    <span>테넌트, ID, 협업, 보안과 운영을 함께 진단합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Level 3</small>
-    <strong>Architecture-Led Delivery</strong>
-    <span>Design decisions are documented before implementation and migration.</span>
+    <small>3단계</small>
+    <strong>아키텍처 기반 딜리버리</strong>
+    <span>구현과 마이그레이션 전에 설계 결정을 문서화합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Level 4</small>
-    <strong>Governed Operation</strong>
-    <span>Ownership, exception process, security review and handover are part of delivery.</span>
+    <small>4단계</small>
+    <strong>통제된 운영</strong>
+    <span>담당 체계, 예외 처리 절차, 보안 검토와 인수인계를 딜리버리에 포함합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Level 5</small>
-    <strong>Business Value Review</strong>
-    <span>License value, Copilot readiness, risk reduction and productivity are measured together.</span>
+    <small>5단계</small>
+    <strong>업무 가치 검토</strong>
+    <span>라이선스 가치, Copilot 준비도, 위험 감소와 생산성을 함께 측정합니다.</span>
   </div>
 </div>
 
-## Visitor Routing
+## 방문 목적별 안내 {/* #visitor-routing */}
 
-| If You Are Looking For | Start Here | Next Step |
+| 찾는 내용 | 시작 페이지 | 다음 단계 |
 |---|---|---|
-| Microsoft 365 architecture design | [Microsoft 365 Reference Architecture](../architecture/m365-reference-architecture) | request architecture review or tenant assessment |
-| Security and governance baseline | [Microsoft 365 Security](./microsoft-365-security) | review Defender, Purview, Conditional Access and Intune scope |
-| License and renewal value | [Microsoft Licensing Feature Update](../licensing/july-2026-microsoft-licensing-update) | map license capability to security and Copilot readiness |
-| Copilot or AI adoption | [How to Use AI in Enterprise](./how-to-use-ai-in-enterprise) | connect Copilot, available reasoning models, Copilot Studio and Cowork |
-| Migration or tenant transition | [Migration Architecture](../architecture/migration-architecture) | prepare inventory, wave plan and rollback governance |
-| Proposal or delivery package | [Proposal Center](../proposal/overview) | request SOW, WBS, risk register or assessment workbook |
+| Microsoft 365 아키텍처 설계 | [Microsoft 365 참조 아키텍처](../architecture/m365-reference-architecture) | 아키텍처 검토나 테넌트 진단 요청 |
+| 보안과 거버넌스 기준선 | [Microsoft 365 보안](./microsoft-365-security) | Defender, Purview, 조건부 액세스와 Intune 범위 검토 |
+| 라이선스와 갱신 가치 | [Microsoft 라이선스 기능 변경](../licensing/july-2026-microsoft-licensing-update) | 라이선스 기능을 보안과 Copilot 준비도에 매핑 |
+| Copilot이나 AI 도입 | [기업에서 AI를 활용하는 방법](./how-to-use-ai-in-enterprise) | Copilot, 사용 가능한 추론 모델, Copilot Studio와 Cowork 연결 |
+| 마이그레이션이나 테넌트 전환 | [마이그레이션 아키텍처](../architecture/migration-architecture) | 인벤토리, 웨이브 계획과 롤백 거버넌스 준비 |
+| 제안서나 딜리버리 패키지 | [제안 센터](../proposal/overview) | SOW, WBS, 위험 관리 대장이나 진단 워크북 요청 |
 
-## Frequently Asked Questions
+## 자주 묻는 질문 {/* #frequently-asked-questions */}
 
-### What does Microsoft 365 consulting include?
+### Microsoft 365 컨설팅에는 무엇이 포함되나요? {/* #what-does-microsoft-365-consulting-include */}
 
-It includes tenant architecture, identity, collaboration, security, endpoint management, migration, Copilot readiness, operating model and delivery asset design.
+테넌트 아키텍처, ID, 협업, 보안, 엔드포인트 관리, 마이그레이션, Copilot 준비도, 운영 모델과 딜리버리 자료 설계를 포함합니다.
 
-### Why is Microsoft 365 consulting not only technical implementation?
+### Microsoft 365 컨설팅에 기술 구현 외에 무엇이 필요한가요? {/* #why-is-microsoft-365-consulting-not-only-technical-implementation */}
 
-Enterprise projects require decisions about ownership, governance, security, user impact, change management, support handover and measurable business value.
+기업 프로젝트에서는 담당 체계, 거버넌스, 보안, 사용자 영향, 변화 관리, 지원 인수인계와 측정 가능한 업무 가치에 대한 결정이 필요합니다.
 
-### What should be reviewed before a Microsoft 365 renewal?
+### Microsoft 365 갱신 전에 무엇을 검토해야 하나요? {/* #what-should-be-reviewed-before-a-microsoft-365-renewal */}
 
-Review license entitlement, enabled service plans, security baseline, Purview/Defender/Intune usage, Copilot readiness, storage growth, adoption and support cost.
+라이선스 사용 권한, 활성화된 서비스 플랜, 보안 기준선, Purview/Defender/Intune 사용 현황, Copilot 준비도, 저장소 증가, 도입 현황과 지원 비용을 검토하세요.
 
-### Which documents are typically useful?
+### 보통 어떤 문서가 도움이 되나요? {/* #which-documents-are-typically-useful */}
 
-Common assets include assessment workbook, executive summary, SOW, WBS, risk register, architecture note, migration plan, security checklist and handover guide.
+진단 워크북, 핵심 요약, SOW, WBS, 위험 관리 대장, 아키텍처 노트, 마이그레이션 계획, 보안 체크리스트와 인수인계 가이드를 주로 사용합니다.
 
-### How should customer references be handled?
+### 고객 사례는 어떻게 다뤄야 하나요? {/* #how-should-customer-references-be-handled */}
 
-Use industry and scenario-level patterns only. Do not expose customer names, tenant IDs, internal filenames, commercial terms or customer-specific architecture details.
+산업과 시나리오 수준의 패턴만 사용하세요. 고객 이름, 테넌트 ID, 내부 파일 이름, 상업 조건이나 고객별 아키텍처 세부 정보를 노출하지 마세요.
 
-## Recommended Entry Points
+## 추천 시작 페이지 {/* #recommended-entry-points */}
 
-<div aria-label="Microsoft 365 consulting recommended entry points" className="kc-entry-hub">
+<div aria-label="Microsoft 365 컨설팅 추천 시작 페이지" className="kc-entry-hub">
   <a href="../microsoft365/overview">
-    <small>Start</small>
-    <strong>Microsoft 365 Overview</strong>
+    <small>시작</small>
+    <strong>Microsoft 365 개요</strong>
   </a>
   <a href="../architecture/m365-reference-architecture">
-    <small>Design</small>
-    <strong>M365 Reference Architecture</strong>
+    <small>설계</small>
+    <strong>M365 참조 아키텍처</strong>
   </a>
   <a href="./microsoft-365-security">
-    <small>Secure</small>
-    <strong>Microsoft 365 Security</strong>
+    <small>보안</small>
+    <strong>Microsoft 365 보안</strong>
   </a>
   <a href="../projects/m365-optimization-program">
-    <small>Optimize</small>
-    <strong>M365 Optimization Program</strong>
+    <small>최적화</small>
+    <strong>M365 최적화 프로그램</strong>
   </a>
   <a href="../downloads/m365-assessment-workbook">
-    <small>Assess</small>
-    <strong>M365 Assessment Workbook</strong>
+    <small>진단</small>
+    <strong>M365 진단 워크북</strong>
   </a>
   <a href="../licensing/july-2026-microsoft-licensing-update">
-    <small>Renew</small>
-    <strong>Licensing Feature Update</strong>
+    <small>갱신</small>
+    <strong>라이선스 기능 변경</strong>
   </a>
 </div>
 
-## Requestable Assets
+## 요청 가능한 자료 {/* #requestable-assets */}
 
 <div className="kc-request-panel">
-  <small>Asset Request</small>
-  <strong>Customer-ready consulting artifacts should be shared after scope and confidentiality are confirmed.</strong>
-  <span>Microsoft 365 assessment workbook, tenant governance decision workbook, Teams and SharePoint operating guide, Exchange Online security review template, Entra ID and Intune policy matrix, SOW and WBS samples can be requested through <a href="../contact">Contact and Asset Request</a>.</span>
+  <small>자료 요청</small>
+  <strong>고객 전달용 컨설팅 자료는 범위와 기밀 유지 조건을 확인한 뒤 공유합니다.</strong>
+  <span>Microsoft 365 진단 워크북, 테넌트 거버넌스 결정 워크북, Teams·SharePoint 운영 가이드, Exchange Online 보안 검토 템플릿, Entra ID·Intune 정책 매트릭스, SOW와 WBS 샘플은 <a href="../contact">문의·자료 요청</a>에서 요청할 수 있습니다.</span>
 </div>
 
 ## 검색 키워드
 
 - Microsoft 365 컨설팅
+- Microsoft 365 consulting
 - Microsoft 365 아키텍처
 - Microsoft 365 보안 설계
 - Microsoft 365 migration
+- Microsoft 365 마이그레이션
 - Microsoft 365 SOW
 - Microsoft 365 WBS
 - Microsoft 365 운영 개선
 - Microsoft 365 licensing update
+- Microsoft 365 라이선스 업데이트
 - Microsoft 365 renewal assessment
+- Microsoft 365 갱신 진단
 - Copilot license value
+- Copilot 라이선스 가치
 - Microsoft 365 cost optimization
+- Microsoft 365 비용 최적화

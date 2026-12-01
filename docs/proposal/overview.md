@@ -1,6 +1,6 @@
 ---
 title: "제안 센터"
-description: Reusable proposal, SOW, WBS, risk register, assessment and governance assets for Microsoft 365, Azure, Security, Copilot and AI Agent engagements.
+description: Microsoft 365, Azure, 보안, Copilot, AI 에이전트 프로젝트 제안에 활용할 경영진 요약, 현황 진단, SOW, WBS, 위험 관리 대장과 거버넌스 양식을 모았습니다.
 sidebar_label: "제안 센터 개요"
 hide_title: true
 ---
@@ -34,257 +34,257 @@ Microsoft 365, Azure, 보안, Copilot과 이전 프로젝트에 필요한 제안
 
 경영진 요약, 현황 진단, SOW, WBS, 위험 등록부와 일정·운영 계획의 작성 예시를 제공합니다.
 
-## Proposal Operating Model
+## 제안 운영 모델 {/* #proposal-operating-model */}
 
-<div aria-label="Proposal operating model" className="kc-journey-map kc-ai-journey">
+<div aria-label="제안 운영 모델" className="kc-journey-map kc-ai-journey">
   <div className="kc-journey-node kc-journey-node--demand">
     <small>01</small>
-    <strong>Discovery</strong>
-    <span>Business goal, pain point, stakeholder, decision timeline and constraints.</span>
+    <strong>요구 파악</strong>
+    <span>업무 목표, 문제점, 이해관계자, 의사결정 일정과 제약 조건을 확인합니다.</span>
   </div>
   <div className="kc-journey-node">
     <small>02</small>
-    <strong>Assessment</strong>
-    <span>Current state, readiness, gap, dependency and risk evidence.</span>
+    <strong>현황 진단</strong>
+    <span>현재 상태, 준비 수준, 공백, 의존성과 위험 근거를 정리합니다.</span>
   </div>
   <div className="kc-journey-node">
     <small>03</small>
-    <strong>Proposal strategy</strong>
-    <span>Value story, solution direction, scope boundary and customer responsibility.</span>
+    <strong>제안 전략</strong>
+    <span>가치 메시지, 솔루션 방향, 범위 경계와 고객 책임을 정합니다.</span>
   </div>
   <div className="kc-journey-node">
     <small>04</small>
     <strong>SOW / WBS</strong>
-    <span>Deliverables, phases, timeline, owner, assumptions and acceptance criteria.</span>
+    <span>산출물, 단계, 일정, 담당자, 가정과 인수 기준을 작성합니다.</span>
   </div>
   <div className="kc-journey-node kc-journey-node--control">
     <small>05</small>
-    <strong>Governance</strong>
-    <span>RACI, decision body, escalation, change control, risk and reporting cadence.</span>
+    <strong>거버넌스</strong>
+    <span>RACI, 의사결정 기구, 상위 보고, 변경 관리, 위험과 보고 주기를 정합니다.</span>
   </div>
   <div className="kc-journey-node kc-journey-node--outcome">
     <small>06</small>
-    <strong>Handover</strong>
-    <span>Kickoff pack, delivery baseline, risk log, assumptions and validation evidence.</span>
+    <strong>인계</strong>
+    <span>착수 자료, 수행 기준선, 위험 기록, 가정과 검증 증적을 넘깁니다.</span>
   </div>
 </div>
 
-## Available Assets
+## 제공 자료 {/* #available-assets */}
 
-<div aria-label="Proposal Center available assets" className="kc-entry-hub">
+<div aria-label="제안 센터 제공 자료" className="kc-entry-hub">
   <a href="/knowledge/proposal/executive-summary">
-    <small>Executive</small>
-    <strong>Executive Summary</strong>
-    <span>C-level business proposal structure and executive messaging.</span>
+    <small>경영진</small>
+    <strong>경영진 요약</strong>
+    <span>C레벨 대상 제안 구조와 경영진 메시지를 정리합니다.</span>
   </a>
   <a href="/knowledge/proposal/assessment">
-    <small>Assessment</small>
-    <strong>Assessment Framework</strong>
-    <span>Discovery workshop, current-state assessment and gap analysis structure.</span>
+    <small>현황 진단</small>
+    <strong>현황 진단 체계</strong>
+    <span>요구 파악 워크숍, 현재 상태 진단과 공백 분석 구조를 제공합니다.</span>
   </a>
   <a href="/knowledge/proposal/sow-template">
     <small>SOW</small>
-    <strong>Statement of Work</strong>
-    <span>Scope, deliverables, assumptions, exclusions and acceptance structure.</span>
+    <strong>작업 범위 기술서(SOW)</strong>
+    <span>범위, 산출물, 가정, 제외 항목과 인수 구조를 정리합니다.</span>
   </a>
   <a href="/knowledge/proposal/wbs-template">
     <small>WBS</small>
-    <strong>Work Breakdown Structure</strong>
-    <span>Project planning and execution framework by phase, workstream and owner.</span>
+    <strong>작업 분류 체계(WBS)</strong>
+    <span>단계, 작업 영역, 담당자별 프로젝트 계획과 실행 체계를 제공합니다.</span>
   </a>
   <a href="/knowledge/proposal/risk-register">
-    <small>Risk</small>
-    <strong>Risk Register</strong>
-    <span>Risk identification, mitigation, owner, escalation and decision model.</span>
+    <small>위험</small>
+    <strong>위험 관리 대장</strong>
+    <span>위험 식별, 완화 방안, 담당자, 상위 보고와 의사결정 모델을 정리합니다.</span>
   </a>
   <a href="/knowledge/proposal/timeline-template">
-    <small>Timeline</small>
-    <strong>Timeline Template</strong>
-    <span>Standard milestone, workshop, validation and handover planning.</span>
+    <small>일정</small>
+    <strong>일정 양식</strong>
+    <span>표준 마일스톤, 워크숍, 검증과 인계 계획을 세웁니다.</span>
   </a>
   <a href="/knowledge/proposal/governance-model">
-    <small>Governance</small>
-    <strong>Governance Model</strong>
-    <span>Stakeholder, RACI, escalation, reporting cadence and acceptance control.</span>
+    <small>거버넌스</small>
+    <strong>거버넌스 모델</strong>
+    <span>이해관계자, RACI, 상위 보고, 보고 주기와 인수 통제를 정합니다.</span>
   </a>
   <a href="/knowledge/downloads/overview">
-    <small>Downloads</small>
-    <strong>Requestable Assets</strong>
-    <span>Editable DOCX, XLSX or PPTX versions can be requested after context review.</span>
+    <small>자료실</small>
+    <strong>요청 가능한 자료</strong>
+    <span>상황을 확인한 뒤 편집 가능한 DOCX, XLSX 또는 PPTX 파일을 요청할 수 있습니다.</span>
   </a>
   <a href="/knowledge/contact">
-    <small>Request</small>
-    <strong>Contact and Asset Request</strong>
-    <span>Request a sanitized proposal package for a specific scenario.</span>
+    <small>요청</small>
+    <strong>문의·자료 요청</strong>
+    <span>특정 시나리오에 맞춰 민감 정보를 제거한 제안 패키지를 요청합니다.</span>
   </a>
 </div>
 
-## Proposal Delivery Flow
+## 제안 진행 흐름 {/* #proposal-delivery-flow */}
 
-<div aria-label="Proposal delivery flow" className="kc-maturity-ladder">
+<div aria-label="제안 진행 흐름" className="kc-maturity-ladder">
   <div className="kc-maturity-step">
-    <small>Discover</small>
-    <strong>Understand the decision context</strong>
-    <span>Business driver, current environment, stakeholders, constraints and decision timeline.</span>
+    <small>파악</small>
+    <strong>의사결정 맥락 이해</strong>
+    <span>사업 동인, 현재 환경, 이해관계자, 제약 조건과 의사결정 일정을 확인합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Assess</small>
-    <strong>Identify readiness and gaps</strong>
-    <span>Assessment summary, risk view, dependency map and recommendation path.</span>
+    <small>진단</small>
+    <strong>준비 수준과 공백 확인</strong>
+    <span>진단 요약, 위험 관점, 의존성 지도와 권장 경로를 정리합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Shape</small>
-    <strong>Define the value story and scope</strong>
-    <span>Target outcome, solution outline, assumptions, exclusions and success criteria.</span>
+    <small>구성</small>
+    <strong>가치 메시지와 범위 정의</strong>
+    <span>목표 성과, 솔루션 개요, 가정, 제외 항목과 성공 기준을 정합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Plan</small>
-    <strong>Convert scope into delivery model</strong>
-    <span>SOW, WBS, timeline, milestone plan, roles and acceptance evidence.</span>
+    <small>계획</small>
+    <strong>범위를 수행 모델로 전환</strong>
+    <span>SOW, WBS, 일정, 마일스톤 계획, 역할과 인수 증적을 작성합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Govern</small>
-    <strong>Define control rhythm</strong>
-    <span>Decision body, escalation path, reporting cadence, risk register and acceptance criteria.</span>
+    <small>통제</small>
+    <strong>통제 주기 정의</strong>
+    <span>의사결정 기구, 상위 보고 경로, 보고 주기, 위험 관리 대장과 인수 기준을 정합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Handover</small>
-    <strong>Prepare execution</strong>
-    <span>Kickoff pack, handover checklist, assumptions log and delivery baseline.</span>
+    <small>인계</small>
+    <strong>수행 준비</strong>
+    <span>착수 자료, 인계 체크리스트, 가정 기록과 수행 기준선을 준비합니다.</span>
   </div>
 </div>
 
-## Proposal Package Anatomy
+## 제안 패키지 구성 {/* #proposal-package-anatomy */}
 
-<div aria-label="Proposal package anatomy" className="kc-platform-fit">
+<div aria-label="제안 패키지 구성" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-    <small>Executive Summary</small>
-    <strong>Why this project matters now</strong>
-    <span>Clarifies the business decision, urgency, expected outcome and executive ask.</span>
+    <small>경영진 요약</small>
+    <strong>지금 이 프로젝트가 필요한 이유</strong>
+    <span>업무상 결정 사항, 시급성, 기대 성과와 경영진에게 요청할 사항을 분명히 합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Business Drivers</small>
-    <strong>What pressure created the need</strong>
-    <span>Security, compliance, productivity, migration, AI adoption or operational risk.</span>
+    <small>사업 동인</small>
+    <strong>필요성을 만든 압력</strong>
+    <span>보안, 규정 준수, 생산성, 이전, AI 도입 또는 운영 위험입니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Current State</small>
-    <strong>What is known and assumed</strong>
-    <span>Known facts, unknowns, dependencies, customer inputs and assumptions.</span>
+    <small>현재 상태</small>
+    <strong>확인된 사실과 가정</strong>
+    <span>확인된 사실, 미확인 사항, 의존성, 고객 제공 정보와 가정을 정리합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Target Architecture</small>
-    <strong>What Microsoft capabilities will be used</strong>
-    <span>Target platform, operating model, security posture and delivery approach.</span>
+    <small>목표 아키텍처</small>
+    <strong>사용할 Microsoft 기능</strong>
+    <span>목표 플랫폼, 운영 모델, 보안 수준과 수행 방식을 정합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Scope</small>
-    <strong>What will and will not be delivered</strong>
-    <span>Deliverables, exclusions, assumptions, dependencies and customer responsibilities.</span>
+    <small>범위</small>
+    <strong>제공하는 것과 제공하지 않는 것</strong>
+    <span>산출물, 제외 항목, 가정, 의존성과 고객 책임을 정리합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Acceptance</small>
-    <strong>How completion will be proven</strong>
-    <span>Acceptance criteria, validation evidence, handover artifacts and sign-off model.</span>
+    <small>인수</small>
+    <strong>완료를 입증하는 방법</strong>
+    <span>인수 기준, 검증 증적, 인계 산출물과 승인 방식을 정합니다.</span>
   </div>
 </div>
 
-## Proposal Quality Scorecard
+## 제안 품질 점검표 {/* #proposal-quality-scorecard */}
 
-<div aria-label="Proposal quality scorecard" className="kc-context-panel">
+<div aria-label="제안 품질 점검표" className="kc-context-panel">
   <div className="kc-context-panel__lead">
-    <small>Quality Standard</small>
-    <strong>A proposal should reduce ambiguity before delivery starts.</strong>
-    <span>The best proposal assets make the decision, scope, risk, responsibility and acceptance model visible to both customer and delivery team.</span>
+    <small>품질 기준</small>
+    <strong>제안서는 수행이 시작되기 전에 모호함을 줄여야 합니다.</strong>
+    <span>좋은 제안 자료는 의사결정, 범위, 위험, 책임과 인수 방식을 고객과 수행팀 모두가 확인할 수 있게 합니다.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="/knowledge/proposal/executive-summary">
-      <small>Business</small>
-      <strong>Business clarity</strong>
-      <span>Clear current challenge, target outcome and decision request.</span>
+      <small>업무</small>
+      <strong>업무 명확성</strong>
+      <span>현재 과제, 목표 성과와 의사결정 요청이 분명합니다.</span>
     </a>
     <a href="/knowledge/proposal/sow-template">
-      <small>Scope</small>
-      <strong>Scope control</strong>
-      <span>Included, excluded and dependent work are separated.</span>
+      <small>범위</small>
+      <strong>범위 통제</strong>
+      <span>포함 작업, 제외 작업, 의존 작업을 구분합니다.</span>
     </a>
     <a href="/knowledge/proposal/wbs-template">
-      <small>Delivery</small>
-      <strong>Delivery readiness</strong>
-      <span>SOW, WBS, timeline and governance use the same phases and acceptance language.</span>
+      <small>수행</small>
+      <strong>수행 준비</strong>
+      <span>SOW, WBS, 일정과 거버넌스가 같은 단계와 인수 용어를 사용합니다.</span>
     </a>
     <a href="/knowledge/proposal/risk-register">
-      <small>Risk</small>
-      <strong>Risk visibility</strong>
-      <span>Risk register has owner, mitigation, trigger and escalation path.</span>
+      <small>위험</small>
+      <strong>위험 가시성</strong>
+      <span>위험 관리 대장에 담당자, 완화 방안, 발생 조건과 상위 보고 경로가 있습니다.</span>
     </a>
     <a href="/knowledge/downloads/overview">
-      <small>Evidence</small>
-      <strong>Evidence orientation</strong>
-      <span>Completion can be proven through deliverables, tests, handover and acceptance record.</span>
+      <small>증적</small>
+      <strong>증적 중심</strong>
+      <span>산출물, 테스트, 인계와 인수 기록으로 완료를 입증할 수 있습니다.</span>
     </a>
     <a href="/knowledge/contact">
-      <small>Safety</small>
-      <strong>Public-safe versioning</strong>
-      <span>No customer names, tenant IDs, internal filenames or commercial terms in public examples.</span>
+      <small>안전</small>
+      <strong>공개 가능한 버전 관리</strong>
+      <span>공개 예시에는 고객 이름, 테넌트 ID, 내부 파일명이나 상업 조건을 넣지 않습니다.</span>
     </a>
   </div>
 </div>
 
-## Role-Based Starting Points
+## 역할별 시작점 {/* #role-based-starting-points */}
 
-<div aria-label="Proposal Center role-based starting points" className="kc-entry-hub">
+<div aria-label="제안 센터 역할별 시작점" className="kc-entry-hub">
   <a href="/knowledge/proposal/executive-summary">
     <small>CIO</small>
-    <strong>Executive Sponsor</strong>
-    <span>Start with executive summary, governance model and timeline template.</span>
+    <strong>경영진 후원자</strong>
+    <span>경영진 요약, 거버넌스 모델과 일정 양식부터 시작합니다.</span>
   </a>
   <a href="/knowledge/proposal/risk-register">
     <small>CISO</small>
-    <strong>Security Leader</strong>
-    <span>Start with risk register, assessment framework and security modernization playbook.</span>
+    <strong>보안 책임자</strong>
+    <span>위험 관리 대장, 현황 진단 체계와 보안 현대화 플레이북부터 시작합니다.</span>
   </a>
   <a href="/knowledge/proposal/assessment">
-    <small>IT Director</small>
-    <strong>Technical Decision Owner</strong>
-    <span>Start with assessment framework, SOW template and WBS template.</span>
+    <small>IT 본부장</small>
+    <strong>기술 의사결정자</strong>
+    <span>현황 진단 체계, SOW 양식과 WBS 양식부터 시작합니다.</span>
   </a>
   <a href="/knowledge/proposal/wbs-template">
     <small>PMO</small>
-    <strong>Project Manager</strong>
-    <span>Start with WBS, timeline, risk register and governance model.</span>
+    <strong>프로젝트 관리자</strong>
+    <span>WBS, 일정, 위험 관리 대장과 거버넌스 모델부터 시작합니다.</span>
   </a>
   <a href="/knowledge/proposal/sow-template">
-    <small>Presales</small>
-    <strong>Architect</strong>
-    <span>Start with executive summary, SOW, Downloads Center and customer success references.</span>
+    <small>프리세일즈</small>
+    <strong>아키텍트</strong>
+    <span>경영진 요약, SOW, 자료실과 고객 성공 사례부터 시작합니다.</span>
   </a>
   <a href="/knowledge/contact">
-    <small>Request</small>
-    <strong>Asset Request</strong>
-    <span>Request a proposal package aligned to Microsoft 365, Security, Copilot, Azure or migration scenario.</span>
+    <small>요청</small>
+    <strong>자료 요청</strong>
+    <span>Microsoft 365, 보안, Copilot, Azure 또는 이전 시나리오에 맞춘 제안 패키지를 요청합니다.</span>
   </a>
 </div>
 
-## Public-Safe Proposal Principle
+## 공개 가능한 제안 자료 원칙 {/* #public-safe-proposal-principle */}
 
-Public proposal examples should show structure and thinking, not customer-sensitive information. Do not publish customer names, contract value, discount assumptions, internal architecture diagrams, tenant IDs, source system inventory, project code names or customer-specific security exceptions.
+공개 제안 예시에는 구조와 접근 방식만 보여주고 고객의 민감한 정보는 넣지 마세요. 고객 이름, 계약 금액, 할인 가정, 내부 아키텍처 다이어그램, 테넌트 ID, 원본 시스템 목록, 프로젝트 코드명, 고객별 보안 예외 사항은 공개하지 않습니다.
 
-When a customer-ready sample is needed, share a sanitized version through [Contact and Asset Request](/knowledge/contact).
+고객에게 보여줄 예시가 필요하면 민감 정보를 제거한 버전을 [문의·자료 요청](/knowledge/contact)을 통해 공유합니다.
 
-## Asset Request Guidance
+## 자료 요청 안내 {/* #asset-request-guidance */}
 
-This public page explains proposal structure and reusable thinking. Editable templates, customer-ready samples and detailed worksheets are shared by request after confirming the project scenario and confidentiality boundary.
+이 공개 페이지는 제안서 구조와 재사용할 수 있는 접근 방식을 설명합니다. 편집 가능한 양식, 고객용 예시와 상세 작업표는 프로젝트 시나리오와 기밀 유지 범위를 확인한 뒤 요청에 따라 공유합니다.
 
-Use [Contact and Asset Request](/knowledge/contact) when you need a reusable proposal package for:
+다음 주제의 재사용 가능한 제안 패키지가 필요하면 [문의·자료 요청](/knowledge/contact)을 이용하세요.
 
-- Microsoft 365 implementation or optimization
-- Security baseline, Defender, Purview or Conditional Access projects
-- Copilot readiness, adoption and governance
-- Copilot Studio or AI Agent Factory proposals
-- Azure Landing Zone and migration engagements
-- Tenant-to-tenant, Google Workspace or file server migration
-- PMO governance, risk register, WBS and timeline design
+- Microsoft 365 구축 또는 최적화
+- 보안 기준선, Defender, Purview 또는 Conditional Access 프로젝트
+- Copilot 준비, 도입·정착과 거버넌스
+- Copilot Studio 또는 AI Agent Factory 제안
+- Azure Landing Zone과 이전 프로젝트
+- 테넌트 간, Google Workspace 또는 파일 서버 이전
+- PMO 거버넌스, 위험 관리 대장, WBS와 일정 설계
 
 ## 검색 키워드
 
@@ -297,8 +297,11 @@ Use [Contact and Asset Request](/knowledge/contact) when you need a reusable pro
 - Cloud migration WBS
 - Project Risk Register
 - Executive Summary template
+- 경영진 요약 양식
 - 제안서 프로젝트 자료
 - PMO governance model
+- 작업 범위 기술서
+- 위험 관리 대장
 
 ## 컨설팅 활용 사례
 

@@ -2,44 +2,44 @@
 id: mde-windows-offboarding
 title: "Defender for Endpoint Windows 오프보딩"
 sidebar_label: "Windows 오프보딩"
-description: Microsoft Defender for Endpoint Windows offboarding guide using Intune deployment, validation, audit record and device lifecycle governance.
+description: Intune으로 Windows 기기를 Microsoft Defender for Endpoint에서 오프보딩하는 절차입니다. 승인, 배포, 상태 확인, 감사 기록, 기기 수명 주기 관리를 함께 다룹니다.
 ---
 
 # Defender for Endpoint Windows 오프보딩
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">MDE WINDOWS OFFBOARDING</span>
-    <h2>Remove Defender coverage only with lifecycle evidence</h2>
-    <p>Windows offboarding should connect approval, Intune deployment, sensor validation, inventory updates and audit records so unmanaged endpoint risk does not appear silently.</p>
+    <span className="kc-eyebrow">MDE WINDOWS 오프보딩</span>
+    <h2>수명 주기 근거를 갖춘 뒤에만 Defender 보호 범위에서 제외합니다</h2>
+    <p>Windows 오프보딩은 승인, Intune 배포, 센서 상태 확인, 자산 목록 갱신, 감사 기록을 하나의 절차로 묶어야 관리되지 않는 엔드포인트 위험이 모르는 사이에 생기지 않습니다.</p>
   </div>
-  <div aria-label="Windows offboarding focus" className="kc-hero-metrics">
+  <div aria-label="Windows 오프보딩 중점 단계" className="kc-hero-metrics">
     <div>
-      <strong>Approve</strong>
-      <span>Scope</span>
+      <strong>승인</strong>
+      <span>범위</span>
     </div>
     <div>
       <strong>Intune</strong>
-      <span>Deploy</span>
+      <span>배포</span>
     </div>
     <div>
       <strong>MDE</strong>
-      <span>State</span>
+      <span>상태</span>
     </div>
     <div>
-      <strong>Audit</strong>
-      <span>Record</span>
+      <strong>감사</strong>
+      <span>기록</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-This guide explains how to remove Windows endpoints from Microsoft Defender for Endpoint using Intune deployment.
+이 가이드는 Intune 배포를 이용해 Windows 엔드포인트를 Microsoft Defender for Endpoint에서 제거(오프보딩)하는 방법을 설명합니다.
 
-Offboarding should be performed in a controlled manner to maintain security visibility and audit integrity.
+보안 가시성과 감사 기록의 무결성을 유지하려면 오프보딩을 통제된 방식으로 수행해야 합니다.
 
-The process should be connected to device retirement, tenant migration, security tool transition and asset inventory updates. Uncontrolled offboarding can create unmanaged endpoint risk.
+이 절차는 기기 폐기, 테넌트 마이그레이션, 보안 도구 전환, 자산 목록 갱신과 연결해야 합니다. 통제 없이 오프보딩하면 관리되지 않는 엔드포인트 위험이 생길 수 있습니다.
 
 ## 한국어 요약
 
@@ -49,93 +49,93 @@ Windows 기기를 Defender for Endpoint에서 오프보딩할 때 확인할 승�
 
 ---
 
-## Common Use Cases
+## 주요 사용 사례 {/* #common-use-cases */}
 
-- Device Retirement
-- Device Replacement
-- Lab Environment Cleanup
-- Tenant Migration
-- Security Tool Transition
+- 기기 폐기
+- 기기 교체
+- 실습(랩) 환경 정리
+- 테넌트 마이그레이션
+- 보안 도구 전환
 
 ---
 
-## Architecture
+## 아키텍처 {/* #architecture */}
 
 <div className="kc-factory-panel">
   <div className="kc-panel-header">
-    <span>Windows offboarding architecture</span>
-    <strong>Controlled removal from Defender scope</strong>
+    <span>Windows 오프보딩 구성</span>
+    <strong>Defender 범위에서 통제된 방식으로 제외</strong>
   </div>
-  <div className="kc-journey-map" aria-label="Windows Defender offboarding architecture">
+  <div className="kc-journey-map" aria-label="Windows Defender 오프보딩 구성">
     <div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Approval trigger</strong>
-  <span>Device retirement, tenant migration, lab cleanup or security tool transition is approved.</span>
+  <strong>승인 계기</strong>
+  <span>기기 폐기, 테넌트 마이그레이션, 랩 정리, 보안 도구 전환이 승인됩니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>02</small>
-  <strong>Intune assignment</strong>
-  <span>Deploy offboarding package only to controlled target groups.</span>
+  <strong>Intune 할당</strong>
+  <span>통제된 대상 그룹에만 오프보딩 패키지를 배포합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>03</small>
-  <strong>Windows device</strong>
-  <span>Device processes offboarding package and sensor state changes are monitored.</span>
+  <strong>Windows 기기</strong>
+  <span>기기가 오프보딩 패키지를 처리하며, 센서 상태 변화를 모니터링합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Audit record</strong>
-  <span>Update inventory, evidence, exception register and post-offboarding risk status.</span>
+  <strong>감사 기록</strong>
+  <span>자산 목록, 근거, 예외 관리대장, 오프보딩 후 위험 상태를 갱신합니다.</span>
 </div>
   </div>
 </div>
 
 ---
 
-## Offboarding Workflow
+## 오프보딩 절차 {/* #offboarding-workflow */}
 
-This Intune procedure targets enrolled Windows 10/11 clients. Confirm Intune licensing and an administrator role with permission to manage the EDR policy. Use the operating-system-specific procedure for Windows servers.
+이 Intune 절차는 등록된 Windows 10/11 클라이언트를 대상으로 합니다. Intune 라이선스와 EDR 정책을 관리할 권한이 있는 관리자 역할을 확인하세요. Windows 서버는 운영 체제별 절차를 따릅니다.
 
-Before assignment, remove overlapping onboarding assignments from the target devices. Microsoft warns against deploying onboarding and offboarding policies to the same device at the same time.
+할당하기 전에 대상 기기에서 겹치는 온보딩 할당을 제거합니다. Microsoft는 같은 기기에 온보딩 정책과 오프보딩 정책을 동시에 배포하지 말라고 경고합니다.
 
-1. In the Defender portal's Offboarding page, select **Windows 10 and Windows 11**, then **Mobile Device Management / Microsoft Intune** and download the package.
-2. Extract the `.offboarding` file and keep it in an administrator-accessible, read-only location. The MDM package expires **seven days after download**; expired packages are rejected. Check the expiry in the portal and package name before each deployment.
-3. In Intune, create an **Endpoint detection and response** policy for **Windows**. Set **Microsoft Defender for Endpoint client configuration package type** to **Offboard**, then paste the file contents into **Offboarding (Device)**.
-4. Assign the policy to the approved device group and check deployment results and local offboarding state. An inactive portal record alone is not proof of successful offboarding.
+1. Defender 포털의 Offboarding 페이지에서 **Windows 10 and Windows 11**을 고르고 **Mobile Device Management / Microsoft Intune**을 선택해 패키지를 내려받습니다.
+2. `.offboarding` 파일의 압축을 풀어 관리자만 접근할 수 있는 읽기 전용 위치에 보관합니다. MDM 패키지는 **내려받은 뒤 7일**이 지나면 만료되며, 만료된 패키지는 거부됩니다. 배포할 때마다 포털과 패키지 이름에서 만료일을 확인하세요.
+3. Intune에서 **Windows**용 **Endpoint detection and response** 정책을 만듭니다. **Microsoft Defender for Endpoint client configuration package type**을 **Offboard**로 설정하고, 파일 내용을 **Offboarding (Device)**에 붙여 넣습니다.
+4. 승인된 기기 그룹에 정책을 할당하고 배포 결과와 기기의 오프보딩 상태를 확인합니다. 포털 기록이 비활성으로 표시되는 것만으로는 오프보딩 성공을 증명하지 못합니다.
 
-Source: [Microsoft Intune offboarding procedure](https://learn.microsoft.com/en-us/defender-endpoint/configure-endpoints-mdm#offboard-devices-using-mobile-device-management-tools).
+출처: [Microsoft Intune 오프보딩 절차](https://learn.microsoft.com/en-us/defender-endpoint/configure-endpoints-mdm#offboard-devices-using-mobile-device-management-tools).
 
 <div className="kc-factory-panel">
   <div className="kc-panel-header">
-    <span>Offboarding workflow</span>
-    <strong>Package to evidence</strong>
+    <span>오프보딩 절차</span>
+    <strong>패키지에서 근거 기록까지</strong>
   </div>
-  <div className="kc-journey-map" aria-label="Windows offboarding workflow">
+  <div className="kc-journey-map" aria-label="Windows 오프보딩 절차">
     <div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Package</strong>
-  <span>Generate Defender offboarding package and document expiry and scope.</span>
+  <strong>패키지</strong>
+  <span>Defender 오프보딩 패키지를 만들고 만료일과 범위를 기록합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>02</small>
-  <strong>Deploy</strong>
-  <span>Assign through Intune to selected devices using a staged rollout group.</span>
+  <strong>배포</strong>
+  <span>단계별 배포 그룹을 사용해 선택한 기기에 Intune으로 할당합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>03</small>
-  <strong>Validate</strong>
-  <span>Confirm sensor state, portal inventory, device retirement and replacement protection.</span>
+  <strong>확인</strong>
+  <span>센서 상태, 포털 자산 목록, 기기 폐기, 대체 보호 수단을 확인합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Record</strong>
-  <span>Store audit evidence and update asset, support and security operations records.</span>
+  <strong>기록</strong>
+  <span>감사 근거를 보관하고 자산, 지원, 보안 운영 기록을 갱신합니다.</span>
 </div>
   </div>
 </div>
@@ -155,52 +155,52 @@ Source: [Microsoft Intune offboarding procedure](https://learn.microsoft.com/en-
 
 ---
 
-## Validation
+## 확인 {/* #validation */}
 
-Offboarding and uninstalling are different operations. Microsoft documents that status changes to **inactive after seven days**; historical data remains until its retention period expires, and the device profile can remain in inventory for **up to 180 days**. A remaining inventory entry is therefore not, by itself, an offboarding failure. See [Offboard devices](https://learn.microsoft.com/en-us/defender-endpoint/offboard-machines). Confirm the offboarding package validity, local state, last-seen behavior and replacement protection before closing the change.
+오프보딩과 제거(uninstall)는 서로 다른 작업입니다. Microsoft 문서에 따르면 상태는 **7일 후 inactive**로 바뀌고, 과거 데이터는 보존 기간이 끝날 때까지 남으며, 기기 프로필은 **최대 180일** 동안 자산 목록에 남을 수 있습니다. 따라서 자산 목록에 항목이 남아 있다는 사실만으로 오프보딩 실패라고 볼 수 없습니다. [Offboard devices](https://learn.microsoft.com/en-us/defender-endpoint/offboard-machines)를 참고하세요. 변경 건을 종료하기 전에 오프보딩 패키지의 유효성, 기기 상태, 마지막 통신(last-seen) 동작, 대체 보호 수단을 확인합니다.
 
-Verify:
+확인할 항목:
 
-- New detection, vulnerability and security data stop arriving after successful offboarding
-- Offboarding state confirmed; do not treat this as uninstalling Windows Defender components
-- Review the last-seen timestamp and lifecycle record; the inventory entry need not disappear immediately
+- 오프보딩이 성공한 뒤 새 탐지, 취약성, 보안 데이터가 더 이상 들어오지 않는지
+- 오프보딩 상태가 확인되었는지. 이것을 Windows Defender 구성 요소 제거로 간주하지 않습니다
+- 마지막 통신 시각과 수명 주기 기록. 자산 목록 항목이 바로 사라지지 않아도 됩니다
 
 ---
 
-## Operational Considerations
+## 운영 고려 사항 {/* #operational-considerations */}
 
-| Area | Consideration |
+| 영역 | 고려 사항 |
 |---------|---------|
-| Compliance | Preserve required audit records |
-| Security | Avoid unmanaged device state |
-| Timing | Coordinate with device lifecycle |
-| Documentation | Maintain offboarding records |
+| 규정 준수 | 필요한 감사 기록을 보존합니다 |
+| 보안 | 관리되지 않는 기기 상태가 생기지 않게 합니다 |
+| 시점 | 기기 수명 주기 일정과 맞춥니다 |
+| 문서화 | 오프보딩 기록을 유지합니다 |
 
 ---
 
-## Deliverables
+## 산출물 {/* #deliverables */}
 
-- Offboarding Procedure
-- Deployment Package
-- Validation Report
-- Asset Update Record
+- 오프보딩 절차서
+- 배포 패키지
+- 확인 결과 보고서
+- 자산 갱신 기록
 
-## Decision Checklist
+## 의사결정 체크리스트 {/* #decision-checklist */}
 
-| Decision | Recommended Question |
+| 결정 사항 | 확인할 질문 |
 |---|---|
-| Scope | Which devices are approved for offboarding? |
-| Timing | Is offboarding aligned with retirement, migration or tool transition? |
-| Security gap | What protects the device after Defender offboarding? |
-| Validation | How are the offboarding state, last-seen timestamp and portal lifecycle record confirmed? |
-| Evidence | Which records are retained for audit or asset management? |
+| 범위 | 오프보딩이 승인된 기기는 어느 것인가? |
+| 시점 | 오프보딩이 기기 폐기, 마이그레이션, 도구 전환 일정과 맞는가? |
+| 보안 공백 | Defender 오프보딩 후 기기는 무엇으로 보호하는가? |
+| 확인 | 오프보딩 상태, 마지막 통신 시각, 포털 수명 주기 기록을 어떻게 확인하는가? |
+| 근거 | 감사나 자산 관리를 위해 어떤 기록을 보관하는가? |
 
-## Common Risks
+## 주요 위험 {/* #common-risks */}
 
-- Offboarding active production devices by mistake
-- Removing Defender before replacement protection is ready
-- Failing to update asset inventory
-- Not validating portal reporting after package deployment
+- 운영 중인 기기를 실수로 오프보딩하는 것
+- 대체 보호 수단이 준비되기 전에 Defender를 제거하는 것
+- 자산 목록을 갱신하지 않는 것
+- 패키지 배포 후 포털 보고 상태를 확인하지 않는 것
 
 ## 검색 키워드
 
@@ -209,22 +209,25 @@ Verify:
 - Intune offboarding package
 - Defender sensor removal
 - Defender for Endpoint 제거
+- MDE 오프보딩
+- Intune 오프보딩 패키지
+- Defender 센서 제거
 
-## Validation Evidence
+## 확인 근거 {/* #validation-evidence */}
 
-| Evidence | Purpose |
+| 근거 | 용도 |
 |---|---|
-| Offboarding approval | Confirms the device is approved for retirement or tool transition |
-| Intune assignment group | Shows the offboarding package was scoped correctly |
-| Defender portal inventory | Verifies device state after offboarding |
-| Asset record update | Confirms CMDB or device inventory is aligned |
+| 오프보딩 승인 | 기기 폐기나 도구 전환이 승인되었음을 확인합니다 |
+| Intune 할당 그룹 | 오프보딩 패키지 범위가 올바르게 지정되었음을 보여 줍니다 |
+| Defender 포털 자산 목록 | 오프보딩 후 기기 상태를 확인합니다 |
+| 자산 기록 갱신 | CMDB나 기기 자산 목록이 일치하는지 확인합니다 |
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
 - [Defender for Endpoint](../security/defender-for-endpoint)
-- [Microsoft Defender Validation with Atomic Red Team](./mde-atomic-red-team)
-- [Security Modernization Program](../projects/security-modernization-program)
-- [Contact and Asset Request](../contact)
+- [Atomic Red Team으로 Microsoft Defender 검증](./mde-atomic-red-team)
+- [보안 현대화 프로그램](../projects/security-modernization-program)
+- [문의 및 자료 요청](../contact)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
