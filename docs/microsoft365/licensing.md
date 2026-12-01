@@ -1,6 +1,6 @@
 ---
 title: "Microsoft 365 라이선스 구성"
-description: Microsoft 365 licensing architecture guide for Business Premium, E3, E5, E7, add-ons, Copilot readiness, security controls and CFO review.
+description: Business Premium, E3, E5, E7과 추가 기능을 업무 요구 사항과 보안 통제, Copilot 도입 준비에 맞춰 비교하고 재무 검토까지 준비하는 라이선스 구성 가이드입니다.
 sidebar_label: "라이선스 구성"
 ---
 
@@ -8,35 +8,35 @@ sidebar_label: "라이선스 구성"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">MICROSOFT 365 LICENSING ARCHITECTURE</span>
-    <h2>Map business controls to the right license mix</h2>
-    <p>Licensing should connect user segmentation, security and compliance requirements, Copilot readiness, cost scenarios and governance cadence.</p>
+    <span className="kc-eyebrow">MICROSOFT 365 라이선스 구성</span>
+    <h2>업무에 필요한 통제를 알맞은 라이선스 조합에 연결하기</h2>
+    <p>라이선스 구성에서는 사용자 분류, 보안·규정 준수 요구 사항, Copilot 도입 준비, 비용 시나리오와 정기 검토 주기를 함께 다뤄야 합니다.</p>
   </div>
-  <div aria-label="Microsoft 365 licensing focus" className="kc-hero-metrics">
+  <div aria-label="Microsoft 365 라이선스 검토 중점" className="kc-hero-metrics">
     <div>
-      <strong>Required controls</strong>
-      <span>Security and compliance baseline</span>
+      <strong>필수 통제</strong>
+      <span>보안과 규정 준수 기준선</span>
     </div>
     <div>
-      <strong>User personas</strong>
-      <span>Role, risk and workload segmentation</span>
+      <strong>사용자 유형</strong>
+      <span>역할, 위험, 워크로드별 분류</span>
     </div>
     <div>
-      <strong>Cost scenarios</strong>
-      <span>SKU mix, add-ons and utilization</span>
+      <strong>비용 시나리오</strong>
+      <span>SKU 조합, 추가 기능과 사용률</span>
     </div>
     <div>
-      <strong>Governance reviews</strong>
-      <span>Assignment, evidence and optimization</span>
+      <strong>관리 검토</strong>
+      <span>할당, 증적과 최적화</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Microsoft 365 licensing should translate business requirements into the right mix of productivity, security, compliance, device management and AI capabilities.
+Microsoft 365 라이선스는 업무 요구 사항을 생산성, 보안, 규정 준수, 기기 관리와 AI 기능의 알맞은 조합으로 바꾸는 작업입니다.
 
-The goal is not simply to minimize cost. The goal is to avoid paying for unused capabilities while ensuring required controls are actually licensed.
+목표는 쓰지 않는 기능에 비용을 내지 않으면서, 필요한 통제에는 실제로 라이선스가 있는지 확인하는 것입니다. 비용을 최소화하는 것만으로는 이 목표를 달성할 수 없습니다.
 
 ## 한국어 요약
 
@@ -44,11 +44,11 @@ The goal is not simply to minimize cost. The goal is to avoid paying for unused 
 
 사용자별 업무와 기기, 기존 구독과 추가 기능을 비교하세요. 구매한 상품명과 실제 사용 권한, 기능 활성화 상태는 각각 확인해야 합니다.
 
-## Feature Entitlement Review
+## 기능 사용 권한 검토 {/* #feature-entitlement-review */}
 
-Microsoft 365 licensing discussions should include a feature entitlement review. The key question is not only which SKU is purchased, but which service plans are included, enabled and usable for the required security, compliance, endpoint, Copilot and agent controls.
+Microsoft 365 라이선스를 논의할 때는 기능 사용 권한(entitlement)도 검토해야 합니다. 어떤 SKU를 구매했는지와 함께, 필요한 보안, 규정 준수, 엔드포인트, Copilot과 에이전트 통제에 쓸 서비스 플랜이 포함되어 있고 활성화되어 있으며 실제로 사용할 수 있는지 확인하세요.
 
-Use this page for the current planning model: [Microsoft Licensing Feature Update](../licensing/july-2026-microsoft-licensing-update)
+현재 계획 수립 기준은 다음 문서를 참고하세요. [Microsoft 라이선스 기능 업데이트](../licensing/july-2026-microsoft-licensing-update)
 
 ## E7과 추가 구독 비교
 
@@ -56,85 +56,85 @@ E7에는 E5의 기능과 Microsoft 365 Copilot·Microsoft Entra Suite·Microsoft
 
 기본 구독 없이 살 수 있는 새 Copilot·Copilot Business 상품은 공지대로 **2026년 12월 1일**부터 신규 구매에 적용되고, CSP 신규 Copilot Business의 사용량 과금 기본 활성화는 **2027년 1~3월**에 시작될 예정입니다. 서로 다른 일정이므로 [구매·과금 변경 안내](../licensing/july-2026-microsoft-licensing-update#copilot-december-2026-purchase-changes)에서 대상 상품과 적용 조건을 확인하세요.
 
-## Business Scenario
+## 업무 시나리오 {/* #business-scenario */}
 
 - Business Premium·E3·E5·E7과 필요한 추가 기능 비교
-- Build licensing model for Microsoft 365 migration
-- Prepare Copilot licensing and readiness
-- Align security and compliance requirements
-- Support CFO and procurement review
+- Microsoft 365 마이그레이션용 라이선스 모델 수립
+- Copilot 라이선스와 도입 준비
+- 보안·규정 준수 요구 사항 정리
+- CFO와 구매 부서 검토 지원
 
-## Architecture
+## 아키텍처 {/* #architecture */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>Licensing architecture</span>
-  <strong>Requirement to governance cycle</strong>
-</div><div aria-label="Microsoft 365 licensing architecture" className="kc-journey-map"><div className="kc-journey-node is-source">
+  <span>라이선스 아키텍처</span>
+  <strong>요구 사항에서 정기 관리 주기까지</strong>
+</div><div aria-label="Microsoft 365 라이선스 아키텍처" className="kc-journey-map"><div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Business requirements</strong>
-  <span>Capture productivity, security, compliance, endpoint, Copilot and operational needs.</span>
+  <strong>업무 요구 사항</strong>
+  <span>생산성, 보안, 규정 준수, 엔드포인트, Copilot과 운영 요구 사항을 정리합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>02</small>
-  <strong>License mapping</strong>
+  <strong>라이선스 매핑</strong>
   <span>Business Premium·E3·E5·E7의 포함 기능과 추가 구독을 확인합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>03</small>
-  <strong>User segmentation</strong>
-  <span>Assign licenses by persona, risk, workload, geography and adoption maturity.</span>
+  <strong>사용자 분류</strong>
+  <span>사용자 유형, 위험, 워크로드, 지역과 도입 성숙도에 따라 라이선스를 할당합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Cost governance</strong>
-  <span>Review cost scenarios, utilization, disabled plans and recurring optimization cadence.</span>
+  <strong>비용 관리</strong>
+  <span>비용 시나리오, 사용률, 비활성화된 플랜을 검토하고 정기 최적화 주기를 운영합니다.</span>
 </div></div></div>
 
-## Implementation
+## 구현 절차 {/* #implementation */}
 
-1. Segment users by role, risk and workload need.
-2. Map required capabilities to license plans.
-3. Confirm included service plans and enabled state per user group.
-4. Identify add-ons and overlapping products.
-5. Validate with IT, security, compliance and finance.
-6. Define license assignment and review process.
+1. 역할, 위험과 워크로드 요구에 따라 사용자를 분류합니다.
+2. 필요한 기능을 라이선스 플랜에 매핑합니다.
+3. 사용자 그룹별로 포함된 서비스 플랜과 활성화 상태를 확인합니다.
+4. 추가 기능과 중복되는 제품을 찾습니다.
+5. IT, 보안, 규정 준수, 재무 부서와 함께 검증합니다.
+6. 라이선스 할당과 검토 절차를 정합니다.
 
-## Security
+## 보안 {/* #security */}
 
-Licensing must be checked against required security controls such as Defender, Purview, Conditional Access, Intune, audit and eDiscovery. Missing licenses can silently block the intended architecture.
+Defender, Purview, Conditional Access, Intune, 감사, eDiscovery처럼 필요한 보안 통제에 맞는 라이선스가 있는지 확인해야 합니다. 라이선스가 빠져 있으면 계획한 아키텍처가 눈에 띄지 않게 작동하지 않을 수 있습니다.
 
-## Decision Checklist
+## 결정 점검표 {/* #decision-checklist */}
 
-| Decision | Recommended Question |
+| 결정 사항 | 확인할 질문 |
 |---|---|
-| User segmentation | Which users require productivity, security, compliance or frontline licensing? |
-| Security controls | Which Defender, Intune, Entra ID and Purview features are mandatory? |
-| Copilot readiness | Which users are ready for Copilot license assignment? |
-| Add-ons | E3+추가 기능, E5+Copilot, E7 중 실제 사용할 기능과 총비용에 맞는 구성은 무엇인가요? |
-| Governance | How often are unused or misassigned licenses reviewed? |
+| 사용자 분류 | 어떤 사용자에게 생산성, 보안, 규정 준수 또는 현장 직원(frontline) 라이선스가 필요합니까? |
+| 보안 통제 | 어떤 Defender, Intune, Entra ID와 Purview 기능이 필수입니까? |
+| Copilot 도입 준비 | 어떤 사용자가 Copilot 라이선스를 할당받을 준비가 되었습니까? |
+| 추가 기능 | E3+추가 기능, E5+Copilot, E7 중 실제 사용할 기능과 총비용에 맞는 구성은 무엇인가요? |
+| 관리 | 사용하지 않거나 잘못 할당된 라이선스를 얼마나 자주 검토합니까? |
 
-## Delivery Artifacts
+## 산출물 {/* #delivery-artifacts */}
 
-- License requirement matrix
-- Service plan inventory
-- User segmentation model
+- 라이선스 요구 사항 매트릭스
+- 서비스 플랜 목록
+- 사용자 분류 모델
 - E3·E5·E7·Business Premium 비교표
-- Security and compliance capability mapping
-- Copilot license readiness plan
-- Executive license-to-control matrix
+- 보안·규정 준수 기능 매핑
+- Copilot 라이선스 준비 계획
+- 경영진용 라이선스-통제 매트릭스
 
-## Customer Success Pattern
+## 고객 사례 패턴 {/* #customer-success-pattern */}
 
-| Industry | Scenario | Pattern |
+| 업종 | 시나리오 | 패턴 |
 |---|---|---|
-| Finance | Security and compliance uplift | E5 capability mapping with audit-driven justification |
-| Manufacturing | Mixed workforce | E3·E5·E7 사용 대상과 현장 직원 플랜을 구분 |
-| Retail | Cost optimization | License reclaim process and role-based assignment model |
+| 금융 | 보안·규정 준수 강화 | 감사 요구에 근거한 E5 기능 매핑 |
+| 제조 | 사무직과 현장 직원이 섞인 조직 | E3·E5·E7 사용 대상과 현장 직원 플랜을 구분 |
+| 유통 | 비용 최적화 | 라이선스 회수 절차와 역할 기반 할당 모델 |
 
-## Lessons Learned
+## 얻은 교훈 {/* #lessons-learned */}
 
-Explain required capabilities, expected costs, deployment responsibilities and the measures used to assess value in licensing proposals.
+라이선스 제안서에는 필요한 기능, 예상 비용, 배포 책임과 가치를 평가할 지표를 함께 설명하세요.
 
-## References
+## 참고 자료 {/* #references */}
 
-- [Microsoft Entra licensing](https://learn.microsoft.com/en-us/entra/fundamentals/licensing)
+- [Microsoft Entra 라이선스](https://learn.microsoft.com/en-us/entra/fundamentals/licensing)
 ## 검색 키워드
 
 - Microsoft 365 licensing
@@ -143,6 +143,8 @@ Explain required capabilities, expected costs, deployment responsibilities and t
 - Copilot licensing
 - Microsoft 365 license optimization
 - Microsoft 365 라이선스
+- Microsoft 365 라이선스 최적화
+- Copilot 라이선스
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

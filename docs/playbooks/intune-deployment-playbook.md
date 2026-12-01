@@ -158,7 +158,7 @@ Intune으로 관리하는 기기 중 아래 버전이 남아 있으면 업데이
 
 출처: [2027년 지원 종료 제품](https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2027), [Windows 10 Enterprise LTSC 2021 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-10-enterprise-ltsc-2021), [Windows 10 IoT Enterprise LTSC 2021 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-10-iot-enterprise-ltsc-2021), [Windows Server 2016 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016), [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center).
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
 Microsoft Intune provides a cloud-native endpoint management platform for securing and managing corporate devices.
 
@@ -168,7 +168,7 @@ The objective is to establish a secure and manageable endpoint environment align
 
 ---
 
-## Deployment Objectives
+## 배포 목표 {/* #deployment-objectives */}
 
 The deployment should achieve:
 
@@ -182,7 +182,7 @@ The deployment should achieve:
 
 ---
 
-## Deployment Framework
+## 배포 프레임워크 {/* #deployment-framework */}
 
 <div aria-label="Intune deployment framework" className="kc-journey-map">
   <div className="kc-journey-map__header">
@@ -220,9 +220,9 @@ The deployment should achieve:
 
 ---
 
-## Assessment Phase
+## 진단 단계 {/* #assessment-phase */}
 
-### Identity Review
+### ID 검토 {/* #identity-review */}
 
 Review:
 
@@ -234,7 +234,7 @@ Review:
 
 ---
 
-### Device Review
+### 기기 검토 {/* #device-review */}
 
 Review:
 
@@ -246,7 +246,7 @@ Review:
 
 ---
 
-### Security Review
+### 보안 검토 {/* #security-review */}
 
 Review:
 
@@ -257,9 +257,9 @@ Review:
 
 ---
 
-## Architecture Design
+## 아키텍처 설계 {/* #architecture-design */}
 
-### Device Enrollment
+### 기기 등록 {/* #device-enrollment */}
 
 Microsoft Entra join describes device identity; Intune enrollment establishes device management. Joining Entra ID alone does not prove successful MDM enrollment. Use the [Windows enrollment guide](https://learn.microsoft.com/en-us/intune/device-enrollment/windows/guide) to choose and validate the management path.
 
@@ -273,7 +273,7 @@ Microsoft Entra join describes device identity; Intune enrollment establishes de
 
 ---
 
-### Device Management Model
+### 기기 관리 모델 {/* #device-management-model */}
 
 <div aria-label="Intune device management model" className="kc-journey-map">
   <div className="kc-journey-map__header">
@@ -316,11 +316,11 @@ Microsoft Entra join describes device identity; Intune enrollment establishes de
 
 ---
 
-## Compliance Policy Design
+## 준수 정책 설계 {/* #compliance-policy-design */}
 
 Recommended controls:
 
-### Windows
+### Windows {/* #windows */}
 
 - BitLocker enabled
 - Antivirus enabled
@@ -328,7 +328,7 @@ Recommended controls:
 - Minimum OS version
 - Secure Boot enabled
 
-### Mobile Devices
+### 모바일 기기 {/* #mobile-devices */}
 
 - Device encryption
 - Screen lock
@@ -337,11 +337,11 @@ Recommended controls:
 
 ---
 
-## Configuration Profile Design
+## 구성 프로필 설계 {/* #configuration-profile-design */}
 
 Recommended baseline:
 
-### Windows
+### Windows {/* #windows-1 */}
 
 - Password policy
 - Browser configuration
@@ -349,7 +349,7 @@ Recommended baseline:
 - OneDrive configuration
 - Office application settings
 
-### macOS
+### macOS {/* #macos */}
 
 - Password requirements
 - Device restrictions
@@ -357,7 +357,7 @@ Recommended baseline:
 
 ---
 
-## Windows Update for Business
+## Windows Update for Business {/* #windows-update-for-business */}
 
 Recommended settings:
 
@@ -370,11 +370,11 @@ Recommended settings:
 
 ---
 
-## Application Deployment
+## 앱 배포 {/* #application-deployment */}
 
 Deployment categories:
 
-### Required Applications
+### 필수 앱 {/* #required-applications */}
 
 Examples:
 
@@ -385,7 +385,7 @@ Examples:
 
 ---
 
-### Available Applications
+### 선택 설치 앱 {/* #available-applications */}
 
 Examples:
 
@@ -395,9 +395,9 @@ Examples:
 
 ---
 
-## Security Integration
+## 보안 연동 {/* #security-integration */}
 
-### Microsoft Defender
+### Microsoft Defender {/* #microsoft-defender */}
 
 Integrate:
 
@@ -407,7 +407,7 @@ Integrate:
 
 ---
 
-### Conditional Access
+### Conditional Access {/* #conditional-access */}
 
 Example:
 
@@ -447,7 +447,7 @@ Example:
 
 ---
 
-## Pilot Deployment
+## 파일럿 배포 {/* #pilot-deployment */}
 
 Author-proposed pilot sizes for planning; these are not Microsoft requirements. Include representative device types, applications and support scenarios:
 
@@ -468,29 +468,29 @@ Pilot validation:
 
 ---
 
-## Production Rollout
+## 운영 환경 배포 {/* #production-rollout */}
 
 Recommended approach:
 
-### Wave 1
+### 1차 웨이브 {/* #wave-1 */}
 
 IT Team
 
-### Wave 2
+### 2차 웨이브 {/* #wave-2 */}
 
 Business Champions
 
-### Wave 3
+### 3차 웨이브 {/* #wave-3 */}
 
 General Users
 
-### Wave 4
+### 4차 웨이브 {/* #wave-4 */}
 
 Remaining Population
 
 ---
 
-## Operational Handover
+## 운영 인계 {/* #operational-handover */}
 
 Deliverables:
 
@@ -502,7 +502,7 @@ Deliverables:
 
 ---
 
-## KPI Framework
+## KPI 프레임워크 {/* #kpi-framework */}
 
 | Area | KPI |
 |---|---|
@@ -515,7 +515,7 @@ Deliverables:
 
 ---
 
-## Common Risks
+## 주요 위험 {/* #common-risks */}
 
 | Risk | Impact | Mitigation |
 |---|---|---|
@@ -527,7 +527,7 @@ Deliverables:
 
 ---
 
-## Lessons Learned
+## 운영 교훈 {/* #lessons-learned */}
 
 - Device inventory is critical
 - Pilot deployment reduces rollout risk
@@ -538,7 +538,7 @@ Deliverables:
 
 ---
 
-## References
+## 참고 자료 {/* #references */}
 
 - Microsoft Intune Documentation
 - Microsoft Learn
