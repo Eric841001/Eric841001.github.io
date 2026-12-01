@@ -7,6 +7,8 @@ export const modelUpdate = {
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Microsoft 365 Licensing', title: '12월 1일 Partner Center 공지', description: '교육용 Copilot SKU가 기본 구독 없이 재출시됐고 12월 가격 목록 오류(18달러)의 임시 대응 방법이 안내됐습니다. A1 레거시 상품 가격 목록 변경과 파트너 계약 갱신도 정리했습니다.', date: '2026-12-01', status: '12월 1일 시행 · 가격 목록 오류 1월 1일까지 수정', path: '/knowledge/licensing/july-2026-microsoft-licensing-update#december-2026-partner-announcements'},
+  {category: 'Microsoft Intune', title: '회사 포털 DDM 앱 설치·Autopatch .NET 보고서', description: 'iOS·iPadOS 회사 포털의 DDM 앱 설치 조건, Intune 유지 관리 기간 구성, Windows 11 .NET Framework 배포 보고서를 정리했습니다.', date: '2026-12-01', status: '11월 30일 주간 변경 · 12월 1일 보고서 공개', path: '/knowledge/playbooks/intune-deployment-playbook#intune-week-of-november-30-2026'},
   {category: 'Exchange Online', title: 'SMTP AUTH 기본 인증 12월 말 기본 비활성화', description: '기존 테넌트에서 기본 인증 SMTP 발송이 기본으로 꺼집니다. 복합기·업무 시스템의 발송 방식을 OAuth나 다른 경로로 옮기세요.', date: '2026-12-01', status: '2026년 12월 말 · 다시 켜기 가능', path: '/knowledge/microsoft365/exchange-online#smtp-auth-basic-2026'},
   {category: 'Windows', title: 'Windows Server 2016·Windows 10 LTSC 2021 지원 종료', description: '2027년 1월 12일 종료 일정과 ESU, IoT Enterprise LTSC 2021과의 차이, Intune에서 대상 기기를 찾는 방법을 정리했습니다.', date: '2026-12-01', status: '2027-01-12 종료 · ESU 결정 필요', path: '/knowledge/playbooks/intune-deployment-playbook#windows-lifecycle-2027'},
   {category: 'Exchange Online', title: 'EWS 2027년 4월 완전 종료', description: '단계적 비활성화와 7일 전 예고, EWSAllowedAppIDs, 테넌트 간 일정 공유와 하이브리드의 Exchange Server SE 요구를 정리했습니다.', date: '2026-12-01', status: '단계적 비활성화 중 · 2027년 4월 종료', path: '/knowledge/microsoft365/exchange-online#ews-retirement-2027'},

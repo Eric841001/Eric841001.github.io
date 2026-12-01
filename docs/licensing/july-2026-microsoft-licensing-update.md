@@ -134,6 +134,16 @@ Partner Center의 2026년 11월 25일 공지(Ignite recap: AI Business Solutions
 
 출처: [Partner Center 2026년 11월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november).
 
+## 12월 1일 Partner Center 공지 {/* #december-2026-partner-announcements */}
+
+Partner Center의 2026년 12월 1일 공지 중 라이선스 견적과 주문에 영향을 주는 항목입니다.
+
+- **교육용 Copilot 재출시:** Microsoft 365 Copilot EDU SKU(교직원용 AAW-94115, 학생용 AAW-94116)가 12월 1일부터 기본 구독 요구 조건 없이 다시 출시됐습니다. 다만 12월 가격 목록에 순가격이 18달러로 잘못 표시되는 오류가 있습니다. 12월 1일부터 31일 사이에 주문하는 신규 볼륨 라이선스 고객은 안내(empowerment guide 564)에 따라 11월 가격 목록과 SKU를 사용하고, 기존 볼륨 라이선스 고객은 기존 SKU를, CSP 고객은 12월 가격 목록과 SKU를 사용합니다. Microsoft는 1월 1일까지 오류를 고칠 예정입니다.
+- **Microsoft 365 A1 CSP 레거시 상품:** A1 레거시 상품 5개가 2027년 1월부터 월간 레거시 가격 목록에 나오지 않습니다. 가격 변경은 없고 레거시 CSP에서 계속 구매·갱신·수량 추가가 가능합니다. 견적 근거로 쓸 마지막 레거시 가격 파일은 12월 게시분이 마지막이므로 내려받아 보관하세요.
+- **Microsoft 파트너 계약(MPA)과 CSP 프로그램 가이드:** 갱신된 계약과 가이드가 12월 1일 자동으로 적용되며 대부분의 파트너는 별도 조치가 필요 없습니다. 프랑스의 직접 청구·총판 파트너는 2026년 12월 1일부터 2027년 2월 28일 사이에 갱신 조건에 명시적으로 동의해야 합니다.
+
+출처: [Partner Center 2026년 12월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december).
+
 ## E7 크레딧 프로모션과 AI Builder 갱신
 
 - **E7 CSP 프로모션:** 2026년 12월 31일까지 신규 연간 E7 300석 이상, Azure 구독을 통한 사용량 과금 활성화, 연간 Copilot Studio 용량 팩 5개 이상 구매가 조건입니다. 적격 팩을 1:1로 최대 5개까지 12개월 동안 추가 제공하는 행사이며 E7의 상시 기본 제공량이 아닙니다. [공식 공지와 세부 자격 자료](https://learn.microsoft.com/en-us/partner-center/announcements/2026-october#grow-e7-deals-with-copilot-credits)를 확인하세요.
