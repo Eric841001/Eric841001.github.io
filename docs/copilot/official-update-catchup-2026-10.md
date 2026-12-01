@@ -43,7 +43,7 @@ Microsoft의 [What's New in Microsoft Copilot — November 2026](https://techcom
 | 항목 | 발표 상태 | 적용 전 확인 |
 |---|---|---|
 | Workspaces의 Work IQ 메모리 | 11월 Frontier, 12월 전 세계 | [11월 18일 메모리 확대](#work-iq-memory-personalization)의 GA 순차 배포 범위와 구분해 대표 사용자 화면을 확인합니다. |
-| Workspaces 추천 | 11월 Frontier, 12월 전 세계 | Copilot이 관련 Workspaces를 추천합니다. 추천 대상은 사용자가 접근할 수 있는 Workspaces라는 점을 확인하고 권한 정리를 먼저 점검합니다. |
+| Workspaces 추천 | 11월 Frontier, 12월 전 세계 | Copilot이 사용자의 현재 업무 흐름에 맞는 Workspaces를 추천합니다. 추천 범위가 사용자 권한에 따라 정해지는지 시범 사용자로 확인하고, 공유 권한이 넓은 Workspaces를 먼저 정리하세요. |
 | Cowork 정부 클라우드 | 11월 GCC 배포, 12월 GCC-High 예정 | 정부 클라우드 테넌트는 상용 클라우드와 제공 시점이 다르므로 테넌트 유형별로 확인합니다. |
 | Teams 순차 통역 | 11월 배포 | 지출 정책을 설정한 뒤 회의 주최자에게 Copilot Credits 사용량으로 과금됩니다. 정책을 켜기 전에 사용 부서와 월 한도를 정합니다. |
 | Microsoft 365 Insights Agent | 11월 배포 | 에이전트 도입·참여도와 사용자 피드백을 확인합니다. [Insights Agent V2](#insights-agent-v2)의 피드백 공유 설정과 조회 권한을 함께 검토합니다. |
@@ -409,7 +409,7 @@ Microsoft는 외부 메일처럼 신뢰되지 않은 콘텐츠를 기본 모델�
 
 ## Copilot 구매·과금 일정 {/* #copilot-december-2026-purchase-changes */}
 
-Partner Center 공지에 따라 2026년 12월 1일부터 기본 구독 없이 살 수 있는 새 Copilot·Copilot Business 상품이 신규 구매에 적용되고, 기존 `(add-on)` 상품은 CSP 판매가 종료됩니다. 기존 구독은 계속 갱신할 수 있습니다. CSP에서 Microsoft 365 Copilot Business를 새로 구매할 때 사용량 과금이 기본으로 켜지는 시점은 2027년 1~3월로 연기됐습니다. 한국도 대상이며, 새로 구매한 테넌트에서는 기존 Copilot Business 라이선스에도 적용됩니다. [구매 조건 안내](../licensing/july-2026-microsoft-licensing-update#copilot-december-2026-purchase-changes) · [Microsoft의 11월 정정 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#availability-update-updates-to-usage-based-billing-for-new-microsoft-365-copilot-business-licenses-and-partner-center-sandbox-environments)
+Partner Center 공지에 따라 2026년 12월 1일부터 기본 구독 없이 살 수 있는 새 Copilot·Copilot Business 상품이 신규 구매에 적용되고, 기존 `(add-on)` 상품은 CSP 판매가 종료됩니다. 기존 구독은 계속 갱신할 수 있습니다([Partner Center 10월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-october#copilot-offers-and-name-updates)). CSP에서 Microsoft 365 Copilot Business를 새로 구매할 때 사용량 과금이 기본으로 켜지는 시점은 2027년 1~3월로 연기됐습니다. 한국도 대상이며, 새로 구매한 테넌트에서는 기존 Copilot Business 라이선스에도 적용됩니다. [구매 조건 안내](../licensing/july-2026-microsoft-licensing-update#copilot-december-2026-purchase-changes) · [Microsoft의 11월 정정 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#availability-update-updates-to-usage-based-billing-for-new-microsoft-365-copilot-business-licenses-and-partner-center-sandbox-environments)
 
 ## 10월 15일 Copilot for legal GA
 

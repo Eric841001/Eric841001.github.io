@@ -354,10 +354,15 @@
         "title": "entra-nov-2026",
         "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/what%E2%80%99s-new-in-microsoft-entra-november-2026/4556457",
         "checkedFor": "공급자 선택 GA, Soprano·Telesign·Infobip, 2027-02-01 기존 발송 종료와 WHfB·Platform SSO 단독 MFA GA·11월 초 배포 시작을 대조했다."
+      },
+      {
+        "title": "entra-telephony",
+        "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-telephony-providers",
+        "checkedFor": "공급자 설정 문서이며 영향받는 인증 흐름 목록과 2027-02-01 날짜는 없고, Microsoft 발송 중 연동 검증을 권함을 확인했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "영향받는 인증 흐름(MFA·SSPR)의 세부 범위는 연결된 전화 공급자 문서를 열어 확인하지 않았고, 공급자 계약·비용과 테넌트 설정은 확인하지 않았습니다. 실제 계정 생성·로그인·역할 활성화·정책 적용은 시험하지 않았습니다. 다른 모든 문장의 오늘 기준 개별 검증 완료를 뜻하지 않습니다. 앱 역할 미리 보기의 Governance 단독 자격은 개요와 E7 요구 세부 문서가 달라 확정하지 않았습니다."
+    "notChecked": "영향받는 인증 흐름(MFA·SSPR)은 공식 문서에 목록이 없어 확인하지 못했고, 공급자 계약·비용과 테넌트 설정은 확인하지 않았습니다. 실제 계정 생성·로그인·역할 활성화·정책 적용은 시험하지 않았습니다. 다른 모든 문장의 오늘 기준 개별 검증 완료를 뜻하지 않습니다. 앱 역할 미리 보기의 Governance 단독 자격은 개요와 E7 요구 세부 문서가 달라 확정하지 않았습니다."
   },
   "/knowledge/azure/landing-zone": {
     "file": "docs/azure/landing-zone.md",
@@ -4322,10 +4327,15 @@
         "title": "mdca-file-policies",
         "url": "https://learn.microsoft.com/en-us/defender-cloud-apps/data-protection-policies",
         "checkedFor": "파일 정책 2027-01-06 종료와 Purview DLP·자동 레이블 지정으로의 이전 권고를 대조했다. 종료 후 계속 동작하는 기능은 원문에 없다."
+      },
+      {
+        "title": "mdca-migrate",
+        "url": "https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview",
+        "checkedFor": "SaaS 앱 검색·상태 관리·위협 탐지 계속 제공, 두 정책 동시 운영 불가와 Purview 검증 후 비활성화 순서, 시뮬레이션 모드와 이전 도구 안내를 대조했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
-    "notChecked": "이전 가이드 문서 본문과 실제 테넌트의 파일 정책·대체 정책 결과는 확인하지 않았습니다. 위에 명시한 문장과 조건을 대조했습니다. 전체 문서의 모든 기술 문장을 오늘 기준으로 재검증한 것은 아니며, 실제 고객 테넌트의 API 호출·정책 차단·과금 결과는 시험하지 않았습니다."
+    "notChecked": "이전 도구의 실제 동작과 실제 테넌트의 파일 정책·대체 정책 결과는 확인하지 않았습니다. 위에 명시한 문장과 조건을 대조했습니다. 전체 문서의 모든 기술 문장을 오늘 기준으로 재검증한 것은 아니며, 실제 고객 테넌트의 API 호출·정책 차단·과금 결과는 시험하지 않았습니다."
   },
   "/knowledge/security/information-barriers": {
     "file": "docs/security/information-barriers.md",

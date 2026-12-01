@@ -117,9 +117,11 @@ Microsoft Defender for Cloud Apps의 **파일 정책은 2027년 1월 6일 종료
 
 - **정책 목록 정리:** Defender for Cloud Apps에서 사용 중인 파일 정책과 각 정책의 대상 앱, 조건, 거버넌스 작업(격리·공유 제거·레이블 적용 등), 담당자를 표로 정리합니다.
 - **대체 정책 설계:** 민감 정보 검사와 공유 제한은 Purview DLP로, 레이블 적용은 자동 레이블 지정 정책으로 나눠 옮깁니다. 기존 정책과 결과가 같은지 시뮬레이션 모드로 먼저 비교하세요.
-- **일정:** 12월 안에 대체 정책을 시뮬레이션으로 배포하고, 결과를 확인한 뒤 1월 6일 전에 적용하는 순서를 권합니다. 종료 후 무엇이 계속 동작하는지는 공식 문서에 명시되어 있지 않으므로 실제 테넌트에서 확인하세요.
+- **동시 운영 금지:** Microsoft는 Defender for Cloud Apps 정책과 Purview 정책을 함께 운영할 수 없다고 안내합니다. Purview 정책을 검증하고 켠 뒤에만 Defender for Cloud Apps 정책을 끄세요. 이전 도구(DLP to Purview migration)를 쓸 수 있습니다.
+- **일정:** 12월 안에 대체 정책을 시뮬레이션으로 배포하고, 결과를 확인한 뒤 1월 6일 전에 전환하는 순서를 권합니다.
+- **계속 제공되는 기능:** Defender for Cloud Apps의 SaaS 앱 검색, 보안 상태 관리, 위협 탐지는 계속 제공됩니다.
 
-출처: [Defender for Cloud Apps 데이터 보호 정책](https://learn.microsoft.com/en-us/defender-cloud-apps/data-protection-policies)
+출처: [Defender for Cloud Apps 데이터 보호 정책](https://learn.microsoft.com/en-us/defender-cloud-apps/data-protection-policies), [파일 정책을 Purview로 이전](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview)
 
 ## Endpoint DLP 적용 범위
 

@@ -82,7 +82,7 @@ Intune Customer Success 블로그(2026-11-23)에 따르면, **2027년 초**부�
 - 개인 iOS·iPadOS 기기용 웹 기반 등록 프로필을 미리 만들어 시범 사용자로 시험합니다.
 - 등록하는 사용자에게 Microsoft Authenticator를 필수 앱으로 배포합니다.
 - Microsoft Entra ID SSO 확장 정책에 JIT 등록 설정을 추가하거나 갱신합니다.
-- 등록 중 로그인 요구가 일관되도록 조건부 액세스 정책을 정리합니다. 등록 단계에서 MFA가 두 번 요구되지 않는지 확인하세요.
+- 등록 중 로그인 요구가 일관되도록 조건부 액세스 정책을 정리합니다. Microsoft는 웹 기반 등록에서 인증 요청이 한 번으로 줄어든다고 설명하므로, 시범 등록에서 실제로 한 번만 요청되는지 확인하세요.
 
 출처: [Use web-based device enrollment for BYOD enrollment on iOS/iPadOS](https://techcommunity.microsoft.com/blog/intunecustomersuccess/use-web-based-device-enrollment-for-byod-enrollment-on-iosipados/4576027).
 

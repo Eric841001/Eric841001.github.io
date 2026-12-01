@@ -86,12 +86,12 @@ Defender XDR, Intune과 Conditional Access를 연결할 때는 기기별 지원 
 
 ### Ignite 2026에서 발표한 12월 이후 변경 {/* #ignite-2026-endpoint-roadmap */}
 
-Microsoft는 2026년 11월 17일 Ignite 엔드포인트 보안 발표에서 아래 일정을 안내했습니다. 2026년 12월 1일 기준으로 Learn 변경 목록에는 아직 없는 항목이므로, 실제 포털과 변경 목록에 나타난 뒤 운영 절차에 넣으세요.
+Microsoft는 2026년 11월 17일 Ignite 엔드포인트 보안 발표에서 아래 일정을 안내했습니다. Windows용 내장 오프보딩은 이미 Learn 11월 변경 목록에 미리 보기로 올라 있지만, 아래 항목은 2026년 12월 1일 기준 발표로만 확인됩니다. 실제 포털과 변경 목록에 나타난 뒤 운영 절차에 넣으세요.
 
-- **ClickFix 클립보드 보호:** 클립보드를 이용한 ClickFix 공격 탐지에 이어, Defender 백신을 쓰는 모든 기기에 자동 복구가 순차 배포되고 있으며 연말까지 완료될 예정입니다. 탐지 경고에 `DefenderSessionHelper.exe`가 보이면 이 기능의 클립보드 감시 구성 요소입니다.
+- **ClickFix 클립보드 보호:** 클립보드를 이용한 ClickFix 공격 탐지에 이어, Defender 백신을 쓰는 모든 기기에 자동 복구가 순차 배포되고 있으며 연말까지 완료될 예정입니다. Microsoft는 새 클립보드 감시 프로세스를 `DefenderSessionHelper.exe`로 소개했습니다. 경고나 프로세스 목록에서 이 이름이 보이면 파일 경로와 디지털 서명을 확인한 뒤 정상 구성 요소로 판단하세요.
 - **사용자 지정 데이터 수집(2026년 12월 9일 공개 미리 보기 예정):** Linux 파일 생성·삭제·이름 변경 이벤트와 Windows 레지스트리 키 생성·삭제·이름 변경·조회, 값 설정 이벤트를 추가로 수집할 수 있게 됩니다. 수집량이 늘면 저장 비용과 쿼리 부하도 늘어나므로 대상 기기 그룹과 보존 기간을 먼저 정하세요.
 - **엔드포인트 상태 대시보드:** 앞으로 몇 주 안에 공개 미리 보기로 배포될 예정이라고 발표했습니다. 정확한 날짜는 발표되지 않았습니다.
-- **배포 도구 내장 오프보딩의 Linux 확대:** 발표는 내장 오프보딩을 Windows와 Linux 배포 도구에 함께 넣는다고 설명합니다. 제공 상태와 날짜는 밝히지 않았으므로 Linux 서버에서는 기존 오프보딩 스크립트 절차를 유지하고 [Linux 온보딩 가이드](../knowledge-center/mde-linux-onboarding#october-2026-support)의 확인 항목을 따르세요.
+- **배포 도구 내장 오프보딩의 Linux 확대:** 발표는 내장 오프보딩을 Windows와 Linux 배포 도구에 함께 넣는다고 설명합니다. Learn 변경 목록에는 Windows만 올라 있고 Linux의 제공 상태와 날짜는 밝히지 않았으므로 Linux 서버에서는 기존 오프보딩 스크립트 절차를 유지하고 [Linux 온보딩 가이드](../knowledge-center/mde-linux-onboarding#october-2026-support)의 확인 항목을 따르세요.
 
 출처: [Ignite 2026 엔드포인트 보안 발표(2026-11-17)](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-what%E2%80%99s-new-in-endpoint-security/4573835).
 
