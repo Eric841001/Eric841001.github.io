@@ -1,0 +1,35 @@
+diff --git a/node_modules/@easyops-cn/docusaurus-search-local/dist/server/server/utils/parseDocument.js b/node_modules/@easyops-cn/docusaurus-search-local/dist/server/server/utils/parseDocument.js
+index 62935f4..d44e20e 100644
+--- a/node_modules/@easyops-cn/docusaurus-search-local/dist/server/server/utils/parseDocument.js
++++ b/node_modules/@easyops-cn/docusaurus-search-local/dist/server/server/utils/parseDocument.js
+@@ -35,7 +35,7 @@ function parseDocument($) {
+         // This is mainly done to remove anchors like this:
+         // <a aria-hidden="true" tabindex="-1" class="hash-link" href="#first-subheader" title="Direct link to heading">#</a>
+         const title = $h.contents().not("a.hash-link").text().trim();
+-        const hash = $h.find("a.hash-link").attr("href") || "";
++        const hash = $h.find("a.hash-link").attr("href") || ($h.parent("summary").length && $h.attr("id") ? `#${$h.attr("id")}` : "");
+         // Find all content between h1 and h2/h3,
+         // which is considered as the content section of page title.
+         let $sectionElements = $([]);
+@@ -76,6 +76,21 @@ function parseDocument($) {
+         }
+         else {
+             $sectionElements = $h.nextUntil(HEADINGS);
++            // Site patch: headings rendered inside <details><summary> (collapsible sections)
++            // have their section content as siblings of the <summary>, not of the heading.
++            const $summary = $h.parent("summary");
++            if ($summary.length) {
++                for (const next of $summary.nextAll().get()) {
++                    const $next = $(next);
++                    if ($next.is(HEADINGS)) break;
++                    const $inner = $next.find(HEADINGS);
++                    if ($inner.length) {
++                        $sectionElements = $sectionElements.add($inner.first().prevAll());
++                        break;
++                    }
++                    $sectionElements = $sectionElements.add(next);
++                }
++            }
+         }
+         const content = (0, getCondensedText_1.getCondensedText)($sectionElements.get(), $);
+         sections.push({

@@ -16,7 +16,8 @@
     "sync:licensing": "node scripts/sync-licensing-guide.js",
     "prebuild": "node scripts/sync-licensing-guide.js --check && node scripts/verify-source-reviews.js && node scripts/build-c-data.js",
     "verify:reviews": "node scripts/verify-source-reviews.js",
-    "verify:search": "node scripts/verify-search-index.js"
+    "verify:search": "node scripts/verify-search-index.js",
+    "postinstall": "patch-package"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.1",
@@ -32,7 +33,8 @@
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "3.10.1",
-    "@docusaurus/types": "3.10.1"
+    "@docusaurus/types": "3.10.1",
+    "patch-package": "^8.0.0"
   },
   "browserslist": {
     "production": [

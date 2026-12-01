@@ -40,15 +40,6 @@ function Dock() {
 export default function Root({children}) {
   const {pathname, hash} = useLocation();
   useEffect(() => { revealHash(); }, [pathname, hash]);
-  // 모바일에서는 화면에 보이는 모든 링크의 페이지 코드를 미리 받지 않는다(데이터 절약).
-  // 링크를 누르는 순간의 preload는 그대로 동작한다.
-  useEffect(() => {
-    const dc = window.docusaurus;
-    if (!dc?.prefetch || !window.matchMedia?.('(max-width: 996px)').matches) return undefined;
-    const original = dc.prefetch;
-    dc.prefetch = () => false;
-    return () => { dc.prefetch = original; };
-  }, []);
   // 검색 페이지의 주제 선택 상자에 이름을 붙인다(검색 플러그인이 레이블을 넣지 않음).
   useEffect(() => {
     if (!pathname.startsWith('/search')) return;
