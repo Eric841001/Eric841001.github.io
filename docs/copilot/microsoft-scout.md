@@ -10,7 +10,7 @@ toc_max_heading_level: 2
 
 ## 현재 이름과 제공 상태 — 2026-11-18 {/* #current-name-and-availability--2026-10-25 */}
 
-Microsoft는 2026-09-25에 **Autopilot**(이전 이름 Scout)을 확대된 비공개 프리뷰로 발표했습니다. [10월 30일 월간 업데이트](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528)에서 11월 Frontier 배포를 예고했고, [11월 17일 업데이트](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611)에서 자격을 갖춘 Frontier 고객에게 배포가 시작되었다고 확인했습니다. 일반 공급(GA)이 아니며, 우리 테넌트에서 사용 설정된다는 보장도 아닙니다. 자격 조건은 Frontier 등록, Copilot 라이선스, 사용량 기반 과금, 필수 관리·보안 기능입니다. 기존 링크를 위해 Scout URL과 섹션 앵커는 그대로 유지합니다. 이 가이드는 현재 이름을 사용하되 이전 Scout URL을 유지합니다. 아래 아키텍처 패턴은 나열된 모든 동작을 운영 테넌트에서 사용할 수 있다는 약속이 아닙니다.
+Microsoft는 2026-09-25에 **Autopilot**(이전 이름 Scout)을 확대된 비공개 미리 보기로 처음 발표했고, 현재는 Frontier 자격 고객에게 순차 배포 중입니다. [10월 30일 월간 업데이트](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528)에서 11월 Frontier 배포를 예고했고, [11월 17일 업데이트](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611)에서 자격을 갖춘 Frontier 고객에게 배포가 시작되었다고 확인했습니다. 일반 공급(GA)이 아니며, 우리 테넌트에서 사용 설정된다는 보장도 아닙니다. 자격 조건은 Frontier 등록, Copilot 라이선스, 사용량 기반 과금, 필수 관리·보안 기능입니다. 기존 링크를 위해 Scout URL과 섹션 앵커는 그대로 유지합니다. 이 가이드는 현재 이름을 사용하되 이전 Scout URL을 유지합니다. 아래 아키텍처 패턴은 나열된 모든 동작을 운영 테넌트에서 사용할 수 있다는 약속이 아닙니다.
 
 시범 도입 전에 자격, ID, 권한, 승인 경계, 감사 가시성, 현재 상업·사용량 조건을 확인하세요. 제안한 코디네이터/전문가 연동은 실제 커넥터와 실행 환경을 검증하기 전까지 설계 예시로만 봐야 합니다.
 

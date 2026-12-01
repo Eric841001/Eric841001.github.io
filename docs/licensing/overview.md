@@ -56,7 +56,7 @@ sidebar_label: "라이선스 개요"
 
 ## 라이선스 구성 비교 {/* #licensing-verification--2026-10-25 */}
 
-[Microsoft 공식 비교](https://learn.microsoft.com/en-us/microsoft-365/copilot/compare-copilot-e3-e5-e7)에 따르면 Microsoft 365 E7은 E5에 Microsoft 365 Copilot·Microsoft Entra Suite·Agent 365를 묶은 구성입니다. [E3·E5·E7 비교](./e3-vs-e5)에서 포함 기능, E5+Copilot과의 차이, Teams 구성과 비용을 함께 확인하세요.
+[Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)에 따르면 Microsoft 365 E7은 E5에 Microsoft 365 Copilot·Microsoft Entra Suite·Agent 365를 묶은 구성입니다. [E3·E5·E7 비교](./e3-vs-e5)에서 포함 기능, E5+Copilot과의 차이, Teams 구성과 비용을 함께 확인하세요.
 
 - E3·E5·E7 모두 Teams 포함·미포함 상품과 이용 지역, 구매 경로와 계약 조건을 확인합니다.
 - 웹 기반 Copilot Chat과 회사 자료를 참조하는 Microsoft 365 Copilot을 구분합니다. E3·E5에서는 업무용 Copilot 추가 구독을, E7에서는 포함된 구독과 별도 사용량 요금을 확인합니다.

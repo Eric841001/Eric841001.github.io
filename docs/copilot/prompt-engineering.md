@@ -565,7 +565,7 @@ Project Timeline
 
 ## 참고 자료 {/* #references */}
 
-- [Microsoft Copilot 도입과 온보딩](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
+- [Microsoft Copilot 도입과 온보딩](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - [Microsoft Copilot 릴리스 정보](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 - Microsoft Copilot Adoption Framework
 - 기업 프롬프트 설계 모범 사례

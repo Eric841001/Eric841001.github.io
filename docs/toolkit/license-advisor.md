@@ -112,7 +112,7 @@ Microsoft 라이선스는 업무 요구, 보안 목표, 규정 준수 의무와 
 | Microsoft 365 E7 | E5 + Microsoft 365 Copilot + Entra Suite + Agent 365 |
 | Microsoft 365 F3 | 현장 근무자 |
 
-E7에는 E5의 기능과 Microsoft 365 Copilot·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. [Microsoft 공식 비교](https://learn.microsoft.com/en-us/microsoft-365/copilot/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요. Teams는 포함·미포함 상품이 있으므로 상품명과 계약을 확인합니다.
+E7에는 E5의 기능과 Microsoft 365 Copilot·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요. Teams는 포함·미포함 상품이 있으므로 상품명과 계약을 확인합니다.
 
 ---
 
@@ -332,7 +332,7 @@ Microsoft 365 E5
 | 고급 보안·규정 준수와 업무용 Copilot | E5 + Copilot |
 | 위 기능과 Entra Suite·Agent 365를 함께 사용 | E7 또는 필요한 개별 구독 조합 |
 
-E3·E5의 기본 구독만으로 업무용 Copilot 사용 권한을 확정하지 마세요. E7은 Copilot을 포함하지만, [Copilot Credits 과금](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits)을 사용하는 서비스의 비용은 별도로 확인해야 합니다.
+E3·E5의 기본 구독만으로 업무용 Copilot 사용 권한을 확정하지 마세요. E7은 Copilot을 포함하지만, [Copilot Credits 과금](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits)을 사용하는 서비스의 비용은 별도로 확인해야 합니다.
 
 Copilot 배포 전에 다음을 검토해야 합니다.
 
@@ -389,7 +389,7 @@ Copilot 배포 전에 다음을 검토해야 합니다.
 
 결과는 사용자 유형별로 권장 기본 구독, 추가 기능, 사용량 범위, 유지할 사용 권리, 공백, 대안, 가정, 출처 날짜와 신뢰도를 정리해 보고합니다. 산정 방법에는 정가를 넣지 말고, 구매 전에 최신 상업 견적을 받으세요.
 
-공식 출처: [Microsoft Product Terms](https://www.microsoft.com/licensing/terms/en-US/product/ForOnlineServices/all), [Microsoft 365 service descriptions](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-platform-service-description), [Microsoft 365 Copilot license options](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-licensing), [Copilot Studio billing rates and management](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management), [Copilot Studio credits and capacity](https://learn.microsoft.com/en-us/power-platform/admin/manage-copilot-studio-messages-capacity).
+공식 출처: [Microsoft Product Terms](https://www.microsoft.com/licensing/terms/en-US/product/ForOnlineServices/all), [Microsoft 365 service descriptions](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-platform-service-description), [Microsoft 365 Copilot license options](https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options), [Copilot Studio billing rates and management](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management), [Copilot Studio credits and capacity](https://learn.microsoft.com/en-us/power-platform/admin/manage-copilot-studio-copilot-credits-capacity).
 
 ## 참고 자료 {/* #references */}
 

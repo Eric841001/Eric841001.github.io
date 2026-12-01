@@ -102,7 +102,7 @@ toc_max_heading_level: 2
 
 ## 대상 고객 {/* #target-customers */}
 
-- Microsoft 365 Copilot 도입을 준비하는 기업
+- Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 도입을 준비하는 기업
 - Copilot Studio나 에이전트 기반 자동화를 검토하는 조직
 - 일반적인 프롬프트 교육보다 효과를 측정할 수 있는 AI 활용 사례가 필요한 사업 부서
 - 확대 전에 데이터 보호 기준을 마련해야 하는 보안·규정 준수 팀

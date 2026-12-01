@@ -440,7 +440,7 @@ toc_max_heading_level: 2
 
 ## 참고 자료 {/* #references */}
 
-- [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
+- [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - Microsoft Copilot Adoption Framework
 - Prosci Change Management Methodology
 

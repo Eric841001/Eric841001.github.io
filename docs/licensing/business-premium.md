@@ -121,7 +121,7 @@ Microsoft는 Business Basic, Business Standard, Business Premium을 합쳐 프�
 
 ## E3·E5·E7과 비교할 때 {/* #when-to-compare-against-e3-or-e5 */}
 
-인원수만으로 상위 플랜을 정하지 말고, Business Premium과 추가 구독으로 필요한 기능을 충족할 수 있는지 확인하세요. E7에는 E5의 기능과 Microsoft 365 Copilot·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. [Microsoft 공식 비교](https://learn.microsoft.com/en-us/microsoft-365/copilot/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요.
+인원수만으로 상위 플랜을 정하지 말고, Business Premium과 추가 구독으로 필요한 기능을 충족할 수 있는지 확인하세요. E7에는 E5의 기능과 Microsoft 365 Copilot·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요.
 
 | 요구 사항 | 확인해야 하는 이유 |
 |---|---|

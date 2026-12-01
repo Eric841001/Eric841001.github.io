@@ -2,67 +2,67 @@
 sidebar_position: 9
 title: "Microsoft Purview 정보 장벽"
 sidebar_label: "정보 장벽"
-description: Microsoft Purview Information Barriers implementation guide for segment design, policy activation, Teams validation, SharePoint and OneDrive controls, rollback and audit evidence.
+description: Microsoft Purview 정보 장벽(Information Barriers)을 도입할 때 세그먼트 설계, 정책 활성화, Teams 검증, SharePoint·OneDrive 통제, 롤백 절차와 감사 증적을 준비하는 방법을 설명합니다.
 toc_max_heading_level: 2
 ---
 
 # Microsoft Purview 정보 장벽
 
-Microsoft Purview Information Barriers (IB) is used to restrict communication and collaboration between users or groups when the organization has conflict-of-interest, segregation-of-duty, internal control or regulated collaboration requirements.
+Microsoft Purview Information Barriers(IB)는 조직에 이해상충, 업무분장, 내부통제 또는 규제 대상 협업 요건이 있을 때 사용자나 그룹 사이의 커뮤니케이션과 협업을 제한하는 데 사용합니다.
 
-IB should not be treated as a simple user blocking feature. It should be designed as a control model that connects collaboration restriction matrix, segments, policies, workload validation, exception management and audit evidence.
+IB를 설계할 때는 협업 제한 구성표, 세그먼트, 정책, 서비스별 검증, 예외 관리와 감사 증적을 하나의 통제 모델로 연결합니다. 특정 사용자를 차단하는 설정만 만들고 끝내지 마세요.
 
-> **Executive lens:** Information Barriers are not just a Teams chat restriction. They are a segmentation model across users, groups, sites and collaboration workloads that must be validated with both allowed and blocked communication evidence.
+> **경영진 관점:** 정보 장벽은 Teams 채팅 제한에만 쓰이지 않습니다. 사용자, 그룹, 사이트와 협업 서비스 전반에 세그먼트를 적용하는 모델이며, 허용된 통신과 차단된 통신의 증거를 모두 확보해 검증해야 합니다.
 
-<section className="kc-topic-hero" aria-label="Information Barriers hero">
+<section className="kc-topic-hero" aria-label="정보 장벽 소개">
   <div className="kc-topic-hero__content">
     <span className="kc-topic-hero__eyebrow">Purview Information Barriers</span>
-    <h2>Design collaboration boundaries with evidence, not guesswork</h2>
-    <div className="kc-topic-hero__lede">Information Barriers should connect business restriction matrix, segment design, policy activation, workload validation, exceptions, rollback and audit evidence.</div>
-    <div className="kc-hero-signal-row" aria-label="Information Barriers signals">
-      <span>Matrix</span>
-      <span>Segment</span>
-      <span>Policy</span>
-      <span>Evidence</span>
+    <h2>추측 대신 증거로 협업 경계를 설계합니다</h2>
+    <div className="kc-topic-hero__lede">정보 장벽은 업무 제한 구성표, 세그먼트 설계, 정책 활성화, 서비스별 검증, 예외, 롤백과 감사 증적을 연결해 운영해야 합니다.</div>
+    <div className="kc-hero-signal-row" aria-label="정보 장벽 핵심 요소">
+      <span>구성표</span>
+      <span>세그먼트</span>
+      <span>정책</span>
+      <span>증적</span>
     </div>
   </div>
-  <div className="kc-factory-panel" aria-label="Information Barriers operating model">
+  <div className="kc-factory-panel" aria-label="정보 장벽 운영 모델">
     <div className="kc-factory-panel__header">
-      <span>Collaboration Control Model</span>
-      <strong>Business restriction to workload evidence</strong>
+      <span>협업 통제 모델</span>
+      <strong>업무 제한 기준부터 서비스별 증적까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#적용-시나리오" className="kc-factory-card">
         <small>01</small>
-        <strong>Scope</strong>
-        <span>Identify conflict-of-interest, subsidiary, regulated, project and Copilot data boundaries.</span>
+        <strong>범위</strong>
+        <span>이해상충, 계열사, 규제 대상, 프로젝트와 Copilot 데이터 경계를 파악합니다.</span>
       </a>
       <a href="#segment-design" className="kc-factory-card">
         <small>02</small>
-        <strong>Segment</strong>
-        <span>Model departments, projects, subsidiaries, exceptions and regulated groups.</span>
+        <strong>세그먼트</strong>
+        <span>부서, 프로젝트, 계열사, 예외와 규제 대상 그룹을 세그먼트로 나눕니다.</span>
       </a>
       <a href="#teams-검증" className="kc-factory-card">
         <small>03</small>
-        <strong>Validate</strong>
-        <span>Test Teams, SharePoint, OneDrive, Exchange and allowed or blocked paths.</span>
+        <strong>검증</strong>
+        <span>Teams, SharePoint, OneDrive, Exchange에서 허용 경로와 차단 경로를 시험합니다.</span>
       </a>
       <a href="#evidence-package" className="kc-factory-card">
         <small>04</small>
-        <strong>Evidence</strong>
-        <span>Keep matrix, policy status, validation screenshots, exception register and rollback plan.</span>
+        <strong>증적</strong>
+        <span>구성표, 정책 상태, 검증 스크린샷, 예외 대장과 롤백 계획을 보관합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>IB rule</strong>
-      <span>Never publish validation evidence with real UPNs, tenant domains, customer names or user-identifying screenshots.</span>
+      <strong>IB 원칙</strong>
+      <span>실제 UPN, 테넌트 도메인, 고객 이름이나 사용자를 식별할 수 있는 스크린샷이 담긴 검증 증적은 절대 공개하지 마세요.</span>
     </div>
   </div>
 </section>
 
 ## 적용 시나리오
 
-| Scenario | Typical Requirement | Design Focus |
+| 시나리오 | 일반적인 요구 사항 | 설계 중점 |
 |---|---|---|
 | 이해상충 분리 | 특정 부서 간 커뮤니케이션 제한 | 세그먼트 구성표, 양방향 정책과 예외 사용자 |
 | M&A / 계열 분리 | 조직 단위별 협업 경계 분리 | 여러 세그먼트 설계와 Teams·SharePoint·OneDrive 검증 |
@@ -87,20 +87,20 @@ IB should not be treated as a simple user blocking feature. It should be designe
 
 ## 설계 원칙
 
-| Principle | Guidance |
+| 원칙 | 지침 |
 |---|---|
-| Matrix First | 정책을 만들기 전에 부서/사용자 간 허용·차단 표를 먼저 확정합니다. |
-| Symmetric Policy | 각 정책은 지정한 세그먼트에서 대상 세그먼트로 향하는 한 방향을 설정합니다. 두 세그먼트 사이를 서로 차단하거나 서로만 허용하려면 A→B와 B→A 정책을 각각 구성하고 적용 결과를 확인합니다. 한쪽만 허용하고 반대쪽은 차단하는 비대칭 통신은 지원하지 않습니다. |
-| Exception by Segment | 예외 사용자가 필요하면 개별 예외 사용자를 별도 세그먼트로 분리합니다. |
-| Workload Validation | Teams, SharePoint, OneDrive는 정책 적용 방식과 검증 항목이 다릅니다. |
-| Evidence Ready | 정책 설정, 테스트 결과, 오류 화면, 로그를 감사 대응 패키지로 보관합니다. |
-| Rollback Planned | Segment/Policy 삭제보다 비활성화, 영향 검증, 정책 적용 재실행 순서를 먼저 정의합니다. |
+| 구성표 우선 | 정책을 만들기 전에 부서/사용자 간 허용·차단 표를 먼저 확정합니다. |
+| 양방향 정책 | 각 정책은 지정한 세그먼트에서 대상 세그먼트로 향하는 한 방향을 설정합니다. 두 세그먼트 사이를 서로 차단하거나 서로만 허용하려면 A→B와 B→A 정책을 각각 구성하고 적용 결과를 확인합니다. 한쪽만 허용하고 반대쪽은 차단하는 비대칭 통신은 지원하지 않습니다. |
+| 세그먼트 단위 예외 | 예외 사용자가 필요하면 개별 예외 사용자를 별도 세그먼트로 분리합니다. |
+| 서비스별 검증 | Teams, SharePoint, OneDrive는 정책 적용 방식과 검증 항목이 다릅니다. |
+| 증적 준비 | 정책 설정, 테스트 결과, 오류 화면, 로그를 감사 대응 패키지로 보관합니다. |
+| 롤백 계획 | Segment/Policy 삭제보다 비활성화, 영향 검증, 정책 적용 재실행 순서를 먼저 정의합니다. |
 
-## Prerequisites
+## 사전 요구 사항 {/* #prerequisites */}
 
 - Microsoft Purview Information Barriers를 지원하는 라이선스
 - Purview Information Barriers 관리 권한
-- ExchangeOnlineManagement module
+- ExchangeOnlineManagement 모듈
 - PowerShell로 관리할 경우 `Connect-IPPSSession` 연결이 가능한 관리자 계정
 - SharePoint Online Management Shell
 - 테스트 사용자 2명 이상
@@ -125,50 +125,50 @@ MultiSegment 모드는 사용자당 최대 10개 세그먼트를 지원하며, �
 
 IB가 지원하는 그룹은 Microsoft 365 그룹입니다. 배포 목록과 보안 그룹은 비IB 그룹으로 취급하므로 모든 그룹 유형에 같은 차단 결과를 기대하면 안 됩니다. [그룹 유형별 지원 범위](https://learn.microsoft.com/en-us/purview/information-barriers-policies#configuration-concepts)를 확인하세요. 다만 SharePoint **Open 모드 사이트**에는 메일 사용 보안 그룹으로 공유할 수 있는 별도 옵트인 설정이 있습니다. 조직이 Block 정책만 사용하고 SharePoint IB를 활성화한 경우에 지원하며, 그룹 구성원의 IB 준수 여부도 확인해야 합니다. [Open 모드의 그룹 공유 조건](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint#allow-sharing-of-open-mode-sites-with-mail-enabled-security-groups)을 다른 사이트 모드에 확대 적용하지 마세요.
 
-## Segment Design
+## 세그먼트 설계 {/* #segment-design */}
 
 세그먼트는 통신·협업 제한 정책을 적용할 사용자 집합입니다. 부서 외의 속성을 기준으로 정할 수도 있습니다.
 
-| Segment Type | Example | Notes |
+| 세그먼트 유형 | 예시 | 비고 |
 |---|---|---|
-| Department Segment | Finance, Investment, Advisory | 부서별 업무분장 예시 |
-| Project Segment | Project A, Project B | 민감 프로젝트 또는 제한된 협업 공간 |
-| Subsidiary Segment | Company A, Company B | 계열사 또는 인수합병 시나리오 |
-| Exception Segment | 승인된 예외 사용자 | 예외 승인 및 만료일 관리 필요 |
-| Regulated Segment | Compliance restricted group | 감사 증적과 승인 이력 필수 |
+| 부서 세그먼트 | 재무, 투자, 자문 | 부서별 업무분장 예시 |
+| 프로젝트 세그먼트 | 프로젝트 A, 프로젝트 B | 민감 프로젝트 또는 제한된 협업 공간 |
+| 계열사 세그먼트 | 회사 A, 회사 B | 계열사 또는 인수합병 시나리오 |
+| 예외 세그먼트 | 승인된 예외 사용자 | 예외 승인 및 만료일 관리 필요 |
+| 규제 대상 세그먼트 | 컴플라이언스 제한 그룹 | 감사 증적과 승인 이력 필수 |
 
-## Workload Control Pattern
+## 서비스별 통제 패턴 {/* #workload-control-pattern */}
 
-<div className="kc-journey-map" aria-label="Information Barriers workload control pattern">
+<div className="kc-journey-map" aria-label="정보 장벽 서비스별 통제 패턴">
   <div className="kc-journey-map__header">
-    <span>Workload Control Pattern</span>
-    <strong>One segment model, multiple workload validation paths</strong>
+    <span>서비스별 통제 패턴</span>
+    <strong>하나의 세그먼트 모델, 서비스별 검증 경로</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>User segment</strong>
-      <span>Segment membership expresses the business restriction boundary.</span>
+      <strong>사용자 세그먼트</strong>
+      <span>세그먼트 소속이 업무상 제한 경계를 나타냅니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
       <strong>Teams</strong>
-      <span>Validate chat, group chat, team membership and allowed collaboration paths.</span>
+      <span>채팅, 그룹 채팅, 팀 구성원 자격과 허용된 협업 경로를 검증합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
       <strong>SharePoint / OneDrive</strong>
-      <span>Validate site access, sharing links, membership and direct file access.</span>
+      <span>사이트 접근, 공유 링크, 구성원 자격과 파일 직접 접근을 검증합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
       <strong>Exchange</strong>
-      <span>Review separate mail flow, transport rule, moderation and DLP design.</span>
+      <span>메일 흐름, 전송 규칙, 중재와 DLP 설계를 별도로 검토합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Evidence</strong>
-      <span>Keep screenshots and logs for both allowed and blocked collaboration paths.</span>
+      <strong>증적</strong>
+      <span>허용된 협업 경로와 차단된 협업 경로 모두에 대해 스크린샷과 로그를 보관합니다.</span>
     </div>
   </div>
 </div>
@@ -177,7 +177,7 @@ IB가 지원하는 그룹은 Microsoft 365 그룹입니다. 배포 목록과 보
 
 Teams는 IB 정책 적용 후 사용자가 가장 먼저 체감하는 업무 시스템 중 하나입니다.
 
-| Test Case | Expected Result |
+| 시험 항목 | 기대 결과 |
 |---|---|
 | 차단 대상 사용자 간 1:1 채팅 | 대화 시작 또는 메시지 전송 차단 |
 | 차단 대상 사용자가 포함된 그룹 채팅 | 초대 또는 대화 참여 차단 |
@@ -193,7 +193,7 @@ Teams는 IB 정책 적용 후 사용자가 가장 먼저 체감하는 업무 시
 
 아래의 세그먼트 일치 검사는 주로 SharePoint의 **Explicit** 모드를 전제로 합니다. Open은 사이트 권한, Owner Moderated는 그룹 연결 사이트의 그룹 구성원 여부와 비연결 사이트의 접근 권한, Implicit은 연결된 Microsoft 365 그룹 구성원 여부를 기준으로 동작합니다. 모든 모드에 같은 세그먼트 차단 규칙을 적용하면 안 됩니다. 세그먼트가 일치해도 사이트 권한이 자동으로 생기지는 않습니다. SharePoint와 OneDrive의 모드·공유·접근 조건을 각각 확인하세요. [SharePoint 모드별 동작](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint)과 [OneDrive의 IB 적용](https://learn.microsoft.com/en-us/purview/information-barriers-onedrive)을 기준으로 시험합니다.
 
-| Test Case | Expected Result |
+| 시험 항목 | 기대 결과 |
 |---|---|
 | 사이트 멤버 추가 | Segment 불일치 사용자는 추가 차단 |
 | 사이트 접근 | Segment 불일치 사용자는 접근 차단 |
@@ -215,20 +215,20 @@ IB를 설계할 때 Exchange Online까지 동일한 방식으로 제어된다고
 - 협업 제한: Teams, SharePoint, OneDrive의 Information Barriers 정책
 - 메일 제한: Exchange 메일 흐름 규칙, 중재와 DLP 정책
 
-## Evidence Package
+## 증적 패키지 {/* #evidence-package */}
 
 정보보호팀 또는 감사 대응을 위해 다음 증적을 하나의 패키지로 보관합니다.
 
-| Evidence | Purpose |
+| 증적 | 목적 |
 |---|---|
-| Segment Matrix | 비즈니스 승인 기준 |
-| Policy List | 세그먼트별 차단·허용 정책 확인 |
-| Policy Application Status | 정책 적용 완료 여부 확인 |
-| Teams Validation Screenshot | 일대일·그룹 채팅과 구성원 추가 시험 |
-| SharePoint Validation Screenshot | 사이트 접근, 구성원 추가와 파일 공유 시험 |
-| OneDrive Validation Screenshot | 직접 링크, 폴더 공유와 동일 세그먼트 사용자 접근 시험 |
-| Exception Register | 예외 사용자, 승인자, 만료일 관리 |
-| Rollback Plan | 장애 발생 시 영향 최소화 |
+| 세그먼트 구성표 | 비즈니스 승인 기준 |
+| 정책 목록 | 세그먼트별 차단·허용 정책 확인 |
+| 정책 적용 상태 | 정책 적용 완료 여부 확인 |
+| Teams 검증 스크린샷 | 일대일·그룹 채팅과 구성원 추가 시험 |
+| SharePoint 검증 스크린샷 | 사이트 접근, 구성원 추가와 파일 공유 시험 |
+| OneDrive 검증 스크린샷 | 직접 링크, 폴더 공유와 동일 세그먼트 사용자 접근 시험 |
+| 예외 대장 | 예외 사용자, 승인자, 만료일 관리 |
+| 롤백 계획 | 장애 발생 시 영향 최소화 |
 
 증적 이미지에는 실제 UPN, 이메일 주소, 테넌트 도메인, 사용자 이름 등 개인정보가 노출되지 않도록 마스킹해야 합니다.
 
@@ -245,9 +245,9 @@ Get-SPOInformationBarriersPolicyComplianceReport
 
 `-UpdateOneDriveSegments`와 `-UpdateUserOwnedContainerSegments`는 조회만 하는 옵션이 아니라 세그먼트를 변경하는 옵션입니다. 자동 보정이 필요하면 영향과 변경 대상을 검토한 뒤 사용하세요. [보고서 대상과 명령 설명](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint-report)에서 지원 범위를 확인할 수 있습니다.
 
-## Troubleshooting
+## 문제 해결 {/* #troubleshooting */}
 
-| Symptom | Likely Cause | Response |
+| 증상 | 예상 원인 | 대응 |
 |---|---|---|
 | Teams에서 차단되지 않음 | 정책이 `Active`가 아니거나 정책 적용 작업이 완료되지 않음 | 정책 상태와 적용 작업 상태 확인 |
 | SharePoint 사이트 접근 가능 | 사이트 모드 또는 세그먼트 연결 누락 | 사이트 모드, 연결된 세그먼트와 기존 권한 재검토 |
@@ -256,7 +256,7 @@ Get-SPOInformationBarriersPolicyComplianceReport
 | 예외 사용자가 차단됨 | 예외 세그먼트 또는 양방향 허용 정책 누락 | 예외 세그먼트와 양방향 정책 확인 |
 | 기존 공유 링크가 우회처럼 보임 | 사이트 모드·기존 권한·정책 반영 상태 확인 필요 | 직접 접근, 새 세션, 정책 상태를 함께 확인 |
 
-## Rollback Pattern
+## 롤백 절차 {/* #rollback-pattern */}
 
 운영 장애가 발생했을 때 바로 세그먼트를 삭제하면 추적성이 떨어질 수 있습니다. 다음 순서로 접근하는 것이 안전합니다.
 
@@ -267,44 +267,44 @@ Get-SPOInformationBarriersPolicyComplianceReport
 5. Teams, SharePoint, OneDrive 검증을 반복합니다.
 6. 최종 변경 사항과 잔여 리스크를 증거 자료에 반영합니다.
 
-## Consulting Deliverables
+## 컨설팅 산출물 {/* #consulting-deliverables */}
 
-- Information Barrier design workshop material
-- Segment and collaboration restriction Matrix
-- IB Policy design sheet
-- SharePoint / OneDrive IB mode decision table
-- Teams validation checklist
-- SharePoint / OneDrive validation checklist
-- Evidence package template
-- Rollback and exception management procedure
+- 정보 장벽 설계 워크숍 자료
+- 세그먼트와 협업 제한 구성표
+- IB 정책 설계서
+- SharePoint / OneDrive IB 모드 결정표
+- Teams 검증 체크리스트
+- SharePoint / OneDrive 검증 체크리스트
+- 증적 패키지 템플릿
+- 롤백과 예외 관리 절차
 
-## Frequently Asked Questions
+## 자주 묻는 질문 {/* #frequently-asked-questions */}
 
-### Is Information Barriers only a Teams feature?
+### 정보 장벽은 Teams 전용 기능인가요? {/* #is-information-barriers-only-a-teams-feature */}
 
-No. Information Barriers should be treated as a collaboration boundary model. Teams behavior is important, but SharePoint, OneDrive, group membership and workload-specific validation must also be reviewed.
+아닙니다. 정보 장벽은 협업 경계 모델로 다뤄야 합니다. Teams 동작도 중요하지만 SharePoint, OneDrive, 그룹 구성원 자격과 서비스별 검증도 함께 검토해야 합니다.
 
-### What should be designed first?
+### 무엇부터 설계해야 하나요? {/* #what-should-be-designed-first */}
 
-Start with a collaboration restriction matrix. Define which groups can communicate or collaborate, which exceptions are allowed and who approves changes.
+협업 제한 구성표부터 만듭니다. 어떤 그룹끼리 커뮤니케이션하거나 협업할 수 있는지, 어떤 예외를 허용하는지, 변경은 누가 승인하는지를 정합니다.
 
-### How does Information Barriers affect Copilot readiness?
+### 정보 장벽은 Copilot 준비에 어떤 영향을 주나요? {/* #how-does-information-barriers-affect-copilot-readiness */}
 
-Copilot results and direct content access need separate tests. In SharePoint Implicit and Owner Moderated modes, content accessed before policy application can remain visible in search and Copilot results even when opening it is denied by the current IB policy. See [SharePoint search and Copilot behavior](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint#tenant-wide-search-and-copilot-experience). Information Barriers can help reduce unintended collaboration paths in regulated or conflict-of-interest scenarios, but they must be validated with workload-specific tests.
+Copilot 결과와 콘텐츠 직접 접근은 따로 시험해야 합니다. SharePoint의 Implicit 모드와 Owner Moderated 모드에서는 정책 적용 전에 접근했던 콘텐츠가 현재 IB 정책으로 열기가 거부되더라도 검색 결과와 Copilot 결과에 계속 보일 수 있습니다. [SharePoint 검색과 Copilot 동작](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint#tenant-wide-search-and-copilot-experience)을 참고하세요. 정보 장벽은 규제 대상 또는 이해상충 시나리오에서 의도하지 않은 협업 경로를 줄이는 데 도움이 될 수 있지만, 서비스별 시험으로 반드시 검증해야 합니다.
 
-### What evidence is required?
+### 어떤 증적이 필요한가요? {/* #what-evidence-is-required */}
 
-Prepare segment matrix, policy list, policy application status, allowed/blocked Teams tests, SharePoint/OneDrive validation, exception register and rollback plan.
+세그먼트 구성표, 정책 목록, 정책 적용 상태, Teams 허용·차단 시험 결과, SharePoint/OneDrive 검증 결과, 예외 대장과 롤백 계획을 준비합니다.
 
-## Common Mistakes
+## 자주 하는 실수 {/* #common-mistakes */}
 
-- Creating segments before the business restriction matrix is approved
-- Testing only Teams chat and ignoring SharePoint or OneDrive behavior
-- Forgetting symmetric policy requirements
-- Keeping exception users without expiry or owner
-- Publishing screenshots with real UPNs, domains or customer identifiers
+- 업무 제한 구성표가 승인되기 전에 세그먼트를 만드는 경우
+- Teams 채팅만 시험하고 SharePoint나 OneDrive 동작은 확인하지 않는 경우
+- 양방향 정책 요건을 빠뜨리는 경우
+- 만료일이나 담당자 없이 예외 사용자를 유지하는 경우
+- 실제 UPN, 도메인이나 고객 식별 정보가 담긴 스크린샷을 공개하는 경우
 
-## Search Keywords
+## 검색 키워드 {/* #search-keywords */}
 
 - Microsoft Purview Information Barriers
 - Information Barrier implementation
@@ -318,17 +318,20 @@ Prepare segment matrix, policy list, policy application status, allowed/blocked 
 - Microsoft 365 협업 제한
 - SharePoint OneDrive Information Barrier
 - Teams Segment Communication validation
+- 정보 장벽 세그먼트 설계
+- Teams 정보 장벽 검증
+- SharePoint OneDrive 정보 장벽
 
-## Related Pages
+## 관련 문서 {/* #related-pages */}
 
 - [Microsoft Purview Information Protection](./purview-information-protection)
 - [Purview](./purview)
 - [DLP](./dlp)
-- [Microsoft Teams Governance](../microsoft365/teams)
-- [SharePoint Information Architecture](../microsoft365/sharepoint)
+- [Microsoft Teams 거버넌스](../microsoft365/teams)
+- [SharePoint 정보 아키텍처](../microsoft365/sharepoint)
 - [OneDrive](../microsoft365/onedrive)
 
-## Microsoft References
+## Microsoft 참고 자료 {/* #microsoft-references */}
 
 - [Microsoft Learn: Information barriers](https://learn.microsoft.com/en-us/purview/information-barriers)
 - [Microsoft Learn: Use information barriers with SharePoint](https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint)

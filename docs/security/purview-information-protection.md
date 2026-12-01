@@ -160,7 +160,7 @@ Microsoft Copilot(옛 Microsoft 365 Copilot)을 위한 권장 거버넌스 준�
 - 권한 검토
 - 데이터 분류
 
-이 항목은 거버넌스 권장 사항입니다. 제품 사전 요구 사항은 선택한 환경에 따라 다르며, 적격 라이선스, Entra ID 계정, 지원되는 앱과 네트워크 접근이 필요합니다. 사서함 데이터를 사용하는 환경에는 Exchange Online 사서함이 필요합니다. [Copilot 요구 사항](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements)을 참고하세요.
+이 항목은 거버넌스 권장 사항입니다. 제품 사전 요구 사항은 선택한 환경에 따라 다르며, 적격 라이선스, Entra ID 계정, 지원되는 앱과 네트워크 접근이 필요합니다. 사서함 데이터를 사용하는 환경에는 Exchange Online 사서함이 필요합니다. [Copilot 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)을 참고하세요.
 
 ---
 
@@ -421,7 +421,7 @@ SharePoint·OneDrive 파일의 자동 레이블 처리 상한은 **테넌트 전
 
 ---
 
-E7은 E5의 고급 Purview 기능을 포함합니다. 표의 플랜명만으로 모든 적용 위치나 보존 기간을 확정하지 말고, [공식 E3·E5·E7 비교](https://learn.microsoft.com/en-us/microsoft-365/copilot/compare-copilot-e3-e5-e7)와 [민감도 레이블 안내](https://learn.microsoft.com/en-us/purview/sensitivity-labels)에서 기능 조건을 확인하세요. Copilot·에이전트 관련 보호도 사용자 권한과 정책 설정을 검토해야 합니다.
+E7은 E5의 고급 Purview 기능을 포함합니다. 표의 플랜명만으로 모든 적용 위치나 보존 기간을 확정하지 말고, [공식 E3·E5·E7 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [민감도 레이블 안내](https://learn.microsoft.com/en-us/purview/sensitivity-labels)에서 기능 조건을 확인하세요. Copilot·에이전트 관련 보호도 사용자 권한과 정책 설정을 검토해야 합니다.
 
 ## 전사 배포 방식 {/* #enterprise-deployment-approach */}
 
@@ -575,7 +575,7 @@ Purview는 다음 서비스와 연계해야 합니다.
 - Microsoft Purview 문서
 - [Microsoft Purview Information Barriers](./information-barriers)
 - Microsoft Information Protection 문서
-- Microsoft Compliance Center 안내
+- [Microsoft Purview 포털](https://learn.microsoft.com/en-us/purview/purview-portal)(이전 Microsoft Compliance Center)
 - Microsoft Copilot 준비 안내
 - Microsoft Zero Trust 프레임워크
 

@@ -327,7 +327,7 @@ P2로 목록과 Advanced Hunting을 조회할 수 있지만, 위험 수준·위�
 
 - [Microsoft Defender for Endpoint 설명서](https://learn.microsoft.com/en-us/defender-endpoint/)
 - [Microsoft Defender for Endpoint에 기기 온보딩](https://learn.microsoft.com/en-us/defender-endpoint/onboarding)
-- [공격 표면 감소 규칙 개요](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction)
+- [공격 표면 감소 규칙 개요](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

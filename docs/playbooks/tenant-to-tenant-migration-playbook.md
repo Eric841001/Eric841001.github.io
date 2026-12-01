@@ -631,7 +631,7 @@ ID, 도메인, 메일 흐름, Teams, SharePoint, OneDrive, 보안, 규정 준수
 
 ### 전환 작업 {/* #cutover-activities */}
 
-아래는 계획 수립용 순서이며 모든 이전에 그대로 쓰는 절차는 아닙니다. 기본 제공 [테넌트 간 SharePoint 이동](https://learn.microsoft.com/en-us/microsoft-365/enterprise/cross-tenant-sharepoint-migration)은 한 번만 수행하는 이동이며 증분(델타) 이전을 지원하지 않습니다. 변경 동결과 최종 이전 절차는 워크로드와 도구별로 따로 정하세요. 이 기본 SharePoint 이동에서는 원본 사이트를 **Read/Write** 모드로 유지해야 하며, Read-only로 설정하면 이전이 실패합니다. 원본을 Read-only로 바꾸지 않고 사용자 편집을 멈추는 방법을 계획하세요.
+아래는 계획 수립용 순서이며 모든 이전에 그대로 쓰는 절차는 아닙니다. 기본 제공 [테넌트 간 SharePoint 이동](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-sharepoint-migration)은 한 번만 수행하는 이동이며 증분(델타) 이전을 지원하지 않습니다. 변경 동결과 최종 이전 절차는 워크로드와 도구별로 따로 정하세요. 이 기본 SharePoint 이동에서는 원본 사이트를 **Read/Write** 모드로 유지해야 하며, Read-only로 설정하면 이전이 실패합니다. 원본을 Read-only로 바꾸지 않고 사용자 편집을 멈추는 방법을 계획하세요.
 
 | 단계 | 작업 |
 |---|---|

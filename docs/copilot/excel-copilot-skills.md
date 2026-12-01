@@ -181,7 +181,7 @@ Excel Copilot은 다음 기능을 제공합니다.
 
 ### 통합 문서 규칙 {/* #workbook-rules */}
 
-통합 문서별 지시는 이름이 **`.Rules`**인 표시된 워크시트의 **A열**에 넣습니다. Copilot은 숨겨진 `.Rules` 시트를 사용하지 않습니다. 통합 문서를 공유하면 규칙도 함께 전달됩니다. 규칙에 수식을 쓰면 Copilot은 다음 프롬프트에서 다시 계산된 결과를 읽습니다. [통합 문서 규칙 요구사항](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-rules)을 참고하세요.
+통합 문서별 지시는 이름이 <strong>`.Rules`</strong>인 표시된 워크시트의 **A열**에 넣습니다. Copilot은 숨겨진 `.Rules` 시트를 사용하지 않습니다. 통합 문서를 공유하면 규칙도 함께 전달됩니다. 규칙에 수식을 쓰면 Copilot은 다음 프롬프트에서 다시 계산된 결과를 읽습니다. [통합 문서 규칙 요구사항](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-rules)을 참고하세요.
 
 ### 개인 설정 {/* #personalization */}
 

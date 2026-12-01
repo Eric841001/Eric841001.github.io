@@ -138,7 +138,7 @@ Copilot Studio 에이전트의 통제는 한 포털에서 끝나지 않습니다
 - **Purview DLP:** 월간 글은 Cowork DLP 확대를 10월 public preview로 안내하지만, 현재 DLP Learn 문서는 Cowork를 정책 적용 대상에 포함합니다. 지원되는 조건·작업과 최대 4시간의 정책 반영 시간을 확인하고, 민감도 레이블 파일·메일, 프롬프트의 민감정보 유형, 외부 웹 검색 차단을 각각 시험합니다.
 - **메모리 보존:** 월간 글은 Copilot 메모리 보존 구성을 10월 배포로 소개하지만, 현재 Copilot 메모리 관리 문서는 메모리 전용 보존 규칙이 아직 없다고 설명합니다. 관리 화면과 최신 문서가 일치하기 전에는 메모리 보존을 운영 통제로 가정하지 말고, 일반 Copilot 상호작용 보존과 구분합니다.
 
-출처: [What’s New in Microsoft Copilot | October 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528), [Microsoft Purview DLP for Microsoft 365 Copilot and Cowork](https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about), [Copilot 개인화·메모리 관리](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-personalization-memory), [Copilot·AI 앱 상호작용 보존](https://learn.microsoft.com/en-us/purview/retention-policies-copilot).
+출처: [What’s New in Microsoft Copilot | October 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528), [Microsoft Purview DLP for Microsoft 365 Copilot and Cowork](https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about), [Copilot 개인화·메모리 관리](https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory), [Copilot·AI 앱 상호작용 보존](https://learn.microsoft.com/en-us/purview/retention-policies-copilot).
 
 ### 2026년 11월 17일 Ignite 제공 상태 {/* #ignite-2026-cowork-status */}
 
@@ -339,7 +339,7 @@ Microsoft는 사용량 기반 과금을 Copilot Credits로 측정한 실제 사�
 
 지출 정책의 **Auto-apply new services** 옵션은 기본으로 켜져 있습니다. 따라서 새로 지원되는 Copilot 서비스와 에이전트가 기존 정책을 상속할 수 있습니다. 서비스를 추가하기 전에 별도 검토가 필요한 정책에서는 이 옵션을 끄고, 실제 서비스 목록, 사용자와 한도를 확인하세요. Cowork에 접근하려면 Cowork를 포함하는 지출 정책이 있어야 하며, 플러그인을 설치하거나 레지스트리 항목을 변경해도 접근 권한은 생기지 않습니다. 한도를 1 Credit으로 정해도 그 한도에 도달할 때까지는 접근이 허용됩니다. 접근을 막으려면 Cowork를 선택한 모든 정책에서 해당 사용자를 제외하세요. Anthropic 모델만 비활성화하면 허용된 다른 모델을 통한 접근은 그대로 남습니다. [Cowork 접근 통제](https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance)를 참고하세요.
 
-Microsoft 365 관리 센터는 Cowork와 Work IQ API 같은 지원 서비스를 관리합니다. 이제 Copilot Studio 환경과 에이전트도 이 대시보드에서 리소스 기반 지출 정책에 옵트인할 수 있습니다. 옵트인하지 않은 범위에는 Power Platform 통제가 계속 적용되며, 모든 Copilot 환경이 이 대시보드를 사용하지는 않습니다. Copilot Cost Management API는 통화 기준 요금이나 청구서가 아니라 Credits를 보고합니다. [현재 과금 범위와 정책 동작](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits)을 참고하세요.
+Microsoft 365 관리 센터는 Cowork와 Work IQ API 같은 지원 서비스를 관리합니다. 이제 Copilot Studio 환경과 에이전트도 이 대시보드에서 리소스 기반 지출 정책에 옵트인할 수 있습니다. 옵트인하지 않은 범위에는 Power Platform 통제가 계속 적용되며, 모든 Copilot 환경이 이 대시보드를 사용하지는 않습니다. Copilot Cost Management API는 통화 기준 요금이나 청구서가 아니라 Credits를 보고합니다. [현재 과금 범위와 정책 동작](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits)을 참고하세요.
 
 </ReadingSection>
 
@@ -597,8 +597,8 @@ Microsoft 365 관리 센터는 Cowork와 Work IQ API 같은 지원 서비스를 
 </ReadingSummary>
 
 - [Copilot Cowork is now generally available](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/16/copilot-cowork-is-now-generally-available/)
-- [The workflow is the product: Copilot Cowork plugins change what AI can do for businesses](https://techcommunity.microsoft.com/blog/microsoft365copilotblog/the-workflow-is-the-product-copilot-cowork-plugins-change-what-ai-can-do-for-bus/4531933) — Microsoft 365 Copilot Blog, 2026년 6월 30일. 과거 발표이며, 현재 통제는 링크된 Learn 안내에서 설명합니다.
-- [Understand usage-based billing and cost management for Copilot Credits](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits)
+- [The workflow is the product: Copilot Cowork plugins change what AI can do for businesses](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/the-workflow-is-the-product-copilot-cowork-plugins-change-what-ai-can-do-for-bus/4531933) — Microsoft 365 Copilot Blog, 2026년 6월 30일. 과거 발표이며, 현재 통제는 링크된 Learn 안내에서 설명합니다.
+- [Understand usage-based billing and cost management for Copilot Credits](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits)
 - [Power Platform Admin in Cowork (preview)](https://learn.microsoft.com/en-us/power-platform/admin/power-platform-admin-cowork)
 - [Agentic governance with Power Platform Admin in Cowork (preview)](https://learn.microsoft.com/en-us/power-platform/guidance/adoption/agentic-governance)
 - [Plugins at Microsoft Ignite 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/plugins-at-microsoft-ignite-2026/4569951)

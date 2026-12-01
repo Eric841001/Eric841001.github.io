@@ -588,7 +588,7 @@ MCP로 에이전트를 외부 도구와 리소스에 재사용 가능한 방식�
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
       <strong>컨트롤 플레인</strong>
-      <span>Entra ID, Purview, Defender, 분석과 Agent365 관리.</span>
+      <span>Entra ID, Purview, Defender, 분석과 Microsoft Agent 365 관리.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
@@ -757,7 +757,7 @@ Copilot Studio 에이전트는 여러 채널로 배포할 수 있습니다.
 - **실행 경로:** 티켓 생성이나 계정 재설정은 승인된 도구, 커넥터, API 또는 흐름을 호출합니다. 에이전트가 사용자를 식별해야 하면 최종 사용자 인증을 구성하세요. 이 제한이 필요한 경우 지원되는 커넥터에서 제작자가 자기 자격 증명을 넣지 못하도록 막으세요. 환경 또는 환경 그룹 설정은 기존 에이전트와 해당 Power Automate 도구에도 적용됩니다. 최종 사용자 자격 증명을 요구하면 활성 사용자가 없는 예약 실행이나 자율 백그라운드 실행이 실패할 수 있으니, 설정을 바꾸기 전에 이 경로를 시험하세요.
 - **통제 경로:** Power Platform 데이터 정책으로 채널, 커넥터와 HTTP 요청을 통제하고, Microsoft Purview 감사 로그로 Copilot Studio 활동을 기록하며, 에이전트가 요청을 끝낼 수 없을 때 상담원에게 넘기도록 구성합니다.
 
-Microsoft 참고 문서: [도구 사용자 인증](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-enduser-authentication), [자격 증명 제한](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-no-maker-authentication), [데이터 정책](https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-data-loss-prevention), [감사](https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-logging-copilot-studio), [상담원 연결](https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-hand-off)
+Microsoft 참고 문서: [도구 사용자 인증](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-enduser-authentication), [자격 증명 제한](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-no-maker-authentication), [데이터 정책](https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-data-loss-prevention), [감사](https://learn.microsoft.com/en-us/purview/audit-copilot), [상담원 연결](https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-hand-off)
 
 #### 한국어 요약
 
@@ -845,7 +845,7 @@ Microsoft 참고 문서: [도구 사용자 인증](https://learn.microsoft.com/e
 
 ### 환경과 에이전트의 크레딧 한도 설정 {/* #credit-limits */}
 
-먼저 해당 환경의 크레딧을 어느 관리 센터에서 관리하는지 확인하세요. Microsoft 365 관리 센터에서 리소스 기반 지출 정책을 적용한 리소스는 그 정책을 따릅니다. 아래 절차는 Power Platform 관리 센터에서 용량을 관리하는 환경에 적용됩니다. [Microsoft 365 지출 정책 적용 범위](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-manage-copilot-studio-costs)
+먼저 해당 환경의 크레딧을 어느 관리 센터에서 관리하는지 확인하세요. Microsoft 365 관리 센터에서 리소스 기반 지출 정책을 적용한 리소스는 그 정책을 따릅니다. 아래 절차는 Power Platform 관리 센터에서 용량을 관리하는 환경에 적용됩니다. [Microsoft 365 지출 정책 적용 범위](https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-manage-copilot-studio-costs)
 
 1. **환경에서 쓸 수 있는 크레딧을 정합니다.** Power Platform 관리 센터의 **라이선싱 → Copilot Studio → Copilot 크레딧 관리**에서 환경을 선택하고 선불 크레딧을 할당하세요. 배정한 수량까지만 사용하려면 테넌트의 미할당 용량 사용과 종량제 청구를 모두 해제하세요. 사용 가능한 크레딧이 떨어지면 크레딧이 필요한 기능이 중단될 수 있습니다.
 2. **에이전트 하나의 월 사용량을 제한합니다.** **에이전트 관리 → 대상 에이전트 → 한도 설정**에서 월 한도와 알림 기준을 입력하세요. 한도에 도달했을 때 에이전트를 끄려면 사용 중지 옵션도 켜세요. 중지가 반영되기까지 시간이 걸릴 수 있으므로 알림은 한도에 닿기 전에 받도록 설정하세요.

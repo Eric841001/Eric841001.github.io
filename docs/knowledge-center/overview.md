@@ -225,7 +225,7 @@ Copilot 영역은 기술 배포뿐 아니라 도입·정착, 변경 관리, 운�
 ## 참고 자료 {/* #references */}
 
 - [Microsoft 365 서비스 설명](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-service-descriptions-technet-library)
-- [Microsoft Intune 기본 사항](https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/what-is-intune)
+- [Microsoft Intune 기본 사항](https://learn.microsoft.com/en-us/intune/fundamentals/what-is-intune)
 
 ## 검색 키워드 {/* #search-keywords */}
 

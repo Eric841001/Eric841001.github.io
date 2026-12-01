@@ -67,7 +67,7 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 Microsoft 365 Copilot 도입을 라이선스 할당부터 시작하지 마세요.
 
-이 평가는 ID, 보안, 데이터 거버넌스, SharePoint 권한, 정보 아키텍처, 사용자 정착, 운영 지원 전반의 준비를 권장합니다. 이 권장 사항은 [제품 사전 요구 사항](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements)과 별개입니다. 제품 사전 요구 사항은 적격 라이선스, Entra ID 계정, 지원되는 앱, 네트워크 접근입니다. 사서함 데이터를 근거로 쓰는 기능에는 Exchange Online 사서함도 필요합니다.
+이 평가는 ID, 보안, 데이터 거버넌스, SharePoint 권한, 정보 아키텍처, 사용자 정착, 운영 지원 전반의 준비를 권장합니다. 이 권장 사항은 [제품 사전 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)과 별개입니다. 제품 사전 요구 사항은 적격 라이선스, Entra ID 계정, 지원되는 앱, 네트워크 접근입니다. 사서함 데이터를 근거로 쓰는 기능에는 Exchange Online 사서함도 필요합니다.
 
 이 프레임워크는 Copilot 파일럿이나 전사 배포 전에 조직의 준비 상태를 평가하는 표준 평가 모델을 제공합니다.
 
@@ -495,7 +495,7 @@ Copilot 배포 전에 경영진은 다음을 확정해야 합니다.
 
 ## 참고 자료 {/* #references */}
 
-- [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
+- [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - [Microsoft Copilot release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 - Microsoft 365 Copilot 문서
 - Microsoft Purview 문서

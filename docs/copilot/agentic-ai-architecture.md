@@ -21,7 +21,7 @@ toc_max_heading_level: 2
 
 에이전트형 AI는 프롬프트 기반 지원에서 목표를 이해하고, 맥락을 파악하고, 작업을 실행할 수 있는 AI 시스템으로 옮겨 가는 변화입니다.
 
-Microsoft 생태계에서는 Microsoft 365 Copilot, Copilot Studio, Agent Builder, Microsoft Foundry, Microsoft 365 Agents SDK, Power Platform, Microsoft Graph, Work IQ, Microsoft Purview, Microsoft Defender, Agent365로 에이전트형 AI를 구현합니다.
+Microsoft 생태계에서는 Microsoft Copilot(이전 이름 Microsoft 365 Copilot), Copilot Studio, Agent Builder, Microsoft Foundry, Microsoft 365 Agents SDK, Power Platform, Microsoft Graph, Work IQ, Microsoft Purview, Microsoft Defender, Microsoft Agent 365로 에이전트형 AI를 구현합니다.
 
 에이전트 수를 늘리기 전에 관리형 기업 에이전트 플랫폼을 갖춥니다. 이 플랫폼은 업무를 안전하게 자동화하고, 의사결정을 지원하고, 비즈니스 프로세스를 조율하고, 피드백과 분석 결과로 담당자가 검토한 변경을 이끌 수 있어야 합니다.
 
@@ -243,7 +243,7 @@ Microsoft 생태계에서는 Microsoft 365 Copilot, Copilot Studio, Agent Builde
 | Orchestration Layer | 추론, 라우팅, 도구 호출, 워크플로 실행 | Copilot Studio, Power Automate, Logic Apps |
 | Knowledge Layer | 기업 데이터 기반 근거와 맥락 | Microsoft Graph, SharePoint, Dataverse, Fabric, 외부 데이터 |
 | Tool Layer | 업무 작업과 시스템 통합 | 커넥터, API, MCP 서버 |
-| Control Plane | 보안, 규정 준수, 거버넌스 | Entra ID, Purview, Defender, DLP, Audit, Agent365 |
+| Control Plane | 보안, 규정 준수, 거버넌스 | Entra ID, Purview, Defender, DLP, Audit, Microsoft Agent 365 |
 | Analytics Layer | 측정과 최적화 | Copilot Analytics, Power BI, 운영 보고 |
 
 ---
@@ -403,7 +403,7 @@ Microsoft 생태계에서는 Microsoft 365 Copilot, Copilot Studio, Agent Builde
 
 ### Agent Builder 배포와 업데이트 {/* #agent-builder-distribution */}
 
-> **Agent Builder 배포:** 관리자가 Agent Builder 제출 내용을 검토하고, 승인한 에이전트를 **Built by your org**에 게시합니다. 관리자의 사용 가능 범위 설정에 따라 Agent Store 버전을 찾고 추가할 수 있는 사용자가 정해집니다. **Update**를 선택하면 직접 공유한 버전은 즉시 바뀌지만, Agent Store 버전은 다시 제출하고 관리자가 승인한 뒤에만 바뀝니다. 대상 사용자는 기반 지식 원본에 대한 액세스 권한도 있어야 합니다. [제출과 업데이트 안내](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-submit-to-org-catalog)를 참고하세요.
+> **Agent Builder 배포:** 관리자가 Agent Builder 제출 내용을 검토하고, 승인한 에이전트를 **Built by your org**에 게시합니다. 관리자의 사용 가능 범위 설정에 따라 Agent Store 버전을 찾고 추가할 수 있는 사용자가 정해집니다. **Update**를 선택하면 직접 공유한 버전은 즉시 바뀌지만, Agent Store 버전은 다시 제출하고 관리자가 승인한 뒤에만 바뀝니다. 대상 사용자는 기반 지식 원본에 대한 액세스 권한도 있어야 합니다. [제출과 업데이트 안내](https://learn.microsoft.com/en-us/plugins/agent-builder-submit-to-org-catalog)를 참고하세요.
 >
 > **한국어 요약:** 직접 공유한 버전과 조직 Agent Store 게시본은 따로 관리됩니다. **Update**를 누르면 공유받은 사용자에게는 변경 내용이 바로 적용됩니다. 조직 게시본에 반영하려면 다시 제출하고 관리자 승인을 받아야 하며, 승인 전에는 기존 게시본이 유지됩니다. 게시 대상은 관리자의 사용 가능 범위 설정을 따릅니다. 게시 승인과 자료 접근 권한은 별개이므로, 사용할 계정으로 지식 원본을 열 수 있는지도 확인하세요.
 

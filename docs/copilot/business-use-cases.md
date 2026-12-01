@@ -440,7 +440,7 @@ Microsoft 365 Copilot은 구체적인 업무, 기준 작업량, 검토를 거친
 
 ## 참고 자료 {/* #references */}
 
-- [Microsoft Copilot 도입과 온보딩](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
+- [Microsoft Copilot 도입과 온보딩](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - [Microsoft Copilot 릴리스 정보](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 - Microsoft Work Trend Index
 

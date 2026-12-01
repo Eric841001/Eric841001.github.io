@@ -114,7 +114,7 @@ Atomic Red Team은 ATT&CK에 매핑된 테스트로 공격자 행위를 실제�
 
 ATT&CK v19에서는 기존 Defense Evasion 전술이 Stealth와 Defense Impairment로 나뉘었습니다. 오래된 Atomic 테스트는 T1562 시절의 ID를 그대로 쓰고 있을 수 있으므로, T1562를 현재의 상위 기법으로 다루지 말고 테스트 라이브러리 리비전을 기록한 뒤 각 테스트를 현재 기법에 정확히 매핑하세요. [공식 ATT&CK 업데이트](https://attack.mitre.org/resources/updates/updates-april-2026/)를 참고하세요. 위 표의 항목은 기법 이름이며, 더 넓은 범위의 ATT&CK 전술(tactic)이 아닙니다. 정확한 하위 기법과 예상 행위는 [MITRE ATT&CK 엔터프라이즈 기법 목록](https://attack.mitre.org/techniques/enterprise/)에서 고르세요.
 
-현재 ATT&CK 버전 계열은 **v20**이며, 2026년 10월 13일 공개됐습니다. [현재 변경 기록](https://attack.mitre.org/resources/updates/)에는 v20.1 수정 내역도 있습니다. 위의 v19 설명은 기법 분류가 바뀐 이력입니다. 새 시험 계획에는 현재 기법·하위 기법 ID와 사용한 Atomic 테스트의 커밋을 함께 기록하세요.
+현재 ATT&CK 버전은 2026년 10월 13일 공개된 **v20.1**입니다([ATT&CK 버전 기록](https://attack.mitre.org/resources/versions/)). 위의 v19 설명은 기법 분류가 바뀐 이력입니다. 새 시험 계획에는 현재 기법·하위 기법 ID와 사용한 Atomic 테스트의 커밋을 함께 기록하세요.
 
 ## 권장 시험 절차 {/* #recommended-testing-process */}
 

@@ -56,7 +56,7 @@ toc_max_heading_level: 2
 
 ## 핵심 요약 {/* #executive-summary */}
 
-이 가이드는 Microsoft 365 Copilot의 ID, 데이터 접근과 운영 책임을 다룹니다.
+이 가이드는 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)의 ID, 데이터 접근과 운영 책임을 다룹니다.
 
 Copilot을 성공적으로 도입하려면 ID, 권한, 정보 아키텍처, 관리 체계, 규정 준수와 변화 관리를 묶은 안전한 아키텍처가 필요합니다.
 
@@ -68,7 +68,7 @@ Copilot을 도입할 때는 사용자가 어떤 Microsoft 365 자료에 접근�
 
 그다음 사용자 교육, 에이전트 승인 절차, 비용과 운영 담당자를 정합니다.
 
-업무 자료를 참조하는 범위는 Copilot 라이선스와 설정에 따라 다릅니다. Copilot 채팅에서 **Work IQ를 끄면 Microsoft Graph와 Work IQ를 통한 업무 자료 참조도 꺼집니다**. 첨부한 파일이나 앱에서 열어 둔 자료를 사용하는 방식은 별도로 구분해야 합니다. [Copilot의 라이선스별 기능과 Work IQ 설정](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-overview)을 확인하세요.
+업무 자료를 참조하는 범위는 Copilot 라이선스와 설정에 따라 다릅니다. Copilot 채팅에서 **Work IQ를 끄면 Microsoft Graph와 Work IQ를 통한 업무 자료 참조도 꺼집니다**. 첨부한 파일이나 앱에서 열어 둔 자료를 사용하는 방식은 별도로 구분해야 합니다. [Copilot의 라이선스별 기능과 Work IQ 설정](https://learn.microsoft.com/en-us/copilot/plan/copilot-overview)을 확인하세요.
 
 ## 업무 시나리오 {/* #business-scenario */}
 
@@ -175,7 +175,7 @@ Copilot을 도입할 때는 사용자가 어떤 Microsoft 365 자료에 접근�
 
 ## 참고 자료 {/* #references */}
 
-- [Microsoft Copilot 도입과 온보딩](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
+- [Microsoft Copilot 도입과 온보딩](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - [Copilot Studio 최신 업데이트](https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new)
 - [Copilot 개요](../copilot/overview)
 - [Copilot 거버넌스](../copilot/governance)

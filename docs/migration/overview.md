@@ -138,7 +138,7 @@ Exchange Online, Google Workspace, 파일 서버와 테넌트 간 이전 자료�
 
 ## 참고 자료 {/* #references */}
 
-- [Microsoft 365 tenant-to-tenant migrations](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-tenant-to-tenant-migrations)
+- [Microsoft 365 tenant-to-tenant migrations](https://learn.microsoft.com/en-us/microsoft-365/migration/microsoft-365-tenant-to-tenant-migrations)
 - [SharePoint Migration Tool](https://learn.microsoft.com/en-us/sharepointmigration/introducing-the-sharepoint-migration-tool)
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

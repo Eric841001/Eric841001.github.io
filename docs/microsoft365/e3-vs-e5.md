@@ -27,11 +27,11 @@ E7에는 **Microsoft 365 E5 + Microsoft 365 Copilot + Microsoft Entra Suite + Mi
 
 ## 최신 라이선스 확인
 
-Microsoft의 현재 문서에서는 **Microsoft 365 Copilot을 Microsoft Copilot**, **Microsoft 365 Copilot Chat을 Microsoft Copilot Chat**으로 안내합니다. 기존 명칭은 과거 자료와의 연결을 위해 함께 사용합니다. 앱의 기본 접속 주소도 `copilot.cloud.microsoft`로 변경되므로 네트워크 허용 목록을 확인하세요. [현재 제품명과 접속 요구사항](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements)을 참고합니다.
+Microsoft의 현재 문서에서는 **Microsoft 365 Copilot을 Microsoft Copilot**, **Microsoft 365 Copilot Chat을 Microsoft Copilot Chat**으로 안내합니다. 기존 명칭은 과거 자료와의 연결을 위해 함께 사용합니다. 앱의 기본 접속 주소도 `copilot.cloud.microsoft`로 변경되므로 네트워크 허용 목록을 확인하세요. [현재 제품명과 접속 요구사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)을 참고합니다.
 
 비교 대상은 **Microsoft 365 기업용 플랜**입니다. Office 365 E3·E5와 구분하고, Teams 포함 여부와 이용 지역·계약 조건을 확인하세요.
 
-기능 포함 여부는 [Microsoft의 E3·E5·E7 비교](https://learn.microsoft.com/en-us/microsoft-365/copilot/compare-copilot-e3-e5-e7), E7의 구성은 [E7 제품 안내](https://www.microsoft.com/en-us/microsoft-365/enterprise/e7)를 기준으로 정리했습니다. 라이선스를 구매한 뒤에도 사용자 할당과 정책 설정이 필요합니다.
+기능 포함 여부는 [Microsoft의 E3·E5·E7 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7), E7의 구성은 [E7 제품 안내](https://www.microsoft.com/en-us/microsoft-365/enterprise/e7)를 기준으로 정리했습니다. 라이선스를 구매한 뒤에도 사용자 할당과 정책 설정이 필요합니다.
 
 <span id="architecture" />
 <span id="business-scenario" />
@@ -137,7 +137,7 @@ E3에 특정 보안 기능만 추가하는 대안도 함께 비교합니다. 이
 
 총비용은 **기본 구독 + 필요한 추가 구독 + 사용량 요금 + 구축·운영 비용**으로 계산합니다. E7 견적은 E5·Copilot·Entra Suite·Agent 365를 필요한 사용자에게 각각 구성한 견적과 비교하세요. 사용하지 않을 기능까지 비용 절감으로 계산하지 않습니다.
 
-**E7에 Copilot이 포함돼도 모든 AI 작업이 무제한으로 제공되는 것은 아닙니다.** Cowork·Code 등 Copilot Credits를 사용하는 서비스는 사용량과 지출 한도를 확인해야 합니다. 서비스마다 지원하는 사전 구매·종량제·용량 요금 조합이 다르므로 [Copilot Credits 과금 안내](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits)를 확인하세요.
+**E7에 Copilot이 포함돼도 모든 AI 작업이 무제한으로 제공되는 것은 아닙니다.** Cowork·Code 등 Copilot Credits를 사용하는 서비스는 사용량과 지출 한도를 확인해야 합니다. 서비스마다 지원하는 사전 구매·종량제·용량 요금 조합이 다르므로 [Copilot Credits 과금 안내](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits)를 확인하세요.
 
 ## 계약·운영에서 놓치기 쉬운 항목 {/* #risk-considerations */}
 
@@ -189,14 +189,14 @@ E5·Copilot·Entra Suite·Agent 365를 함께 사용할 대상과 운영 계획�
 
 ## 공식 자료 {/* #references */}
 
-- [Microsoft의 E3·E5·E7 기능 비교](https://learn.microsoft.com/en-us/microsoft-365/copilot/compare-copilot-e3-e5-e7)
+- [Microsoft의 E3·E5·E7 기능 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)
 - [Microsoft 365 E3](https://www.microsoft.com/en-us/microsoft-365/enterprise/e3)
 - [Microsoft 365 E5](https://www.microsoft.com/en-us/microsoft-365/enterprise/e5)
 - [Microsoft 365 E7](https://www.microsoft.com/en-us/microsoft-365/enterprise/e7)
 - [Microsoft Entra 라이선스](https://learn.microsoft.com/en-us/entra/fundamentals/licensing)
 - [서비스 플랜 식별자](https://learn.microsoft.com/en-us/entra/identity/users/licensing-service-plan-reference)
 - [Microsoft Product Terms](https://www.microsoft.com/licensing/terms/)
-- [Copilot Credits 과금](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits)
+- [Copilot Credits 과금](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits)
 
 ## 검색 키워드
 

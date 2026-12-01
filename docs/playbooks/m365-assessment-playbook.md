@@ -299,7 +299,7 @@ Copilot 준비
 
 비즈니스, 보안, 컴플라이언스, IT 운영, 플랫폼, 재무·구매 중에서 책임자 한 명을 지정하세요. 해당되는 경우 ID, 엔드포인트, 데이터 분류, 네트워크, 마이그레이션, 운영 모델 의존성을 기록하세요. 라이선스 영향은 현재 서비스 설명과 고객 계약으로 검증해야 합니다. 제품 이름이나 Secure Score만 보고 사용 권한을 추정하지 마세요.
 
-공식 출처: [Microsoft 보안 도입 모델](https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-model), [Secure Score 권장 조치](https://learn.microsoft.com/en-us/defender-xdr/microsoft-secure-score-improvement-actions), [클라우드 마이그레이션 처리 전략](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/plan/select-cloud-migration-strategy), [마이그레이션 소유자와 의존성](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migrate/plan-migration), [Microsoft 365 요금제 옵션](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-plan-options).
+공식 출처: [Microsoft 보안 도입 모델](https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-model), [Secure Score 권장 조치](https://learn.microsoft.com/en-us/defender-xdr/microsoft-secure-score-improvement-actions), [클라우드 마이그레이션 처리 전략](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migration/rationalization-strategies), [마이그레이션 소유자와 의존성](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migration/readiness-discovery-inventory), [Microsoft 365 요금제 옵션](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-plan-options).
 
 ### 한국어 요약
 

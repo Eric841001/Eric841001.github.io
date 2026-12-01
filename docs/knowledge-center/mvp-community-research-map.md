@@ -92,7 +92,7 @@ Microsoft MVP와 커뮤니티 전문가의 공개 블로그·기술 자료를 �
 - [Joanne C Klein](https://joannecklein.com/) - Microsoft 365 규정 준수, 정보 거버넌스, 레코드 관리와 Purview 중심 가이드.
 - [Daniel Chronlund Tech Blog](https://danielchronlund.com/) - 작성자가 직접 운영하는 기술 블로그입니다. 적용하기 전에 글마다 현재 Microsoft 문서와 대조하세요.
 - [Microsoft Zero Trust Guidance Center](https://learn.microsoft.com/en-us/security/zero-trust/) - Zero Trust 아키텍처, 핵심 영역, 시나리오와 평가 자료를 담은 공식 문서.
-- [Microsoft 365 Copilot data, privacy and security](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy) - Copilot 데이터 범위, Microsoft Graph, 권한, 보안과 규정 준수 동작에 관한 공식 문서.
+- [Microsoft 365 Copilot data, privacy and security](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy) - Copilot 데이터 범위, Microsoft Graph, 권한, 보안과 규정 준수 동작에 관한 공식 문서.
 - [Microsoft Purview documentation](https://learn.microsoft.com/en-us/purview/) - Purview 규정 준수와 데이터 거버넌스 공식 문서.
 
 ## 콘텐츠 품질 개선 백로그 {/* #content-quality-backlog */}

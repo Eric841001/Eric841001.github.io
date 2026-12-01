@@ -166,26 +166,26 @@ Work IQ가 추가된 새 에이전트는 기본적으로 사용 가능한 모든
 
 </ReadingSummary>
 
-10월 21일 공개 미리 보기로 발표된 고객 응대용 Harness는 [11월 18일 공식 발표](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/)에서 **일반 공급(GA)**으로 안내됐습니다. 음성·채팅과 상담원 연결을 지원하지만, 채널별 인증·라이선스 조건은 따로 확인해야 합니다. [현재 제공 상태, 비용과 파일럿 검증](./customer-conversation-harness.md)을 확인하세요.
+10월 21일 공개 미리 보기로 발표된 고객 응대용 Harness는 [11월 18일 공식 발표](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/)에서 <strong>일반 공급(GA)</strong>으로 안내됐습니다. 음성·채팅과 상담원 연결을 지원하지만, 채널별 인증·라이선스 조건은 따로 확인해야 합니다. [현재 제공 상태, 비용과 파일럿 검증](./customer-conversation-harness.md)을 확인하세요.
 
 </ReadingSection>
 
 <ReadingSection>
 <ReadingSummary>
 
-## GitHub Copilot Harness — 2026년 8월 GA {/* #github-copilot-harness--august-2026-ga */}
+## Microsoft Copilot harness(이전 GitHub Copilot harness) — 2026년 8월 GA {/* #github-copilot-harness--august-2026-ga */}
 
 </ReadingSummary>
 
 이전 GitHub Copilot harness의 이름이 **Microsoft Copilot harness**로 바뀌었습니다. Microsoft는 이 이름 변경을 [공식 발표](https://techcommunity.microsoft.com/blog/copilot-studio-blog/more-powerful-agents-and-workflows-for-autonomous-business-processes-introducing/4542969)에 추가했습니다.
 
-Microsoft는 2026년 8월 3일 복잡한 다단계 업무 프로세스용 Microsoft Copilot harness를 일반 공급(GA)으로 발표했습니다. Copilot Chat과 Standard는 별도로 지원되는 선택지로 계속 제공됩니다.
+Microsoft는 2026년 8월 3일 복잡한 다단계 업무 프로세스용 Microsoft Copilot harness를 일반 공급(GA)으로 발표했습니다. 2026년 11월 기준 [harness 개요](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview)에 따르면 Copilot Studio에서 선택할 수 있는 harness는 Microsoft Copilot, Customer Conversation(미리 보기로 시작해 11월 GA 발표), Standard 세 가지입니다.
 
 | Harness | 계획 시 중점 |
 |---|---|
-| Copilot Chat | Microsoft 365 컨텍스트와 사용자 권한 |
+| Microsoft Copilot | 계획, 스킬, 도구, 워크플로, 연결된 에이전트 |
+| Customer Conversation | 음성·채팅 고객 응대와 상담원 연결 |
 | Standard | 토픽 기반 대화 프로세스 |
-| GitHub Copilot | 계획, 스킬, 도구, 워크플로, 연결된 에이전트 |
 
 워크플로 디자이너는 시각적 캔버스와 평가 기능을 제공합니다. 자연어 워크플로 작성은 출시 예정으로 발표되었으므로, 고객에게 약속하기 전에 현재 테넌트에서 사용할 수 있는지 확인하세요. Microsoft Copilot harness 사용량은 Microsoft 365 Copilot 라이선스 여부와 관계없이 사용량 기반으로 과금되며, 관련 제작자 활동도 포함됩니다.
 
@@ -402,7 +402,7 @@ Microsoft 365 관리 센터에서 환경·에이전트용 지출 정책을 만�
 - 리소스 정책이 사용자 정책보다 우선합니다. 같은 유형이 겹치면 해당 에이전트·사용자의 한도가 더 높은 정책이 적용되며, 한도를 합산하지 않습니다.
 - 환경을 정책에서 제외하거나 정책을 삭제하면 기존 Power Platform 설정이 다시 적용됩니다. 관리 역할은 자동으로 이전되지 않으므로 별도로 확인하세요.
 
-출처: [Copilot Studio 비용 관리 전환과 적용 제한](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-manage-copilot-studio-costs).
+출처: [Copilot Studio 비용 관리 전환과 적용 제한](https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-manage-copilot-studio-costs).
 
 ### 제작자 추정값과 관리자 확정값을 연결하세요 {/* #studio-cost-management-cycle */}
 

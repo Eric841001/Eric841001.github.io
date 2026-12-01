@@ -226,4 +226,4 @@ toc_max_heading_level: 2
 - [테넌트 간 마이그레이션](../migration/tenant-to-tenant)
 - [글로벌 테넌트 통합](../migration/global-tenant-consolidation-framework)
 - [기업 그룹 거버넌스 사례](./case-study-enterprise-group-governance)
-- [문의·자료 요청(Contact and Asset Request)](../contact)
+- [문의·자료 요청](../contact)

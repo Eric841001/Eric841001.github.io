@@ -932,7 +932,7 @@ VOC는 도입을 개선하는 핵심 동력으로 다뤄야 합니다.
 
 </ReadingSummary>
 
-- [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
+- [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - [Microsoft Copilot release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 </ReadingSection>

@@ -59,7 +59,7 @@ Intune에 기기가 준수 상태로 표시돼도 앱 보호 정책이 파일 �
 
 **Device Threat Level**은 구성한 모바일 위협 방어(MTD) 서비스가 제공합니다. **Machine risk score**는 Microsoft Defender for Endpoint가 제공합니다. 두 설정은 서로 다르므로 같은 신호로 취급하지 말고, 의도한 설계 없이 둘 다 요구하지 마세요. Microsoft의 [iOS/iPadOS 구성 예시](https://learn.microsoft.com/en-us/intune/device-security/security-configurations/ios-ipados-compliance)는 MTD 의존성을 명시합니다.
 
-어느 신호든 요구하기 전에 제품 구독, Intune 커넥터 구성, 플랫폼 지원, 보안 앱 배포·온보딩, 정책 할당과 위험 보고가 처음부터 끝까지 동작하는지 확인하세요. 파일럿 기기에서 위험 수준 변경, 그에 따른 준수 상태, Conditional Access 결정과 복구 과정을 검증합니다. [MTD 연동](https://learn.microsoft.com/en-us/intune/intune-service/protect/mobile-threat-defense)과 [Defender–Intune 연동](https://learn.microsoft.com/en-us/intune/intune-service/protect/microsoft-defender-with-intune)을 참고하세요.
+어느 신호든 요구하기 전에 제품 구독, Intune 커넥터 구성, 플랫폼 지원, 보안 앱 배포·온보딩, 정책 할당과 위험 보고가 처음부터 끝까지 동작하는지 확인하세요. 파일럿 기기에서 위험 수준 변경, 그에 따른 준수 상태, Conditional Access 결정과 복구 과정을 검증합니다. [MTD 연동](https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/overview)과 [Defender–Intune 연동](https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/overview)을 참고하세요.
 
 위협 서비스를 연동하지 않았다면 해당 서비스에 의존하는 준수 설정은 **Not configured**로 두고, 승인된 암호·OS·탈옥 통제를 사용하세요. 이 경우 위협 신호를 평가하지 않는다는 뜻이며, 기기의 위험이 낮다는 근거가 아닙니다. 전사 적용 전에 적용 범위의 공백을 기록하고 조직의 보안 결정을 받으세요.
 

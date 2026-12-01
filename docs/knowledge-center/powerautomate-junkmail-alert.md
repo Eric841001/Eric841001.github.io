@@ -141,9 +141,9 @@ sidebar_label: "정크 메일 알림"
 
 ### 연결과 첨부파일 설정 {/* #connection-and-attachment-settings */}
 
-공유 메일함에는 **When a new email arrives in a shared mailbox (V2)**를 사용하고, 연결 계정의 메일함 접근 권한을 확인하세요. 사용자 간 메일함 공유의 경우 커넥터에는 전체 메일함 접근 권한이 필요하며, 메일 보내기 권한만으로는 부족합니다.
+공유 메일함에는 <strong>When a new email arrives in a shared mailbox (V2)</strong>를 사용하고, 연결 계정의 메일함 접근 권한을 확인하세요. 사용자 간 메일함 공유의 경우 커넥터에는 전체 메일함 접근 권한이 필요하며, 메일 보내기 권한만으로는 부족합니다.
 
-메타데이터만 알리는 경우 **Include Attachments**를 **No**로 설정하세요. 트리거에서 모든 첨부파일을 내려받으면 메시지가 한꺼번에 많이 도착할 때 시간 초과가 발생할 수 있습니다. 별도로 승인된 절차에서 첨부파일이 필요하면, 메시지를 필터링한 뒤 **Get Attachment (V2)**로 가져오세요. 커넥터는 연결당 **60초에 API 호출 300회**로 제한되며, 메일함 측 Exchange 제한은 별도로 적용됩니다. 이 값은 커넥터 제한일 뿐, 모든 메시지가 알림을 만든다는 보장이 아닙니다. [Outlook 커넥터 제한과 첨부파일 처리](https://learn.microsoft.com/en-us/connectors/office365/#known-issues-and-limitations-with-triggers)를 참고하세요.
+메타데이터만 알리는 경우 **Include Attachments**를 **No**로 설정하세요. 트리거에서 모든 첨부파일을 내려받으면 메시지가 한꺼번에 많이 도착할 때 시간 초과가 발생할 수 있습니다. 별도로 승인된 절차에서 첨부파일이 필요하면, 메시지를 필터링한 뒤 <strong>Get Attachment (V2)</strong>로 가져오세요. 커넥터는 연결당 **60초에 API 호출 300회**로 제한되며, 메일함 측 Exchange 제한은 별도로 적용됩니다. 이 값은 커넥터 제한일 뿐, 모든 메시지가 알림을 만든다는 보장이 아닙니다. [Outlook 커넥터 제한과 첨부파일 처리](https://learn.microsoft.com/en-us/connectors/office365/#known-issues-and-limitations-with-triggers)를 참고하세요.
 
 ### 시험 메일은 도착했는데 알림이 없을 때
 

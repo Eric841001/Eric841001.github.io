@@ -341,5 +341,5 @@ Agent Factory를 설계할 때 Copilot Studio와 Microsoft 365 에이전트 기�
 - [Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio)
 - [What's new in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new)
 - [Microsoft 365 Agents SDK](https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/)
-- [Microsoft 365 Copilot extensibility overview](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/)
-- [문의·자료 요청(Contact and Asset Request)](/knowledge/contact)
+- [Microsoft 365 Copilot extensibility overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/)
+- [문의·자료 요청](/knowledge/contact)

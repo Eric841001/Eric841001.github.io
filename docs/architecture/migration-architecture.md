@@ -191,7 +191,7 @@ ID, 메일 흐름, 협업, 권한, 보안, 사용자 안내, 서비스 데스크
 
 ## 참고 자료 {/* #references */}
 
-- [Microsoft 365 테넌트 간 마이그레이션](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-tenant-to-tenant-migrations)
+- [Microsoft 365 테넌트 간 마이그레이션](https://learn.microsoft.com/en-us/microsoft-365/migration/microsoft-365-tenant-to-tenant-migrations)
 - [테넌트 간 동기화(Cross-tenant synchronization)](https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview)
 - [Microsoft 365 참조 아키텍처](./m365-reference-architecture)
 - [보안 참조 아키텍처](./security-reference-architecture)

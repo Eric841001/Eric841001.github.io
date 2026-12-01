@@ -108,7 +108,7 @@ ID, 보안, 거버넌스, 정보 구조, 규정 준수, 운영, 변화 관리를
 
 ### Microsoft 365 Copilot 워크로드 사전 요구 사항 {/* #microsoft-365-copilot-workload-prerequisites */}
 
-요구 사항은 선택한 기능에 따라 다릅니다. [현재 Copilot 요구 사항](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements)에서 라이선스가 필요한 기능, 자격을 갖춘 사용자가 쓸 수 있는 Copilot Chat, 앱별 의존 관계를 구분하세요.
+요구 사항은 선택한 기능에 따라 다릅니다. [현재 Copilot 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)에서 라이선스가 필요한 기능, 자격을 갖춘 사용자가 쓸 수 있는 Copilot Chat, 앱별 의존 관계를 구분하세요.
 
 | 사전 요구 사항 | 배포 검증 |
 | --- | --- |
@@ -424,10 +424,10 @@ Copilot 라이선스가 할당됐다는 사실만으로 배포 준비가 끝난 
 
 ## 참고 자료 {/* #references */}
 
-- [조직에 Microsoft 365 Copilot을 배포하기 위한 최소 요구 사항](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-minimum-requirements)
-- [Microsoft 365 Copilot을 위한 Microsoft 365 앱 및 네트워크 요구 사항](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-requirements)
+- [조직에 Microsoft 365 Copilot을 배포하기 위한 최소 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)
+- [Microsoft 365 Copilot을 위한 Microsoft 365 앱 및 네트워크 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)
 - [Copilot 및 AI 앱의 보존 이해하기](https://learn.microsoft.com/en-us/purview/retention-policies-copilot)
-- [Microsoft 365 Copilot 도입 자료](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
+- [Microsoft 365 Copilot 도입 자료](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 
 위 문제 해결 방식은 익명화한 현장 조사 결과를 일반화한 것입니다. 지원되는 요구 사항과 보존 동작은 Microsoft Learn을 기준으로 삼고, 패킷 수준의 해석은 해당 사례에 한정된 기술 관찰로 보세요.
 

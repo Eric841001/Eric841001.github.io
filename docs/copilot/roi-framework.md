@@ -183,7 +183,7 @@ Copilot의 가치를 측정하기 전에 현재 기준값을 먼저 정합니다
 
 ## 참고 자료 {/* #references */}
 
-- [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
+- [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources)
 - [Microsoft Copilot release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 - Microsoft 365 Copilot 도입 가이드
 - Microsoft Viva와 사용 정착 측정 방법

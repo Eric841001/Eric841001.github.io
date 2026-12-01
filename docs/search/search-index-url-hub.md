@@ -145,7 +145,7 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
   </a>
   <a href="/knowledge/about">
     <small>프로필</small>
-    <strong>강영선 소개</strong>
+    <strong>Youngsun Kang 소개</strong>
     <span>전문 경력과 Microsoft Enterprise Knowledge Center의 운영 방향.</span>
   </a>
 </div>

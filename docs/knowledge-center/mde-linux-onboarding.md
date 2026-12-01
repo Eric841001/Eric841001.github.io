@@ -245,7 +245,7 @@ Linux 서버에 Defender for Endpoint를 설치하고 조직에 등록하는 절
 
 ## 관련 문서 {/* #related-documents */}
 
-- [Defender for Endpoint 운영](./mde-windows-offboarding)
+- [Windows 오프보딩 가이드](./mde-windows-offboarding)
 - [Atomic Red Team으로 Microsoft Defender 검증](./mde-atomic-red-team)
 - [Defender for Endpoint](../security/defender-for-endpoint)
 - [보안 현대화 프로그램](../projects/security-modernization-program)

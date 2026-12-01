@@ -131,7 +131,7 @@ Azure Landing Zone은 업무 시스템을 Azure로 옮기기 전에 마련하는
   ]}
 />
 
-새로 네트워크 로깅을 구성할 때는 **가상 네트워크 흐름 로그(virtual network flow logs)**를 사용하세요. NSG 흐름 로그는 더 이상 새로 만들 수 없고 **2027년 9월 30일**에 종료됩니다. 기존 NSG 로깅 구성을 그대로 복제하지 말고 기존 로그와 Traffic Analytics의 이전을 계획하세요. [종료 및 이전 안내](https://learn.microsoft.com/en-us/azure/network-watcher/nsg-flow-logs-overview)를 참고하세요.
+새로 네트워크 로깅을 구성할 때는 <strong>가상 네트워크 흐름 로그(virtual network flow logs)</strong>를 사용하세요. NSG 흐름 로그는 더 이상 새로 만들 수 없고 **2027년 9월 30일**에 종료됩니다. 기존 NSG 로깅 구성을 그대로 복제하지 말고 기존 로그와 Traffic Analytics의 이전을 계획하세요. [종료 및 이전 안내](https://learn.microsoft.com/en-us/azure/network-watcher/nsg-flow-logs-overview)를 참고하세요.
 
 ## 결정 점검표 {/* #decision-checklist */}
 

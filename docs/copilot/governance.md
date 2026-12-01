@@ -113,7 +113,7 @@ Copilot 사용자의 자료 접근 권한, 데이터 보호 정책과 에이전�
 - [Copilot 도입 프로그램](./adoption-program)
 - [Copilot Studio 2026 플랫폼 업데이트](./copilot-studio-2026-platform-update)
 - [Agent Factory 운영 모델](./agent-factory-operating-model)
-- [문의·자료 요청(Contact and Asset Request)](../contact)
+- [문의·자료 요청](../contact)
 
 ## MVP 커뮤니티 기반 설계 메모
 
@@ -147,7 +147,7 @@ Copilot을 도입하기 전에 자료 접근 권한과 운영 절차를 정합�
 ## 커뮤니티 및 공식 참고 자료
 
 - [Microsoft 365 for IT Pros](https://office365itpros.com/)
-- [Microsoft 365 Copilot의 데이터, 개인정보, 보안](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy)
+- [Microsoft 365 Copilot의 데이터, 개인정보, 보안](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy)
 - [MVP·커뮤니티 리서치 지도](../knowledge-center/mvp-community-research-map)
 
 ## 검색 키워드 {/* #search-keywords */}

@@ -35,7 +35,7 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 ## 제품명과 접속 주소
 
-Microsoft의 현재 문서에서는 **Microsoft 365 Copilot을 Microsoft Copilot**, **Microsoft 365 Copilot Chat을 Microsoft Copilot Chat**으로 안내합니다. 기존 명칭은 과거 자료와의 연결을 위해 함께 사용합니다. 앱의 기본 접속 주소도 `copilot.cloud.microsoft`로 변경되므로 네트워크 허용 목록을 확인하세요. [현재 제품명과 접속 요구사항](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements)을 참고합니다.
+Microsoft의 현재 문서에서는 **Microsoft 365 Copilot을 Microsoft Copilot**, **Microsoft 365 Copilot Chat을 Microsoft Copilot Chat**으로 안내합니다. 기존 명칭은 과거 자료와의 연결을 위해 함께 사용합니다. 앱의 기본 접속 주소도 `copilot.cloud.microsoft`로 변경되므로 네트워크 허용 목록을 확인하세요. [현재 제품명과 접속 요구사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)을 참고합니다.
 
 ## 도입 여정 한눈에 보기 {/* #visual-adoption-journey */}
 
@@ -136,7 +136,7 @@ Microsoft는 2026년 7월 9일 Microsoft 365 Copilot에 GPT-5.6을 발표하며,
 
 당시 도입 프로그램에서는 이 업데이트를 챔피언 교육, 임원 시연, 프롬프트 유형, 모델 선택 안내, 출시 후 성과 측정에 반영하도록 권했습니다.
 
-**공식 출처(2026년 7월 12일 한국 시간 기준 확인):** [Available today: OpenAI’s GPT-5.6 in Microsoft 365 Copilot](https://techcommunity.microsoft.com/blog/microsoft365copilotblog/available-today-openai%E2%80%99s-gpt-5-6-in-microsoft-365-copilot/4533152)
+**공식 출처(2026년 7월 12일 한국 시간 기준 확인):** [Available today: OpenAI’s GPT-5.6 in Microsoft 365 Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openai%E2%80%99s-gpt-5-6-in-microsoft-365-copilot/4533152)
 
 ## 2026 Copilot Studio 업데이트 {/* #2026-copilot-studio-update */}
 

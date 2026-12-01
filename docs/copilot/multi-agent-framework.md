@@ -17,7 +17,7 @@ toc_max_heading_level: 2
 
 </ReadingSummary>
 
-Microsoft는 2026-09-25에 **Autopilot**(이전 명칭 Scout)을 발표하면서 일반 공급(GA)이 아니라 **private preview**로 확대한다고 설명했습니다. [공식 발표](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)를 참고하세요. 예전 링크가 계속 동작하도록 기존 Scout URL과 섹션 앵커는 그대로 둡니다. 이 가이드는 현재 명칭을 쓰되 이전 Scout URL을 유지합니다. 아래 아키텍처 패턴은 나열한 모든 작업을 운영 테넌트에서 사용할 수 있다는 뜻이 아닙니다.
+Microsoft는 2026-09-25에 **Autopilot**(이전 명칭 Scout)을 비공개 미리 보기(private preview)로 발표했고([공식 발표](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)), 2026년 11월부터 Frontier에 등록한 자격 고객에게 순차 배포하고 있습니다([Autopilot 배포 발표](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611)). 일반 공급(GA)은 아니며, Copilot 라이선스와 사용량 기반 과금이 필요하고 GA 일정은 발표되지 않았습니다. 예전 링크가 계속 동작하도록 기존 Scout URL과 섹션 앵커는 그대로 둡니다. 이 가이드는 현재 명칭을 쓰되 이전 Scout URL을 유지합니다. 아래 아키텍처 패턴은 나열한 모든 작업을 운영 테넌트에서 사용할 수 있다는 뜻이 아닙니다.
 
 파일럿을 진행할 때는 자격 요건, ID, 권한, 승인 범위, 감사 기록 확인 가능 여부와 현재 상업·사용량 조건을 확인하세요. 제안한 조정 에이전트·전문 에이전트 연동은 실제 커넥터와 런타임을 검증하기 전까지 설계 예시로만 봐야 합니다.
 
@@ -456,7 +456,7 @@ Microsoft는 2026-09-25에 **Autopilot**(이전 명칭 Scout)을 발표하면서
 
 | 에이전트 유형 | Microsoft 기술 |
 |------------|---------------------|
-| 개인 에이전트 | Microsoft Autopilot — private preview, 자격 요건과 지원 작업을 확인 |
+| 개인 에이전트 | Microsoft Autopilot — Frontier 순차 배포(GA 아님), 자격 요건과 지원 작업을 확인 |
 | 팀 에이전트 | Agent Builder |
 | 부서 에이전트 | Copilot Studio |
 | 전사 에이전트 | Microsoft Foundry |
@@ -475,7 +475,7 @@ Microsoft는 2026-09-25에 **Autopilot**(이전 명칭 Scout)을 발표하면서
 
 </ReadingSummary>
 
-Microsoft Autopilot는 항상 동작하는 개인 에이전트라는 개념을 도입합니다. Microsoft의 2026년 9월 25일 발표는 이를 private preview로 설명합니다. 아래의 조정 에이전트·전문 에이전트 연결은 제안 설계이며, 일반 공급되는 연동 계약이 아닙니다. preview 접근 권한, 도구와 권한은 [Autopilot 제공 상태 가이드](./microsoft-scout)에서 확인하세요.
+Microsoft Autopilot는 항상 동작하는 개인 에이전트라는 개념을 도입합니다. Microsoft는 9월 25일 비공개 미리 보기로 발표한 뒤 11월부터 Frontier 자격 고객에게 순차 배포하고 있으며, 아직 GA가 아닙니다. 아래의 조정 에이전트·전문 에이전트 연결은 제안 설계이며, 일반 공급되는 연동 계약이 아닙니다. preview 접근 권한, 도구와 권한은 [Autopilot 제공 상태 가이드](./microsoft-scout)에서 확인하세요.
 
 발표에서는 다음과 같은 작업을 후보로 예시합니다.
 
@@ -821,7 +821,7 @@ Model Context Protocol을 사용하면 에이전트가 도구를 공유할 수 �
 | 데이터 | Purview |
 | 보안 | Defender |
 | 규정 준수 | 감사(Audit) |
-| 운영 | Agent365 |
+| 운영 | Microsoft Agent 365 |
 | 분석 | Power BI |
 
 ---
@@ -1052,7 +1052,7 @@ Model Context Protocol을 사용하면 에이전트가 도구를 공유할 수 �
 | 계층 | 기술 |
 |---------|-----------|
 | 사용자 환경 | Microsoft 365 Copilot |
-| 개인 에이전트 | Autopilot — private preview |
+| 개인 에이전트 | Autopilot — Frontier 순차 배포(GA 아님) |
 | 팀 에이전트 | Agent Builder |
 | 업무 에이전트 | Copilot Studio |
 | 전사 에이전트 | Microsoft Foundry |
@@ -1062,7 +1062,7 @@ Model Context Protocol을 사용하면 에이전트가 도구를 공유할 수 �
 | 규정 준수 | Purview |
 | ID | Entra ID |
 | 분석 | Power BI |
-| 거버넌스 | Agent365 |
+| 거버넌스 | Microsoft Agent 365 |
 
 ---
 
@@ -1122,7 +1122,7 @@ Microsoft의 10월 설계 지침을 참고해 한 에이전트의 책임을 명�
 - 로드맵
 
 <blockquote>
-<p><strong>Agent Builder 지식 기능 업데이트(Current Channel, 2026년 7월 29일):</strong> 팀 에이전트는 다른 원본 유형과 함께 항목이 최대 20,000개인 SharePoint 목록 하나를 지식 원본으로 사용할 수 있습니다. 이번 릴리스에서는 목록 첨부 파일과 조회 열을 지원하지 않으므로, 이 패턴을 선택하기 전에 목록 스키마를 확인하세요. <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes" target="_blank" rel="noopener noreferrer" className="">Microsoft 365 Copilot 릴리스 정보</a>를 참고하세요.</p>
+<p><strong>Agent Builder 지식 기능 업데이트(Current Channel, 2026년 7월 29일):</strong> 팀 에이전트는 다른 원본 유형과 함께 SharePoint 목록 하나를 지식 원본으로 사용할 수 있습니다. 2026년 11월 기준 Learn 문서에 따르면 목록은 최대 20,000개 항목·원시 텍스트 50MB까지 사용할 수 있고, 첨부 파일 열은 색인되지 않으며, 사이트를 선택해도 그 사이트의 목록은 포함되지 않으므로 목록을 따로 지정해야 합니다. 이 패턴을 선택하기 전에 목록 크기와 스키마를 확인하세요([지식 원본 추가](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-add-knowledge)). <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes" target="_blank" rel="noopener noreferrer" className="">Microsoft 365 Copilot 릴리스 정보</a>를 참고하세요.</p>
 </blockquote>
 
 </ReadingSection>

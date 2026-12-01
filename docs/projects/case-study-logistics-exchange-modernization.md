@@ -212,4 +212,4 @@ toc_max_heading_level: 2
 - [Exchange Online](../microsoft365/exchange-online)
 - [테넌트 간 마이그레이션 플레이북](../playbooks/tenant-to-tenant-migration-playbook)
 - [고객 성공 참조 사례](./customer-success-reference-patterns)
-- [문의 및 자료 요청(Contact and Asset Request)](../contact)
+- [문의 및 자료 요청](../contact)

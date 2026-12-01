@@ -233,4 +233,4 @@ toc_max_heading_level: 2
 - [거버넌스 아키텍처](../architecture/governance-architecture)
 - [Microsoft 365 참조 아키텍처](../architecture/m365-reference-architecture)
 - [Intune 배포 플레이북](../playbooks/intune-deployment-playbook)
-- [문의와 자료 요청(Contact and Asset Request)](../contact)
+- [문의와 자료 요청](../contact)

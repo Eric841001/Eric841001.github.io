@@ -492,7 +492,7 @@ Teams도 분리된 상태로 유지됩니다.
 
 </ReadingSummary>
 
-비용이나 위험을 산정하기 전에 아래 작업과 의존 관계를 비교하세요. Copilot 준비 상태는 테넌트 수에 따른 평가가 아니라 [선택한 기능의 요구 사항](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements)에 따라 달라집니다.
+비용이나 위험을 산정하기 전에 아래 작업과 의존 관계를 비교하세요. Copilot 준비 상태는 테넌트 수에 따른 평가가 아니라 [선택한 기능의 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)에 따라 달라집니다.
 
 | 영역 | 테넌트 간 동기화 | 전체 마이그레이션 |
 |--------|--------|--------|

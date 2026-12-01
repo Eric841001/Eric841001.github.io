@@ -35,16 +35,16 @@
   "/knowledge/contact#confidentiality-boundary": "고객사 이름, 테넌트 식별자, 프로젝트 코드명, 계약 조건, 내부 파일명과 고객 고유의 설계 정보는 첫 연락에 넣지 마세요.",
   "/knowledge/copilot/copilot-studio#credit-limits": "먼저 해당 환경의 크레딧을 어느 관리 센터에서 관리하는지 확인하세요. Microsoft 365 관리 센터에서 리소스 기반 지출 정책을 적용한 리소스는 그 정책을 따릅니다. 아래 절차는 Power Platform 관리 센터에서 용량을 관리하는 환경에 적용됩니다. Microsoft 365 지출 정책 적용 범위",
   "/knowledge/copilot/copilot-studio#sharepoint-문서가-제작자에게만-검색될-때": "교육용 에이전트에 SharePoint 사이트를 연결했다면, 게시한 채널에서 교육생 계정으로도 같은 문서를 찾아보세요. 에이전트를 공유해도 SharePoint 권한이 추가되지는 않습니다.",
-  "/knowledge/copilot/copilot-studio#deployment-channels": "Copilot Studio agents can be deployed through several channels.",
-  "/knowledge/playbooks/copilot-readiness-playbook": "Microsoft 365 Copilot Readiness Playbook - Microsoft 365 Copilot readiness is not a technical deployment activity.",
+  "/knowledge/copilot/copilot-studio#deployment-channels": "Copilot Studio 에이전트는 여러 채널로 배포할 수 있습니다.",
+  "/knowledge/playbooks/copilot-readiness-playbook": "Microsoft 365 Copilot 도입 전에 ID, 보안, 거버넌스, 정보 구조, 규정 준수, 사용자 준비 상태를 진단하고 보호 문서 오류를 근거 중심으로 해결하는 플레이북입니다.",
   "/knowledge/copilot/official-update-catchup-2026-10": "Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이선스 조건, Work IQ 메모리·조직 맥락과 11월 Copilot Chat 사용 제한.",
   "/knowledge/copilot/copilot-studio": "Copilot Studio로 사내 문서를 찾거나 업무를 처리하는 에이전트를 만들 수 있습니다. 배포 전에는 사용자가 볼 수 있는 자료와 에이전트가 실행할 작업, 크레딧 한도를 정하세요.",
   "/knowledge/downloads/m365-security-project-portal#포털이-다루는-범위": "실제 Microsoft 365 보안 프로젝트를 진행하며 만든 작업 도구입니다. 조사에서 보고까지 흩어지기 쉬운 산출물을 한 화면에서 이어 갑니다.",
   "/knowledge/downloads/m365-security-project-portal#브리핑에서-다루는-내용": "금융권·대기업 환경에서 보안 요구사항을 정책과 공정표로 바꾸는 순서",
   "/knowledge/downloads/m365-security-project-portal#브리핑-요청하기": "아래 내용을 함께 보내 주시면 브리핑 범위를 빠르게 정할 수 있습니다. 첫 연락에는 고객사 이름이나 내부 정보를 넣지 않아도 됩니다.",
-  "/knowledge/downloads/discovery-questionnaire": "Discovery Questionnaire - This questionnaire is used during discovery workshops for Microsoft 365, Azure, Security, Copilot and migration engagements.",
-  "/knowledge/downloads/m365-assessment-workbook": "Microsoft 365 Assessment Workbook - This workbook provides a structured framework for assessing Microsoft 365 environments across identity,...",
-  "/knowledge/downloads/risk-register-template": "Risk Register Template - This Risk Register provides a structured framework for identifying, assessing, tracking and mitigating project risks.",
+  "/knowledge/downloads/discovery-questionnaire": "Microsoft 365, Azure, 보안, Copilot, 마이그레이션 프로젝트의 현황 조사 워크숍에서 업무 배경, 기술 현황, 위험, 제약과 성공 기준을 확인하는 질문지입니다.",
+  "/knowledge/downloads/m365-assessment-workbook": "ID, 협업, 보안, 규정 준수, 거버넌스, Copilot 준비 상태를 점검하는 Microsoft 365 진단표입니다. 영역별 검토 항목, 준비 상태 점수, 위험과 로드맵 양식을 담았습니다.",
+  "/knowledge/downloads/risk-register-template": "프로젝트 위험을 식별하고 평가하고 추적하고 완화하는 위험 관리 대장 양식입니다. 등급 기준, 위험 매트릭스, Microsoft 365 주요 위험과 에스컬레이션 모델을 담았습니다.",
   "/knowledge/playbooks/overview": "도입 작업을 어떤 순서로 진행할지 정할 때 참고할 절차를 모았습니다.",
   "/knowledge/knowledge-center/overview": "관리 중에 마주친 증상에서 시작해 점검 절차를 찾을 수 있습니다.",
   "/knowledge/downloads/overview": "현황 조사와 프로젝트 계획에 쓸 양식의 구성과 작성 방법을 살펴보세요.",
@@ -60,27 +60,27 @@
   "/knowledge/microsoft365/e3-vs-e5#executive-decision-summary": "Teams는 세 플랜 모두 구매한 상품에 포함되는지 확인합니다.",
   "/knowledge/microsoft365/e3-vs-e5#e3--add-on-strategy": "E3에 특정 보안 기능만 추가하는 대안도 함께 비교합니다. 이미 보유한 Entra·보안·Copilot 구독을 중복 산정하지 말고, 갱신 시점과 전환 조건을 확인하세요.",
   "/knowledge/microsoft365/e3-vs-e5#business-value-comparison": "아래는 2026년 10월 27일 미국 공식 제품 안내에 표시된 사용자당 월 환산 가격(USD)입니다. 연간 약정·연간 결제 조건이며, 한국 구매 견적은 통화·세금·구매 경로·계약 조건을 따로 확인하세요.",
-  "/knowledge/microsoft365/exchange-online": "Exchange Online Architecture and Migration Guide - Exchange Online is Microsoft's enterprise cloud messaging platform and serves as the foundation for...",
-  "/knowledge/microsoft365/teams": "Microsoft Teams Governance Framework - Microsoft Teams is the primary collaboration platform within Microsoft 365.",
-  "/knowledge/microsoft365/sharepoint": "SharePoint Information Architecture Framework - SharePoint Online should not be positioned as a simple file server replacement.",
-  "/knowledge/migration/tenant-to-tenant": "Microsoft 365 Tenant to Tenant Migration Playbook - Tenant to Tenant Migration is the process of moving users, identities, mailboxes, files,...",
+  "/knowledge/microsoft365/exchange-online": "Exchange Online 도입과 마이그레이션에 필요한 ID 구성, 메일 흐름, 도메인 전략, 이전 방식, 보안·규정 준수 통제와 운영 모델, 점검 항목을 정리했습니다.",
+  "/knowledge/microsoft365/teams": "Microsoft Teams 생성, 소유자, 구성원, 게스트 접근, 정보 보호, 수명 주기, Copilot 준비를 함께 관리하는 거버넌스 프레임워크와 운영 기준을 정리했습니다.",
+  "/knowledge/microsoft365/sharepoint": "SharePoint Online을 허브 구조, 소유자, 권한, 메타데이터, 수명 주기, Purview 통제와 Copilot 준비까지 함께 설계하는 정보 구조 프레임워크입니다.",
+  "/knowledge/migration/tenant-to-tenant": "Microsoft 365 테넌트 간 마이그레이션에서 ID, 도메인, 메일, Teams, SharePoint, OneDrive, 보안 통제, 공존, 전환, 하이퍼케어를 함께 계획하는 플레이북입니다.",
   "/knowledge/migration/google-workspace": "Google Workspace의 메일·일정·연락처와 Drive 자료를 Microsoft 365로 옮길 때 필요한 준비 사항입니다.",
   "/knowledge/migration/file-server": "파일 서버의 자료를 SharePoint나 OneDrive로 옮기기 전에 확인할 항목을 정리했습니다.",
-  "/knowledge/playbooks/intune-deployment-playbook": "Microsoft Intune Deployment Playbook - Microsoft Intune provides a cloud native endpoint management platform for securing and managing corporate devices.",
-  "/knowledge/playbooks/tenant-to-tenant-migration-playbook": "Tenant to Tenant Migration Playbook - Tenant to tenant migration is not a simple data transfer project.",
+  "/knowledge/playbooks/intune-deployment-playbook": "Windows, macOS, iOS, Android 기기에 Intune을 배포하는 단계별 플레이북입니다. 진단, 등록·준수·구성 설계, 파일럿, 단계별 배포, 운영 인계와 최신 서비스 변경을 다룹니다.",
+  "/knowledge/playbooks/tenant-to-tenant-migration-playbook": "Microsoft 365 테넌트 간 이전을 ID, 도메인, 메일, Teams, SharePoint, OneDrive, 보안 정책과 사용자 안내까지 하나의 전환 계획으로 준비하는 단계별 플레이북입니다.",
   "/knowledge/projects/case-study-manufacturing-copilot-adoption": "제조 조직에서 Copilot의 사용 준비, 자료 보호, 사용자 교육과 효과 측정을 함께 계획한 사례입니다.",
   "/knowledge/projects/case-study-logistics-exchange-modernization": "물류·유통 조직의 Exchange Online 도입과 메일 이전을 준비한 사례입니다.",
   "/knowledge/projects/multi-tenant-governance-strategy": "계열사와 지역 법인 등이 여러 Microsoft 365 또는 Azure 테넌트를 운영할 때 확인할 관리 기준입니다.",
   "/knowledge/proposal/sow-template": "SOW는 프로젝트에서 수행할 작업과 제공할 결과물, 책임과 인수 조건을 정하는 문서입니다.",
-  "/knowledge/proposal/wbs-template": "Work Breakdown Structure - The WBS is the delivery control layer that connects proposal scope, technical work, acceptance criteria and project governance.",
-  "/knowledge/proposal/risk-register": "Risk Register - A Risk Register is used to identify, assess, track and mitigate risks throughout a Microsoft cloud consulting engagement.",
+  "/knowledge/proposal/wbs-template": "제안 범위, 기술 작업, 인수 기준과 프로젝트 거버넌스를 연결하는 WBS 작성 방법과 단계별 작업 패키지, 인수 근거, 품질 기준을 정리합니다.",
+  "/knowledge/proposal/risk-register": "Microsoft 클라우드 컨설팅 프로젝트 전 과정에서 위험을 식별·평가·추적·완화하는 위험 관리 대장의 구성, 등급 기준, 에스컬레이션 기준과 보고 형식을 정리했습니다.",
   "/knowledge/security/conditional-access#deployment-journey": "보고 전용 모드도 사용자에게 아무 영향이 없는 것은 아닙니다. 준수 기기를 요구하는 정책은 macOS·iOS·Android에서 기기 인증서 선택 창을 띄울 수 있습니다. User Actions 범위는 보고 전용 평가 대상에서 제외되므로, 해당 정책은 별도 시험 계획이 필요합니다. 보고 전용 모드의 적용 범위와 제한을 확인하세요.",
   "/knowledge/security/conditional-access#exception-and-lockout-control": "계정 준비 — 테넌트의 *.onmicrosoft.com 도메인에 클라우드 전용 긴급 접근 계정을 두 개 이상 만드세요. 각 계정에는 Global Administrator 역할을 영구 활성 상태로 할당합니다.",
   "/knowledge/security/conditional-access#managed-risk-remediation": "Microsoft가 만든 정책도 직접 만든 정책과 함께 점검해야 합니다. 관리 센터의 Entra ID > Conditional Access > Policies에서 Created by가 Microsoft인 항목을 찾고 대상·예외·현재 상태를 확인하세요.",
   "/knowledge/security/data-lifecycle#삭제-전에-확인할-보존-설정": "비활성 사서함에서 기존 보류를 해제하면 지연 보류가 자동으로 적용될 수 있습니다. DelayHoldApplied와 DelayReleaseHoldApplied를 확인하세요. 지연 보류는 30일 후 만료되며, 모든 보류가 사라져 일반 일시 삭제 상태로 바뀐 뒤의 복구 기간과 구분해야 합니다. 사서함이 남아 있다는 이유만으로 삭제 명령을 반복하지 말고 비활성 사서함의 보류와 삭제 단계를 확인하세요.",
   "/knowledge/security/data-lifecycle#lifecycle-architecture": "id=\"data-lifecycle-management-architecture\"",
   "/knowledge/security/data-lifecycle#decision-checklist": "",
-  "/knowledge/security/defender-for-endpoint#deployment-journey": "Audit behavior depends on the control. For example, web content filtering can collect category activity with no categories selected for blocking; its Network Protection prerequisites still apply. This is different from turning every web-protection component to audit mode.",
+  "/knowledge/security/defender-for-endpoint#deployment-journey": "감사 동작은 통제 기능마다 다릅니다. 예를 들어 웹 콘텐츠 필터링은 차단할 범주를 하나도 선택하지 않은 상태로 범주별 활동을 수집할 수 있으며, 이때도 Network Protection 선행 조건은 그대로 적용됩니다. 이는 모든 웹 보호 구성 요소를 감사 모드로 바꾸는 것과 다릅니다.",
   "/knowledge/security/defender-for-endpoint#microsoft-store-vulnerability-assessment": "2026년 10월부터 Microsoft Store로 설치한 앱의 취약점 평가가 정식 제공됩니다. 현재 지원 대상은 일부 자주 사용되는 앱으로 제한됩니다. 목록에 표시되거나 취약점이 발견되지 않았다는 이유만으로 모든 앱의 안전성을 판단해서는 안 됩니다.",
   "/knowledge/security/defender-for-endpoint#october-2026-platform-updates": "Amazon Linux 2 ARM64의 Defender 지원은 2026년 10월 31일 종료됐습니다. Linux 데스크톱 지원은 Public Preview이며, 데스크톱용 P2 권한과 서버용 라이선스를 구분해야 합니다. Linux 온보딩 가이드에서 종료 대상과 10월 빌드의 순차 적용 조건을 확인하세요.",
   "/knowledge/security/dlp#ftp-sftp-전송과-네트워크-보호": "Microsoft는 2026년 10월 Endpoint DLP의 FTP·SFTP 전송 보호를 일반 공급으로 안내했습니다. Purview에 온보딩한 Windows 기기에서 Devices 위치의 정책에 FTP and SFTP transfers 활동을 추가합니다. 소수 사용자를 Audit only로 먼저 운영하고 Activity explorer의 전송 기록을 확인한 뒤 차단 여부를 정하세요. 설정 절차와 권한을 확인합니다.",
@@ -88,19 +88,19 @@
   "/knowledge/security/dlp#macos-27-permissions": "Microsoft는 macOS 27의 Endpoint DLP 권한 변경을 미리 보기로 안내합니다. 클라이언트는 101.26072 이상이어야 하며, 설정 > 개인정보 보호 및 보안 > Device Control and Data Access 권한을 확인하세요. MDM으로 배포한 뒤에도 사용자가 이 권한을 끌 수 있습니다. 이때 Safari·Chrome·Firefox의 URL과 브라우저 정보를 가져오지 못하므로 권한 상태와 복구 알림을 함께 관리해야 합니다.",
   "/knowledge/security/insider-risk#insider-risk-architecture": "",
   "/knowledge/security/insider-risk#decision-checklist": "",
-  "/knowledge/security/insider-risk#delivery-artifacts": "Insider risk governance model",
+  "/knowledge/security/insider-risk#delivery-artifacts": "내부자 위험 거버넌스 모델",
   "/knowledge/security/conditional-access": "조건부 액세스 정책을 켜기 전에 누구의 어떤 로그인이 영향을 받는지 확인하세요. 긴급 접근 계정의 로그인 경로와 위험 사용자의 복구 절차도 함께 점검할 수 있습니다.",
   "/knowledge/security/defender-xdr": "Defender XDR로 계정, 기기, 메일과 클라우드 앱의 보안 신호를 연결해 조사하는 방법입니다.",
   "/knowledge/security/dlp": "중요한 자료가 어느 기기에서 어떤 경로로 나가는지에 따라 데이터 손실 방지(DLP) 정책의 적용 범위가 달라집니다. 점검할 전송 경로를 선택하세요.",
   "/knowledge/security/purview#classification-and-labels": "",
-  "/knowledge/security/purview#dlp-and-risk-control": "DLP should not begin with aggressive blocking. A stronger delivery pattern is:",
-  "/knowledge/security/purview#audit-retention-and-ediscovery": "Purview programs should prepare evidence before a legal or executive request arrives. The baseline should include:",
+  "/knowledge/security/purview#dlp-and-risk-control": "DLP는 강한 차단부터 시작하지 마세요. 다음 순서로 진행하는 것이 좋습니다.",
+  "/knowledge/security/purview#audit-retention-and-ediscovery": "법무나 경영진의 요청이 오기 전에 증거를 준비해 두어야 합니다. 기본 구성에는 다음이 포함됩니다.",
   "/knowledge/security/zero-trust-framework#identity-security": "",
   "/knowledge/security/zero-trust-framework#device-trust": "",
   "/knowledge/security/zero-trust-framework#implementation-roadmap": "",
   "/knowledge/toolkit/assessment-checklist": "Microsoft 365의 사용자·기기·협업·보안과 운영 현황을 조사할 때 쓰는 점검표입니다.",
   "/knowledge/toolkit/migration-checklist": "메일·파일·테넌트 이전을 준비할 때 확인할 조사, 설계, 시험 이전과 전환 항목입니다.",
-  "/knowledge/toolkit/prompt-library": "Enterprise Prompt Library - This library contains reusable enterprise prompts designed for Microsoft consulting, architecture design, proposal..."
+  "/knowledge/toolkit/prompt-library": "Microsoft 컨설팅, 아키텍처 설계, 제안서 작성, 보안 평가와 Copilot 도입 업무에 쓸 수 있는 재사용 프롬프트와 작성 규칙, 검토 절차를 모았습니다."
  },
  "answers": [
   {
@@ -185,14 +185,14 @@
    "to": "/knowledge/copilot/copilot-studio#deployment-channels",
    "from": "/knowledge/copilot/copilot-studio",
    "fromTitle": "Copilot Studio",
-   "text": "Copilot Studio agents can be deployed through several channels."
+   "text": "Copilot Studio 에이전트는 여러 채널로 배포할 수 있습니다."
   },
   {
    "q": "Copilot 도입 준비도 점검하기",
    "to": "/knowledge/playbooks/copilot-readiness-playbook",
    "from": "/knowledge/copilot/overview",
    "fromTitle": "Copilot 개요",
-   "text": "Microsoft 365 Copilot Readiness Playbook - Microsoft 365 Copilot readiness is not a technical deployment activity."
+   "text": "Microsoft 365 Copilot 도입 전에 ID, 보안, 거버넌스, 정보 구조, 규정 준수, 사용자 준비 상태를 진단하고 보호 문서 오류를 근거 중심으로 해결하는 플레이북입니다."
   },
   {
    "q": "최근 모델과 기능 변경 확인하기",
@@ -234,21 +234,21 @@
    "to": "/knowledge/downloads/discovery-questionnaire",
    "from": "/knowledge/downloads/overview",
    "fromTitle": "자료실 개요",
-   "text": "Discovery Questionnaire - This questionnaire is used during discovery workshops for Microsoft 365, Azure, Security, Copilot and migration engagements."
+   "text": "Microsoft 365, Azure, 보안, Copilot, 마이그레이션 프로젝트의 현황 조사 워크숍에서 업무 배경, 기술 현황, 위험, 제약과 성공 기준을 확인하는 질문지입니다."
   },
   {
    "q": "Microsoft 365 진단표 살펴보기",
    "to": "/knowledge/downloads/m365-assessment-workbook",
    "from": "/knowledge/downloads/overview",
    "fromTitle": "자료실 개요",
-   "text": "Microsoft 365 Assessment Workbook - This workbook provides a structured framework for assessing Microsoft 365 environments across identity,..."
+   "text": "ID, 협업, 보안, 규정 준수, 거버넌스, Copilot 준비 상태를 점검하는 Microsoft 365 진단표입니다. 영역별 검토 항목, 준비 상태 점수, 위험과 로드맵 양식을 담았습니다."
   },
   {
    "q": "프로젝트 위험 기록하기",
    "to": "/knowledge/downloads/risk-register-template",
    "from": "/knowledge/downloads/overview",
    "fromTitle": "자료실 개요",
-   "text": "Risk Register Template - This Risk Register provides a structured framework for identifying, assessing, tracking and mitigating project risks."
+   "text": "프로젝트 위험을 식별하고 평가하고 추적하고 완화하는 위험 관리 대장 양식입니다. 등급 기준, 위험 매트릭스, Microsoft 365 주요 위험과 에스컬레이션 모델을 담았습니다."
   },
   {
    "q": "도입 절차 찾아보기",
@@ -360,28 +360,28 @@
    "to": "/knowledge/microsoft365/exchange-online",
    "from": "/knowledge/microsoft365/overview",
    "fromTitle": "Microsoft 365 개요",
-   "text": "Exchange Online Architecture and Migration Guide - Exchange Online is Microsoft's enterprise cloud messaging platform and serves as the foundation for..."
+   "text": "Exchange Online 도입과 마이그레이션에 필요한 ID 구성, 메일 흐름, 도메인 전략, 이전 방식, 보안·규정 준수 통제와 운영 모델, 점검 항목을 정리했습니다."
   },
   {
    "q": "Teams 협업 환경 구성하기",
    "to": "/knowledge/microsoft365/teams",
    "from": "/knowledge/microsoft365/overview",
    "fromTitle": "Microsoft 365 개요",
-   "text": "Microsoft Teams Governance Framework - Microsoft Teams is the primary collaboration platform within Microsoft 365."
+   "text": "Microsoft Teams 생성, 소유자, 구성원, 게스트 접근, 정보 보호, 수명 주기, Copilot 준비를 함께 관리하는 거버넌스 프레임워크와 운영 기준을 정리했습니다."
   },
   {
    "q": "SharePoint 문서 공유 설계하기",
    "to": "/knowledge/microsoft365/sharepoint",
    "from": "/knowledge/microsoft365/overview",
    "fromTitle": "Microsoft 365 개요",
-   "text": "SharePoint Information Architecture Framework - SharePoint Online should not be positioned as a simple file server replacement."
+   "text": "SharePoint Online을 허브 구조, 소유자, 권한, 메타데이터, 수명 주기, Purview 통제와 Copilot 준비까지 함께 설계하는 정보 구조 프레임워크입니다."
   },
   {
    "q": "테넌트 사이에서 Microsoft 365 이전하기",
    "to": "/knowledge/migration/tenant-to-tenant",
    "from": "/knowledge/migration/overview",
    "fromTitle": "마이그레이션 개요",
-   "text": "Microsoft 365 Tenant to Tenant Migration Playbook - Tenant to Tenant Migration is the process of moving users, identities, mailboxes, files,..."
+   "text": "Microsoft 365 테넌트 간 마이그레이션에서 ID, 도메인, 메일, Teams, SharePoint, OneDrive, 보안 통제, 공존, 전환, 하이퍼케어를 함께 계획하는 플레이북입니다."
   },
   {
    "q": "Google Workspace에서 이전하기",
@@ -402,21 +402,21 @@
    "to": "/knowledge/playbooks/copilot-readiness-playbook",
    "from": "/knowledge/playbooks/overview",
    "fromTitle": "도입 절차 개요",
-   "text": "Microsoft 365 Copilot Readiness Playbook - Microsoft 365 Copilot readiness is not a technical deployment activity."
+   "text": "Microsoft 365 Copilot 도입 전에 ID, 보안, 거버넌스, 정보 구조, 규정 준수, 사용자 준비 상태를 진단하고 보호 문서 오류를 근거 중심으로 해결하는 플레이북입니다."
   },
   {
    "q": "Intune 배포 계획 세우기",
    "to": "/knowledge/playbooks/intune-deployment-playbook",
    "from": "/knowledge/playbooks/overview",
    "fromTitle": "도입 절차 개요",
-   "text": "Microsoft Intune Deployment Playbook - Microsoft Intune provides a cloud native endpoint management platform for securing and managing corporate devices."
+   "text": "Windows, macOS, iOS, Android 기기에 Intune을 배포하는 단계별 플레이북입니다. 진단, 등록·준수·구성 설계, 파일럿, 단계별 배포, 운영 인계와 최신 서비스 변경을 다룹니다."
   },
   {
    "q": "테넌트 이전 순서 확인하기",
    "to": "/knowledge/playbooks/tenant-to-tenant-migration-playbook",
    "from": "/knowledge/playbooks/overview",
    "fromTitle": "도입 절차 개요",
-   "text": "Tenant to Tenant Migration Playbook - Tenant to tenant migration is not a simple data transfer project."
+   "text": "Microsoft 365 테넌트 간 이전을 ID, 도메인, 메일, Teams, SharePoint, OneDrive, 보안 정책과 사용자 안내까지 하나의 전환 계획으로 준비하는 단계별 플레이북입니다."
   },
   {
    "q": "제조업의 Copilot 도입 사례 보기",
@@ -451,14 +451,14 @@
    "to": "/knowledge/proposal/wbs-template",
    "from": "/knowledge/proposal/overview",
    "fromTitle": "제안 센터 개요",
-   "text": "Work Breakdown Structure - The WBS is the delivery control layer that connects proposal scope, technical work, acceptance criteria and project governance."
+   "text": "제안 범위, 기술 작업, 인수 기준과 프로젝트 거버넌스를 연결하는 WBS 작성 방법과 단계별 작업 패키지, 인수 근거, 품질 기준을 정리합니다."
   },
   {
    "q": "위험 요소와 대응 방안 정리하기",
    "to": "/knowledge/proposal/risk-register",
    "from": "/knowledge/proposal/overview",
    "fromTitle": "제안 센터 개요",
-   "text": "Risk Register - A Risk Register is used to identify, assess, track and mitigate risks throughout a Microsoft cloud consulting engagement."
+   "text": "Microsoft 클라우드 컨설팅 프로젝트 전 과정에서 위험을 식별·평가·추적·완화하는 위험 관리 대장의 구성, 등급 기준, 에스컬레이션 기준과 보고 형식을 정리했습니다."
   },
   {
    "q": "새 정책을 단계적으로 적용할 때",
@@ -507,7 +507,7 @@
    "to": "/knowledge/security/defender-for-endpoint#deployment-journey",
    "from": "/knowledge/security/defender-for-endpoint",
    "fromTitle": "Defender for Endpoint",
-   "text": "Audit behavior depends on the control. For example, web content filtering can collect category activity with no categories selected for blocking; its Network Protection prerequisites still apply. This is different from turning every web-protection component to audit mode."
+   "text": "감사 동작은 통제 기능마다 다릅니다. 예를 들어 웹 콘텐츠 필터링은 차단할 범주를 하나도 선택하지 않은 상태로 범주별 활동을 수집할 수 있으며, 이때도 Network Protection 선행 조건은 그대로 적용됩니다. 이는 모든 웹 보호 구성 요소를 감사 모드로 바꾸는 것과 다릅니다."
   },
   {
    "q": "Microsoft Store 앱 점검하기",
@@ -563,7 +563,7 @@
    "to": "/knowledge/security/insider-risk#delivery-artifacts",
    "from": "/knowledge/security/insider-risk",
    "fromTitle": "내부자 위험 관리",
-   "text": "Insider risk governance model"
+   "text": "내부자 위험 거버넌스 모델"
   },
   {
    "q": "조건부 액세스 정책 설계하기",
@@ -598,14 +598,14 @@
    "to": "/knowledge/security/purview#dlp-and-risk-control",
    "from": "/knowledge/security/purview",
    "fromTitle": "Purview",
-   "text": "DLP should not begin with aggressive blocking. A stronger delivery pattern is:"
+   "text": "DLP는 강한 차단부터 시작하지 마세요. 다음 순서로 진행하는 것이 좋습니다."
   },
   {
    "q": "보존 자료와 감사 기록을 찾을 때",
    "to": "/knowledge/security/purview#audit-retention-and-ediscovery",
    "from": "/knowledge/security/purview",
    "fromTitle": "Purview",
-   "text": "Purview programs should prepare evidence before a legal or executive request arrives. The baseline should include:"
+   "text": "법무나 경영진의 요청이 오기 전에 증거를 준비해 두어야 합니다. 기본 구성에는 다음이 포함됩니다."
   },
   {
    "q": "관리자와 사용자 계정 점검하기",
@@ -647,7 +647,7 @@
    "to": "/knowledge/toolkit/prompt-library",
    "from": "/knowledge/toolkit/overview",
    "fromTitle": "도구 모음 개요",
-   "text": "Enterprise Prompt Library - This library contains reusable enterprise prompts designed for Microsoft consulting, architecture design, proposal..."
+   "text": "Microsoft 컨설팅, 아키텍처 설계, 제안서 작성, 보안 평가와 Copilot 도입 업무에 쓸 수 있는 재사용 프롬프트와 작성 규칙, 검토 절차를 모았습니다."
   }
  ],
  "licensing": [
@@ -795,17 +795,17 @@
    {
     "to": "/knowledge/copilot/multi-agent-framework",
     "title": "다중 에이전트",
-    "text": "Multi-agent design patterns, component selection, orchestration costs and operating…"
+    "text": "다중 에이전트 설계 패턴, 구성 요소 선택 기준, 오케스트레이션 비용과 운영 책임을 정리하고 단일 에이전트 설계와 비교하는 방법을 설명합니다."
    },
    {
     "to": "/knowledge/copilot/readiness",
     "title": "도입 준비도 평가",
-    "text": "Microsoft 365 Copilot adoption should not begin with license assignment."
+    "text": "Microsoft 365 Copilot 라이선스를 할당하기 전에 ID, 보안, 데이터, 규정 준수, 사용 정착, 거버넌스 준비 상태를 점수로 평가하고 파일럿 범위를…"
    },
    {
     "to": "/knowledge/copilot/business-use-cases",
     "title": "업무 활용 사례",
-    "text": "Evaluate Microsoft 365 Copilot against specific business tasks, baseline effort and reviewed…"
+    "text": "재무, 인사, 영업, 법무, IT 운영 등 부서별 업무에 Microsoft 365 Copilot을 적용하는 예시와, 기준 작업 시간과 검토한 결과물 품질로 효과를…"
    },
    {
     "to": "/knowledge/copilot/agent-factory-operating-model",
@@ -815,7 +815,7 @@
    {
     "to": "/knowledge/copilot/agentic-ai-architecture",
     "title": "에이전트형 AI 아키텍처",
-    "text": "Agentic AI represents the shift from prompt based assistance to goal oriented, context aware…"
+    "text": "Microsoft 365 Copilot, Copilot Studio, Foundry, MCP로 에이전트형 AI를 설계할 때 계층 구조, 지식 근거, 도구 실행, 보안…"
    },
    {
     "to": "/knowledge/copilot/roi-framework",
@@ -825,7 +825,7 @@
    {
     "to": "/knowledge/copilot/prompt-engineering",
     "title": "프롬프트 설계",
-    "text": "This guide covers prompt design, reuse and review as part of a Microsoft Copilot adoption…"
+    "text": "Microsoft Copilot 도입 과정에서 업무용 프롬프트를 설계하고 재사용하고 검토하는 방법, R-T-C-O-C 템플릿, 프롬프트 라이브러리와 관리 체계를…"
    },
    {
     "to": "/knowledge/copilot/microsoft-scout",
@@ -840,7 +840,7 @@
    {
     "to": "/knowledge/copilot/adoption-program",
     "title": "Copilot 도입 프로그램",
-    "text": "Microsoft 365 Copilot adoption is not a one time training program."
+    "text": "Microsoft 365 Copilot을 기업 전체에 정착시키는 운영 모델을 정리했습니다. 교육, 챔피언, 사용자 지원, VOC, 거버넌스, KPI와 12개월 로드맵을…"
    },
    {
     "to": "/knowledge/copilot/copilot-studio",
@@ -872,27 +872,27 @@
    {
     "to": "/knowledge/downloads/risk-register-template",
     "title": "위험 관리 대장",
-    "text": "This Risk Register provides a structured framework for identifying, assessing, tracking and…"
+    "text": "프로젝트 위험을 식별하고 평가하고 추적하고 완화하는 위험 관리 대장 양식입니다. 등급 기준, 위험 매트릭스, Microsoft 365 주요 위험과 에스컬레이션 모델을…"
    },
    {
     "to": "/knowledge/downloads/discovery-questionnaire",
     "title": "현황 조사 질문지",
-    "text": "This questionnaire is used during discovery workshops for Microsoft 365, Azure, Security,…"
+    "text": "Microsoft 365, Azure, 보안, Copilot, 마이그레이션 프로젝트의 현황 조사 워크숍에서 업무 배경, 기술 현황, 위험, 제약과 성공 기준을 확인하는…"
    },
    {
     "to": "/knowledge/downloads/m365-assessment-workbook",
     "title": "M365 진단표",
-    "text": "This workbook provides a structured framework for assessing Microsoft 365 environments across…"
+    "text": "ID, 협업, 보안, 규정 준수, 거버넌스, Copilot 준비 상태를 점검하는 Microsoft 365 진단표입니다. 영역별 검토 항목, 준비 상태 점수, 위험과…"
    },
    {
     "to": "/knowledge/downloads/downloads-sow-template",
     "title": "SOW 양식",
-    "text": "Item Description Customer Project Name Project Sponsor Project Manager Start Date End Date…"
+    "text": "Microsoft 컨설팅 사업의 목표, 범위, 수행 방식, 산출물, 역할, 전제 조건, 위험, 일정, 검수 기준과 승인 항목을 담은 작업 범위 기술서(SOW) 양식입니다."
    },
    {
     "to": "/knowledge/downloads/downloads-wbs-template",
     "title": "WBS 양식",
-    "text": "Item Description Customer Project Name Project Manager Start Date End Date Duration"
+    "text": "Microsoft 365 컨설팅 프로젝트를 착수, 탐색, 진단, 설계, 로드맵, 경영진 검토 단계로 나누고 작업별 산출물과 선택 워크스트림을 정리한 WBS 양식입니다."
    }
   ],
   "intro": [
@@ -1030,7 +1030,7 @@
    {
     "to": "/knowledge/microsoft365/exchange-online",
     "title": "Exchange Online",
-    "text": "Exchange Online is Microsoft's enterprise cloud messaging platform and serves as the…"
+    "text": "Exchange Online 도입과 마이그레이션에 필요한 ID 구성, 메일 흐름, 도메인 전략, 이전 방식, 보안·규정 준수 통제와 운영 모델, 점검 항목을 정리했습니다."
    },
    {
     "to": "/knowledge/microsoft365/onedrive",
@@ -1040,29 +1040,29 @@
    {
     "to": "/knowledge/microsoft365/sharepoint",
     "title": "SharePoint",
-    "text": "SharePoint Online should not be positioned as a simple file server replacement."
+    "text": "SharePoint Online을 허브 구조, 소유자, 권한, 메타데이터, 수명 주기, Purview 통제와 Copilot 준비까지 함께 설계하는 정보 구조…"
    },
    {
     "to": "/knowledge/microsoft365/teams",
     "title": "Teams 거버넌스",
-    "text": "Microsoft Teams is the primary collaboration platform within Microsoft 365."
+    "text": "Microsoft Teams 생성, 소유자, 구성원, 게스트 접근, 정보 보호, 수명 주기, Copilot 준비를 함께 관리하는 거버넌스 프레임워크와 운영 기준을…"
    }
   ],
   "migration": [
    {
     "to": "/knowledge/migration/global-tenant-consolidation-framework",
     "title": "글로벌 테넌트 통합",
-    "text": "Global tenant consolidation is not only a migration project."
+    "text": "본사와 지역 법인의 Microsoft 365 테넌트를 통합, 공존, 연동 또는 분리할지 정하고 도메인, 메일 공존, ID, 보안·규정 준수 정책, 지역 관리 위임을…"
    },
    {
     "to": "/knowledge/migration/cross-tenant-sync-vs-migration",
     "title": "동기화 vs 테넌트 이전",
-    "text": "Compare cross-tenant identity provisioning with Microsoft 365 content migration, including…"
+    "text": "Microsoft 365 테넌트를 연결할지 통합할지 판단할 수 있도록 테넌트 간 ID 동기화와 콘텐츠 마이그레이션의 인증 의존성, 워크로드 범위, 접근 통제, 운영…"
    },
    {
     "to": "/knowledge/migration/tenant-to-tenant",
     "title": "테넌트 간 마이그레이션",
-    "text": "Tenant to Tenant Migration is the process of moving users, identities, mailboxes, files,..."
+    "text": "Microsoft 365 테넌트 간 마이그레이션에서 ID, 도메인, 메일, Teams, SharePoint, OneDrive, 보안 통제, 공존, 전환, 하이퍼케어를…"
    },
    {
     "to": "/knowledge/migration/file-server",
@@ -1079,27 +1079,27 @@
    {
     "to": "/knowledge/playbooks/change-management-playbook",
     "title": "변화 관리",
-    "text": "Technology deployment does not guarantee business adoption."
+    "text": "Microsoft 365, Copilot, 보안 도입을 사용자 정착과 업무 성과로 연결하는 변화 관리 방법을 정리했습니다. 리더십, 커뮤니케이션, 교육, 챔피언, 지원,…"
    },
    {
     "to": "/knowledge/playbooks/security-modernization-playbook",
     "title": "보안 현대화",
-    "text": "Security modernization is not a product deployment initiative."
+    "text": "ID, 엔드포인트, 메일, 데이터 보호와 보안 운영을 진단하고 Zero Trust 원칙에 따라 단계별로 Microsoft 보안 기능을 설계·구현하는 방법을 정리합니다."
    },
    {
     "to": "/knowledge/playbooks/tenant-to-tenant-migration-playbook",
     "title": "테넌트 이전",
-    "text": "Tenant to tenant migration is not a simple data transfer project."
+    "text": "Microsoft 365 테넌트 간 이전을 ID, 도메인, 메일, Teams, SharePoint, OneDrive, 보안 정책과 사용자 안내까지 하나의 전환 계획으로…"
    },
    {
     "to": "/knowledge/playbooks/copilot-readiness-playbook",
     "title": "Copilot 도입 준비",
-    "text": "Microsoft 365 Copilot readiness is not a technical deployment activity."
+    "text": "Microsoft 365 Copilot 도입 전에 ID, 보안, 거버넌스, 정보 구조, 규정 준수, 사용자 준비 상태를 진단하고 보호 문서 오류를 근거 중심으로 해결하는…"
    },
    {
     "to": "/knowledge/playbooks/intune-deployment-playbook",
     "title": "Intune 배포",
-    "text": "Microsoft Intune provides a cloud native endpoint management platform for securing and…"
+    "text": "Windows, macOS, iOS, Android 기기에 Intune을 배포하는 단계별 플레이북입니다. 진단, 등록·준수·구성 설계, 파일럿, 단계별 배포, 운영…"
    },
    {
     "to": "/knowledge/playbooks/m365-assessment-playbook",
@@ -1161,7 +1161,7 @@
    {
     "to": "/knowledge/projects/case-study-retail-m365-security-policy",
     "title": "유통 M365 보안 정책 사례",
-    "text": "Anonymized retail Microsoft 365 security policy modernization case study covering Entra ID,…"
+    "text": "유통 업종 고객은 Microsoft 365 환경에서 ID, 접근 권한, 협업, 엔드포인트, 데이터 보호, Power Platform 정책을 통합적으로 점검해야 했습니다."
    }
   ],
   "proposal": [
@@ -1178,17 +1178,17 @@
    {
     "to": "/knowledge/proposal/risk-register",
     "title": "위험 관리 대장",
-    "text": "A Risk Register is used to identify, assess, track and mitigate risks throughout a Microsoft…"
+    "text": "Microsoft 클라우드 컨설팅 프로젝트 전 과정에서 위험을 식별·평가·추적·완화하는 위험 관리 대장의 구성, 등급 기준, 에스컬레이션 기준과 보고 형식을 정리했습니다."
    },
    {
     "to": "/knowledge/proposal/timeline-template",
     "title": "일정표 양식",
-    "text": "The Timeline Template provides a standard project schedule structure for Microsoft 365, Azure,…"
+    "text": "Microsoft 365, Azure, 보안, Copilot, 마이그레이션 프로젝트의 단계, 마일스톤, 선행 조건, 승인 시점을 12주 예시와 함께 정리한 표준 일정표…"
    },
    {
     "to": "/knowledge/proposal/assessment",
     "title": "진단 프레임워크",
-    "text": "The Assessment Framework is used to evaluate the current state of a customer environment…"
+    "text": "Microsoft 365, Azure, 보안, Copilot, 마이그레이션 사업 범위를 정하기 전에 고객 환경의 현재 상태, 격차, 위험, 라이선스를 진단하는 방법과…"
    },
    {
     "to": "/knowledge/proposal/sow-template",
@@ -1198,19 +1198,19 @@
    {
     "to": "/knowledge/proposal/wbs-template",
     "title": "WBS",
-    "text": "The WBS is the delivery control layer that connects proposal scope, technical work, acceptance…"
+    "text": "제안 범위, 기술 작업, 인수 기준과 프로젝트 거버넌스를 연결하는 WBS 작성 방법과 단계별 작업 패키지, 인수 근거, 품질 기준을 정리합니다."
    }
   ],
   "search": [
    {
     "to": "/knowledge/search/enterprise-microsoft-architecture-keywords",
     "title": "검색 안내",
-    "text": "Search guide for Microsoft 365 architecture, Microsoft Security, Copilot adoption, AI agents,…"
+    "text": "Youngsun Kang의 Microsoft 365 아키텍처, Microsoft 보안, Copilot 도입, AI 에이전트, Azure 랜딩 존, 마이그레이션,…"
    },
    {
     "to": "/knowledge/search/search-index-url-hub",
     "title": "검색용 주소 모음",
-    "text": "Search index URL hub for Google Search Console, Naver Search Advisor and core Microsoft 365,…"
+    "text": "Google Search Console과 Naver Search Advisor 제출, 사이트맵 점검에 쓰는 Microsoft 365, 보안, Copilot, AI…"
    },
    {
     "to": "/knowledge/search/how-to-use-ai-in-enterprise",
@@ -1242,7 +1242,7 @@
    {
     "to": "/knowledge/security/information-barriers",
     "title": "정보 장벽",
-    "text": "Microsoft Purview Information Barriers implementation guide for segment design, policy…"
+    "text": "Microsoft Purview 정보 장벽(Information Barriers)을 도입할 때 세그먼트 설계, 정책 활성화, Teams 검증,…"
    },
    {
     "to": "/knowledge/security/insider-risk",
@@ -1262,7 +1262,7 @@
    {
     "to": "/knowledge/security/security-architecture",
     "title": "보안 아키텍처",
-    "text": "Modern enterprise security requires an integrated platform approach rather than isolated…"
+    "text": "ID, 엔드포인트, 메일, 데이터, AI, 보안 운영 통제를 하나의 구조로 연결하는 Microsoft 기반 기업 보안 참조 아키텍처입니다. 영역별 통제, 기준, 성숙도와…"
    },
    {
     "to": "/knowledge/security/conditional-access",
@@ -1292,7 +1292,7 @@
    {
     "to": "/knowledge/security/defender",
     "title": "Microsoft Defender",
-    "text": "Microsoft Defender architecture guide for Defender XDR, endpoint, email, identity, cloud app…"
+    "text": "Defender XDR를 중심으로 엔드포인트, 메일, ID, 클라우드 앱 신호를 연결하고 관제(SOC) 운영과 경영진 보안 보고 체계를 설계하는 Microsoft…"
    },
    {
     "to": "/knowledge/security/purview",
@@ -1302,7 +1302,7 @@
    {
     "to": "/knowledge/security/purview-information-protection",
     "title": "Purview 정보 보호",
-    "text": "Microsoft Purview Information Protection and Data Governance Guide - Microsoft Purview…"
+    "text": "Microsoft Purview로 데이터를 찾고 분류·보호·관리하는 방법을 민감도 레이블, DLP, 자동 레이블, 라이선스, 단계별 배포와 Copilot 준비 관점에서…"
    },
    {
     "to": "/knowledge/security/zero-trust-framework",
@@ -1334,7 +1334,7 @@
    {
     "to": "/knowledge/toolkit/prompt-library",
     "title": "프롬프트 모음",
-    "text": "This library contains reusable enterprise prompts designed for Microsoft consulting,…"
+    "text": "Microsoft 컨설팅, 아키텍처 설계, 제안서 작성, 보안 평가와 Copilot 도입 업무에 쓸 수 있는 재사용 프롬프트와 작성 규칙, 검토 절차를 모았습니다."
    }
   ]
  }

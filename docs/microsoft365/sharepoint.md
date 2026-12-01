@@ -756,8 +756,6 @@ SharePoint 관리자는 선택한 사이트를 권위 있는 사이트(authorita
 
 출처: [Upgrade agents in SharePoint and OneDrive](https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents), [SharePoint agents are changing(2026-11-23 개정 5.0)](https://techcommunity.microsoft.com/blog/microsoftmissioncriticalblog/sharepoint-agents-are-changing-what-customers-need-to-know-for-preparation/4568460).
 
-출처: [SharePoint·OneDrive 에이전트 업그레이드](https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents), [Microsoft의 전환 일정·준비 안내](https://techcommunity.microsoft.com/blog/microsoftmissioncriticalblog/sharepoint-agents-are-changing-what-customers-need-to-know-for-preparation/4568460).
-
 </ReadingSection>
 
 <ReadingSection>

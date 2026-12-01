@@ -103,7 +103,7 @@ Windows 기기를 Defender for Endpoint에서 오프보딩할 때 확인할 승�
 
 1. Defender 포털의 Offboarding 페이지에서 **Windows 10 and Windows 11**을 고르고 **Mobile Device Management / Microsoft Intune**을 선택해 패키지를 내려받습니다.
 2. `.offboarding` 파일의 압축을 풀어 관리자만 접근할 수 있는 읽기 전용 위치에 보관합니다. MDM 패키지는 **내려받은 뒤 7일**이 지나면 만료되며, 만료된 패키지는 거부됩니다. 배포할 때마다 포털과 패키지 이름에서 만료일을 확인하세요.
-3. Intune에서 **Windows**용 **Endpoint detection and response** 정책을 만듭니다. **Microsoft Defender for Endpoint client configuration package type**을 **Offboard**로 설정하고, 파일 내용을 **Offboarding (Device)**에 붙여 넣습니다.
+3. Intune에서 **Windows**용 **Endpoint detection and response** 정책을 만듭니다. **Microsoft Defender for Endpoint client configuration package type**을 **Offboard**로 설정하고, 파일 내용을 <strong>Offboarding (Device)</strong>에 붙여 넣습니다.
 4. 승인된 기기 그룹에 정책을 할당하고 배포 결과와 기기의 오프보딩 상태를 확인합니다. 포털 기록이 비활성으로 표시되는 것만으로는 오프보딩 성공을 증명하지 못합니다.
 
 출처: [Microsoft Intune 오프보딩 절차](https://learn.microsoft.com/en-us/defender-endpoint/configure-endpoints-mdm#offboard-devices-using-mobile-device-management-tools).
