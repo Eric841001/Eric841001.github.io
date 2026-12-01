@@ -1,225 +1,225 @@
-<!doctype html><html lang=ko dir=ltr class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-playbooks/change-management-playbook" data-has-hydrated=false><head><meta charset=UTF-8><meta name=generator content="Docusaurus v3.10.1"><title data-rh=true>변화 관리 플레이북 | Youngsun Kang 기술 지식센터</title><meta data-rh=true name=viewport content="width=device-width, initial-scale=1.0"/><meta data-rh=true name=twitter:card content=summary_large_image /><meta data-rh=true property=og:image content=https://eric841001.github.io/img/youngsun-social-card.jpg /><meta data-rh=true name=twitter:image content=https://eric841001.github.io/img/youngsun-social-card.jpg /><meta data-rh=true property=og:url content=https://eric841001.github.io/knowledge/playbooks/change-management-playbook /><meta data-rh=true property=og:locale content=ko /><meta data-rh=true name=docusaurus_locale content=ko /><meta data-rh=true name=docsearch:language content=ko /><meta data-rh=true name=keywords content="Microsoft 365, Security, Copilot, AI models, AI Agent, Copilot Studio, Copilot Cowork, Azure, Enterprise Architecture, Zero Trust, Entra ID, Intune, Purview, Defender, Migration, SOW, WBS, Microsoft 365 컨설팅, AI 활용 방법, Copilot 도입, Microsoft 365 보안, 보안 아키텍처, Azure Landing Zone, 제안서, 고객 성공 사례"/><meta data-rh=true name=docusaurus_version content=current /><meta data-rh=true name=docusaurus_tag content=docs-default-current /><meta data-rh=true name=docsearch:version content=current /><meta data-rh=true name=docsearch:docusaurus_tag content=docs-default-current /><meta data-rh=true property=og:title content="변화 관리 플레이북 | Youngsun Kang 기술 지식센터"/><meta data-rh=true name=description content="Enterprise Change Management Playbook - Technology deployment does not guarantee business adoption."/><meta data-rh=true property=og:description content="Enterprise Change Management Playbook - Technology deployment does not guarantee business adoption."/><link data-rh=true rel=icon href=/img/youngsun-logo.svg /><link data-rh=true rel=canonical href=https://eric841001.github.io/knowledge/playbooks/change-management-playbook /><link data-rh=true rel=alternate href=https://eric841001.github.io/knowledge/playbooks/change-management-playbook hreflang=ko /><link data-rh=true rel=alternate href=https://eric841001.github.io/knowledge/playbooks/change-management-playbook hreflang=x-default /><script data-rh=true type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://eric841001.github.io/knowledge/playbooks/change-management-playbook","name":"변화 관리","position":1}]}</script><link rel=preconnect href=https://www.google-analytics.com><link rel=preconnect href=https://www.googletagmanager.com><script async src="https://www.googletagmanager.com/gtag/js?id=G-T8KQ0HY744"></script><script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-T8KQ0HY744",{anonymize_ip:!0})</script><link rel=preconnect href=https://cdn.jsdelivr.net crossorigin=anonymous><link rel=stylesheet href=https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css><script src="/js/mermaid-zoom.js?v=e2b41fde42f7" defer></script><link rel=stylesheet href=/assets/css/styles.c2ff9a95.css /><script src=/assets/js/runtime~main.45105ec2.js defer></script><script src=/assets/js/main.6dce4d56.js defer></script></head><body><svg style="display: none;"><defs>
+<!doctype html><html lang=ko dir=ltr class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-playbooks/change-management-playbook" data-has-hydrated=false><head><meta charset=UTF-8><meta name=generator content="Docusaurus v3.10.1"><title data-rh=true>변화 관리 플레이북 | Youngsun Kang 기술 지식센터</title><meta data-rh=true name=viewport content="width=device-width, initial-scale=1.0"/><meta data-rh=true name=twitter:card content=summary_large_image /><meta data-rh=true property=og:image content=https://eric841001.github.io/img/youngsun-social-card.jpg /><meta data-rh=true name=twitter:image content=https://eric841001.github.io/img/youngsun-social-card.jpg /><meta data-rh=true property=og:url content=https://eric841001.github.io/knowledge/playbooks/change-management-playbook /><meta data-rh=true property=og:locale content=ko /><meta data-rh=true name=docusaurus_locale content=ko /><meta data-rh=true name=docsearch:language content=ko /><meta data-rh=true name=keywords content="Microsoft 365, Security, Copilot, AI models, AI Agent, Copilot Studio, Copilot Cowork, Azure, Enterprise Architecture, Zero Trust, Entra ID, Intune, Purview, Defender, Migration, SOW, WBS, Microsoft 365 컨설팅, AI 활용 방법, Copilot 도입, Microsoft 365 보안, 보안 아키텍처, Azure Landing Zone, 제안서, 고객 성공 사례"/><meta data-rh=true name=docusaurus_version content=current /><meta data-rh=true name=docusaurus_tag content=docs-default-current /><meta data-rh=true name=docsearch:version content=current /><meta data-rh=true name=docsearch:docusaurus_tag content=docs-default-current /><meta data-rh=true property=og:title content="변화 관리 플레이북 | Youngsun Kang 기술 지식센터"/><meta data-rh=true name=description content="Microsoft 365, Copilot, 보안 도입을 사용자 정착과 업무 성과로 연결하는 변화 관리 방법을 정리했습니다. 리더십, 커뮤니케이션, 교육, 챔피언, 지원, 측정을 다룹니다."/><meta data-rh=true property=og:description content="Microsoft 365, Copilot, 보안 도입을 사용자 정착과 업무 성과로 연결하는 변화 관리 방법을 정리했습니다. 리더십, 커뮤니케이션, 교육, 챔피언, 지원, 측정을 다룹니다."/><link data-rh=true rel=icon href=/img/youngsun-logo.svg /><link data-rh=true rel=canonical href=https://eric841001.github.io/knowledge/playbooks/change-management-playbook /><link data-rh=true rel=alternate href=https://eric841001.github.io/knowledge/playbooks/change-management-playbook hreflang=ko /><link data-rh=true rel=alternate href=https://eric841001.github.io/knowledge/playbooks/change-management-playbook hreflang=x-default /><script data-rh=true type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://eric841001.github.io/knowledge/playbooks/change-management-playbook","name":"변화 관리","position":1}]}</script><link rel=preconnect href=https://www.google-analytics.com><link rel=preconnect href=https://www.googletagmanager.com><script async src="https://www.googletagmanager.com/gtag/js?id=G-T8KQ0HY744"></script><script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-T8KQ0HY744",{anonymize_ip:!0})</script><link rel=preconnect href=https://cdn.jsdelivr.net crossorigin=anonymous><link rel=stylesheet href=https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css><script src="/js/mermaid-zoom.js?v=e2b41fde42f7" defer></script><link rel=stylesheet href=/assets/css/styles.ffd86ce3.css /><script src=/assets/js/runtime~main.9dced7f0.js defer></script><script src=/assets/js/main.195085f9.js defer></script></head><body><svg style="display: none;"><defs>
 <symbol id=theme-svg-external-link viewBox="0 0 24 24"><path fill=currentColor d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
 </defs></svg>
 <script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme-312")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{for(var[t,e]of new URLSearchParams(window.location.search).entries())if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id=__docusaurus><link rel=preload as=image href=/img/youngsun-logo.svg /><link rel=preload as=image href=/img/youngsun-logo-dark.svg /><div role=region aria-label="본문으로 건너뛰기"><a class=skipToContent_fXgn href=#__docusaurus_skipToContent_fallback>본문으로 건너뛰기</a></div><nav aria-label=메인 class="theme-layout-navbar navbar navbar--fixed-top"><div class=navbar__inner><div class="theme-layout-navbar-left navbar__items"><button aria-label="사이드바 펼치거나 접기" aria-expanded=false class="navbar__toggle clean-btn" type=button><svg width=30 height=30 viewBox="0 0 30 30" aria-hidden=true><path stroke=currentColor stroke-linecap=round stroke-miterlimit=10 stroke-width=2 d="M4 7h22M4 15h22M4 23h22"/></svg></button><a class=navbar__brand href=/><div class=navbar__logo><img src=/img/youngsun-logo.svg alt="Youngsun Kang Knowledge Center" class="themedComponent_mlkZ themedComponent--light_NVdE"/><img src=/img/youngsun-logo-dark.svg alt="Youngsun Kang Knowledge Center" class="themedComponent_mlkZ themedComponent--dark_xIcU"/></div><b class="navbar__title text--truncate">Youngsun Kang</b></a><a class="navbar__item navbar__link" href=/knowledge/intro>지식센터</a><a class="navbar__item navbar__link" href=/knowledge/copilot/overview>Copilot</a><a class="navbar__item navbar__link" href=/knowledge/licensing/overview>라이선스</a><a class="navbar__item navbar__link" href=/knowledge/architecture/overview>설계도</a><a class="navbar__item navbar__link" href=/knowledge/downloads/overview>자료실</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class=navbarSearchContainer_Bca1><div class="navbar__search searchBarContainer_NW3z" dir=ltr><input placeholder=검색 aria-label=Search class="navbar__search-input searchInput_YFbd" value="" /><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div><a class="navbar__item navbar__link" href=/knowledge/book>책</a><a class="navbar__item navbar__link" href=/knowledge/about>소개</a><a class="navbar__item navbar__link" href=/knowledge/contact>문의</a><a href=https://github.com/Eric841001 target=_blank rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width=13.5 height=13.5 aria-label="(opens in new tab)" class=iconExternalLink_nPIU><use href=#theme-svg-external-link /></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type=button disabled title="system mode" aria-label="어두운 모드와 밝은 모드 전환하기 (현재 system mode)"><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill=currentColor d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill=currentColor d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill=currentColor d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"/></svg></button></div></div></div><div role=presentation class=navbar-sidebar__backdrop></div></nav><div id=__docusaurus_skipToContent_fallback class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class=docsWrapper_hBAB><button aria-label="맨 위로 스크롤하기" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type=button></button><div class=docRoot_UBD9><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class=sidebarViewport_aRkj><div class=sidebar_njMd><nav aria-label="문서 사이드바" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/knowledge/intro><span title="지식센터 안내" class=linkLabel_WmDU>지식센터 안내</span></a><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist menu__link--sublist-caret" role=button aria-expanded=false href=/knowledge/knowledge-center/overview><span title="운영 문제 해결" class=categoryLinkLabel_V03G>운영 문제 해결</span></a></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist menu__link--sublist-caret" role=button aria-expanded=false href=/knowledge/microsoft365/overview><span title="Microsoft 365" class=categoryLinkLabel_V03G>Microsoft 365</span></a></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist menu__link--sublist-caret" role=button aria-expanded=false href=/knowledge/azure/overview><span title=Azure class=categoryLinkLabel_V03G>Azure</span></a></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist menu__link--sublist-caret" role=button aria-expanded=false href=/knowledge/security/overview><span title=보안 class=categoryLinkLabel_V03G>보안</span></a></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist menu__link--sublist-caret" role=button aria-expanded=false href=/knowledge/copilot/overview><span title=Copilot class=categoryLinkLabel_V03G>Copilot</span></a></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist menu__link--sublist-caret" role=button aria-expanded=false href=/knowledge/migration/overview><span title=마이그레이션 class=categoryLinkLabel_V03G>마이그레이션</span></a></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist menu__link--sublist-caret" role=button aria-expanded=false href=/knowledge/licensing/overview><span title=라이선스 class=categoryLinkLabel_V03G>라이선스</span></a></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist menu__link--sublist-caret" role=button aria-expanded=false href=/knowledge/architecture/overview><span title=설계도 class=categoryLinkLabel_V03G>설계도</span></a></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role=button aria-expanded=true href=/knowledge/playbooks/overview><span title="도입 절차" class=categoryLinkLabel_V03G>도입 절차</span></a></div><ul class=menu__list><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class=menu__link tabindex=0 href=/knowledge/playbooks/overview><span title="도입 절차 개요" class=linkLabel_WmDU>도입 절차 개요</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current=page tabindex=0 href=/knowledge/playbooks/change-management-playbook><span title="변화 관리" class=linkLabel_WmDU>변화 관리</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class=menu__link tabindex=0 href=/knowledge/playbooks/copilot-readiness-playbook><span title="Copilot 도입 준비" class=linkLabel_WmDU>Copilot 도입 준비</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class=menu__link tabindex=0 href=/knowledge/playbooks/intune-deployment-playbook><span title="Intune 배포" class=linkLabel_WmDU>Intune 배포</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class=menu__link tabindex=0 href=/knowledge/playbooks/m365-assessment-playbook><span title="M365 진단" class=linkLabel_WmDU>M365 진단</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class=menu__link tabindex=0 href=/knowledge/playbooks/security-modernization-playbook><span title="보안 현대화" class=linkLabel_WmDU>보안 현대화</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class=menu__link tabindex=0 href=/knowledge/playbooks/tenant-to-tenant-migration-playbook><span title="테넌트 이전" class=linkLabel_WmDU>테넌트 이전</span></a></ul><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist menu__link--sublist-caret" role=button aria-expanded=false href=/knowledge/proposal/overview><span title="제안 센터" class=categoryLinkLabel_V03G>제안 센터</span></a></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist menu__link--sublist-caret" role=button aria-expanded=false href=/knowledge/toolkit/overview><span title="도구 모음" class=categoryLinkLabel_V03G>도구 모음</span></a></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist menu__link--sublist-caret" role=button aria-expanded=false href=/knowledge/projects/overview><span title="프로젝트 사례" class=categoryLinkLabel_V03G>프로젝트 사례</span></a></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_m60s menu__link menu__link--sublist" href=/knowledge/downloads/overview><span title=자료실 class=categoryLinkLabel_V03G>자료실</span></a><button aria-label="사이드바 분류 '자료실' 펼치기" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/knowledge/about><span title=소개 class=linkLabel_WmDU>소개</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class=menu__link href=/knowledge/contact><span title=문의 class=linkLabel_WmDU>문의</span></a></ul></nav></div></div></aside><main class=docMainContainer_TBSr><div class="container padding-top--md padding-bottom--lg"><div class=row><div class="col docItemCol_VOVn"><div class=docItemContainer_Djhp><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="탐색 경로"><ul class=breadcrumbs><li class=breadcrumbs__item><a aria-label=홈 class=breadcrumbs__link href=/><svg viewBox="0 0 24 24" class=breadcrumbHomeIcon_YNFT><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill=currentColor /></svg></a><li class=breadcrumbs__item><span class=breadcrumbs__link>도입 절차</span><li class="breadcrumbs__item breadcrumbs__item--active"><span class=breadcrumbs__link>변화 관리</span></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type=button class="clean-btn tocCollapsibleButton_TO0P">이 페이지에서</button></div><div class="theme-doc-markdown markdown"><header><h1>변화 관리 플레이북</h1><span aria-hidden=true class=c-topicbar data-topic=playbooks data-scene=playbook></span></header>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=executive-summary>Executive Summary<a href=#executive-summary class=hash-link aria-label="Executive Summary에 대한 직접 링크" title="Executive Summary에 대한 직접 링크" translate=no>​</a></h2>
-<p>Technology deployment does not guarantee business adoption.</p>
-<p>Plan leadership responsibilities, communication, training, support and feedback alongside the technical rollout.</p>
-<p>This playbook provides a framework for driving user adoption and realizing business value from Microsoft 365, Copilot, Security and Digital Workplace initiatives.</p>
-<section class=kc-topic-hero aria-label="Change management hero"><div class=kc-topic-hero__content><span class=kc-topic-hero__eyebrow>Microsoft 365 Change Management</span><h2>Move from deployment to measurable adoption</h2><div class=kc-topic-hero__lede>Successful adoption connects leadership alignment, role-based communication, education, champion networks, office hours, support and continuous improvement.</div><div class=kc-hero-signal-row aria-label="Change management signals"><span>Leadership</span><span>Education</span><span>Champions</span><span>Analytics</span></div></div><div class=kc-factory-panel aria-label="Change adoption operating model"><div class=kc-factory-panel__header><span>Adoption Operating Model</span><strong>Business change to sustained usage</strong></div><div class=kc-factory-grid><a href=#stakeholder-model class=kc-factory-card><small>01</small><strong>Align</strong><span>Set sponsorship, steering committee, business leader and champion responsibilities.</span></a><a href=#communication-strategy class=kc-factory-card><small>02</small><strong>Communicate</strong><span>Explain why the change matters and what each audience should do next.</span></a><a href=#education-framework class=kc-factory-card><small>03</small><strong>Enable</strong><span>Deliver role-based learning, prompt clinics, use case workshops and office hours.</span></a><a href=#adoption-analytics class=kc-factory-card><small>04</small><strong>Measure</strong><span>Use usage, VOC, ticket, training and business outcome signals to improve.</span></a></div><div class=kc-guardrail-panel><strong>Adoption rule</strong><span>Do not measure success by license assignment alone. Measure behavior change, confidence, support demand and business outcomes.</span></div></div></section>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=executive-summary>핵심 요약<a href=#executive-summary class=hash-link aria-label="핵심 요약에 대한 직접 링크" title="핵심 요약에 대한 직접 링크" translate=no>​</a></h2>
+<p>기술을 배포했다고 해서 업무 현장에서 바로 사용되는 것은 아닙니다.</p>
+<p>기술 배포와 함께 리더십의 역할, 커뮤니케이션, 교육, 지원, 피드백을 계획하세요.</p>
+<p>이 플레이북은 Microsoft 365, Copilot, 보안, 디지털 업무 환경 과제에서 사용자 정착을 이끌고 업무 가치를 실현하는 프레임워크를 제공합니다.</p>
+<section class=kc-topic-hero aria-label="변화 관리 소개"><div class=kc-topic-hero__content><span class=kc-topic-hero__eyebrow>Microsoft 365 변화 관리</span><h2>배포에서 측정 가능한 사용 정착으로 넘어갑니다</h2><div class=kc-topic-hero__lede>사용 정착에 성공하려면 리더십의 방향 합의, 역할별 커뮤니케이션, 교육, 챔피언 네트워크, 오피스 아워, 지원, 지속적인 개선을 함께 운영해야 합니다.</div><div class=kc-hero-signal-row aria-label="변화 관리 핵심 요소"><span>리더십</span><span>교육</span><span>챔피언</span><span>분석</span></div></div><div class=kc-factory-panel aria-label="변화 정착 운영 모델"><div class=kc-factory-panel__header><span>사용 정착 운영 모델</span><strong>업무 변화에서 지속적인 사용까지</strong></div><div class=kc-factory-grid><a href=#stakeholder-model class=kc-factory-card><small>01</small><strong>합의</strong><span>후원자, 운영위원회, 현업 리더, 챔피언의 책임을 정합니다.</span></a><a href=#communication-strategy class=kc-factory-card><small>02</small><strong>소통</strong><span>변화가 왜 필요한지, 대상별로 다음에 무엇을 해야 하는지 설명합니다.</span></a><a href=#education-framework class=kc-factory-card><small>03</small><strong>역량 강화</strong><span>역할별 교육, 프롬프트 클리닉, 사용 사례 워크숍, 오피스 아워를 운영합니다.</span></a><a href=#adoption-analytics class=kc-factory-card><small>04</small><strong>측정</strong><span>사용량, VOC, 지원 요청, 교육, 업무 성과 신호로 개선합니다.</span></a></div><div class=kc-guardrail-panel><strong>정착 원칙</strong><span>라이선스 할당만으로 성공을 판단하지 마세요. 행동 변화, 활용 자신감, 지원 수요, 업무 성과를 측정합니다.</span></div></div></section>
 <hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=change-management-framework>Change Management Framework<a href=#change-management-framework class=hash-link aria-label="Change Management Framework에 대한 직접 링크" title="Change Management Framework에 대한 직접 링크" translate=no>​</a></h2>
-<div class=kc-journey-map aria-label="Change management framework"><div class=kc-journey-map__header><span>Change Management Framework</span><strong>Leadership signal to adoption improvement loop</strong></div><div class=kc-journey-track><div class="kc-journey-node kc-journey-node--demand"><small>01</small><strong>Leadership</strong><span>Confirm why change is needed, expected outcome and sponsorship behavior.</span></div><div class=kc-journey-node><small>02</small><strong>Communication</strong><span>Tailor message, timing, audience and channel by adoption phase.</span></div><div class=kc-journey-node><small>03</small><strong>Education</strong><span>Use role-based learning, hands-on practice and prompt coaching.</span></div><div class="kc-journey-node kc-journey-node--control"><small>04</small><strong>Champions</strong><span>Support departments, collect feedback and reinforce practical use cases.</span></div><div class="kc-journey-node kc-journey-node--outcome"><small>05</small><strong>Improve</strong><span>Use adoption analytics, VOC, blockers and value signals to refresh the program.</span></div></div></div>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=change-management-framework>변화 관리 프레임워크<a href=#change-management-framework class=hash-link aria-label="변화 관리 프레임워크에 대한 직접 링크" title="변화 관리 프레임워크에 대한 직접 링크" translate=no>​</a></h2>
+<div class=kc-journey-map aria-label="변화 관리 프레임워크"><div class=kc-journey-map__header><span>변화 관리 프레임워크</span><strong>리더십의 메시지에서 정착 개선 순환까지</strong></div><div class=kc-journey-track><div class="kc-journey-node kc-journey-node--demand"><small>01</small><strong>리더십</strong><span>변화가 필요한 이유, 기대 성과, 후원자의 역할을 확정합니다.</span></div><div class=kc-journey-node><small>02</small><strong>커뮤니케이션</strong><span>정착 단계에 맞춰 메시지, 시점, 대상, 채널을 조정합니다.</span></div><div class=kc-journey-node><small>03</small><strong>교육</strong><span>역할별 교육, 실습, 프롬프트 코칭을 진행합니다.</span></div><div class="kc-journey-node kc-journey-node--control"><small>04</small><strong>챔피언</strong><span>부서를 지원하고, 피드백을 모으고, 실무 사용 사례를 확산합니다.</span></div><div class="kc-journey-node kc-journey-node--outcome"><small>05</small><strong>개선</strong><span>정착 분석, VOC, 장애 요인, 가치 신호로 프로그램을 갱신합니다.</span></div></div></div>
 <hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=objectives>Objectives<a href=#objectives class=hash-link aria-label="Objectives에 대한 직접 링크" title="Objectives에 대한 직접 링크" translate=no>​</a></h2>
-<p>The program should achieve:</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=objectives>목표<a href=#objectives class=hash-link aria-label="목표에 대한 직접 링크" title="목표에 대한 직접 링크" translate=no>​</a></h2>
+<p>프로그램은 다음을 달성해야 합니다.</p>
 <ul>
-<li class="">User awareness</li>
-<li class="">User engagement</li>
-<li class="">Behavioral change</li>
-<li class="">Productivity improvement</li>
-<li class="">Business outcome realization</li>
-<li class="">Sustainable adoption</li>
+<li class="">사용자 인지</li>
+<li class="">사용자 참여</li>
+<li class="">행동 변화</li>
+<li class="">생산성 향상</li>
+<li class="">업무 성과 실현</li>
+<li class="">지속 가능한 정착</li>
 </ul>
 <hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=stakeholder-model>Stakeholder Model<a href=#stakeholder-model class=hash-link aria-label="Stakeholder Model에 대한 직접 링크" title="Stakeholder Model에 대한 직접 링크" translate=no>​</a></h2>
-<div class=kc-table-region><div class=kc-table-viewport role=region aria-label="Stakeholder / Responsibility"><table data-columns=2 role=table class=kc-responsive-table><thead><tr role=row><th scope=col role=columnheader>Stakeholder<th scope=col role=columnheader>Responsibility<tbody><tr role=row><td data-label=Stakeholder role=cell>Executive Sponsor<td data-label=Responsibility role=cell>Strategic direction and sponsorship<tr role=row><td data-label=Stakeholder role=cell>Steering Committee<td data-label=Responsibility role=cell>Governance and decision making<tr role=row><td data-label=Stakeholder role=cell>IT Team<td data-label=Responsibility role=cell>Platform delivery<tr role=row><td data-label=Stakeholder role=cell>Business Leaders<td data-label=Responsibility role=cell>Department adoption<tr role=row><td data-label=Stakeholder role=cell>Champions<td data-label=Responsibility role=cell>Local advocacy<tr role=row><td data-label=Stakeholder role=cell>End Users<td data-label=Responsibility role=cell>Adoption and feedback</table></div></div>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=stakeholder-model>이해관계자 모델<a href=#stakeholder-model class=hash-link aria-label="이해관계자 모델에 대한 직접 링크" title="이해관계자 모델에 대한 직접 링크" translate=no>​</a></h2>
+<div class=kc-table-region><div class=kc-table-viewport role=region data-base-label="이해관계자 / 책임" aria-label="이해관계자 / 책임"><table data-columns=2 role=table class=kc-responsive-table><thead><tr role=row><th scope=col role=columnheader>이해관계자<th scope=col role=columnheader>책임<tbody><tr role=row><td data-label=이해관계자 role=cell>경영진 후원자<td data-label=책임 role=cell>전략 방향 제시와 후원<tr role=row><td data-label=이해관계자 role=cell>운영위원회<td data-label=책임 role=cell>거버넌스와 의사 결정<tr role=row><td data-label=이해관계자 role=cell>IT 팀<td data-label=책임 role=cell>플랫폼 제공<tr role=row><td data-label=이해관계자 role=cell>현업 리더<td data-label=책임 role=cell>부서별 정착<tr role=row><td data-label=이해관계자 role=cell>챔피언<td data-label=책임 role=cell>현장 확산<tr role=row><td data-label=이해관계자 role=cell>최종 사용자<td data-label=책임 role=cell>사용과 피드백</table></div></div>
 <hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=executive-sponsorship>Executive Sponsorship<a href=#executive-sponsorship class=hash-link aria-label="Executive Sponsorship에 대한 직접 링크" title="Executive Sponsorship에 대한 직접 링크" translate=no>​</a></h2>
-<p>Assign an executive sponsor to communicate the business purpose, support adoption and resolve decisions that cross teams. See <a href=https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-phase1 target=_blank rel="noopener noreferrer" class="">Microsoft Teams adoption roles</a>.</p>
-<p>Key activities:</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=executive-sponsorship>경영진 후원<a href=#executive-sponsorship class=hash-link aria-label="경영진 후원에 대한 직접 링크" title="경영진 후원에 대한 직접 링크" translate=no>​</a></h2>
+<p>경영진 후원자를 지정해 업무상 목적을 알리고, 정착을 지원하고, 여러 팀에 걸친 결정을 해결하게 합니다. <a href=https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-phase1 target=_blank rel="noopener noreferrer" class="">Microsoft Teams adoption roles</a>를 참고하세요.</p>
+<p>주요 활동:</p>
 <ul>
-<li class="">Executive announcements</li>
-<li class="">Leadership communication</li>
-<li class="">Adoption KPI review</li>
-<li class="">Success story sharing</li>
-<li class="">Department accountability</li>
-</ul>
-<hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=communication-strategy>Communication Strategy<a href=#communication-strategy class=hash-link aria-label="Communication Strategy에 대한 직접 링크" title="Communication Strategy에 대한 직접 링크" translate=no>​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=phase-1--awareness>Phase 1 – Awareness<a href=#phase-1--awareness class=hash-link aria-label="Phase 1 – Awareness에 대한 직접 링크" title="Phase 1 – Awareness에 대한 직접 링크" translate=no>​</a></h3>
-<p>Objectives:</p>
-<ul>
-<li class="">Explain why change is required</li>
-<li class="">Communicate business value</li>
-<li class="">Set expectations</li>
-</ul>
-<p>Channels:</p>
-<ul>
-<li class="">Town Hall</li>
-<li class="">Leadership email</li>
-<li class="">Intranet</li>
-<li class="">Video messages</li>
+<li class="">경영진 공지</li>
+<li class="">리더십 커뮤니케이션</li>
+<li class="">정착 KPI 검토</li>
+<li class="">성공 사례 공유</li>
+<li class="">부서별 책임 관리</li>
 </ul>
 <hr/>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=phase-2--adoption>Phase 2 – Adoption<a href=#phase-2--adoption class=hash-link aria-label="Phase 2 – Adoption에 대한 직접 링크" title="Phase 2 – Adoption에 대한 직접 링크" translate=no>​</a></h3>
-<p>Objectives:</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=communication-strategy>커뮤니케이션 전략<a href=#communication-strategy class=hash-link aria-label="커뮤니케이션 전략에 대한 직접 링크" title="커뮤니케이션 전략에 대한 직접 링크" translate=no>​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=phase-1--awareness>1단계 – 인지<a href=#phase-1--awareness class=hash-link aria-label="1단계 – 인지에 대한 직접 링크" title="1단계 – 인지에 대한 직접 링크" translate=no>​</a></h3>
+<p>목표:</p>
 <ul>
-<li class="">Encourage usage</li>
-<li class="">Promote success stories</li>
-<li class="">Increase confidence</li>
+<li class="">변화가 필요한 이유 설명</li>
+<li class="">업무 가치 전달</li>
+<li class="">기대 수준 설정</li>
 </ul>
-<p>Channels:</p>
+<p>채널:</p>
 <ul>
-<li class="">Weekly newsletters</li>
-<li class="">Use case campaigns</li>
-<li class="">Community channels</li>
-<li class="">Department briefings</li>
-</ul>
-<hr/>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=phase-3--optimization>Phase 3 – Optimization<a href=#phase-3--optimization class=hash-link aria-label="Phase 3 – Optimization에 대한 직접 링크" title="Phase 3 – Optimization에 대한 직접 링크" translate=no>​</a></h3>
-<p>Objectives:</p>
-<ul>
-<li class="">Reinforce behaviors</li>
-<li class="">Expand advanced use cases</li>
-<li class="">Improve business outcomes</li>
-</ul>
-<p>Channels:</p>
-<ul>
-<li class="">Monthly updates</li>
-<li class="">Executive dashboards</li>
-<li class="">Champion meetings</li>
+<li class="">타운홀</li>
+<li class="">리더십 이메일</li>
+<li class="">인트라넷</li>
+<li class="">영상 메시지</li>
 </ul>
 <hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=education-framework>Education Framework<a href=#education-framework class=hash-link aria-label="Education Framework에 대한 직접 링크" title="Education Framework에 대한 직접 링크" translate=no>​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=executive-education>Executive Education<a href=#executive-education class=hash-link aria-label="Executive Education에 대한 직접 링크" title="Executive Education에 대한 직접 링크" translate=no>​</a></h3>
-<p>Topics:</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=phase-2--adoption>2단계 – 사용 정착<a href=#phase-2--adoption class=hash-link aria-label="2단계 – 사용 정착에 대한 직접 링크" title="2단계 – 사용 정착에 대한 직접 링크" translate=no>​</a></h3>
+<p>목표:</p>
 <ul>
-<li class="">Business value</li>
-<li class="">Strategic use cases</li>
-<li class="">Governance</li>
-<li class="">KPI interpretation</li>
+<li class="">사용 독려</li>
+<li class="">성공 사례 홍보</li>
+<li class="">활용 자신감 향상</li>
 </ul>
-<p>Duration:</p>
+<p>채널:</p>
 <ul>
-<li class="">1~2 hours</li>
-</ul>
-<hr/>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=end-user-education>End User Education<a href=#end-user-education class=hash-link aria-label="End User Education에 대한 직접 링크" title="End User Education에 대한 직접 링크" translate=no>​</a></h3>
-<p>Topics:</p>
-<ul>
-<li class="">Daily productivity scenarios</li>
-<li class="">Collaboration workflows</li>
-<li class="">Best practices</li>
-<li class="">Responsible usage</li>
-</ul>
-<p>Duration:</p>
-<ul>
-<li class="">2~4 hours</li>
+<li class="">주간 뉴스레터</li>
+<li class="">사용 사례 캠페인</li>
+<li class="">커뮤니티 채널</li>
+<li class="">부서별 설명회</li>
 </ul>
 <hr/>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=advanced-user-education>Advanced User Education<a href=#advanced-user-education class=hash-link aria-label="Advanced User Education에 대한 직접 링크" title="Advanced User Education에 대한 직접 링크" translate=no>​</a></h3>
-<p>Topics:</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=phase-3--optimization>3단계 – 최적화<a href=#phase-3--optimization class=hash-link aria-label="3단계 – 최적화에 대한 직접 링크" title="3단계 – 최적화에 대한 직접 링크" translate=no>​</a></h3>
+<p>목표:</p>
 <ul>
-<li class="">Department-specific use cases</li>
-<li class="">Automation opportunities</li>
-<li class="">Workflow redesign</li>
+<li class="">새로운 업무 습관 강화</li>
+<li class="">고급 사용 사례 확대</li>
+<li class="">업무 성과 개선</li>
 </ul>
-<p>Duration:</p>
+<p>채널:</p>
 <ul>
-<li class="">1~2 days</li>
-</ul>
-<hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=champion-network>Champion Network<a href=#champion-network class=hash-link aria-label="Champion Network에 대한 직접 링크" title="Champion Network에 대한 직접 링크" translate=no>​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=objectives-1>Objectives<a href=#objectives-1 class=hash-link aria-label="Objectives에 대한 직접 링크" title="Objectives에 대한 직접 링크" translate=no>​</a></h3>
-<ul>
-<li class="">Accelerate adoption</li>
-<li class="">Provide local support</li>
-<li class="">Collect feedback</li>
-<li class="">Promote best practices</li>
+<li class="">월간 업데이트</li>
+<li class="">경영진 대시보드</li>
+<li class="">챔피언 회의</li>
 </ul>
 <hr/>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=recommended-scale>Recommended Scale<a href=#recommended-scale class=hash-link aria-label="Recommended Scale에 대한 직접 링크" title="Recommended Scale에 대한 직접 링크" translate=no>​</a></h3>
-<p>These staffing ranges are planning examples, not Microsoft requirements or measured optimum ratios. Adjust them for locations, languages, shift coverage and available support time.</p>
-<div class=kc-table-region><div class=kc-table-viewport role=region aria-label="User Population / Champion Target"><table data-columns=2 role=table class=kc-responsive-table><thead><tr role=row><th scope=col role=columnheader>User Population<th scope=col role=columnheader>Champion Target<tbody><tr role=row><td data-label="User Population" role=cell>500<td data-label="Champion Target" role=cell>10-20<tr role=row><td data-label="User Population" role=cell>1,000<td data-label="Champion Target" role=cell>20-40<tr role=row><td data-label="User Population" role=cell>5,000<td data-label="Champion Target" role=cell>50-100<tr role=row><td data-label="User Population" role=cell>10,000+<td data-label="Champion Target" role=cell>100-200</table></div></div>
-<hr/>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=champion-responsibilities>Champion Responsibilities<a href=#champion-responsibilities class=hash-link aria-label="Champion Responsibilities에 대한 직접 링크" title="Champion Responsibilities에 대한 직접 링크" translate=no>​</a></h3>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=education-framework>교육 프레임워크<a href=#education-framework class=hash-link aria-label="교육 프레임워크에 대한 직접 링크" title="교육 프레임워크에 대한 직접 링크" translate=no>​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=executive-education>경영진 교육<a href=#executive-education class=hash-link aria-label="경영진 교육에 대한 직접 링크" title="경영진 교육에 대한 직접 링크" translate=no>​</a></h3>
+<p>주제:</p>
 <ul>
-<li class="">Peer support</li>
-<li class="">Use case creation</li>
-<li class="">Community participation</li>
-<li class="">Feedback collection</li>
-<li class="">Adoption advocacy</li>
+<li class="">업무 가치</li>
+<li class="">전략적 사용 사례</li>
+<li class="">거버넌스</li>
+<li class="">KPI 해석</li>
+</ul>
+<p>시간:</p>
+<ul>
+<li class="">1~2시간</li>
 </ul>
 <hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=adoption-support-model>Adoption Support Model<a href=#adoption-support-model class=hash-link aria-label="Adoption Support Model에 대한 직접 링크" title="Adoption Support Model에 대한 직접 링크" translate=no>​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=level-1>Level 1<a href=#level-1 class=hash-link aria-label="Level 1에 대한 직접 링크" title="Level 1에 대한 직접 링크" translate=no>​</a></h3>
-<p>User Support</p>
-<p>Examples:</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=end-user-education>최종 사용자 교육<a href=#end-user-education class=hash-link aria-label="최종 사용자 교육에 대한 직접 링크" title="최종 사용자 교육에 대한 직접 링크" translate=no>​</a></h3>
+<p>주제:</p>
 <ul>
-<li class="">How-to questions</li>
-<li class="">Training requests</li>
-<li class="">Usage guidance</li>
+<li class="">일상 업무 생산성 시나리오</li>
+<li class="">협업 워크플로</li>
+<li class="">모범 사례</li>
+<li class="">책임 있는 사용</li>
+</ul>
+<p>시간:</p>
+<ul>
+<li class="">2~4시간</li>
 </ul>
 <hr/>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=level-2>Level 2<a href=#level-2 class=hash-link aria-label="Level 2에 대한 직접 링크" title="Level 2에 대한 직접 링크" translate=no>​</a></h3>
-<p>Champion Support</p>
-<p>Examples:</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=advanced-user-education>고급 사용자 교육<a href=#advanced-user-education class=hash-link aria-label="고급 사용자 교육에 대한 직접 링크" title="고급 사용자 교육에 대한 직접 링크" translate=no>​</a></h3>
+<p>주제:</p>
 <ul>
-<li class="">Department use cases</li>
-<li class="">Workflow consultation</li>
-<li class="">Adoption coaching</li>
+<li class="">부서별 사용 사례</li>
+<li class="">자동화 기회</li>
+<li class="">워크플로 재설계</li>
+</ul>
+<p>시간:</p>
+<ul>
+<li class="">1~2일</li>
 </ul>
 <hr/>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=level-3>Level 3<a href=#level-3 class=hash-link aria-label="Level 3에 대한 직접 링크" title="Level 3에 대한 직접 링크" translate=no>​</a></h3>
-<p>Expert Support</p>
-<p>Examples:</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=champion-network>챔피언 네트워크<a href=#champion-network class=hash-link aria-label="챔피언 네트워크에 대한 직접 링크" title="챔피언 네트워크에 대한 직접 링크" translate=no>​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=objectives-1>목표<a href=#objectives-1 class=hash-link aria-label="목표에 대한 직접 링크" title="목표에 대한 직접 링크" translate=no>​</a></h3>
 <ul>
-<li class="">Technical escalation</li>
-<li class="">Security concerns</li>
-<li class="">Governance decisions</li>
+<li class="">정착 속도 향상</li>
+<li class="">현장 지원 제공</li>
+<li class="">피드백 수집</li>
+<li class="">모범 사례 확산</li>
 </ul>
 <hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=office-hours-program>Office Hours Program<a href=#office-hours-program class=hash-link aria-label="Office Hours Program에 대한 직접 링크" title="Office Hours Program에 대한 직접 링크" translate=no>​</a></h2>
-<p>Recommended sessions:</p>
-<div class=kc-table-region><div class=kc-table-viewport role=region aria-label="Session / Purpose"><table data-columns=2 role=table class=kc-responsive-table><thead><tr role=row><th scope=col role=columnheader>Session<th scope=col role=columnheader>Purpose<tbody><tr role=row><td data-label=Session role=cell>Prompt Clinic<td data-label=Purpose role=cell>Improve prompt quality<tr role=row><td data-label=Session role=cell>Use Case Workshop<td data-label=Purpose role=cell>Develop business scenarios<tr role=row><td data-label=Session role=cell>Technical Q&A<td data-label=Purpose role=cell>Resolve technical issues<tr role=row><td data-label=Session role=cell>Executive Advisory<td data-label=Purpose role=cell>Leadership coaching<tr role=row><td data-label=Session role=cell>Community Forum<td data-label=Purpose role=cell>Knowledge sharing</table></div></div>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=recommended-scale>권장 규모<a href=#recommended-scale class=hash-link aria-label="권장 규모에 대한 직접 링크" title="권장 규모에 대한 직접 링크" translate=no>​</a></h3>
+<p>아래 인원 범위는 계획 수립용 예시이며, Microsoft의 요구 사항이나 측정으로 확인한 최적 비율이 아닙니다. 근무지, 언어, 교대 근무 범위, 지원에 쓸 수 있는 시간에 맞춰 조정하세요.</p>
+<div class=kc-table-region><div class=kc-table-viewport role=region data-base-label="사용자 규모 / 챔피언 목표 인원" aria-label="사용자 규모 / 챔피언 목표 인원"><table data-columns=2 role=table class=kc-responsive-table><thead><tr role=row><th scope=col role=columnheader>사용자 규모<th scope=col role=columnheader>챔피언 목표 인원<tbody><tr role=row><td data-label="사용자 규모" role=cell>500<td data-label="챔피언 목표 인원" role=cell>10-20<tr role=row><td data-label="사용자 규모" role=cell>1,000<td data-label="챔피언 목표 인원" role=cell>20-40<tr role=row><td data-label="사용자 규모" role=cell>5,000<td data-label="챔피언 목표 인원" role=cell>50-100<tr role=row><td data-label="사용자 규모" role=cell>10,000+<td data-label="챔피언 목표 인원" role=cell>100-200</table></div></div>
 <hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=adoption-analytics>Adoption Analytics<a href=#adoption-analytics class=hash-link aria-label="Adoption Analytics에 대한 직접 링크" title="Adoption Analytics에 대한 직접 링크" translate=no>​</a></h2>
-<p>Track:</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=adoption>Adoption<a href=#adoption class=hash-link aria-label="Adoption에 대한 직접 링크" title="Adoption에 대한 직접 링크" translate=no>​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=champion-responsibilities>챔피언 역할<a href=#champion-responsibilities class=hash-link aria-label="챔피언 역할에 대한 직접 링크" title="챔피언 역할에 대한 직접 링크" translate=no>​</a></h3>
 <ul>
-<li class="">Active users</li>
-<li class="">Weekly usage</li>
-<li class="">Monthly usage</li>
-</ul>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=engagement>Engagement<a href=#engagement class=hash-link aria-label="Engagement에 대한 직접 링크" title="Engagement에 대한 직접 링크" translate=no>​</a></h3>
-<ul>
-<li class="">Feature utilization</li>
-<li class="">Training attendance</li>
-<li class="">Champion participation</li>
-</ul>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=business-outcomes>Business Outcomes<a href=#business-outcomes class=hash-link aria-label="Business Outcomes에 대한 직접 링크" title="Business Outcomes에 대한 직접 링크" translate=no>​</a></h3>
-<ul>
-<li class="">Time savings</li>
-<li class="">Process improvements</li>
-<li class="">User satisfaction</li>
+<li class="">동료 지원</li>
+<li class="">사용 사례 발굴</li>
+<li class="">커뮤니티 참여</li>
+<li class="">피드백 수집</li>
+<li class="">정착 독려</li>
 </ul>
 <hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=kpi-framework>KPI Framework<a href=#kpi-framework class=hash-link aria-label="KPI Framework에 대한 직접 링크" title="KPI Framework에 대한 직접 링크" translate=no>​</a></h2>
-<div class=kc-table-region><div class=kc-table-viewport role=region aria-label="Category / KPI"><table data-columns=2 role=table class=kc-responsive-table><thead><tr role=row><th scope=col role=columnheader>Category<th scope=col role=columnheader>KPI<tbody><tr role=row><td data-label=Category role=cell>Awareness<td data-label=KPI role=cell>Communication reach<tr role=row><td data-label=Category role=cell>Adoption<td data-label=KPI role=cell>Active users<tr role=row><td data-label=Category role=cell>Education<td data-label=KPI role=cell>Training completion<tr role=row><td data-label=Category role=cell>Support<td data-label=KPI role=cell>Ticket volume<tr role=row><td data-label=Category role=cell>Engagement<td data-label=KPI role=cell>Community participation<tr role=row><td data-label=Category role=cell>Business Value<td data-label=KPI role=cell>Use case realization</table></div></div>
-<hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=continuous-improvement-model>Continuous Improvement Model<a href=#continuous-improvement-model class=hash-link aria-label="Continuous Improvement Model에 대한 직접 링크" title="Continuous Improvement Model에 대한 직접 링크" translate=no>​</a></h2>
-<div class=kc-journey-map aria-label="Continuous improvement model"><div class=kc-journey-map__header><span>Continuous Improvement Model</span><strong>Learning, usage and feedback refresh the adoption system</strong></div><div class=kc-journey-track><div class="kc-journey-node kc-journey-node--demand"><small>01</small><strong>Education</strong><span>Role-based learning, scenario practice and prompt coaching.</span></div><div class=kc-journey-node><small>02</small><strong>Usage</strong><span>Real work scenarios in meetings, documents, analysis and collaboration.</span></div><div class=kc-journey-node><small>03</small><strong>Feedback</strong><span>VOC, ticket trends, champion input and office-hour questions.</span></div><div class="kc-journey-node kc-journey-node--control"><small>04</small><strong>Insights</strong><span>Patterns, blockers, confidence gaps and use case opportunities.</span></div><div class="kc-journey-node kc-journey-node--outcome"><small>05</small><strong>Optimization</strong><span>Refresh content, support model, governance messages and next wave plan.</span></div></div></div>
-<hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=common-risks>Common Risks<a href=#common-risks class=hash-link aria-label="Common Risks에 대한 직접 링크" title="Common Risks에 대한 직접 링크" translate=no>​</a></h2>
-<div class=kc-table-region><div class=kc-table-viewport role=region aria-label="Risk / Impact / Mitigation"><table data-columns=3 role=table class=kc-responsive-table><thead><tr role=row><th scope=col role=columnheader>Risk<th scope=col role=columnheader>Impact<th scope=col role=columnheader>Mitigation<tbody><tr role=row><td data-label=Risk role=cell>Weak sponsorship<td data-label=Impact role=cell>Low adoption<td data-label=Mitigation role=cell>Executive engagement<tr role=row><td data-label=Risk role=cell>Poor communication<td data-label=Impact role=cell>User resistance<td data-label=Mitigation role=cell>Communication plan<tr role=row><td data-label=Risk role=cell>Insufficient training<td data-label=Impact role=cell>Low productivity<td data-label=Mitigation role=cell>Structured education<tr role=row><td data-label=Risk role=cell>No champions<td data-label=Impact role=cell>Slow adoption<td data-label=Mitigation role=cell>Champion network<tr role=row><td data-label=Risk role=cell>No KPI tracking<td data-label=Impact role=cell>Unclear ROI<td data-label=Mitigation role=cell>Adoption analytics</table></div></div>
-<hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=deliverables>Deliverables<a href=#deliverables class=hash-link aria-label="Deliverables에 대한 직접 링크" title="Deliverables에 대한 직접 링크" translate=no>​</a></h2>
-<div class=kc-table-region><div class=kc-table-viewport role=region aria-label="Deliverable / Description"><table data-columns=2 role=table class=kc-responsive-table><thead><tr role=row><th scope=col role=columnheader>Deliverable<th scope=col role=columnheader>Description<tbody><tr role=row><td data-label=Deliverable role=cell>Change Management Strategy<td data-label=Description role=cell>Overall adoption framework<tr role=row><td data-label=Deliverable role=cell>Communication Plan<td data-label=Description role=cell>Stakeholder communications<tr role=row><td data-label=Deliverable role=cell>Education Plan<td data-label=Description role=cell>Training roadmap<tr role=row><td data-label=Deliverable role=cell>Champion Program<td data-label=Description role=cell>Champion operating model<tr role=row><td data-label=Deliverable role=cell>Adoption Dashboard<td data-label=Description role=cell>KPI measurement<tr role=row><td data-label=Deliverable role=cell>Support Model<td data-label=Description role=cell>Office Hours and Help Desk<tr role=row><td data-label=Deliverable role=cell>Continuous Improvement Plan<td data-label=Description role=cell>Long-term optimization</table></div></div>
-<hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=lessons-learned>Lessons Learned<a href=#lessons-learned class=hash-link aria-label="Lessons Learned에 대한 직접 링크" title="Lessons Learned에 대한 직접 링크" translate=no>​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=adoption-support-model>정착 지원 모델<a href=#adoption-support-model class=hash-link aria-label="정착 지원 모델에 대한 직접 링크" title="정착 지원 모델에 대한 직접 링크" translate=no>​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=level-1>1단계 지원<a href=#level-1 class=hash-link aria-label="1단계 지원에 대한 직접 링크" title="1단계 지원에 대한 직접 링크" translate=no>​</a></h3>
+<p>사용자 지원</p>
+<p>예시:</p>
 <ul>
-<li class="">Technology deployment is only the beginning</li>
-<li class="">Leadership behavior influences adoption</li>
-<li class="">Give champions time for peer support and measure whether adoption and task outcomes improve</li>
-<li class="">Continuous education is required</li>
-<li class="">Analytics should drive optimization</li>
-<li class="">Business outcomes matter more than usage metrics</li>
+<li class="">사용 방법 문의</li>
+<li class="">교육 요청</li>
+<li class="">사용 안내</li>
 </ul>
 <hr/>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=references>References<a href=#references class=hash-link aria-label="References에 대한 직접 링크" title="References에 대한 직접 링크" translate=no>​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=level-2>2단계 지원<a href=#level-2 class=hash-link aria-label="2단계 지원에 대한 직접 링크" title="2단계 지원에 대한 직접 링크" translate=no>​</a></h3>
+<p>챔피언 지원</p>
+<p>예시:</p>
 <ul>
-<li class=""><a href=https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources target=_blank rel="noopener noreferrer" class="">Microsoft Copilot adoption and onboarding</a></li>
+<li class="">부서별 사용 사례</li>
+<li class="">워크플로 상담</li>
+<li class="">정착 코칭</li>
+</ul>
+<hr/>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=level-3>3단계 지원<a href=#level-3 class=hash-link aria-label="3단계 지원에 대한 직접 링크" title="3단계 지원에 대한 직접 링크" translate=no>​</a></h3>
+<p>전문가 지원</p>
+<p>예시:</p>
+<ul>
+<li class="">기술 에스컬레이션</li>
+<li class="">보안 우려 사항</li>
+<li class="">거버넌스 결정</li>
+</ul>
+<hr/>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=office-hours-program>오피스 아워 프로그램<a href=#office-hours-program class=hash-link aria-label="오피스 아워 프로그램에 대한 직접 링크" title="오피스 아워 프로그램에 대한 직접 링크" translate=no>​</a></h2>
+<p>권장 세션:</p>
+<div class=kc-table-region><div class=kc-table-viewport role=region data-base-label="세션 / 목적" aria-label="세션 / 목적"><table data-columns=2 role=table class=kc-responsive-table><thead><tr role=row><th scope=col role=columnheader>세션<th scope=col role=columnheader>목적<tbody><tr role=row><td data-label=세션 role=cell>프롬프트 클리닉<td data-label=목적 role=cell>프롬프트 품질 개선<tr role=row><td data-label=세션 role=cell>사용 사례 워크숍<td data-label=목적 role=cell>업무 시나리오 개발<tr role=row><td data-label=세션 role=cell>기술 Q&A<td data-label=목적 role=cell>기술 문제 해결<tr role=row><td data-label=세션 role=cell>경영진 자문<td data-label=목적 role=cell>리더십 코칭<tr role=row><td data-label=세션 role=cell>커뮤니티 포럼<td data-label=목적 role=cell>지식 공유</table></div></div>
+<hr/>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=adoption-analytics>정착 분석<a href=#adoption-analytics class=hash-link aria-label="정착 분석에 대한 직접 링크" title="정착 분석에 대한 직접 링크" translate=no>​</a></h2>
+<p>추적 항목:</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=adoption>사용 정착<a href=#adoption class=hash-link aria-label="사용 정착에 대한 직접 링크" title="사용 정착에 대한 직접 링크" translate=no>​</a></h3>
+<ul>
+<li class="">활성 사용자</li>
+<li class="">주간 사용량</li>
+<li class="">월간 사용량</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=engagement>참여<a href=#engagement class=hash-link aria-label="참여에 대한 직접 링크" title="참여에 대한 직접 링크" translate=no>​</a></h3>
+<ul>
+<li class="">기능 활용도</li>
+<li class="">교육 참석률</li>
+<li class="">챔피언 참여</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=business-outcomes>업무 성과<a href=#business-outcomes class=hash-link aria-label="업무 성과에 대한 직접 링크" title="업무 성과에 대한 직접 링크" translate=no>​</a></h3>
+<ul>
+<li class="">절약 시간</li>
+<li class="">업무 절차 개선</li>
+<li class="">사용자 만족도</li>
+</ul>
+<hr/>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=kpi-framework>KPI 프레임워크<a href=#kpi-framework class=hash-link aria-label="KPI 프레임워크에 대한 직접 링크" title="KPI 프레임워크에 대한 직접 링크" translate=no>​</a></h2>
+<div class=kc-table-region><div class=kc-table-viewport role=region data-base-label="분류 / KPI" aria-label="분류 / KPI"><table data-columns=2 role=table class=kc-responsive-table><thead><tr role=row><th scope=col role=columnheader>분류<th scope=col role=columnheader>KPI<tbody><tr role=row><td data-label=분류 role=cell>인지<td data-label=KPI role=cell>커뮤니케이션 도달 범위<tr role=row><td data-label=분류 role=cell>사용 정착<td data-label=KPI role=cell>활성 사용자<tr role=row><td data-label=분류 role=cell>교육<td data-label=KPI role=cell>교육 이수율<tr role=row><td data-label=분류 role=cell>지원<td data-label=KPI role=cell>지원 요청 건수<tr role=row><td data-label=분류 role=cell>참여<td data-label=KPI role=cell>커뮤니티 참여<tr role=row><td data-label=분류 role=cell>업무 가치<td data-label=KPI role=cell>사용 사례 실현</table></div></div>
+<hr/>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=continuous-improvement-model>지속적인 개선 모델<a href=#continuous-improvement-model class=hash-link aria-label="지속적인 개선 모델에 대한 직접 링크" title="지속적인 개선 모델에 대한 직접 링크" translate=no>​</a></h2>
+<div class=kc-journey-map aria-label="지속적인 개선 모델"><div class=kc-journey-map__header><span>지속적인 개선 모델</span><strong>교육, 사용, 피드백으로 정착 체계를 갱신합니다</strong></div><div class=kc-journey-track><div class="kc-journey-node kc-journey-node--demand"><small>01</small><strong>교육</strong><span>역할별 교육, 시나리오 실습, 프롬프트 코칭</span></div><div class=kc-journey-node><small>02</small><strong>사용</strong><span>회의, 문서, 분석, 협업에서의 실제 업무 시나리오</span></div><div class=kc-journey-node><small>03</small><strong>피드백</strong><span>VOC, 지원 요청 추세, 챔피언 의견, 오피스 아워 질문</span></div><div class="kc-journey-node kc-journey-node--control"><small>04</small><strong>인사이트</strong><span>사용 패턴, 장애 요인, 자신감 부족 영역, 사용 사례 기회</span></div><div class="kc-journey-node kc-journey-node--outcome"><small>05</small><strong>최적화</strong><span>콘텐츠, 지원 모델, 거버넌스 메시지, 다음 확산 단계 계획을 갱신합니다.</span></div></div></div>
+<hr/>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=common-risks>주요 위험<a href=#common-risks class=hash-link aria-label="주요 위험에 대한 직접 링크" title="주요 위험에 대한 직접 링크" translate=no>​</a></h2>
+<div class=kc-table-region><div class=kc-table-viewport role=region data-base-label="위험 / 영향 / 완화 방안" aria-label="위험 / 영향 / 완화 방안"><table data-columns=3 role=table class=kc-responsive-table><thead><tr role=row><th scope=col role=columnheader>위험<th scope=col role=columnheader>영향<th scope=col role=columnheader>완화 방안<tbody><tr role=row><td data-label=위험 role=cell>약한 후원<td data-label=영향 role=cell>낮은 정착률<td data-label="완화 방안" role=cell>경영진 참여<tr role=row><td data-label=위험 role=cell>부족한 커뮤니케이션<td data-label=영향 role=cell>사용자 반발<td data-label="완화 방안" role=cell>커뮤니케이션 계획<tr role=row><td data-label=위험 role=cell>교육 부족<td data-label=영향 role=cell>낮은 생산성<td data-label="완화 방안" role=cell>체계적인 교육<tr role=row><td data-label=위험 role=cell>챔피언 부재<td data-label=영향 role=cell>느린 정착<td data-label="완화 방안" role=cell>챔피언 네트워크<tr role=row><td data-label=위험 role=cell>KPI 미추적<td data-label=영향 role=cell>불명확한 ROI<td data-label="완화 방안" role=cell>정착 분석</table></div></div>
+<hr/>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=deliverables>산출물<a href=#deliverables class=hash-link aria-label="산출물에 대한 직접 링크" title="산출물에 대한 직접 링크" translate=no>​</a></h2>
+<div class=kc-table-region><div class=kc-table-viewport role=region data-base-label="산출물 / 설명" aria-label="산출물 / 설명"><table data-columns=2 role=table class=kc-responsive-table><thead><tr role=row><th scope=col role=columnheader>산출물<th scope=col role=columnheader>설명<tbody><tr role=row><td data-label=산출물 role=cell>변화 관리 전략<td data-label=설명 role=cell>전체 정착 프레임워크<tr role=row><td data-label=산출물 role=cell>커뮤니케이션 계획<td data-label=설명 role=cell>이해관계자별 커뮤니케이션<tr role=row><td data-label=산출물 role=cell>교육 계획<td data-label=설명 role=cell>교육 로드맵<tr role=row><td data-label=산출물 role=cell>챔피언 프로그램<td data-label=설명 role=cell>챔피언 운영 모델<tr role=row><td data-label=산출물 role=cell>정착 대시보드<td data-label=설명 role=cell>KPI 측정<tr role=row><td data-label=산출물 role=cell>지원 모델<td data-label=설명 role=cell>오피스 아워와 헬프데스크<tr role=row><td data-label=산출물 role=cell>지속적인 개선 계획<td data-label=설명 role=cell>장기 최적화</table></div></div>
+<hr/>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=lessons-learned>교훈<a href=#lessons-learned class=hash-link aria-label="교훈에 대한 직접 링크" title="교훈에 대한 직접 링크" translate=no>​</a></h2>
+<ul>
+<li class="">기술 배포는 시작 단계일 뿐입니다.</li>
+<li class="">리더십의 행동이 정착에 영향을 줍니다.</li>
+<li class="">챔피언에게 동료 지원에 쓸 시간을 주고, 정착과 업무 성과가 개선되는지 측정하세요.</li>
+<li class="">교육은 계속 이어져야 합니다.</li>
+<li class="">분석 결과를 근거로 최적화해야 합니다.</li>
+<li class="">사용량 지표보다 업무 성과가 더 중요합니다.</li>
+</ul>
+<hr/>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=references>참고 자료<a href=#references class=hash-link aria-label="참고 자료에 대한 직접 링크" title="참고 자료에 대한 직접 링크" translate=no>​</a></h2>
+<ul>
+<li class=""><a href=https://learn.microsoft.com/en-us/copilot/adopt/enablement-resources target=_blank rel="noopener noreferrer" class="">Microsoft Copilot adoption and onboarding</a></li>
 <li class="">Microsoft Copilot Adoption Framework</li>
 <li class="">Prosci Change Management Methodology</li>
 </ul>
@@ -232,6 +232,9 @@
 <li class="">change management playbook</li>
 <li class="">Microsoft 365 구축 방법론</li>
 <li class="">Copilot 도입 방법론</li>
+<li class="">변화 관리 플레이북</li>
+<li class="">사용자 정착</li>
+<li class="">챔피언 프로그램</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=contact--asset-request>문의·브리핑 요청<a href=#contact--asset-request class=hash-link aria-label="문의·브리핑 요청에 대한 직접 링크" title="문의·브리핑 요청에 대한 직접 링크" translate=no>​</a></h2>
-<aside class=cta_pBO7 aria-label="문의와 브리핑 요청"><div><p class=k_pN7f>설계 브리핑 · 작업 양식<p class=t_t8jK>이 주제를 조직 환경에 맞춰 검토하고 싶으신가요?<p class=d_NjFz>설계서, 점검표, 보고서 양식과 적용 방법은 공개 다운로드 대신 브리핑으로 안내합니다. 업종, 사용자 규모, 프로젝트 단계를 알려 주시면 범위를 맞춰 드립니다.</div><div class=acts_hdhy><a class=primary_Zh_F href=https://www.linkedin.com/in/young-sun-kang-a51b26356>브리핑 요청</a><a class=ghost_VmP_ href=/knowledge/contact>문의 방법</a></div></aside><aside class=inline_S0lX aria-label="저자의 책"><img class=inlineCover_Zk7w src=https://image.yes24.com/goods/202593415/XL width=811 height=1200 alt="AI 도입의 승부는 변화관리다 표지" loading=lazy decoding=async /><div class=inlineText_RlzF><p class=k_oWPi>저자의 책<p class=inlineT_SwSR>AI 도입의 승부는 변화관리다<p class=inlineD_L35h>사람의 행동과 일하는 방식을 바꿔 AI를 성과로 만드는 법</div><div class=inlineActs_RYwE><div class=stores_iFSA><a class=buy_ja3_ href=https://product.kyobobook.co.kr/detail/S000222076291 target=_blank rel="noopener noreferrer">교보문고<!-- -->에서 구매하기 <span aria-hidden=true>→</span></a><a class=buy2_o46U href=https://www.yes24.com/product/goods/202593415 target=_blank rel="noopener noreferrer">예스24<!-- -->에서 구매하기 <span aria-hidden=true>→</span></a></div><a class=more_f0vL href=/knowledge/book>책 소개</a></div></aside></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href=/knowledge/playbooks/overview><div class=pagination-nav__sublabel>이전</div><div class=pagination-nav__label>도입 절차 개요</div></a><a class="pagination-nav__link pagination-nav__link--next" href=/knowledge/playbooks/copilot-readiness-playbook><div class=pagination-nav__sublabel>다음</div><div class=pagination-nav__label>Copilot 도입 준비</div></a></nav></div></div><div class="col col--3"><div class="c-toc-wrap thin-scrollbar"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href=#executive-summary class="table-of-contents__link toc-highlight">Executive Summary</a><li><a href=#change-management-framework class="table-of-contents__link toc-highlight">Change Management Framework</a><li><a href=#objectives class="table-of-contents__link toc-highlight">Objectives</a><li><a href=#stakeholder-model class="table-of-contents__link toc-highlight">Stakeholder Model</a><li><a href=#executive-sponsorship class="table-of-contents__link toc-highlight">Executive Sponsorship</a><li><a href=#communication-strategy class="table-of-contents__link toc-highlight">Communication Strategy</a><li><a href=#education-framework class="table-of-contents__link toc-highlight">Education Framework</a><li><a href=#champion-network class="table-of-contents__link toc-highlight">Champion Network</a><li><a href=#adoption-support-model class="table-of-contents__link toc-highlight">Adoption Support Model</a><li><a href=#office-hours-program class="table-of-contents__link toc-highlight">Office Hours Program</a><li><a href=#adoption-analytics class="table-of-contents__link toc-highlight">Adoption Analytics</a><li><a href=#kpi-framework class="table-of-contents__link toc-highlight">KPI Framework</a><li><a href=#continuous-improvement-model class="table-of-contents__link toc-highlight">Continuous Improvement Model</a><li><a href=#common-risks class="table-of-contents__link toc-highlight">Common Risks</a><li><a href=#deliverables class="table-of-contents__link toc-highlight">Deliverables</a><li><a href=#lessons-learned class="table-of-contents__link toc-highlight">Lessons Learned</a><li><a href=#references class="table-of-contents__link toc-highlight">References</a><li><a href=#검색-키워드 class="table-of-contents__link toc-highlight">검색 키워드</a><li><a href=#contact--asset-request class="table-of-contents__link toc-highlight">문의·브리핑 요청</a></ul></div><aside class=toc_xH97 aria-label="저자의 책"><p class=k_oWPi>저자의 책</p><a class=tocLink_YwFn href=/knowledge/book><img class=tocCover_UGsl src=https://image.yes24.com/goods/202593415/XL width=811 height=1200 alt="AI 도입의 승부는 변화관리다 표지" loading=lazy decoding=async /><span class=tocT_M3gs>AI 도입의 승부는 변화관리다</span></a><div class=tocStores_zd7G><a class=tocBuy_wP7U href=https://product.kyobobook.co.kr/detail/S000222076291 target=_blank rel="noopener noreferrer">교보문고<!-- --> <span aria-hidden=true>→</span></a><a class=tocBuy_wP7U href=https://www.yes24.com/product/goods/202593415 target=_blank rel="noopener noreferrer">예스24<!-- --> <span aria-hidden=true>→</span></a></div></aside></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class=footer__title>지식센터</div><ul class="footer__items clean-list"><li class=footer__item><a class=footer__link-item href=/knowledge/microsoft365/overview>Microsoft 365</a><li class=footer__item><a class=footer__link-item href=/knowledge/architecture/overview>설계도</a><li class=footer__item><a class=footer__link-item href=/knowledge/projects/overview>프로젝트 사례</a></ul></div><div class="theme-layout-footer-column col footer__col"><div class=footer__title>컨설팅 자료</div><ul class="footer__items clean-list"><li class=footer__item><a class=footer__link-item href=/knowledge/proposal/overview>제안 센터</a><li class=footer__item><a class=footer__link-item href=/knowledge/downloads/overview>자료실</a><li class=footer__item><a class=footer__link-item href=/knowledge/contact>문의·브리핑 요청</a><li class=footer__item><a class=footer__link-item href=/knowledge/book>저자의 책</a><li class=footer__item><a class=footer__link-item href=/knowledge/about>소개</a></ul></div><div class="theme-layout-footer-column col footer__col"><div class=footer__title>연결</div><ul class="footer__items clean-list"><li class=footer__item><a href=https://github.com/Eric841001 target=_blank rel="noopener noreferrer" class=footer__link-item>GitHub<svg width=13.5 height=13.5 aria-label="(opens in new tab)" class=iconExternalLink_nPIU><use href=#theme-svg-external-link /></svg></a><li class=footer__item><a href=https://www.linkedin.com/in/young-sun-kang-a51b26356 target=_blank rel="noopener noreferrer" class=footer__link-item>LinkedIn<svg width=13.5 height=13.5 aria-label="(opens in new tab)" class=iconExternalLink_nPIU><use href=#theme-svg-external-link /></svg></a></ul></div></div><div class="footer__bottom text--center"><div class=footer__copyright>© 2026 Youngsun Kang · Microsoft 기술 지식센터 · 방문 통계를 위해 Google Analytics를 사용합니다</div></div></div></footer><nav class=c-dock aria-label="하단 메뉴"><a href=/><svg viewBox="0 0 20 20" aria-hidden=true><path d="M3 9 10 3l7 6v8h-5v-5H8v5H3z" fill=none stroke=currentColor stroke-width=1.7 stroke-linejoin=round stroke-linecap=round /></svg>홈</a><a href=/knowledge/intro><svg viewBox="0 0 20 20" aria-hidden=true><path d="M3 3h6v6H3zM11 3h6v6h-6zM3 11h6v6H3zM11 11h6v6h-6z" fill=none stroke=currentColor stroke-width=1.7 stroke-linejoin=round stroke-linecap=round /></svg>주제</a><a class=c-dock__q href=/search><svg viewBox="0 0 20 20" aria-hidden=true><path d="M9 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zM13.2 13.2 17 17" fill=none stroke=currentColor stroke-width=1.7 stroke-linejoin=round stroke-linecap=round /></svg>검색</a><a href=/knowledge/architecture/overview><svg viewBox="0 0 20 20" aria-hidden=true><path d="M2.5 3h6v5h-6zM11.5 12h6v5h-6zM8.5 5.5H14V12" fill=none stroke=currentColor stroke-width=1.7 stroke-linejoin=round stroke-linecap=round /></svg>설계도</a></nav></div></body>
+<aside class=cta_pBO7 aria-label="문의와 브리핑 요청"><div><p class=k_pN7f>설계 브리핑 · 작업 양식<p class=t_t8jK>이 주제를 조직 환경에 맞춰 검토하고 싶으신가요?<p class=d_NjFz>설계서, 점검표, 보고서 양식과 적용 방법은 공개 다운로드 대신 브리핑으로 안내합니다. 업종, 사용자 규모, 프로젝트 단계를 알려 주시면 범위를 맞춰 드립니다.</div><div class=acts_hdhy><a class=primary_Zh_F href=https://www.linkedin.com/in/young-sun-kang-a51b26356>브리핑 요청</a><a class=ghost_VmP_ href=/knowledge/contact>문의 방법</a></div></aside><aside class=inline_S0lX aria-label="저자의 책"><img class=inlineCover_Zk7w src=https://image.yes24.com/goods/202593415/XL width=811 height=1200 alt="AI 도입의 승부는 변화관리다 표지" loading=lazy decoding=async /><div class=inlineText_RlzF><p class=k_oWPi>저자의 책<p class=inlineT_SwSR>AI 도입의 승부는 변화관리다<p class=inlineD_L35h>사람의 행동과 일하는 방식을 바꿔 AI를 성과로 만드는 법</div><div class=inlineActs_RYwE><div class=stores_iFSA><a class=buy_ja3_ href=https://product.kyobobook.co.kr/detail/S000222076291 target=_blank rel="noopener noreferrer">교보문고<!-- -->에서 구매하기 <span aria-hidden=true>→</span></a><a class=buy2_o46U href=https://www.yes24.com/product/goods/202593415 target=_blank rel="noopener noreferrer">예스24<!-- -->에서 구매하기 <span aria-hidden=true>→</span></a></div><a class=more_f0vL href=/knowledge/book>책 소개</a></div></aside></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href=/knowledge/playbooks/overview><div class=pagination-nav__sublabel>이전</div><div class=pagination-nav__label>도입 절차 개요</div></a><a class="pagination-nav__link pagination-nav__link--next" href=/knowledge/playbooks/copilot-readiness-playbook><div class=pagination-nav__sublabel>다음</div><div class=pagination-nav__label>Copilot 도입 준비</div></a></nav></div></div><div class="col col--3"><div class="c-toc-wrap thin-scrollbar"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href=#executive-summary class="table-of-contents__link toc-highlight">핵심 요약</a><li><a href=#change-management-framework class="table-of-contents__link toc-highlight">변화 관리 프레임워크</a><li><a href=#objectives class="table-of-contents__link toc-highlight">목표</a><li><a href=#stakeholder-model class="table-of-contents__link toc-highlight">이해관계자 모델</a><li><a href=#executive-sponsorship class="table-of-contents__link toc-highlight">경영진 후원</a><li><a href=#communication-strategy class="table-of-contents__link toc-highlight">커뮤니케이션 전략</a><li><a href=#education-framework class="table-of-contents__link toc-highlight">교육 프레임워크</a><li><a href=#champion-network class="table-of-contents__link toc-highlight">챔피언 네트워크</a><li><a href=#adoption-support-model class="table-of-contents__link toc-highlight">정착 지원 모델</a><li><a href=#office-hours-program class="table-of-contents__link toc-highlight">오피스 아워 프로그램</a><li><a href=#adoption-analytics class="table-of-contents__link toc-highlight">정착 분석</a><li><a href=#kpi-framework class="table-of-contents__link toc-highlight">KPI 프레임워크</a><li><a href=#continuous-improvement-model class="table-of-contents__link toc-highlight">지속적인 개선 모델</a><li><a href=#common-risks class="table-of-contents__link toc-highlight">주요 위험</a><li><a href=#deliverables class="table-of-contents__link toc-highlight">산출물</a><li><a href=#lessons-learned class="table-of-contents__link toc-highlight">교훈</a><li><a href=#references class="table-of-contents__link toc-highlight">참고 자료</a><li><a href=#검색-키워드 class="table-of-contents__link toc-highlight">검색 키워드</a><li><a href=#contact--asset-request class="table-of-contents__link toc-highlight">문의·브리핑 요청</a></ul></div><aside class=toc_xH97 aria-label="저자의 책"><p class=k_oWPi>저자의 책</p><a class=tocLink_YwFn href=/knowledge/book><img class=tocCover_UGsl src=https://image.yes24.com/goods/202593415/XL width=811 height=1200 alt="AI 도입의 승부는 변화관리다 표지" loading=lazy decoding=async /><span class=tocT_M3gs>AI 도입의 승부는 변화관리다</span></a><div class=tocStores_zd7G><a class=tocBuy_wP7U href=https://product.kyobobook.co.kr/detail/S000222076291 target=_blank rel="noopener noreferrer">교보문고<!-- --> <span aria-hidden=true>→</span></a><a class=tocBuy_wP7U href=https://www.yes24.com/product/goods/202593415 target=_blank rel="noopener noreferrer">예스24<!-- --> <span aria-hidden=true>→</span></a></div></aside></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class=footer__title>지식센터</div><ul class="footer__items clean-list"><li class=footer__item><a class=footer__link-item href=/knowledge/microsoft365/overview>Microsoft 365</a><li class=footer__item><a class=footer__link-item href=/knowledge/architecture/overview>설계도</a><li class=footer__item><a class=footer__link-item href=/knowledge/projects/overview>프로젝트 사례</a></ul></div><div class="theme-layout-footer-column col footer__col"><div class=footer__title>컨설팅 자료</div><ul class="footer__items clean-list"><li class=footer__item><a class=footer__link-item href=/knowledge/proposal/overview>제안 센터</a><li class=footer__item><a class=footer__link-item href=/knowledge/downloads/overview>자료실</a><li class=footer__item><a class=footer__link-item href=/knowledge/contact>문의·브리핑 요청</a><li class=footer__item><a class=footer__link-item href=/knowledge/book>저자의 책</a><li class=footer__item><a class=footer__link-item href=/knowledge/about>소개</a></ul></div><div class="theme-layout-footer-column col footer__col"><div class=footer__title>연결</div><ul class="footer__items clean-list"><li class=footer__item><a href=https://github.com/Eric841001 target=_blank rel="noopener noreferrer" class=footer__link-item>GitHub<svg width=13.5 height=13.5 aria-label="(opens in new tab)" class=iconExternalLink_nPIU><use href=#theme-svg-external-link /></svg></a><li class=footer__item><a href=https://www.linkedin.com/in/young-sun-kang-a51b26356 target=_blank rel="noopener noreferrer" class=footer__link-item>LinkedIn<svg width=13.5 height=13.5 aria-label="(opens in new tab)" class=iconExternalLink_nPIU><use href=#theme-svg-external-link /></svg></a></ul></div></div><div class="footer__bottom text--center"><div class=footer__copyright>© 2026 Youngsun Kang · Microsoft 기술 지식센터 · 방문 통계를 위해 Google Analytics를 사용합니다</div></div></div></footer><nav class=c-dock aria-label="하단 메뉴"><a href=/><svg viewBox="0 0 20 20" aria-hidden=true><path d="M3 9 10 3l7 6v8h-5v-5H8v5H3z" fill=none stroke=currentColor stroke-width=1.7 stroke-linejoin=round stroke-linecap=round /></svg>홈</a><a href=/knowledge/intro><svg viewBox="0 0 20 20" aria-hidden=true><path d="M3 3h6v6H3zM11 3h6v6h-6zM3 11h6v6H3zM11 11h6v6h-6z" fill=none stroke=currentColor stroke-width=1.7 stroke-linejoin=round stroke-linecap=round /></svg>주제</a><a class=c-dock__q href=/search><svg viewBox="0 0 20 20" aria-hidden=true><path d="M9 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zM13.2 13.2 17 17" fill=none stroke=currentColor stroke-width=1.7 stroke-linejoin=round stroke-linecap=round /></svg>검색</a><a href=/knowledge/architecture/overview><svg viewBox="0 0 20 20" aria-hidden=true><path d="M2.5 3h6v5h-6zM11.5 12h6v5h-6zM8.5 5.5H14V12" fill=none stroke=currentColor stroke-width=1.7 stroke-linejoin=round stroke-linecap=round /></svg>설계도</a></nav></div></body>
