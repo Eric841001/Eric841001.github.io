@@ -40,11 +40,24 @@ function Dock() {
 export default function Root({children}) {
   const {pathname, hash} = useLocation();
   useEffect(() => { revealHash(); }, [pathname, hash]);
+  // 모바일에서는 화면에 보이는 모든 링크의 페이지 코드를 미리 받지 않는다(데이터 절약).
+  // 링크를 누르는 순간의 preload는 그대로 동작한다.
+  useEffect(() => {
+    const dc = window.docusaurus;
+    if (!dc?.prefetch || !window.matchMedia?.('(max-width: 996px)').matches) return undefined;
+    const original = dc.prefetch;
+    dc.prefetch = () => false;
+    return () => { dc.prefetch = original; };
+  }, []);
   // 검색 페이지의 주제 선택 상자에 이름을 붙인다(검색 플러그인이 레이블을 넣지 않음).
   useEffect(() => {
     if (!pathname.startsWith('/search')) return;
     const t = setTimeout(() => { const el = document.getElementById('context-selector'); if (el && !el.getAttribute('aria-label')) el.setAttribute('aria-label', '검색할 주제'); }, 300);
-    return () => clearTimeout(t);
+    // 검색 플러그인 페이지에는 main 영역이 없어 본문 영역을 main으로 표시한다.
+    const wrap = document.querySelector('.main-wrapper');
+    const marked = wrap && !wrap.querySelector('main') && !wrap.getAttribute('role');
+    if (marked) wrap.setAttribute('role', 'main');
+    return () => { clearTimeout(t); if (marked) wrap.removeAttribute('role'); };
   }, [pathname]);
   useEffect(() => {
     const onClick = e => {

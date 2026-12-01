@@ -65,7 +65,7 @@ export default function CHome() {
             {picks.map(a => <button type="button" key={a.q} onClick={() => setQ(a.q)}>{a.q}</button>)}
           </div>
         </div>
-        <aside className={styles.side} aria-labelledby="c-upd">
+        <section className={styles.side} aria-labelledby="c-upd">
           <p className={styles.sideH} id="c-upd">최근 변경</p>
           <ol>
             {updateHighlights.slice(0, 4).map(u => (
@@ -76,7 +76,7 @@ export default function CHome() {
             ))}
           </ol>
           <Link className={styles.link} to={updateGuide}>변경 기록 전체 {ARR}</Link>
-        </aside>
+        </section>
       </section>
 
       {q.trim() && (

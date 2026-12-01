@@ -7,9 +7,16 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 
 # Copilot 기능·배포 변경 — 2026년 10~11월
 
+<ReadingControls />
+
 2026년 10~11월의 공식 발표와 12월 1일 시행 변경, 앞으로 시행될 변경을 정리했습니다. 모든 테넌트에서 즉시 사용할 수 있다는 의미는 아닙니다. 대상 앱·플랫폼, 라이선스, 지역, 단계적 배포 여부는 연결된 원문과 실제 테넌트에서 확인하세요.
 
+<ReadingSection open>
+<ReadingSummary>
+
 ## 주요 변경 사항 {/* #이번-확인의-핵심-변경 */}
+
+</ReadingSummary>
 
 - [11월 24일 Microsoft Copilot 11월 월간 업데이트](#november-2026-monthly-update) · Workspaces 메모리, Cowork GCC, Teams 순차 통역 과금, 관리자 주도 온보딩 일정
 - [11월 20일 GPT-6.2 Sol·Astra 배포](#gpt-6-2-sol-astra) · 앱별 eligible users와 Frontier 범위, OpenAI 하위처리자·지역 조건 구분
@@ -36,7 +43,14 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 - [고객 대화형 Harness](#customer-conversation-harness) · 10월 Preview → 11월 18일 GA
 - [10월 21일 Cowork 플러그인](#cowork-role-skills) · 기능별 순차 배포
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 24일 Microsoft Copilot 11월 월간 업데이트 {/* #november-2026-monthly-update */}
+
+</ReadingSummary>
 
 Microsoft의 [What's New in Microsoft Copilot — November 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395)(게시 2026-11-24)에서 운영에 영향을 주는 항목입니다. Microsoft는 이 글의 날짜가 **잠정이며 바뀔 수 있다**고 밝혔습니다.
 
@@ -52,7 +66,14 @@ Microsoft의 [What's New in Microsoft Copilot — November 2026](https://techcom
 | PowerPoint의 근거 자료 확대 | 11월 배포 | 메일·회의·Teams 채팅·사람을 근거로 쓸 수 있습니다. 슬라이드에 들어간 내용의 원본 권한과 외부 공유 여부를 발표 전에 검토하게 합니다. |
 | HR Documents & Policies 플러그인 | 11월 배포 | Cowork와 Word에서 사용합니다. 인사 규정의 최신본이 어느 사이트에 있는지 정하고, 답변을 공식 규정으로 확정하기 전에 인사 담당자가 확인하게 합니다. |
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 20일 GPT-6.2 Sol·Astra 배포 {/* #gpt-6-2-sol-astra */}
+
+</ReadingSummary>
 
 Microsoft는 GPT-6.2 Sol과 GPT-6.2 Astra를 Microsoft Copilot에 전 세계 순차 배포한다고 발표했습니다. 발표는 두 모델을 모두 모든 앱의 GA로 분류하지 않으며, **모델·앱별 eligible users와 Frontier 범위가 다릅니다**.
 
@@ -67,7 +88,14 @@ Microsoft는 GPT-6.2 Sol과 GPT-6.2 Astra를 Microsoft Copilot에 전 세계 순
 
 출처: [Microsoft 공식 발표 — GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229), [OpenAI 하위처리자 관리와 지역 조건](https://learn.microsoft.com/en-us/copilot/implement/openai-subprocessor), [OpenAI GPT-6.2 모델 발표](https://openai.com/index/introducing-gpt-6-2-astra-sol/). 2026년 11월 22일 공식 원문을 대조했습니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 18일 Work IQ 메모리·개인화 확대 {/* #work-iq-memory-personalization */}
+
+</ReadingSummary>
 
 Microsoft는 Work IQ 메모리가 Copilot의 사용자 선호를 여러 경험에 이어 주는 기능을 확대한다고 발표했습니다. 발표의 제공 상태와 현재 관리 문서의 상태가 다르므로 **메모리 인용의 GA, GA 순차 배포 기능, 개인화·메모리 관리 문서의 Preview 표기**를 구분해야 합니다.
 
@@ -85,7 +113,14 @@ Microsoft는 Work IQ 메모리가 Copilot의 사용자 선호를 여러 경험�
 
 출처: [Microsoft 공식 발표 — The End of Starting Over](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand-you-and-your-work/4571169), [Copilot 개인화·메모리 관리](https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 17일 Copilot Agent Kit 모델 변경 평가 {/* #copilot-agent-kit-model-assessment */}
+
+</ReadingSummary>
 
 Copilot Studio 가이던스 허브에 **Model Assessment Preview**가 추가됐습니다. Copilot Agent Kit에서 현재 모델의 기준선을 저장하고 모델 변경 뒤 같은 테스트를 다시 실행해 개선, 회귀와 지속 실패를 비교하는 운영 기능입니다. 모델의 GA 발표나 자동 승인 기능은 아닙니다.
 
@@ -101,7 +136,14 @@ Copilot Studio 가이던스 허브에 **Model Assessment Preview**가 추가됐�
 
 출처: [Assess model changes with Copilot Agent Kit (preview)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/kit-model-assessment), [Run and validate an AI model migration](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/manage-agent-model-migration), [Copilot Studio guidance hub — November 2026](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/whats-new#november-2026). 세 문서는 2026년 11월 17일 기준으로 대조했습니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 17일 Ignite·릴리스 업데이트 {/* #ignite-home-cowork-office-november-17 */}
+
+</ReadingSummary>
 
 Microsoft는 Ignite 발표와 11월 17일 릴리스 노트에서 Copilot 앱의 작업 진입점, Cowork, Office 편집과 관리자 기능을 함께 갱신했습니다. 같은 발표 안에서도 **일반 공급(GA), Frontier 공개·비공개 미리 보기, 순차 배포**가 섞여 있으므로 상태를 기능별로 구분해야 합니다.
 
@@ -116,7 +158,14 @@ Microsoft는 Ignite 발표와 11월 17일 릴리스 노트에서 Copilot 앱의 
 
 출처: [Microsoft 365 Copilot 11월 17일 릴리스 노트](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#november-17-2026), [Copilot Cowork at Ignite 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-copilot-cowork-at-ignite-2026/4572242), [Copilot Home](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/home-your-starting-place-for-work-in-the-microsoft-copilot-app/4573945), [Office at Ignite 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/office-at-ignite-2026-from-apps-to-agentic-system-of-work/4572226), [Autopilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 16일 Work IQ 사람·조직 맥락과 Workforce Insights {/* #work-iq-people-org-context */}
+
+</ReadingSummary>
 
 Microsoft는 Work IQ의 사람·조직 맥락이 Microsoft 365 Copilot과 Cowork에서 조직의 공식 데이터, 분석 추론, People Skills와 조직별 용어를 결합한다고 발표했습니다. 다만 발표의 기능은 상태가 서로 다르며 **12월까지 순차 배포**됩니다.
 
@@ -135,7 +184,14 @@ Workforce Insights Agent는 조직 맥락을 구성하고 답변을 검증하는
 
 출처: [Microsoft 공식 발표 — Copilot that understands your organization](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/copilot-that-understands-your-organization-introducing-people-and-org-context-in/4573356), [Workforce Insights Agent 구성](https://learn.microsoft.com/en-us/copilot/manage/configure-workforce-insights-agent), [Microsoft 365 Organizational Data Service](https://learn.microsoft.com/en-us/microsoft-365-apps/org-data-service/organizational-data).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 12일 Ignite 플러그인 안내와 공개 카탈로그 {/* #plugin-catalog-ignite-2026 */}
+
+</ReadingSummary>
 
 Microsoft는 플러그인을 **스킬, 도구(커넥터 포함), 에이전트를 한 패키지로 묶을 수 있는 확장 단위**로 설명하고, 11월 17일 Ignite 개막에 맞춰 microsoft.com의 공개 Plugin Catalog를 시작할 예정이라고 발표했습니다. 11월 18일 현재 [공개 Plugin Catalog](https://www.microsoft.com/en-us/copilot/features/plugins/explore)에서 플러그인 목록과 검색·분류를 제공하고 있습니다. 카탈로그에 등재돼 있어도 조직에서의 설치·사용 가능 여부는 관리자 정책과 개별 플러그인 조건을 따로 확인해야 합니다.
 
@@ -150,7 +206,14 @@ Microsoft는 플러그인을 **스킬, 도구(커넥터 포함), 에이전트를
 
 출처: [Microsoft 공식 발표 — Plugins at Microsoft Ignite 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/plugins-at-microsoft-ignite-2026/4569951), [플러그인·스킬·MCP 서버 관리](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 11일 Claude Fable 5.2 단계적 배포 {/* #claude-fable-5-2 */}
+
+</ReadingSummary>
 
 Microsoft는 **Claude Fable 5.2를 Copilot Cowork와 Copilot Studio의 eligible users에게 순차 배포**한다고 발표했습니다. 발표일에 모든 테넌트와 지역에서 사용할 수 있다는 뜻은 아니며, 실제 모델 선택 화면과 조직 자격을 확인해야 합니다.
 
@@ -163,7 +226,14 @@ Microsoft는 **Claude Fable 5.2를 Copilot Cowork와 Copilot Studio의 eligible 
 
 출처: [Microsoft 공식 발표 — Available today: Anthropic Claude Fable 5.2 in Microsoft Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropic-claude-fable-5-2-in-microsoft-copilot/4571829), [Claude models from Anthropic in Microsoft Online Services](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 11일 Copilot 커넥터 월간 업데이트 {/* #connectors-october-2026 */}
+
+</ReadingSummary>
 
 Microsoft의 10월 커넥터 업데이트는 Copilot 화면 간 **공유 카탈로그**, connector skills, 장기 실행 도구와 사용자·관리자 운영 기능 확대를 발표했습니다. synced connector와 federated connector의 데이터 방식, 인증, 앱별 기능은 계속 다르므로 카탈로그 노출을 모든 기능의 GA 근거로 사용하지 마세요.
 
@@ -174,7 +244,14 @@ Microsoft의 10월 커넥터 업데이트는 Copilot 화면 간 **공유 카탈�
 
 출처: [Microsoft Copilot Connectors Update: October 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/microsoft-copilot-connectors-update-october-2026/4572240), [Microsoft-built connectors gallery](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/connectors-gallery-microsoft), [Microsoft 365 Copilot connectors documentation](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 11일 에이전트 거버넌스 책임 분리 {/* #agent-governance-roles */}
+
+</ReadingSummary>
 
 Copilot Studio 에이전트가 자체 Microsoft 365 계정과 더 많은 작업 권한을 갖기 시작하면서, Microsoft는 단일 관리 화면이 아니라 **통제 결과별 담당 포털과 책임**을 연결하는 지침을 공개했습니다.
 
@@ -190,7 +267,14 @@ Copilot Studio 에이전트가 자체 Microsoft 365 계정과 더 많은 작업 
 
 출처: [Where do I govern my Copilot Studio agents?](https://techcommunity.microsoft.com/blog/copilot-studio-blog/where-do-i-govern-my-copilot-studio-agents/4572592), [Copilot Studio layered governance](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/sec-gov-phase2), [Agent Registry](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-registry-overview), [Agent user accounts](https://learn.microsoft.com/en-us/entra/agent-id/agent-users).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 10일 금융 데이터 커넥터 활용 {/* #financial-intelligence-connectors */}
+
+</ReadingSummary>
 
 Microsoft는 Moody's·LSEG·FactSet 같은 **전문 금융 데이터 제공자의 federated connector**를 Copilot의 조직 맥락과 함께 사용하는 실무 예시를 공개했습니다. 신용·시장·기업 데이터를 Copilot Chat, Cowork 또는 Excel에서 조회해 Word 메모, Excel 분석표와 PowerPoint 브리핑으로 이어갈 수 있지만, 발표의 프롬프트는 예시이며 모든 커넥터가 모든 Copilot 환경에서 같은 기능을 제공한다는 뜻은 아닙니다.
 
@@ -205,7 +289,14 @@ Microsoft는 Moody's·LSEG·FactSet 같은 **전문 금융 데이터 제공자�
 
 출처: [Microsoft 공식 발표 — Use connected financial intelligence with Copilot in real financial workflows](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/use-connected-financial-intelligence-with-copilot-in-real-financial-workflows/4571099), [Federated connectors overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview), [Manage federated connector availability](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/manage-federated-connectors).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 9일 Copilot 커넥터 쓰기 작업 GA {/* #connector-write-actions-ga */}
+
+</ReadingSummary>
 
 Microsoft는 <strong>Copilot 커넥터의 생성·수정·삭제 작업을 Copilot Chat과 Cowork에서 일반 공급(GA)</strong>한다고 발표했습니다. 커넥터가 해당 도구를 제공할 때 회의 기록을 CRM 활동이나 작업으로 만들고, Jira 티켓이나 Notion 문서를 갱신하는 것처럼 대화의 문맥을 연결 시스템의 작업으로 이어갈 수 있습니다. Office 앱의 Copilot 지원은 향후 제공 항목이므로 현재 GA 범위로 단정하지 마세요.
 
@@ -220,7 +311,14 @@ Microsoft는 <strong>Copilot 커넥터의 생성·수정·삭제 작업을 Copil
 
 출처: [Microsoft 공식 발표 — Turn Copilot insights into action with connector write capabilities](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/turn-copilot-insights-into-action-with-connector-write-capabilities/4571160), [Federated connectors overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview). 커넥터별 제공 도구와 구성·권한에 따라 실제 기능은 달라집니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 9일 Copilot Chat 제한·과금 일정 변경 {/* #copilot-chat-fair-use-november-9 */}
+
+</ReadingSummary>
 
 Microsoft의 11월 Partner Center 공지는 Microsoft 365 Copilot 라이선스가 없는 상용 테넌트 사용자에게 적용되는 **Copilot Chat fair-use 제한**과 신규 Copilot Business CSP 구매의 사용량 과금 일정을 다음과 같이 안내합니다.
 
@@ -234,7 +332,14 @@ fair-use 제한은 Copilot Chat이 Microsoft 365 구독에서 제외된다는 �
 
 출처: [Microsoft Partner Center — November 2026 announcements](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#copilot-chat-limits-for-users-without-a-microsoft-365-copilot-license). 공지의 날짜는 출시 시작일이며 모든 사용자에게 같은 순간에 적용된다는 보장은 아닙니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 6~7일 안정적인 agentic loop 설계·평가 {/* #reliable-agentic-loops */}
+
+</ReadingSummary>
 
 Microsoft는 Copilot Studio의 **Microsoft Copilot harness**로 여러 단계 작업을 수행할 때 반복 실행이 비용과 지연을 늘리거나 부분 완료 작업을 중복시킬 수 있다고 설명했습니다. 이 문서는 새 기능의 GA 발표가 아니라, 에이전트·워크플로를 설계하고 검토할 때 적용하는 공식 운영 지침입니다.
 
@@ -252,7 +357,14 @@ Microsoft는 Copilot Studio의 **Microsoft Copilot harness**로 여러 단계 �
 
 출처: [Copilot Studio guidance hub — November 2026](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/whats-new#november-2026), [Design reliable agentic loops](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/agentic-loops-in-practice), [Microsoft Copilot harness 정량 평가 논문 소개](https://techcommunity.microsoft.com/blog/copilot-studio-blog/paper-how-utilizing-the-microsoft-copilot-harness-in-copilot-studio-enabled-comp/4571157).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 11월 4일 앱·관리 기능 변경 {/* #app-updates-november-4 */}
+
+</ReadingSummary>
 
 [Microsoft 365 Copilot 릴리스 노트](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#november-4-2026)는 10월 28일~11월 3일에 배포된 Current Channel 변경을 정리합니다. 릴리스 노트의 기능은 일반 공급 범위에 포함되지만 Microsoft의 안전 배포 모델에 따라 사용자별 표시 시점이 다를 수 있습니다.
 
@@ -272,7 +384,14 @@ Microsoft는 Copilot Studio의 **Microsoft Copilot harness**로 여러 단계 �
 
 이 릴리스에는 여러 앱과 관리 기능이 함께 포함됐습니다. 플랫폼 표기와 실제 테넌트의 릴리스 채널·라이선스·관리 설정을 확인하고, 관리 보고서·커넥터·브라우저 작업은 대표 사용자와 관리자가 각각 검증하세요.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 30일 Microsoft Copilot 월간 배포 정리 {/* #october-30-monthly-update */}
+
+</ReadingSummary>
 
 Microsoft의 10월 월간 업데이트는 이미 발표된 기능을 앱별 실제 배포 상태와 함께 다시 묶었습니다. 아래의 `10월 배포`, `11월 순차 배포`, `Frontier`와 `public preview`는 서로 같은 제공 상태가 아닙니다. 테넌트의 라이선스·관리 설정·릴리스 채널과 실제 메뉴 표시를 확인하세요.
 
@@ -287,7 +406,14 @@ Microsoft의 10월 월간 업데이트는 이미 발표된 기능을 앱별 실�
 
 출처: [Microsoft 공식 월간 업데이트 — What’s New in Microsoft Copilot | October 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528), [Copilot·Cowork DLP 지원 문서](https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about), [Copilot 개인화·메모리 관리](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-personalization-memory). 월간 글의 일정은 변경될 수 있으며, Purview의 발표·현재 문서가 다른 항목은 실제 관리 화면과 최신 문서를 함께 확인합니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 27일 앱·API 변경 {/* #app-updates-october-27 */}
+
+</ReadingSummary>
 
 [공식 릴리스](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#october-27-2026)는 10월 13~27일 변경을 다음과 같이 구분합니다. 사용자별 적용 시점은 다를 수 있습니다.
 
@@ -303,7 +429,14 @@ Microsoft의 10월 월간 업데이트는 이미 발표된 기능을 앱별 실�
 | Windows·Web · PowerPoint | 첨부한 발표자료의 테마·스타일과 이미지를 새 발표자료 생성에 참조합니다. 서식과 이미지 사용 권한을 검토합니다. |
 | Windows·Mac · Teams | Queues 앱의 녹음된 통화 기록에서 Copilot 요약·질문. 녹음·접근 권한과 사용자별 Copilot 제공 조건을 확인합니다. |
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 개발자 기능 변경 {/* #developer-updates-october-2026 */}
+
+</ReadingSummary>
 
 - **선언형 에이전트 매니페스트 1.9:** `agent_skills`로 스킬 폴더를 참조하고 `Fabric` 기능으로 Fabric 자료를 활용할 수 있습니다. 배포할 패키지는 [1.9 스키마](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/declarative-agent-manifest-1.9)로 검사하세요. 변경 기록의 `instructions` 선택 항목 안내와 스키마의 필수 항목 표기가 서로 다르므로, 이 문서에서는 해당 필드를 생략하는 예제를 제시하지 않습니다.
 - **Copilot Cost Management API:** 크레딧 잔액, 지출 정책, 그룹별 대상과 사용량을 조회·관리합니다. [현재 API 문서](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/cost-management/overview)는 `/beta`이며 운영 애플리케이션 사용을 지원하지 않는다고 명시합니다. 크레딧 기준 자료이므로 통화 금액·청구서 조회 기능으로 보지 마세요. 알림 임계값도 그 자체가 사용 차단은 아닙니다.
@@ -311,7 +444,14 @@ Microsoft의 10월 월간 업데이트는 이미 발표된 기능을 앱별 실�
 
 출처: [Microsoft 365 Copilot 개발자 변경 기록](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/whats-new). API의 권한·제공 상태는 실제 적용 전에 각 참조 문서에서 확인하세요.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 26일 Frontier 공개 미리 보기 범위 확대 {/* #frontier-expanded-previews */}
+
+</ReadingSummary>
 
 Microsoft는 **2026년 11월부터** Frontier에 새 Outlook for Windows, OneDrive, SharePoint, Microsoft Teams의 대상 공개 미리 보기 기능을 포함한다고 발표했습니다. Frontier는 일반 공급 기능의 Standard release 또는 Deferred release와 별도로 운영되는 선택형 미리 보기 경로입니다.
 
@@ -322,13 +462,27 @@ Microsoft는 **2026년 11월부터** Frontier에 새 Outlook for Windows, OneDri
 
 출처: [Microsoft 공식 발표 — Frontier expands to more Microsoft 365 public previews](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/frontier-expands-to-more-microsoft-365-public-previews/4567243). 발표일은 10월 26일이며 확대 적용 시작 시점은 11월입니다. 개별 기능이 즉시 모든 등록 사용자에게 표시된다는 의미는 아닙니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 고객 대화형 Harness — 11월 18일 정식 출시 {/* #customer-conversation-harness */}
+
+</ReadingSummary>
 
 음성·채팅과 상담원 연결을 위한 Customer Conversation Harness는 [11월 18일 발표](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/)에서 **GA**로 안내됐습니다. 10월 발표 당시 전문 에이전트별 모델 선택과 Teams 채팅 직접 이관은 향후 계획이었습니다. 현재 배포 조건은 상세 가이드에서 확인하세요. 웹 채팅과 Teams Phone은 별도 설정이 필요하며, Speech에서는 사용자 자격 증명이 필요한 지식 원본을 사용할 수 없습니다. Copilot Credits 비용과 Agent 365 관리 범위도 파일럿에서 확인합니다.
 
 [공식 발표](https://techcommunity.microsoft.com/blog/copilot-studio-blog/introducing-the-customer-conversation-harness-in-microsoft-copilot-studio/4563954) · [상세 설계·파일럿 가이드](./customer-conversation-harness.md)
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 Power Platform Admin 플러그인 미리 보기 {/* #power-platform-admin-cowork */}
+
+</ReadingSummary>
 
 Microsoft는 Copilot Cowork에서 Power Platform 테넌트의 환경, 앱, 흐름, 에이전트, 사용량, 소유권, 용량과 라이선스 정보를 자연어로 조회하는 **Power Platform Admin (preview)** 플러그인을 공개했습니다. 관리 작업을 직접 실행하는 기능이 아니라 관리 정보 조회와 운영 안내를 제공하며, 결과를 근거로 정책이나 환경을 바꾸기 전에는 관리자가 원본 데이터를 확인해야 합니다.
 
@@ -339,14 +493,28 @@ Microsoft는 Copilot Cowork에서 Power Platform 테넌트의 환경, 앱, 흐�
 
 출처: [Microsoft 공식 발표 — Power Platform Admin Plugin in Cowork](https://techcommunity.microsoft.com/blog/copilot-studio-blog/introducing-the-power-platform-admin-plugin-in-cowork-agentic-governance-with-na/4567557), [Power Platform Admin in Cowork 설치·역할 조건](https://learn.microsoft.com/en-us/power-platform/admin/power-platform-admin-cowork), [Agentic governance 운영 지침](https://learn.microsoft.com/en-us/power-platform/guidance/adoption/agentic-governance). [Cowork 비용·거버넌스 상세 가이드](./copilot-cowork-cost-governance.md#power-platform-admin-plugin-preview)에서 시범 도입 전에 확인할 항목을 볼 수 있습니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 설계와 거버넌스 후속 지침
+
+</ReadingSummary>
 
 - **10월 8일:** 역할에 맞는 도구·스킬·워크플로·전문 에이전트로 책임을 나눠 확장성을 검증합니다. [공식 설계 지침](https://techcommunity.microsoft.com/blog/copilot-studio-blog/are-bigger-agents-better-how-to-design-agents-that-scale/4559073)
 - **9월 22일:** 활동 기록을 보고 권한·비용·서비스 상태를 점검하며, 정책이 명확한 대응만 자동화합니다. [공식 운영 지침](https://techcommunity.microsoft.com/blog/copilot-studio-blog/governance-is-becoming-agentic-too-how-enterprises-can-operate-ai-at-scale/4556820)
 
 두 항목은 신규 제품 GA 발표가 아닌 설계·운영 지침입니다. [상세 검토 항목](./customer-conversation-harness.md#확장-가능한-에이전트-설계)을 확인하세요.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## Microsoft 365 Copilot 변경 목록
+
+</ReadingSummary>
 
 7월 15일부터 10월 27일까지의 주요 변경 사항입니다. 같은 기능이 여러 플랫폼에 적용되는 항목은 한데 묶었습니다.
 
@@ -362,14 +530,28 @@ Microsoft는 Copilot Cowork에서 Power Platform 테넌트의 환경, 앱, 흐�
 
 출처: [Microsoft 365 Copilot 공식 릴리스](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes). 위 표는 10월 27일까지의 기록입니다. 이후 변경은 앞의 [11월 4일 앱·관리 기능 변경](#app-updates-november-4)에 정리했습니다. [Excel 상세 가이드](./excel-copilot-skills.md), [Agentic AI 설계](./agentic-ai-architecture.md), [SharePoint 가이드](../microsoft365/sharepoint.md)에서 관련 운영 내용을 이어서 확인할 수 있습니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 6일 운영 점검 사항 {/* #10월-6일-운영-체크포인트 */}
+
+</ReadingSummary>
 
 - **검색에서 채팅으로:** Windows·Web의 Microsoft 365 Copilot Search 결과를 문맥으로 이어 후속 질문·요약·콘텐츠 생성을 할 수 있습니다. Web 채팅에는 `Try Again`과 `Switch Model`을 포함한 응답 재생성이 추가됐습니다. 검색 권한과 선택 모델을 포함해 대표 사용자로 단계적 배포 여부를 확인하세요.
 - **커넥터 권한 매핑:** 관리자가 Microsoft 365 관리 센터의 `Settings > Search & intelligence > Data sources`에서 생성된 연결의 쿼리 문자열과 사용자 ID 매핑 규칙을 직접 수정할 수 있습니다. 변경 후 다음 크롤을 확인하고, 영향받는 사용자로 소스 범위와 권한 누락·과다 노출을 재검증하세요.
 - **SharePoint 광범위 공유 감사:** SharePoint Advanced Management 관리자는 `Data access governance reports`에서 `Everyone`과 `Everyone except external users`에 부여된 항목 단위 권한을 보고서로 확인할 수 있습니다. [광범위 그룹 공유 보고서 안내](https://learn.microsoft.com/en-us/sharepoint/powershell-for-data-access-governance#generate-a-report-on-sites-and-files-shared-via-special-sharepoint-groups)의 역할·모듈 전제 조건을 확인하고 사이트·파일 소유자와 예외 필요성을 같이 검토하세요.
 - **PowerPoint·Cowork:** Windows PowerPoint에는 사용자 정의 스킬, Mac에는 프롬프트에서 SharePoint·OneDrive 파일명이나 소유자를 참조해 발표자료를 생성하는 기능이 추가됐습니다. Web의 Copilot Analytics·Consumption 대시보드는 Cowork 활용도·업무 영향·크레딧 사용량 지표와 내보내기 기능, Advanced Insights의 Consumption·Person 쿼리를 제공합니다. 해당 라이선스와 분석 역할을 확인한 뒤 시험 도입 전후를 비교할 기준을 정하세요.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 9월 25일 새 Copilot 공식 발표
+
+</ReadingSummary>
 
 Microsoft는 Copilot 앱의 새 작업 진입점으로 **Home, Code, Autopilot**을 발표했습니다. 이는 릴리스 노트의 전면 GA 목록이 아니라 단계적 공개 계획이므로, 도입 일정과 비용을 분리해서 판단해야 합니다.
 
@@ -380,7 +562,14 @@ Microsoft는 Copilot 앱의 새 작업 진입점으로 **Home, Code, Autopilot**
 
 출처: [Microsoft 공식 블로그 — Introducing the new Copilot with Home, Code and Autopilot](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 9월 30일 후속 업데이트 {/* #model-availability */}
+
+</ReadingSummary>
 
 Microsoft가 9월 월간 업데이트와 별도 공식 발표로 실제 배포 범위와 관리 지점을 보완했습니다.
 
@@ -390,14 +579,28 @@ Microsoft가 9월 월간 업데이트와 별도 공식 발표로 실제 배포 �
 
 월간 블로그의 배포 표현은 개별 테넌트의 즉시 사용 가능성을 보장하지 않습니다. 기능 표시, 라이선스, 하위 처리자·연결 정책과 메시지 센터 공지를 함께 확인하세요.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 9일 Copilot 앱·Notebooks 업데이트
+
+</ReadingSummary>
 
 - **Office in Copilot:** Copilot 앱의 Chat 또는 Cowork에서 시작한 Word 문서, Excel 통합 문서, PowerPoint 프레젠테이션을 대화와 나란히 열어 직접 편집하고 공동 작성할 수 있습니다. 파일은 OneDrive에 저장되어 서식, 공유 권한, 버전 기록, 민감도 레이블과 규정 준수 정책을 이어갑니다. 10월 9일에는 Frontier 배포였으나 Microsoft는 11월 17일 **일반 공급**을 발표했습니다. 안전 배포가 적용될 수 있으므로 대상 사용자에게 Chat·Cowork 진입점과 공동 편집이 실제 표시되는지 확인하세요. [10월 발표](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-office-in-the-new-microsoft-copilot-app/4561230) · [11월 GA 발표](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/office-at-ignite-2026-from-apps-to-agentic-system-of-work/4572226)
 - **Copilot Notebooks:** 에이전트형 채팅으로 간단한 작업을 위임하고, Copilot Canvas에서 협업하며, Notebook 안에서 Word·Excel·PowerPoint 파일을 실시간 편집하거나 대화 근거로 대화형 보고서를 만드는 기능이 발표됐습니다. 10월 9일 발표에서 새 화면·작업 위임·모델 선택·Office 편집·대화형 보고서는 Frontier, 참조 파일 형식 확대와 생성물 추천은 일반 공급으로 구분했습니다. 노트북 자동 생성과 예약 작업은 이후 수 주 내 제공 예정이었습니다. 기능별 표시 여부와 라이선스·저장소를 확인하세요. 이후 10월 30일에는 Workspaces로의 전환과 Office 편집의 2027년 1월 전 세계 배포 계획이 발표됐습니다. [월간 배포 정리](#october-30-monthly-update)를 함께 확인하세요. [Copilot Notebooks 10월 공식 업데이트](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-notebooks--october-2026/4559105)
 
 두 업데이트 모두 기존 Office 파일의 권한과 공동 작업 경계를 그대로 사용하므로, 파일럿에서는 새 파일 생성뿐 아니라 기존 파일 열기, 외부 공유, 민감도 레이블, 버전 복원까지 함께 점검하세요.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 13일 간접 프롬프트 인젝션 방어 업데이트
+
+</ReadingSummary>
 
 Microsoft는 외부 메일처럼 신뢰되지 않은 콘텐츠를 기본 모델에 그대로 전달하지 않고 격리된 제약 처리 경로에서 변환한 뒤, 출처 표시와 함께 신뢰된 콘텐츠와 합성하는 Microsoft 365 Copilot의 새 강제 적용 계층을 발표했습니다. 사용자가 읽을 수 있는 자료에 악성 지시가 섞여 있더라도 모델이 그 지시를 따를 위험을 줄이기 위한 보호 장치입니다.
 
@@ -407,11 +610,25 @@ Microsoft는 외부 메일처럼 신뢰되지 않은 콘텐츠를 기본 모델�
 
 출처: [Microsoft 공식 블로그 — Building Trust-Aware Controls for AI](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/building-trust-aware-controls-for-ai-differentiated-handling-of-untrusted-conten/4562160). 이 계층은 기존 권한·DLP·Defender 통제를 대체하지 않으며, 외부 콘텐츠 식별과 감사·탐지·차단 정책을 함께 운영해야 합니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## Copilot 구매·과금 일정 {/* #copilot-december-2026-purchase-changes */}
+
+</ReadingSummary>
 
 Partner Center 공지에 따라 2026년 12월 1일부터 기본 구독 없이 살 수 있는 새 Copilot·Copilot Business 상품이 신규 구매에 적용되고, 기존 `(add-on)` 상품은 CSP 판매가 종료됩니다. 기존 구독은 계속 갱신할 수 있습니다([Partner Center 10월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-october#copilot-offers-and-name-updates)). CSP에서 Microsoft 365 Copilot Business를 새로 구매할 때 사용량 과금이 기본으로 켜지는 시점은 2027년 1~3월로 연기됐습니다. 한국도 대상이며, 새로 구매한 테넌트에서는 기존 Copilot Business 라이선스에도 적용됩니다. [구매 조건 안내](../licensing/july-2026-microsoft-licensing-update#copilot-december-2026-purchase-changes) · [Microsoft의 11월 정정 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#availability-update-updates-to-usage-based-billing-for-new-microsoft-365-copilot-business-licenses-and-partner-center-sandbox-environments)
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 15일 Copilot for legal GA
+
+</ReadingSummary>
 
 Microsoft는 계약 검토·초안 작성·수정 내용 표시·검토 지침 대조·조항 분석을 지원하는 20개 이상의 법률 스킬과 파트너 플러그인을 일반 공급(GA)으로 발표했습니다.
 
@@ -422,7 +639,14 @@ Microsoft는 계약 검토·초안 작성·수정 내용 표시·검토 지침 �
 
 출처: [Microsoft 공식 발표 — Introducing Microsoft Copilot for legal](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-microsoft-copilot-for-legal/4564246). 법률 문서와 플레이북은 실제 접근 권한 범위에서만 사용하고, 생성된 조항·인용·기한은 자격 있는 담당자가 원문과 대조해야 합니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 19일 PowerPoint 대화형 슬라이드 배포
+
+</ReadingSummary>
 
 Microsoft는 Copilot이 요약·타임라인·대시보드·비교 같은 **대화형 슬라이드**를 만들고 프롬프트로 수정하는 기능의 단계적 배포를 발표했습니다. 정적 슬라이드 생성과 달리 발표자와 청중이 단계, 필터, 데이터 포인트를 직접 탐색할 수 있습니다.
 
@@ -433,7 +657,14 @@ Microsoft는 Copilot이 요약·타임라인·대시보드·비교 같은 **대�
 
 출처: [Microsoft 공식 발표 — Transform your storytelling with interactive slides in PowerPoint](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/transform-your-storytelling-with-interactive-slides-in-powerpoint/4564287), [Microsoft 지원 — Create interactive slides with Copilot in PowerPoint](https://support.microsoft.com/en-us/powerpoint/copilot/create-interactive-slides-with-copilot-in-powerpoint).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 20일 OneDrive·SharePoint Copilot 업데이트
+
+</ReadingSummary>
 
 Microsoft는 **Copilot in OneDrive와 Copilot in SharePoint의 GA**를 다시 확인하고, 여러 파일의 분석·정리·콘텐츠 생성을 지원하는 기능을 발표했습니다. OneDrive와 SharePoint의 Copilot은 같은 기반과 라이선스 모델을 사용합니다.
 
@@ -444,7 +675,14 @@ Microsoft는 **Copilot in OneDrive와 Copilot in SharePoint의 GA**를 다시 �
 
 출처: [Microsoft OneDrive 공식 발표 — OneDrive Just Got a Major Upgrade](https://techcommunity.microsoft.com/blog/onedriveblog/onedrive-just-got-a-major-upgrade-new-copilot-capabilities-simpler-sharing-and-s/4565995), [Microsoft SharePoint 공식 GA·과금 안내](https://techcommunity.microsoft.com/blog/spblog/sharepoint-ai-innovations-hit-ga-powering-new-copilot-app-and-agents/4555724).
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 23일 에이전트 파일럿 확장 운영 프레임워크 {/* #agent-operating-framework */}
+
+</ReadingSummary>
 
 Microsoft는 1,000건 이상의 고객 참여에서 정리한 **에이전트 파일럿을 운영 프로그램으로 확장하는 프레임워크**를 공개했습니다. 새 제품 기능이나 GA 발표가 아니라, Copilot과 에이전트를 반복 가능한 운영 모델로 전환하기 위한 공식 도입 지침입니다.
 
@@ -455,11 +693,25 @@ Microsoft는 1,000건 이상의 고객 참여에서 정리한 **에이전트 파
 
 출처: [Microsoft 공식 발표 — From Pilots to Programs](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/from-pilots-to-programs-a-structured-approach-to-scaling-ai-and-agents-for-real-/4566921). 이 글의 고객 사례 수치와 성숙도 조사는 방향 설정 자료이며, 개별 조직의 ROI 보장이나 제품 제공 상태를 뜻하지 않습니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 10월 30일 Copilot Studio 비용 관리 변경 {/* #october-30-studio-costs */}
+
+</ReadingSummary>
 
 환경·에이전트 지출을 Microsoft 365 관리 센터에서 선택적으로 관리할 수 있습니다. 기존 Power Platform 설정과의 우선순위, AI Builder 제외 조건을 확인한 뒤 전환하세요. [전환 절차와 제한](./copilot-studio-2026-platform-update#studio-cost-management-transition)을 정리했습니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## Copilot Studio와 에이전트
+
+</ReadingSummary>
 
 ### 10월 22일 Microsoft 365 Insights Agent V2 공개 미리 보기 {/* #insights-agent-v2 */}
 
@@ -514,16 +766,39 @@ Work IQ는 Copilot Studio에서 정식 제공되며, **Microsoft Copilot harness
 
 근거: [Work IQ의 현재 제공 상태와 설정](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/add-work-iq). 이전 월별 변경 기록의 미리 보기 표기와 구분하세요.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 도입 담당자의 확인 순서
+
+</ReadingSummary>
 
 1. 대표 사용자로 실제 기능 표시와 사용권을 확인합니다.
 2. 연결 데이터 권한, 에이전트 소유자, 승인 지점, 실패 처리를 검토합니다.
 3. 변경 전후 결과와 비용을 비교하고 교육·운영 가이드를 갱신합니다.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 검색 키워드
+
+</ReadingSummary>
 
 Copilot 공식 업데이트, Microsoft 365 Agents, Copilot Studio harness, Work IQ, Copilot 변경 관리.
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
+</ReadingSummary>
+
 <BriefingCTA />
+
+</ReadingSection>

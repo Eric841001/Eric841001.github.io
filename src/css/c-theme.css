@@ -430,3 +430,7 @@ body{font-family:var(--c-sans);letter-spacing:-.01em}
 /* 오른쪽 목차 + 저자의 책: 함께 고정 */
 .c-toc-wrap{position:sticky;top:calc(var(--ifm-navbar-height) + 1rem);max-height:calc(100vh - var(--ifm-navbar-height) - 2rem);overflow-y:auto;padding-bottom:1rem}
 .c-toc-wrap > div:first-child{position:static;max-height:none;overflow:visible;top:auto}
+/* 블록 코드는 인라인 코드 배경을 쓰지 않는다. 인라인 코드용 밝은 배경이 Prism 어두운 배경 위 코드에 덮여
+   라이트 테마에서 글자가 보이지 않던 문제를 막는다. */
+.theme-doc-markdown pre code{background:transparent;border:0;border-radius:0;font-size:inherit}
+.theme-doc-markdown pre .token.boolean,.theme-doc-markdown pre .token.number{color:#ff7a90!important}
