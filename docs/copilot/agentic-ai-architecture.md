@@ -1,7 +1,7 @@
 ---
 id: agentic-ai-architecture
 title: "에이전트형 AI 아키텍처"
-description: "Microsoft 365 Copilot, Copilot Studio, Foundry, MCP로 에이전트형 AI를 설계할 때 계층 구조, 지식 근거, 도구 실행, 보안 통제, 거버넌스와 운영 모델을 설명합니다."
+description: "Microsoft Copilot, Copilot Studio, Foundry, MCP로 에이전트형 AI를 설계할 때 계층 구조, 지식 근거, 도구 실행, 보안 통제, 거버넌스와 운영 모델을 설명합니다."
 sidebar_label: "에이전트형 AI 아키텍처"
 toc_max_heading_level: 2
 ---
@@ -37,7 +37,7 @@ Microsoft 생태계에서는 Microsoft Copilot(이전 이름 Microsoft 365 Copil
     <a href="#core-architecture">
       <small>경험</small>
       <strong>업무가 시작되는 곳</strong>
-      <span>Microsoft 365 Copilot, Teams, 업무 앱, 워크플로 트리거, 사용자 요청.</span>
+      <span>Microsoft Copilot, Teams, 업무 앱, 워크플로 트리거, 사용자 요청.</span>
     </a>
     <a href="#core-architecture">
       <small>에이전트 계층</small>
@@ -196,7 +196,7 @@ Microsoft 생태계에서는 Microsoft Copilot(이전 이름 Microsoft 365 Copil
   <div className="kc-platform-fit__card">
     <small>경험 계층</small>
     <strong>사용자가 AI를 만나는 곳</strong>
-    <span>Microsoft 365 Copilot, Teams, Outlook, 업무 앱, 워크플로 트리거.</span>
+    <span>Microsoft Copilot, Teams, Outlook, 업무 앱, 워크플로 트리거.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>에이전트 계층</small>
@@ -238,7 +238,7 @@ Microsoft 생태계에서는 Microsoft Copilot(이전 이름 Microsoft 365 Copil
 
 | 계층 | 목적 | Microsoft 기능 |
 |---|---|---|
-| Experience Layer | 사용자 상호작용과 에이전트 접근 | Microsoft 365 Copilot, Teams, Outlook, 업무 앱 |
+| Experience Layer | 사용자 상호작용과 에이전트 접근 | Microsoft Copilot, Teams, Outlook, 업무 앱 |
 | Agent Layer | 에이전트 생성과 런타임 | Agent Builder, Copilot Studio, Microsoft Foundry, Agents SDK |
 | Orchestration Layer | 추론, 라우팅, 도구 호출, 워크플로 실행 | Copilot Studio, Power Automate, Logic Apps |
 | Knowledge Layer | 기업 데이터 기반 근거와 맥락 | Microsoft Graph, SharePoint, Dataverse, Fabric, 외부 데이터 |
@@ -1022,14 +1022,15 @@ MCP를 사용하면 조직은 다음을 할 수 있습니다.
 
 </ReadingSummary>
 
-- Microsoft Copilot Studio
-- Microsoft 365 Copilot
-- Microsoft Foundry
-- Microsoft 365 Agents SDK
-- Microsoft Entra
-- Microsoft Purview
-- Microsoft Defender
-- Microsoft Power Platform
+- [Microsoft Copilot Studio documentation](https://learn.microsoft.com/en-us/microsoft-copilot-studio/)
+- [Microsoft Copilot hub](https://learn.microsoft.com/en-us/copilot/)
+- [What is Microsoft Foundry?](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry)
+- [What is the Microsoft 365 Agents SDK](https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/agents-sdk-overview)
+- [Microsoft Agent 365 documentation](https://learn.microsoft.com/en-us/microsoft-agent-365/)
+- [Microsoft Entra documentation](https://learn.microsoft.com/en-us/entra/)
+- [Microsoft Purview](https://learn.microsoft.com/en-us/purview/)
+- [Microsoft Defender products and services](https://learn.microsoft.com/en-us/defender/)
+- [Microsoft Power Platform documentation](https://learn.microsoft.com/en-us/power-platform/)
 
 </ReadingSection>
 
