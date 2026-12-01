@@ -23,7 +23,7 @@ toc_max_heading_level: 2
 
 Microsoft 생태계에서는 Microsoft 365 Copilot, Copilot Studio, Agent Builder, Microsoft Foundry, Microsoft 365 Agents SDK, Power Platform, Microsoft Graph, Work IQ, Microsoft Purview, Microsoft Defender, Agent365로 에이전트형 AI를 구현합니다.
 
-목표는 에이전트 수를 늘리는 데 있지 않습니다. 업무를 안전하게 자동화하고, 의사결정을 지원하고, 비즈니스 프로세스를 조율하고, 피드백과 분석 결과로 담당자가 검토한 변경을 이끄는 관리형 기업 에이전트 플랫폼을 갖추는 것이 목표입니다.
+에이전트 수를 늘리기 전에 관리형 기업 에이전트 플랫폼을 갖춥니다. 이 플랫폼은 업무를 안전하게 자동화하고, 의사결정을 지원하고, 비즈니스 프로세스를 조율하고, 피드백과 분석 결과로 담당자가 검토한 변경을 이끌 수 있어야 합니다.
 
 > **경영진 관점:** 에이전트형 AI 아키텍처는 AI 실험을 운영 자동화로 연결합니다. 아키텍처는 에이전트가 누구를 위해 일하는지, 무엇을 알 수 있는지, 무엇을 할 수 있는지, 어떻게 관리되는지 설명해야 합니다.
 
@@ -31,7 +31,7 @@ Microsoft 생태계에서는 Microsoft 365 Copilot, Copilot Studio, Agent Builde
   <div className="kc-context-panel__lead">
     <small>경영진 아키텍처</small>
     <strong>경험, 에이전트, 데이터, 통제, 성과를 함께 설계합니다.</strong>
-    <span>에이전트는 채팅 화면에 그치지 않습니다. 사용자, 데이터, 도구, 정책, 측정 가능한 비즈니스 가치와 연결된 관리 대상 운영 객체로 다룹니다.</span>
+    <span>에이전트를 채팅 화면 하나로 설계하지 말고, 사용자, 데이터, 도구, 정책, 측정 가능한 비즈니스 가치와 연결된 관리 대상 운영 객체로 다룹니다.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="#core-architecture">

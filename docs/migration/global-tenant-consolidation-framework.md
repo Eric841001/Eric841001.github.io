@@ -1,507 +1,654 @@
 ---
 id: global-tenant-consolidation-framework
 title: "글로벌 테넌트 통합 프레임워크"
-description: "Global Tenant Consolidation Framework - Global tenant consolidation is not only a migration project."
+description: "본사와 지역 법인의 Microsoft 365 테넌트를 통합, 공존, 연동 또는 분리할지 정하고 도메인, 메일 공존, ID, 보안·규정 준수 정책, 지역 관리 위임을 설계하는 프레임워크입니다."
 sidebar_label: "글로벌 테넌트 통합"
 toc_max_heading_level: 2
 ---
 
 # 글로벌 테넌트 통합 프레임워크
 
-<section aria-label="Global tenant consolidation hero" className="kc-topic-hero">
+<ReadingControls />
+
+<section aria-label="글로벌 테넌트 통합 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Global Microsoft 365 Operating Model</span>
-    <h2>Decide what to consolidate, federate or keep separate</h2>
-    <p>Global tenant consolidation is a business operating model decision before it is a migration decision. The architecture must define which tenants should merge, coexist, federate, remain isolated or become transitional.</p>
-    <div aria-label="Global tenant consolidation signals" className="kc-hero-signal-row">
-      <span>Tenant</span>
-      <span>Domain</span>
-      <span>Policy</span>
-      <span>Region</span>
+    <span className="kc-topic-hero__eyebrow">글로벌 Microsoft 365 운영 모델</span>
+    <h2>통합할 테넌트, 연동할 테넌트, 분리해 둘 테넌트 정하기</h2>
+    <p>글로벌 테넌트 통합은 마이그레이션 방식보다 업무 운영 모델을 먼저 결정해야 하는 과제입니다. 아키텍처에서 어떤 테넌트를 합치고, 공존시키고, 연동하고, 분리된 상태로 두고, 과도기용으로 운영할지 정해야 합니다.</p>
+    <div aria-label="글로벌 테넌트 통합 핵심 항목" className="kc-hero-signal-row">
+      <span>테넌트</span>
+      <span>도메인</span>
+      <span>정책</span>
+      <span>지역</span>
     </div>
-    <div aria-label="Global tenant consolidation related pages" className="kc-topic-hero__actions">
-      <a href="/knowledge/playbooks/tenant-to-tenant-migration-playbook" className="kc-topic-button kc-topic-button--primary">Tenant Migration Playbook</a>
-      <a href="/knowledge/migration/cross-tenant-sync-vs-migration" className="kc-topic-button">Sync vs Migration</a>
-      <a href="/knowledge/contact" className="kc-topic-button">Request Consolidation Assets</a>
+    <div aria-label="글로벌 테넌트 통합 관련 페이지" className="kc-topic-hero__actions">
+      <a href="/knowledge/playbooks/tenant-to-tenant-migration-playbook" className="kc-topic-button kc-topic-button--primary">테넌트 마이그레이션 플레이북</a>
+      <a href="/knowledge/migration/cross-tenant-sync-vs-migration" className="kc-topic-button">동기화와 마이그레이션 비교</a>
+      <a href="/knowledge/contact" className="kc-topic-button">통합 관련 자료 요청</a>
     </div>
   </div>
-  <div aria-label="Global tenant consolidation model" className="kc-factory-panel">
+  <div aria-label="글로벌 테넌트 통합 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Decision Model</span>
-      <strong>Consolidate with control</strong>
+      <span>의사 결정 모델</span>
+      <strong>통제된 통합</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#consolidation-scope" className="kc-factory-card">
         <small>01</small>
-        <strong>Scope</strong>
-        <span>Domain, identity, mail, collaboration, security and compliance.</span>
+        <strong>범위</strong>
+        <span>도메인, ID, 메일, 공동 작업, 보안, 규정 준수.</span>
       </a>
       <a href="#mail-coexistence-strategy" className="kc-factory-card">
         <small>02</small>
-        <strong>Coexist</strong>
-        <span>Legacy mail, alternate SMTP, forwarding and staged routing.</span>
+        <strong>공존</strong>
+        <span>기존 메일, 보조 SMTP 주소, 전달, 단계별 라우팅.</span>
       </a>
       <a href="#regional-policy-separation" className="kc-factory-card">
         <small>03</small>
-        <strong>Separate</strong>
-        <span>Regional Conditional Access, Intune, Purview and admin delegation.</span>
+        <strong>분리</strong>
+        <span>지역별 Conditional Access, Intune, Purview, 관리자 권한 위임.</span>
       </a>
       <a href="#consolidation-decision-framework" className="kc-factory-card">
         <small>04</small>
-        <strong>Decide</strong>
-        <span>Full migration, cross-tenant sync, coexistence or hybrid governance.</span>
+        <strong>결정</strong>
+        <span>전체 마이그레이션, 테넌트 간 동기화, 공존 또는 하이브리드 거버넌스.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Architecture rule</strong>
-      <span>Consolidation should reduce operating complexity without erasing legitimate regional security, compliance and administrative requirements.</span>
+      <strong>아키텍처 원칙</strong>
+      <span>통합으로 운영 복잡성을 줄이되, 정당한 지역별 보안·규정 준수·관리 요구 사항은 유지해야 합니다.</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+<ReadingSection open>
+<ReadingSummary>
 
-Global tenant consolidation is not only a migration project.
+## 핵심 요약 {/* #executive-summary */}
 
-It requires coordinated design across identity, domain, mail coexistence, security policy, compliance policy, data protection, regional administration and user communication.
+</ReadingSummary>
 
-A successful tenant consolidation program should define whether the organization needs full migration, long-term coexistence or a hybrid multi-tenant operating model.
+글로벌 테넌트 통합에는 마이그레이션 작업 외에도 여러 영역의 설계가 필요합니다.
 
-> **Executive lens:** Global tenant consolidation is a business operating model decision first and a migration decision second. The key question is which tenants should consolidate, federate, remain isolated or become transitional.
+ID, 도메인, 메일 공존, 보안 정책, 규정 준수 정책, 데이터 보호, 지역별 관리, 사용자 커뮤니케이션을 함께 설계해야 합니다.
 
----
+테넌트 통합 프로그램에서는 조직에 전체 마이그레이션, 장기 공존, 하이브리드 다중 테넌트 운영 모델 중 무엇이 필요한지 먼저 정해야 합니다.
 
-## Business Scenario
-
-Typical scenarios include:
-
-- Headquarters and regional subsidiaries using separate Microsoft 365 tenants
-- Acquired companies requiring integration with the parent company
-- Legacy mail systems coexisting with Exchange Online
-- Shared SMTP domain or subdomain routing requirements
-- Regional security and compliance policy differences
-- Data protection and sensitivity label migration requirements
-- Global governance standardization
+> **경영진 관점:** 글로벌 테넌트 통합은 업무 운영 모델을 먼저 정하고 마이그레이션 방식을 나중에 정합니다. 핵심 질문은 어떤 테넌트를 통합하고, 연동하고, 분리해 두고, 과도기용으로 운영할지입니다.
 
 ---
 
-## Consolidation Scope
+</ReadingSection>
 
-| Area | Key Considerations |
+<ReadingSection>
+<ReadingSummary>
+
+## 업무 시나리오 {/* #business-scenario */}
+
+</ReadingSummary>
+
+일반적인 시나리오는 다음과 같습니다.
+
+- 본사와 지역 자회사가 각각 별도의 Microsoft 365 테넌트를 사용하는 경우
+- 인수한 회사를 모회사 환경과 통합해야 하는 경우
+- 기존 메일 시스템과 Exchange Online이 공존하는 경우
+- SMTP 도메인을 공유하거나 하위 도메인 라우팅이 필요한 경우
+- 지역별 보안·규정 준수 정책이 다른 경우
+- 데이터 보호와 민감도 레이블을 이전해야 하는 경우
+- 전사 거버넌스를 표준화하려는 경우
+
+---
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 통합 범위 {/* #consolidation-scope */}
+
+</ReadingSummary>
+
+| 영역 | 주요 고려 사항 |
 |---|---|
-| Domain | Domain transfer, subdomain routing, DNS, MX, SPF, DKIM, DMARC |
-| Identity | UPN, source identity, target identity, guest access, admin delegation |
-| Mail | Mail coexistence, forwarding, contacts, mail flow validation |
-| Collaboration | Teams, SharePoint, OneDrive, guest access, external sharing |
-| Security | Conditional Access, Intune, Defender, download restriction |
-| Compliance | Purview, sensitivity labels, DLP, retention, audit |
-| Administration | Administrative Units, regional admin delegation |
-| User Impact | Sign-in, Outlook, Teams, mobile, communication, hypercare |
+| 도메인 | 도메인 이전, 하위 도메인 라우팅, DNS, MX, SPF, DKIM, DMARC |
+| ID | UPN, 원본 ID, 대상 ID, 게스트 접근, 관리자 권한 위임 |
+| 메일 | 메일 공존, 전달, 연락처, 메일 흐름 검증 |
+| 공동 작업 | Teams, SharePoint, OneDrive, 게스트 접근, 외부 공유 |
+| 보안 | Conditional Access, Intune, Defender, 다운로드 제한 |
+| 규정 준수 | Purview, 민감도 레이블, DLP, 보존, 감사 |
+| 관리 | Administrative Units, 지역별 관리자 권한 위임 |
+| 사용자 영향 | 로그인, Outlook, Teams, 모바일, 커뮤니케이션, 집중 지원 |
 
 ---
 
-## Target Architecture
+</ReadingSection>
 
-<div aria-label="Global tenant consolidation target architecture" className="kc-journey-map">
+<ReadingSection>
+<ReadingSummary>
+
+## 목표 아키텍처 {/* #target-architecture */}
+
+</ReadingSummary>
+
+<div aria-label="글로벌 테넌트 통합 목표 아키텍처" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Target Architecture</span>
-    <strong>Global governance with regional control</strong>
+    <span>목표 아키텍처</span>
+    <strong>지역별 통제를 유지하는 전사 거버넌스</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Tenant Landscape</strong>
-      <span>Headquarters tenant, regional tenants and legacy environments.</span>
+      <strong>테넌트 현황</strong>
+      <span>본사 테넌트, 지역 테넌트, 기존 환경.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Global Governance</strong>
-      <span>Decision model for consolidation, coexistence, federation or isolation.</span>
+      <strong>전사 거버넌스</strong>
+      <span>통합, 공존, 연동, 분리 중 하나를 고르는 의사 결정 모델.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Identity &amp; Domain</strong>
-      <span>Entra ID, DNS, SMTP domains, UPN, routing and cross-tenant access.</span>
+      <strong>ID와 도메인</strong>
+      <span>Entra ID, DNS, SMTP 도메인, UPN, 라우팅, 테넌트 간 접근.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Security &amp; Compliance</strong>
-      <span>Conditional Access, Intune, Defender, Purview, DLP and audit.</span>
+      <strong>보안과 규정 준수</strong>
+      <span>Conditional Access, Intune, Defender, Purview, DLP, 감사.</span>
     </div>
     <div className="kc-journey-node">
       <small>05</small>
-      <strong>Regional Admin</strong>
-      <span>Administrative Units, role delegation and country-specific policy separation.</span>
+      <strong>지역별 관리</strong>
+      <span>Administrative Units, 역할 위임, 국가별 정책 분리.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>06</small>
-      <strong>Operating Model</strong>
-      <span>Reduced complexity with controlled regional exceptions.</span>
+      <strong>운영 모델</strong>
+      <span>지역별 예외를 통제하면서 복잡성을 줄인 운영.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## Mail Coexistence Strategy
+</ReadingSection>
 
-Mail coexistence must be designed before domain migration.
+<ReadingSection>
+<ReadingSummary>
 
-This is especially important when:
+## 메일 공존 전략 {/* #mail-coexistence-strategy */}
 
-- Headquarters uses a legacy mail platform
-- Regional subsidiaries use Exchange Online
-- Multiple tenants share similar SMTP domains
-- Users must communicate across mail systems during transition
+</ReadingSummary>
 
-### Common Pattern
+도메인을 이전하기 전에 메일 공존 방식을 설계해야 합니다.
+
+특히 다음과 같은 경우에 중요합니다.
+
+- 본사가 기존 메일 플랫폼을 사용하는 경우
+- 지역 자회사가 Exchange Online을 사용하는 경우
+- 여러 테넌트가 비슷한 SMTP 도메인을 공유하는 경우
+- 전환 기간에 사용자가 서로 다른 메일 시스템 간에 메일을 주고받아야 하는 경우
+
+### 일반적인 구성 방식 {/* #common-pattern */}
 
 <div className="kc-factory-panel">
   <div className="kc-panel-header">
-    <span>Mail coexistence pattern</span>
-    <strong>Shared routing without confusing users</strong>
+    <span>메일 공존 구성 방식</span>
+    <strong>사용자 혼란 없이 라우팅 공유하기</strong>
   </div>
-  <div className="kc-journey-map" aria-label="Mail coexistence routing pattern">
+  <div className="kc-journey-map" aria-label="메일 공존 라우팅 방식">
     <div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Legacy mail system</strong>
-  <span>Keep primary mailbox service stable while alternate routing addresses are prepared.</span>
+  <strong>기존 메일 시스템</strong>
+  <span>보조 라우팅 주소를 준비하는 동안 기본 사서함 서비스를 안정적으로 유지합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>02</small>
-  <strong>Exchange Online tenant</strong>
-  <span>Map Exchange Online recipients, contacts, forwarding and accepted domain behavior.</span>
+  <strong>Exchange Online 테넌트</strong>
+  <span>Exchange Online 수신자, 연락처, 전달, 허용 도메인 동작을 매핑합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>03</small>
-  <strong>Mail routing control</strong>
-  <span>Use alternate SMTP, contacts, connectors or forwarding based on coexistence duration.</span>
+  <strong>메일 라우팅 통제</strong>
+  <span>공존 기간에 따라 보조 SMTP 주소, 연락처, 커넥터 또는 전달을 사용합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Target recipient experience</strong>
-  <span>Test delivery and replies across each routing path during migration, domain transfer and coexistence.</span>
+  <strong>대상 수신자 경험</strong>
+  <span>마이그레이션, 도메인 이전, 공존 기간 동안 라우팅 경로별로 메일 배달과 회신을 시험합니다.</span>
 </div>
   </div>
 </div>
 
-### Design Elements
+### 설계 요소 {/* #design-elements */}
 
-An Internal relay domain needs the appropriate connector for recipients on the other mail system. See [accepted domain types](https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/manage-accepted-domains/manage-accepted-domains).
+Internal relay 도메인에는 다른 메일 시스템에 있는 수신자를 위한 적절한 커넥터가 필요합니다. [허용 도메인 유형](https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/manage-accepted-domains/manage-accepted-domains)을 참고하세요.
 
-| Element | Description |
+| 요소 | 설명 |
 |---|---|
-| Primary SMTP | Main user email address |
-| Alternate SMTP | Routing address for coexistence |
-| Mail Contact | Object used to route to external or legacy mailbox |
-| Forwarding | Mail redirection between systems |
-| Accepted Domain | SMTP domain configured for mail delivery; select Authoritative or Internal relay according to recipient location |
-| Connector | Mail flow control between systems |
+| 기본 SMTP 주소 | 사용자의 주 메일 주소 |
+| 보조 SMTP 주소 | 공존 기간에 쓰는 라우팅 주소 |
+| 메일 연락처 | 외부 또는 기존 사서함으로 라우팅하는 데 쓰는 개체 |
+| 전달 | 시스템 간 메일 리디렉션 |
+| 허용 도메인 | 메일 배달용으로 구성한 SMTP 도메인. 수신자 위치에 따라 Authoritative 또는 Internal relay를 선택 |
+| 커넥터 | 시스템 간 메일 흐름 통제 |
 
 ---
 
-## Shared Domain Strategy
+</ReadingSection>
 
-When two environments need to share or transition the same SMTP domain, additional routing design is required. **One Microsoft 365 tenant owns a custom domain at a time.** Cross-tenant synchronization does not let two tenants verify and use the same domain simultaneously. Distinguish legacy-system shared-namespace routing from a domain transfer between Microsoft 365 tenants; use approved alternate routing domains during coexistence. See [domain ownership and Outlook cutover behavior](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-mailbox-migration#how-do-we-access-outlook-on-day-1-after-the-user-mailbox-is-moved).
+<ReadingSection>
+<ReadingSummary>
 
-### Key Design Options
+## 공유 도메인 전략 {/* #shared-domain-strategy */}
 
-| Option | Description |
+</ReadingSummary>
+
+두 환경이 같은 SMTP 도메인을 공유하거나 넘겨받아야 하면 추가 라우팅 설계가 필요합니다. **사용자 지정 도메인은 한 번에 하나의 Microsoft 365 테넌트만 소유할 수 있습니다.** 테넌트 간 동기화를 사용해도 두 테넌트가 같은 도메인을 동시에 확인하고 사용할 수는 없습니다. 기존 시스템과의 공유 네임스페이스 라우팅과 Microsoft 365 테넌트 간 도메인 이전을 구분하고, 공존 기간에는 승인된 보조 라우팅 도메인을 사용하세요. [도메인 소유권과 Outlook 전환 동작](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-mailbox-migration#how-do-we-access-outlook-on-day-1-after-the-user-mailbox-is-moved)을 참고하세요.
+
+### 주요 설계 옵션 {/* #key-design-options */}
+
+| 옵션 | 설명 |
 |---|---|
-| Subdomain Routing | Use subdomains such as m365.company.com or notes.company.com |
-| Alternate Address | Assign additional routing addresses per user |
-| Mail Contact Routing | Create contacts to route messages to the other system |
-| Forwarding-Based Coexistence | Configure forwarding from source mailbox to target mailbox |
-| Full Domain Cutover | Remove domain from source and add to target tenant |
+| 하위 도메인 라우팅 | m365.company.com, notes.company.com 같은 하위 도메인 사용 |
+| 보조 주소 | 사용자별로 추가 라우팅 주소 할당 |
+| 메일 연락처 라우팅 | 다른 시스템으로 메시지를 보내는 연락처 생성 |
+| 전달 기반 공존 | 원본 사서함에서 대상 사서함으로 전달 구성 |
+| 도메인 일괄 전환 | 원본 테넌트에서 도메인을 제거하고 대상 테넌트에 추가 |
 
 ---
 
-## Domain Transfer Impact
+</ReadingSection>
 
-Domain transfer is a high-impact activity.
+<ReadingSection>
+<ReadingSummary>
 
-### Potential Impact
+## 도메인 이전의 영향 {/* #domain-transfer-impact */}
 
-| Area | Impact |
+</ReadingSummary>
+
+도메인 이전은 영향이 큰 작업입니다.
+
+### 예상 영향 {/* #potential-impact */}
+
+| 영역 | 영향 |
 |---|---|
-| User Sign-in | UPN and login address may change |
-| Mail Flow | Inbound and outbound mail routing may change |
-| Teams | Tenant identity and collaboration may be affected |
-| Guest Access | Existing guest invitations may need to be recreated |
-| Mobile | Mail profiles may need reconfiguration |
-| Outlook | Outlook profile may need recreation or reconnection |
+| 사용자 로그인 | UPN과 로그인 주소가 바뀔 수 있음 |
+| 메일 흐름 | 수신·발신 메일 라우팅이 바뀔 수 있음 |
+| Teams | 테넌트 ID와 공동 작업에 영향이 있을 수 있음 |
+| 게스트 접근 | 기존 게스트 초대를 다시 만들어야 할 수 있음 |
+| 모바일 | 메일 프로필을 다시 구성해야 할 수 있음 |
+| Outlook | Outlook 프로필을 다시 만들거나 다시 연결해야 할 수 있음 |
 
-### Controls
+### 통제 방안 {/* #controls */}
 
-- Lower DNS TTL before cutover
-- Freeze domain and proxy address changes
-- Validate all users, aliases and contacts
-- Prepare domain removal checklist
-- Prepare rollback plan
-- Validate mail flow immediately after cutover
+- 전환 전에 DNS TTL을 낮춥니다.
+- 도메인과 프록시 주소 변경을 동결합니다.
+- 모든 사용자, 별칭, 연락처를 검증합니다.
+- 도메인 제거 체크리스트를 준비합니다.
+- 복구 계획을 준비합니다.
+- 전환 직후 메일 흐름을 검증합니다.
 
 ---
 
-## Legacy Mail and Exchange Online Coexistence
+</ReadingSection>
 
-### Scenario
+<ReadingSection>
+<ReadingSummary>
 
-Headquarters uses a legacy mail platform while regional users use Exchange Online.
+## 기존 메일과 Exchange Online 공존 {/* #legacy-mail-and-exchange-online-coexistence */}
 
-### Recommended Approach
+</ReadingSummary>
 
-| Requirement | Recommendation |
+### 시나리오 {/* #scenario */}
+
+본사는 기존 메일 플랫폼을 사용하고 지역 사용자는 Exchange Online을 사용합니다.
+
+### 권장 방식 {/* #recommended-approach */}
+
+| 요구 사항 | 권장 사항 |
 |---|---|
-| Mail delivery between systems | Configure alternate SMTP routing |
-| Legacy user visibility in M365 | Create mail contacts or mail users |
-| Exchange Online user visibility in legacy mail | Create equivalent routing objects |
-| Migration wave support | Use forwarding and staged validation |
-| Cutover readiness | Validate mail flow both directions |
+| 시스템 간 메일 배달 | 보조 SMTP 라우팅 구성 |
+| M365에서 기존 메일 사용자 표시 | 메일 연락처 또는 메일 사용자 생성 |
+| 기존 메일에서 Exchange Online 사용자 표시 | 이에 상응하는 라우팅 개체 생성 |
+| 마이그레이션 웨이브 지원 | 전달과 단계별 검증 사용 |
+| 전환 준비 | 양방향 메일 흐름 검증 |
 
 ---
 
-## Identity and Guest Access Impact
+</ReadingSection>
 
-After tenant consolidation, users may no longer use the original regional tenant identity.
+<ReadingSection>
+<ReadingSummary>
 
-### Impact Areas
+## ID와 게스트 접근에 미치는 영향 {/* #identity-and-guest-access-impact */}
 
-- Guest access to external tenants
-- Teams membership
-- Shared channels
-- External collaboration
-- Application access
-- MFA registration
-- Conditional Access policy scope
+</ReadingSummary>
 
-### Recommendation
+테넌트를 통합하면 사용자가 원래 지역 테넌트의 ID를 더 이상 사용하지 못할 수 있습니다.
 
-Create an identity transition plan that includes:
+### 영향 영역 {/* #impact-areas */}
 
-- Source identity mapping
-- Target identity assignment
-- Guest re-invitation plan
-- MFA re-registration guidance
-- Application access validation
+- 외부 테넌트에 대한 게스트 접근
+- Teams 멤버십
+- 공유 채널
+- 외부 공동 작업
+- 애플리케이션 접근
+- MFA 등록
+- Conditional Access 정책 범위
+
+### 권장 사항 {/* #recommendation */}
+
+다음 내용을 포함한 ID 전환 계획을 세우세요.
+
+- 원본 ID 매핑
+- 대상 ID 할당
+- 게스트 재초대 계획
+- MFA 재등록 안내
+- 애플리케이션 접근 검증
 
 ---
 
-## Teams and Collaboration Impact
+</ReadingSection>
 
-For native migration, [Microsoft Migration Orchestrator](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview?view=o365-worldwide) supports mailboxes, OneDrive, Teams chats and meetings. It does not move identities or all Teams and SharePoint content. See the [workload support summary](./tenant-to-tenant#migration-methods) before selecting tools.
+<ReadingSection>
+<ReadingSummary>
 
-Tenant consolidation can affect Teams collaboration.
+## Teams와 공동 작업에 미치는 영향 {/* #teams-and-collaboration-impact */}
 
-### Key Considerations
+</ReadingSummary>
 
-| Area | Consideration |
+기본 제공 마이그레이션 도구를 쓸 때 [Microsoft Migration Orchestrator](https://learn.microsoft.com/en-us/microsoft-365/migration/migration-orchestrator-1-overview?view=o365-worldwide)는 사서함, OneDrive, Teams 채팅과 모임을 지원합니다. ID나 Teams·SharePoint 콘텐츠 전체를 옮기지는 않습니다. 도구를 선택하기 전에 [워크로드별 지원 요약](./tenant-to-tenant#migration-methods)을 확인하세요.
+
+테넌트 통합은 Teams 공동 작업에 영향을 줄 수 있습니다.
+
+### 주요 고려 사항 {/* #key-considerations */}
+
+| 영역 | 고려 사항 |
 |---|---|
-| Teams Membership | Membership must be validated after migration |
-| Chat History | Migration capability depends on tooling |
-| Private Channels | Requires special validation |
-| Shared Channels | Cross-tenant collaboration must be reviewed |
-| Meeting Links | Existing links may need communication |
-| Guest Users | Guests may need to be re-invited |
+| Teams 멤버십 | 마이그레이션 후 멤버십을 검증해야 함 |
+| 채팅 기록 | 이전 가능 여부는 도구에 따라 다름 |
+| 비공개 채널 | 별도 검증이 필요함 |
+| 공유 채널 | 테넌트 간 공동 작업을 검토해야 함 |
+| 모임 링크 | 기존 링크 변경을 사용자에게 안내해야 할 수 있음 |
+| 게스트 사용자 | 게스트를 다시 초대해야 할 수 있음 |
 
 ---
 
-## Purview and Sensitivity Label Migration
+</ReadingSection>
 
-Sensitivity labels and protected documents require special planning.
+<ReadingSection>
+<ReadingSummary>
 
-### Key Considerations
+## Purview와 민감도 레이블 이전 {/* #purview-and-sensitivity-label-migration */}
 
-- Existing labels may be tenant-specific
-- Encrypted documents may not be readable after migration without proper handling
-- Label policies must be recreated or mapped in the target tenant
-- Protected files may require decryption or relabeling before migration
-- DLP and retention policies must be reviewed in the target tenant
+</ReadingSummary>
 
-For native SharePoint cross-tenant moves, sites containing files with user-defined-permission sensitivity labels cannot move until those labels are removed. Plan any protection changes with the data owner and reapply the approved target protection. See the [SharePoint migration prerequisites and label restrictions](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-sharepoint-migration).
+민감도 레이블과 보호된 문서는 별도 계획이 필요합니다.
 
-### Recommended Approach
+### 주요 고려 사항 {/* #key-considerations-1 */}
 
-| Step | Activity |
+- 기존 레이블이 특정 테넌트에 종속될 수 있습니다.
+- 암호화된 문서는 적절히 처리하지 않으면 마이그레이션 후 읽지 못할 수 있습니다.
+- 대상 테넌트에서 레이블 정책을 다시 만들거나 매핑해야 합니다.
+- 보호된 파일은 마이그레이션 전에 암호 해제나 레이블 재지정이 필요할 수 있습니다.
+- 대상 테넌트에서 DLP와 보존 정책을 검토해야 합니다.
+
+기본 제공 SharePoint 테넌트 간 이동에서는 사용자 정의 권한(user-defined permissions)이 설정된 민감도 레이블 파일이 있는 사이트는 해당 레이블을 제거해야 이동할 수 있습니다. 보호 설정 변경은 데이터 소유자와 함께 계획하고, 이동 후에는 승인된 대상 테넌트의 보호 설정을 다시 적용하세요. [SharePoint 마이그레이션 사전 요구 사항과 레이블 제한](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-sharepoint-migration)을 참고하세요.
+
+### 권장 방식 {/* #recommended-approach-1 */}
+
+| 단계 | 활동 |
 |---|---|
-| 1 | Inventory sensitivity labels and protected content |
-| 2 | Identify encrypted or restricted documents |
-| 3 | Define label mapping between source and target tenant |
-| 4 | Validate sample document access after migration |
-| 5 | Reapply target tenant label policy |
-| 6 | Validate user access and compliance controls |
+| 1 | 민감도 레이블과 보호된 콘텐츠 목록 작성 |
+| 2 | 암호화되거나 제한된 문서 식별 |
+| 3 | 원본과 대상 테넌트 간 레이블 매핑 정의 |
+| 4 | 마이그레이션 후 샘플 문서 접근 검증 |
+| 5 | 대상 테넌트 레이블 정책 다시 적용 |
+| 6 | 사용자 접근과 규정 준수 통제 검증 |
 
 ---
 
-## Regional Policy Separation
+</ReadingSection>
 
-A single Microsoft 365 tenant can support regional policy differences.
+<ReadingSection>
+<ReadingSummary>
 
-However, policy separation should generally be designed by group, not by domain alone.
+## 지역별 정책 분리 {/* #regional-policy-separation */}
 
-### Group-Based Policy Model
+</ReadingSummary>
 
-These are scoping options to assess, not interchangeable settings. Check the supported assignment type and exclusions for each product and policy.
+하나의 Microsoft 365 테넌트에서도 지역별로 다른 정책을 운영할 수 있습니다.
 
-| Policy Area | Separation Method |
+다만 정책 분리는 대개 도메인만으로 나누지 말고 그룹 단위로 설계해야 합니다.
+
+### 그룹 기반 정책 모델 {/* #group-based-policy-model */}
+
+아래 항목은 검토할 범위 지정 방법이며 서로 바꿔 쓸 수 있는 설정이 아닙니다. 제품과 정책마다 지원되는 할당 유형과 제외 조건을 확인하세요.
+
+| 정책 영역 | 분리 방법 |
 |---|---|
-| Conditional Access | User or group assignment |
-| Intune | User group or device group |
-| Sensitivity Label Policy | User or group targeting |
-| DLP | Policy scope and conditions |
-| Defender | Device group or user scope |
-| SharePoint Access | Site, group and CA policy |
+| Conditional Access | 사용자 또는 그룹 할당 |
+| Intune | 사용자 그룹 또는 기기 그룹 |
+| 민감도 레이블 정책 | 사용자 또는 그룹 대상 지정 |
+| DLP | 정책 범위와 조건 |
+| Defender | 기기 그룹 또는 사용자 범위 |
+| SharePoint 접근 | 사이트, 그룹, CA 정책 |
 
 ---
 
-## Administrative Units
+</ReadingSection>
 
-Administrative Units can provide limited regional administration.
+<ReadingSection>
+<ReadingSummary>
 
-### Use Cases
+## Administrative Units {/* #administrative-units */}
 
-- Regional password reset
-- Regional user management
-- Limited help desk delegation
-- Regional device support
-- Location-based administrative scope
+</ReadingSummary>
 
-### Limitations
+Administrative Units로 지역별 관리 권한을 제한적으로 위임할 수 있습니다.
 
-Administrative Units do not provide complete tenant-level separation.
+### 사용 사례 {/* #use-cases */}
 
-They are suitable for delegated administration but not for full regional autonomy. Administrative units scope supported Entra management permissions; they do not hide all other directory objects or delegate Intune device management. Use Intune RBAC and scope tags for that separate workload. See [supported administrative unit scenarios](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/administrative-units).
+- 지역별 암호 재설정
+- 지역별 사용자 관리
+- 제한된 헬프데스크 권한 위임
+- 지역별 기기 지원
+- 위치 기반 관리 범위
+
+### 제한 사항 {/* #limitations */}
+
+Administrative Units는 테넌트 수준의 완전한 분리를 제공하지 않습니다.
+
+관리 권한 위임에는 적합하지만 지역별 완전한 자율 운영에는 적합하지 않습니다. Administrative Units는 지원되는 Entra 관리 권한의 범위를 정할 뿐, 다른 디렉터리 개체를 모두 숨기거나 Intune 기기 관리를 위임하지는 않습니다. Intune 워크로드에는 Intune RBAC와 범위 태그(scope tags)를 따로 사용하세요. [지원되는 Administrative Units 시나리오](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/administrative-units)를 참고하세요.
 
 ---
 
-## Download Restriction and SharePoint Limited Access
+</ReadingSection>
 
-For SharePoint and OneDrive content, Conditional Access and configured SharePoint unmanaged-device controls can provide limited web access. The result depends on policy scope, device state and supported clients; being a guest or an employee does not set it automatically. Other workloads require their own access design. See [unmanaged-device access controls](https://learn.microsoft.com/en-us/sharepoint/control-access-from-unmanaged-devices).
+<ReadingSection>
+<ReadingSummary>
 
-### Example Access Model
+## 다운로드 제한과 SharePoint 제한된 접근 {/* #download-restriction-and-sharepoint-limited-access */}
 
-| Scenario | Access design to configure and test |
+</ReadingSummary>
+
+SharePoint와 OneDrive 콘텐츠에는 Conditional Access와 SharePoint의 비관리 기기 통제를 구성해 웹 전용 제한 접근을 제공할 수 있습니다. 결과는 정책 범위, 기기 상태, 지원되는 클라이언트에 따라 달라지며, 게스트인지 직원인지에 따라 자동으로 정해지지 않습니다. 다른 워크로드는 각각 접근 설계가 필요합니다. [비관리 기기 접근 통제](https://learn.microsoft.com/en-us/sharepoint/control-access-from-unmanaged-devices)를 참고하세요.
+
+### 접근 모델 예시 {/* #example-access-model */}
+
+| 시나리오 | 구성하고 시험할 접근 설계 |
 |---|---|
-| Guest or internal user on an unmanaged device | Limited browser access without file download, print or sync when the applicable policy requires it |
-| User on a managed device | Access follows permissions and other policies; verify the supported browser and operating system |
-| Regional exception | Define and approve policy scope explicitly; regional membership alone grants no exception |
-| Privileged user | Administrative privilege alone is not a download exception |
+| 비관리 기기를 쓰는 게스트 또는 내부 사용자 | 해당 정책이 요구하는 경우 파일 다운로드, 인쇄, 동기화 없이 브라우저로만 제한 접근 |
+| 관리 기기를 쓰는 사용자 | 권한과 다른 정책에 따라 접근. 지원되는 브라우저와 운영체제를 확인 |
+| 지역별 예외 | 정책 범위를 명시적으로 정의하고 승인. 지역 소속만으로는 예외가 적용되지 않음 |
+| 특권 사용자 | 관리자 권한만으로는 다운로드 예외가 되지 않음 |
 
 ---
 
-## Consolidation Decision Framework
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 통합 의사 결정 프레임워크 {/* #consolidation-decision-framework */}
+
+</ReadingSummary>
 
 <div className="kc-factory-panel">
   <div className="kc-panel-header">
-    <span>Consolidation decision framework</span>
-    <strong>Choose migration, sync, coexistence or governance</strong>
+    <span>통합 의사 결정 프레임워크</span>
+    <strong>마이그레이션, 동기화, 공존, 거버넌스 중 선택</strong>
   </div>
-  <div className="kc-journey-map" aria-label="Tenant consolidation decision framework">
+  <div className="kc-journey-map" aria-label="테넌트 통합 의사 결정 프레임워크">
     <div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Consolidation requirement</strong>
-  <span>Confirm whether the driver is tenant retirement, collaboration, shared domain or governance cleanup.</span>
+  <strong>통합 요구 사항</strong>
+  <span>추진 이유가 테넌트 폐기, 공동 작업, 공유 도메인, 거버넌스 정리 중 무엇인지 확인합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>02</small>
-  <strong>Migration decision</strong>
-  <span>Use full tenant migration when regional tenant retirement and domain cutover are required.</span>
+  <strong>마이그레이션 결정</strong>
+  <span>지역 테넌트 폐기와 도메인 전환이 필요하면 전체 테넌트 마이그레이션을 사용합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>03</small>
-  <strong>Coexistence decision</strong>
-  <span>Use cross-tenant sync or B2B for collaboration; design mail coexistence separately with approved routing domains.</span>
+  <strong>공존 결정</strong>
+  <span>공동 작업에는 테넌트 간 동기화나 B2B를 사용하고, 메일 공존은 승인된 라우팅 도메인으로 따로 설계합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Operating model</strong>
-  <span>Define hybrid multi-tenant governance, owners, exceptions, risk reporting and review cadence.</span>
+  <strong>운영 모델</strong>
+  <span>하이브리드 다중 테넌트 거버넌스, 담당자, 예외, 위험 보고, 검토 주기를 정합니다.</span>
 </div>
   </div>
 </div>
 
 ---
 
-## Consolidation Readiness Checklist
+</ReadingSection>
 
-| Category | Checklist |
+<ReadingSection>
+<ReadingSummary>
+
+## 통합 준비 체크리스트 {/* #consolidation-readiness-checklist */}
+
+</ReadingSummary>
+
+| 범주 | 체크리스트 |
 |---|---|
-| Domain | Domain ownership, DNS access, MX, SPF, DKIM, DMARC confirmed |
-| Identity | User mapping, UPN, guest access, MFA, admin roles reviewed |
-| Mail | Coexistence, forwarding, contacts, connectors, mail flow tested |
-| Teams | Membership, guest access, shared channels, meeting impact reviewed |
-| SharePoint | Permissions, external sharing, download restriction reviewed |
-| Purview | Labels, DLP, retention, encrypted documents reviewed |
-| Security | CA, Intune, Defender policy scope reviewed |
-| Admin | Administrative Units and delegated admin model reviewed |
-| Communication | User impact and support plan prepared |
-| Hypercare | Support channel, escalation and daily issue reporting defined |
+| 도메인 | 도메인 소유권, DNS 접근 권한, MX, SPF, DKIM, DMARC 확인 |
+| ID | 사용자 매핑, UPN, 게스트 접근, MFA, 관리자 역할 검토 |
+| 메일 | 공존, 전달, 연락처, 커넥터, 메일 흐름 시험 |
+| Teams | 멤버십, 게스트 접근, 공유 채널, 모임 영향 검토 |
+| SharePoint | 권한, 외부 공유, 다운로드 제한 검토 |
+| Purview | 레이블, DLP, 보존, 암호화된 문서 검토 |
+| 보안 | CA, Intune, Defender 정책 범위 검토 |
+| 관리 | Administrative Units와 관리자 권한 위임 모델 검토 |
+| 커뮤니케이션 | 사용자 영향과 지원 계획 준비 |
+| 집중 지원 | 지원 채널, 상위 보고, 일일 이슈 보고 방식 정의 |
 
 ---
 
-## Risk Register
+</ReadingSection>
 
-| ID | Risk | Impact | Mitigation |
+<ReadingSection>
+<ReadingSummary>
+
+## 위험 관리 대장 {/* #risk-register */}
+
+</ReadingSummary>
+
+| ID | 위험 | 영향 | 완화 방안 |
 |---|---|---|---|
-| R-001 | Domain removal delay | Mail cutover delay | Pre-check domain dependencies |
-| R-002 | Incorrect routing address | Mail delivery failure | Validate alternate SMTP routing |
-| R-003 | Guest access loss | Collaboration disruption | Prepare guest re-invitation plan |
-| R-004 | Encrypted document migration issue | Data access failure | Validate sensitivity label and encryption handling |
-| R-005 | Regional policy conflict | User access issue | Use group-based policy targeting |
-| R-006 | Admin delegation misunderstanding | Operational gap | Define Administrative Unit limitations |
-| R-007 | Download policy misconfiguration | Data leakage or access issue | Validate CA and SharePoint limited access policy |
+| R-001 | 도메인 제거 지연 | 메일 전환 지연 | 도메인 의존 관계 사전 점검 |
+| R-002 | 잘못된 라우팅 주소 | 메일 배달 실패 | 보조 SMTP 라우팅 검증 |
+| R-003 | 게스트 접근 상실 | 공동 작업 중단 | 게스트 재초대 계획 준비 |
+| R-004 | 암호화 문서 이전 문제 | 데이터 접근 실패 | 민감도 레이블과 암호화 처리 검증 |
+| R-005 | 지역별 정책 충돌 | 사용자 접근 문제 | 그룹 기반 정책 대상 지정 |
+| R-006 | 관리자 권한 위임에 대한 오해 | 운영 공백 | Administrative Units 제한 사항 정의 |
+| R-007 | 다운로드 정책 구성 오류 | 데이터 유출 또는 접근 문제 | CA와 SharePoint 제한 접근 정책 검증 |
 
 ---
 
-## Recommended Deliverables
+</ReadingSection>
 
-A global tenant consolidation engagement should produce:
+<ReadingSection>
+<ReadingSummary>
 
-- Current Tenant Landscape
-- Domain and Mail Coexistence Design
-- Identity Mapping Plan
-- Security Policy Mapping
-- Purview and Sensitivity Label Review
-- Regional Policy Design
-- Administrative Unit Design
-- Migration or Coexistence Roadmap
-- Cutover Runbook
-- User Communication Plan
-- Hypercare Plan
+## 권장 산출물 {/* #recommended-deliverables */}
 
----
+</ReadingSummary>
 
-## Executive Recommendation
+글로벌 테넌트 통합 사업에서는 다음 산출물을 만듭니다.
 
-Do not start with migration tooling.
-
-Start with the operating model decision.
-
-The organization should first decide whether the target state is:
-
-1. One tenant with unified governance
-2. Multiple tenants with cross-tenant collaboration
-3. Hybrid coexistence with phased migration
-
-Only after this decision should the technical migration approach be finalized.
+- 현재 테넌트 현황
+- 도메인과 메일 공존 설계
+- ID 매핑 계획
+- 보안 정책 매핑
+- Purview와 민감도 레이블 검토
+- 지역별 정책 설계
+- Administrative Units 설계
+- 마이그레이션 또는 공존 로드맵
+- 전환 운영 절차서
+- 사용자 커뮤니케이션 계획
+- 집중 지원 계획
 
 ---
 
-## References
+</ReadingSection>
 
-- Microsoft 365 Tenant Migration Guidance
+<ReadingSection>
+<ReadingSummary>
+
+## 경영진 권고 사항 {/* #executive-recommendation */}
+
+</ReadingSummary>
+
+마이그레이션 도구부터 고르지 마세요.
+
+운영 모델부터 결정하세요.
+
+조직은 먼저 목표 상태가 다음 중 무엇인지 정해야 합니다.
+
+1. 통합 거버넌스를 적용한 단일 테넌트
+2. 테넌트 간 공동 작업을 운영하는 다중 테넌트
+3. 단계적 마이그레이션을 병행하는 하이브리드 공존
+
+이 결정을 내린 뒤에 기술적인 마이그레이션 방식을 확정합니다.
+
+---
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 참고 자료 {/* #references */}
+
+</ReadingSummary>
+
+- Microsoft 365 테넌트 마이그레이션 안내(Tenant Migration Guidance)
 - Microsoft Entra Cross-Tenant Synchronization
 - Microsoft Entra Administrative Units
-- Microsoft Exchange Online Mail Flow
+- Microsoft Exchange Online 메일 흐름(Mail Flow)
 - Microsoft Purview Information Protection
 - Microsoft Conditional Access
 
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## 검색 키워드
+
+</ReadingSummary>
 
 - Microsoft 365 migration
 - tenant migration
@@ -510,7 +657,20 @@ Only after this decision should the technical migration approach be finalized.
 - migration rollback
 - Microsoft 365 마이그레이션
 - 마이그레이션 체크리스트
+- 글로벌 테넌트 통합
+- 테넌트 마이그레이션
+- 메일 공존
+- 마이그레이션 전환 복구
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
+</ReadingSummary>
+
 <BriefingCTA />
+
+</ReadingSection>
