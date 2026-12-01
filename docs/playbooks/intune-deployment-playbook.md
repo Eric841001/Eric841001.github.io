@@ -82,6 +82,8 @@ toc_max_heading_level: 2
 - **CIS 감사(공개 미리 보기):** Windows 11 기기를 CIS Microsoft Intune for Windows 11 Benchmark와 비교해 설정별 결과를 보고합니다. 설정을 바꾸거나 고치지 않으며 Intune Advanced Analytics가 필요합니다.
 - **Windows Server 관리(Insider 미리 보기):** Windows Server Insider 미리 보기 빌드만 등록할 수 있고, 비운영 환경의 시험·평가 용도입니다. 운영 환경 사용은 지원되지 않습니다. 서버 등록은 기본으로 차단되므로 등록 제한 프로필에서 허용해야 합니다. 기존 Windows 정책·앱 할당이 서버에 적용되지 않도록 전용 시범 그룹과 할당 필터를 쓰세요.
 
+[11월 30일 주간 변경](https://learn.microsoft.com/en-us/intune/whats-new/#install-available-declarative-vpp-and-lob-apps-in-company-portal)에서는 iOS/iPadOS 회사 포털이 선언적 기기 관리(DDM)로 관리하고 **사용 가능**으로 할당한 VPP 앱과 LOB 앱을 지원합니다. 사용자는 등록된 iPhone·iPad의 회사 포털 Apps 탭에서 직접 골라 설치합니다. 회사 포털 앱 자체도 DDM 관리 앱으로 구성해야 이 할당이 표시되므로, 사용자 그룹에 할당하기 전에 회사 포털 배포 방식부터 확인하세요.
+
 ### iOS·iPadOS 개인 기기 등록의 기본 방식 변경 {/* #ios-web-based-enrollment-default */}
 
 Intune Customer Success 블로그(2026-11-23)에 따르면, **2027년 초**부터 관리자가 iOS·iPadOS 등록 프로필을 새로 만들거나 등록 프로필이 없을 때 **웹 기반 기기 등록**이 기본 등록 방식이 됩니다. 기존 등록 프로필에는 영향이 없고, iOS·iPadOS용 회사 포털 앱이 사라지는 것도 아닙니다. 세부 일정은 Message center `MC1476216`을 확인하세요.

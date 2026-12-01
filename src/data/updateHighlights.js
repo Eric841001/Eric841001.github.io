@@ -1,12 +1,13 @@
 // Shared by home highlights and document update notices.
 export const updateGuide = '/knowledge/copilot/official-update-catchup-2026-10';
-export const verifiedOn = '2026-12-01';
+export const verifiedOn = '2026-12-02';
 export const modelUpdate = {
   title: 'GPT-6.2 Sol·Astra · 순차 배포',
   date: '2026-11-20',
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Microsoft Purview', title: '자동 레이블 정책, 레거시 Office 파일 지원', description: 'SharePoint·OneDrive 자동 레이블이 .doc·.ppt·.xls 파일도 지원합니다. 지원 전에 만든 정책은 새로 만들거나 수정한 파일에만 적용되므로, 기존 레거시 파일은 정책을 편집·저장해 다시 검사하세요.', date: '2026-12-01', status: '적용 범위 확대 · 기존 정책 재저장 필요', path: '/knowledge/security/purview-information-protection'},
   {category: 'Exchange Online', title: 'SMTP AUTH 기본 인증 12월 말 기본 비활성화', description: '기존 테넌트에서 기본 인증 SMTP 발송이 기본으로 꺼집니다. 복합기·업무 시스템의 발송 방식을 OAuth나 다른 경로로 옮기세요.', date: '2026-12-01', status: '2026년 12월 말 · 다시 켜기 가능', path: '/knowledge/microsoft365/exchange-online#smtp-auth-basic-2026'},
   {category: 'Windows', title: 'Windows Server 2016·Windows 10 LTSC 2021 지원 종료', description: '2027년 1월 12일 종료 일정과 ESU, IoT Enterprise LTSC 2021과의 차이, Intune에서 대상 기기를 찾는 방법을 정리했습니다.', date: '2026-12-01', status: '2027-01-12 종료 · ESU 결정 필요', path: '/knowledge/playbooks/intune-deployment-playbook#windows-lifecycle-2027'},
   {category: 'Exchange Online', title: 'EWS 2027년 4월 완전 종료', description: '단계적 비활성화와 7일 전 예고, EWSAllowedAppIDs, 테넌트 간 일정 공유와 하이브리드의 Exchange Server SE 요구를 정리했습니다.', date: '2026-12-01', status: '단계적 비활성화 중 · 2027년 4월 종료', path: '/knowledge/microsoft365/exchange-online#ews-retirement-2027'},
