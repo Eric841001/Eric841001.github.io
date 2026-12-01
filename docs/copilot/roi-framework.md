@@ -175,7 +175,7 @@ Copilot의 가치를 측정하기 전에 현재 기준값을 먼저 정합니다
 
 - [Copilot 개요](./overview)
 - [Copilot 도입 프로그램](./adoption-program)
-- [Copilot 준비도 진단](./readiness)
+- [Copilot 도입 준비도 평가](./readiness)
 - [Copilot 거버넌스](./governance)
 - [엔터프라이즈 AI 도입 프로그램](../projects/enterprise-ai-adoption-program)
 

@@ -9,7 +9,7 @@ sidebar_label: "SOW 양식"
 
 <section aria-label="작업 범위 기술서 양식 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Proposal Center Asset</span>
+    <span className="kc-topic-hero__eyebrow">제안 센터 자료</span>
     <h2>수행을 시작하기 전에 범위, 산출물, 인수 기준을 정합니다</h2>
     <p>잘 쓴 SOW는 비즈니스 추진 요인, 워크로드 범위, 가정, 제외 사항, 책임, 인수 기준, 변경 관리를 하나의 수행 계약으로 연결합니다.</p>
     <div aria-label="SOW 양식 구성 요소" className="kc-hero-signal-row">
@@ -50,7 +50,7 @@ sidebar_label: "SOW 양식"
 </section>
 
 <div aria-label="편집 가능한 SOW 자료 요청" className="kc-request-panel">
-  <small>REQUESTABLE ASSET</small>
+  <small>요청 가능한 자료</small>
   <strong>편집 가능한 작업 범위 기술서 구조</strong>
   <span>범위, 산출물, 가정, 제외 사항, 인수 기준, 책임을 맞출 때 이 자료를 사용합니다. 편집 가능한 버전은 시나리오, 대상 독자, 기밀 유지 범위, 원하는 결과물 형식을 확인한 뒤 요청하세요.</span>
 </div>

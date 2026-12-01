@@ -20,7 +20,7 @@ Microsoft는 Excel Copilot에 스킬(Skills)을 도입했습니다. 스킬은 �
 
 <section aria-label="Excel Copilot 스킬 소개" className="kc-topic-hero kc-topic-hero--agent">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Excel Copilot Skills</span>
+    <span className="kc-topic-hero__eyebrow">Excel Copilot 스킬</span>
     <h2>재사용할 수 있는 Copilot 스킬로 재무 업무를 표준화합니다</h2>
     <div className="kc-topic-hero__lede">Excel Copilot 스킬은 재무 AI 활용을 일회성 프롬프트에서 재사용 가능한 분석 패턴으로 옮깁니다. 이 패턴에는 관리되는 데이터, 통합 문서 규칙, 추적성, 검토할 수 있는 결과물이 포함됩니다.</div>
     <div aria-label="Excel Copilot 스킬 구성 요소" className="kc-hero-signal-row">

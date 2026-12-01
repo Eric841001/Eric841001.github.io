@@ -3,98 +3,98 @@ id: case-study-financial-saas-security
 title: "금융 SaaS 보안 사례"
 sidebar_label: "금융 SaaS 보안 사례"
 sidebar_position: 8
-description: Anonymized financial services SaaS security case study for Microsoft 365, Conditional Access, Defender, Purview, Intune, Global Secure Access and evidence-ready governance.
+description: 규제를 받는 금융 서비스 조직에서 Microsoft 365와 SaaS 접속을 Conditional Access, Defender, Purview, Intune, Global Secure Access로 통제하고 심의 증적을 준비한 익명 사례입니다.
 toc_max_heading_level: 2
 ---
 
 # 금융 SaaS 보안 사례
 
-<section aria-label="Financial SaaS security case study hero" className="kc-topic-hero">
+<section aria-label="금융 SaaS 보안 사례 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Regulated SaaS Security Pattern</span>
-    <h2>Connect identity, device, network and data controls into approval-ready evidence</h2>
-    <p>This anonymized pattern shows how a regulated financial environment can use Microsoft 365 and SaaS capabilities while maintaining control ownership, exception governance and security committee visibility.</p>
-    <div aria-label="Financial SaaS security signals" className="kc-hero-signal-row">
-      <span>Identity</span>
-      <span>Device</span>
-      <span>Network</span>
-      <span>Evidence</span>
+    <span className="kc-topic-hero__eyebrow">규제 산업 SaaS 보안 패턴</span>
+    <h2>ID, 기기, 네트워크, 데이터 통제를 승인 심의용 증적으로 연결하기</h2>
+    <p>이 익명 사례는 규제를 받는 금융 환경에서 통제 책임자, 예외 관리와 보안위원회의 확인 가능성을 유지하면서 Microsoft 365와 SaaS 기능을 쓰는 방법을 보여 줍니다.</p>
+    <div aria-label="금융 SaaS 보안 핵심 영역" className="kc-hero-signal-row">
+      <span>ID</span>
+      <span>기기</span>
+      <span>네트워크</span>
+      <span>증적</span>
     </div>
-    <div aria-label="Financial SaaS security actions" className="kc-topic-hero__actions">
-      <a href="#delivery-approach" className="kc-topic-button kc-topic-button--primary">Delivery Approach</a>
+    <div aria-label="금융 SaaS 보안 관련 링크" className="kc-topic-hero__actions">
+      <a href="#delivery-approach" className="kc-topic-button kc-topic-button--primary">진행 방식</a>
       <a href="../security/zero-trust-framework" className="kc-topic-button">Zero Trust</a>
-      <a href="../contact" className="kc-topic-button">Request Asset</a>
+      <a href="../contact" className="kc-topic-button">자료 요청</a>
     </div>
   </div>
-  <div aria-label="Financial SaaS security operating model" className="kc-factory-panel">
+  <div aria-label="금융 SaaS 보안 운영 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Control Model</span>
-      <strong>Evidence-ready</strong>
+      <span>통제 모델</span>
+      <strong>심의 증적 준비</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#business-context" className="kc-factory-card">
         <small>01</small>
-        <strong>Requirement</strong>
-        <span>Controlled SaaS access, internal approval and regulated operations.</span>
+        <strong>요구 사항</strong>
+        <span>통제된 SaaS 접속, 내부 승인과 규제 대상 운영.</span>
       </a>
       <a href="#microsoft-workloads" className="kc-factory-card">
         <small>02</small>
-        <strong>Baseline</strong>
-        <span>Entra ID, Conditional Access, Intune, Defender, Purview and GSA.</span>
+        <strong>기준선</strong>
+        <span>Entra ID, Conditional Access, Intune, Defender, Purview와 GSA.</span>
       </a>
       <a href="#success-metrics" className="kc-factory-card">
         <small>03</small>
-        <strong>Evidence</strong>
-        <span>Control coverage, exception hygiene and committee-ready review pack.</span>
+        <strong>증적</strong>
+        <span>통제 적용 범위, 예외 관리 상태와 위원회 심의용 검토 자료.</span>
       </a>
       <a href="#lessons-learned" className="kc-factory-card">
         <small>04</small>
-        <strong>Operate</strong>
-        <span>Recurring review, exception expiry and policy refinement rhythm.</span>
+        <strong>운영</strong>
+        <span>정기 검토, 예외 만료 관리와 정책 보완 주기.</span>
       </a>
     </div>
   </div>
 </section>
 
-This anonymized case study summarizes a financial-services pattern for Microsoft 365, SaaS access and Zero Trust readiness in a regulated environment.
+이 익명 사례는 규제 환경의 금융 서비스 조직에서 Microsoft 365, SaaS 접속과 Zero Trust 준비를 다룬 패턴을 요약합니다.
 
-## Visual Control Pattern
+## 통제 패턴 그림 {/* #visual-control-pattern */}
 
-<div aria-label="Financial SaaS security visual control pattern" className="kc-journey-map">
+<div aria-label="금융 SaaS 보안 통제 패턴 그림" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Visual Control Pattern</span>
-    <strong>Control design to security committee evidence</strong>
+    <span>통제 패턴</span>
+    <strong>통제 설계에서 보안위원회 심의 증적까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Regulated Requirement</strong>
-      <span>Controlled SaaS access, approval evidence and exception visibility.</span>
+      <strong>규제 요구 사항</strong>
+      <span>통제된 SaaS 접속, 승인 증적과 예외 현황 파악.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Identity and Device</strong>
-      <span>Entra ID, Conditional Access, Intune compliance and device posture.</span>
+      <strong>ID와 기기</strong>
+      <span>Entra ID, Conditional Access, Intune 규정 준수와 기기 보안 상태.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Network Boundary</strong>
-      <span>Global Secure Access, allowlist, traffic path and exception process.</span>
+      <strong>네트워크 경계</strong>
+      <span>Global Secure Access, 허용 목록, 트래픽 경로와 예외 절차.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Data Protection</strong>
-      <span>Purview, DLP, sensitivity labels, audit and Copilot readiness.</span>
+      <strong>데이터 보호</strong>
+      <span>Purview, DLP, 민감도 레이블, 감사와 Copilot 도입 준비.</span>
     </div>
     <div className="kc-journey-node">
       <small>05</small>
-      <strong>Exception Governance</strong>
-      <span>Owner, expiry date, approval evidence and compensating controls.</span>
+      <strong>예외 관리</strong>
+      <span>책임자, 만료일, 승인 증적과 보완 통제.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>06</small>
-      <strong>Committee Evidence</strong>
-      <span>Decision pack, review cadence and policy refinement loop.</span>
+      <strong>위원회 심의 증적</strong>
+      <span>결정 자료, 검토 주기와 정책 보완 순환.</span>
     </div>
   </div>
 </div>
@@ -105,19 +105,19 @@ This anonymized case study summarizes a financial-services pattern for Microsoft
 
 접근 제어와 기기 준수, 데이터 보호와 예외 처리 기준을 정하고 심의 담당자가 확인할 설정과 증거 자료를 준비합니다.
 
-## Business Context
+## 업무 배경 {/* #business-context */}
 
-A regulated financial organization needed to validate Microsoft 365 and SaaS usage from a controlled network environment. The work required security committee evidence, approval logic and a clear operating model for exceptions.
+규제를 받는 한 금융 조직은 통제된 네트워크 환경에서 Microsoft 365와 SaaS를 사용할 수 있는지 검증해야 했습니다. 이를 위해 보안위원회에 낼 증적, 승인 기준과 예외를 다루는 명확한 운영 모델이 필요했습니다.
 
-## Key Challenges
+## 주요 과제 {/* #key-challenges */}
 
-- SaaS access had to satisfy internal network and security requirements.
-- Microsoft 365 and Copilot usage needed a data protection baseline.
-- Conditional Access, endpoint posture and network controls had to work together.
-- Security exceptions required owners, expiry dates and compensating controls.
-- Architecture had to be readable by security, infrastructure and business stakeholders.
+- SaaS 접속이 내부 네트워크와 보안 요구 사항을 충족해야 했습니다.
+- Microsoft 365와 Copilot 사용에 데이터 보호 기준선이 필요했습니다.
+- Conditional Access, 엔드포인트 보안 상태와 네트워크 통제가 함께 작동해야 했습니다.
+- 보안 예외마다 책임자, 만료일과 보완 통제가 필요했습니다.
+- 보안, 인프라, 현업 이해관계자가 모두 이해할 수 있는 아키텍처여야 했습니다.
 
-## Microsoft Workloads
+## Microsoft 워크로드 {/* #microsoft-workloads */}
 
 - Microsoft Entra ID
 - Conditional Access
@@ -127,49 +127,49 @@ A regulated financial organization needed to validate Microsoft 365 and SaaS usa
 - Microsoft Intune
 - Global Secure Access
 
-## Delivery Approach
+## 진행 방식 {/* #delivery-approach */}
 
-| Workstream | Activities | Outputs |
+| 작업 영역 | 활동 | 산출물 |
 |---|---|---|
-| Security baseline | control mapping and policy review | baseline checklist and control matrix |
-| Access architecture | identity, device, network and SaaS access design | Zero Trust reference architecture |
-| Data protection | Purview, DLP and sensitivity label readiness | data protection plan |
-| Exception governance | exception criteria, owner and expiry model | exception register |
-| Approval evidence | executive and committee-ready documentation | security review pack |
+| 보안 기준선 | 통제 매핑과 정책 검토 | 기준선 점검표와 통제 매트릭스 |
+| 접근 아키텍처 | ID, 기기, 네트워크와 SaaS 접속 설계 | Zero Trust 참조 아키텍처 |
+| 데이터 보호 | Purview, DLP와 민감도 레이블 준비 | 데이터 보호 계획 |
+| 예외 관리 | 예외 기준, 책임자와 만료 모델 | 예외 대장 |
+| 승인 증적 | 경영진·위원회 심의용 문서 작성 | 보안 검토 자료 |
 
-## Reusable Assets
+## 재사용 자산 {/* #reusable-assets */}
 
-- SaaS security architecture note
-- Conditional Access policy matrix
-- Defender and Intune onboarding plan
-- Purview and DLP readiness checklist
-- risk register and exception workflow
-- security committee approval pack
+- SaaS 보안 아키텍처 설명서
+- Conditional Access 정책 매트릭스
+- Defender와 Intune 온보딩 계획
+- Purview와 DLP 준비 점검표
+- 위험 관리 대장과 예외 처리 절차
+- 보안위원회 승인 자료
 
-## Executive Summary Pattern
+## 경영진 보고 방식 {/* #executive-summary-pattern */}
 
-This pattern is best presented as a regulated access modernization program. The business value is the ability to use Microsoft 365 and SaaS capabilities while maintaining approval evidence, exception ownership and security committee visibility.
+이 패턴은 규제 환경의 접근 방식 현대화 프로그램으로 설명하는 것이 가장 좋습니다. 업무 가치는 승인 증적, 예외 책임자와 보안위원회의 확인 가능성을 유지하면서 Microsoft 365와 SaaS 기능을 쓸 수 있다는 점입니다.
 
-## Success Pattern
+## 성공 요인 {/* #success-pattern */}
 
-For regulated environments, success depends on evidence-ready governance. Architecture diagrams alone are not enough. The delivery must include control ownership, exception handling and operational review rhythm.
+규제 환경에서는 증적을 바로 낼 수 있는 관리 체계가 있어야 성공합니다. 아키텍처 다이어그램만으로는 부족합니다. 통제 책임자, 예외 처리와 정기 운영 검토 주기까지 결과물에 포함해야 합니다.
 
-## Success Metrics
+## 성공 지표 {/* #success-metrics */}
 
-| Metric | What To Track |
+| 지표 | 추적할 내용 |
 |---|---|
-| Control coverage | identity, endpoint, network, data and SaaS controls mapped to risks |
-| Exception hygiene | exceptions with owner, expiry, approval evidence and compensating control |
-| Evidence readiness | committee-ready pack prepared before production approval |
-| Copilot readiness | oversharing, Purview, DLP and audit posture reviewed before broad AI use |
-| Review cadence | recurring security review and policy refinement rhythm established |
+| 통제 적용 범위 | ID, 엔드포인트, 네트워크, 데이터와 SaaS 통제가 위험과 연결되어 있는지 |
+| 예외 관리 상태 | 예외마다 책임자, 만료일, 승인 증적과 보완 통제가 있는지 |
+| 증적 준비 상태 | 운영 승인 전에 위원회 심의 자료를 준비했는지 |
+| Copilot 도입 준비 | AI를 넓게 쓰기 전에 과잉 공유, Purview, DLP와 감사 상태를 검토했는지 |
+| 검토 주기 | 정기 보안 검토와 정책 보완 주기를 마련했는지 |
 
-## Lessons Learned
+## 얻은 교훈 {/* #lessons-learned */}
 
-- Treat approval evidence as a deliverable from day one.
-- Connect identity, endpoint, data and network controls in one architecture.
-- Assign owner, expiry date and compensating control to every exception.
-- Make the architecture readable for security, infrastructure and business reviewers.
+- 승인 증적은 처음부터 산출물로 다루세요.
+- ID, 엔드포인트, 데이터와 네트워크 통제를 하나의 아키텍처로 연결하세요.
+- 모든 예외에 책임자, 만료일과 보완 통제를 지정하세요.
+- 보안, 인프라, 현업 검토자가 모두 읽을 수 있게 아키텍처를 작성하세요.
 
 ## 검색 키워드
 
@@ -181,32 +181,35 @@ For regulated environments, success depends on evidence-ready governance. Archit
 - Defender XDR
 - 금융권 Microsoft 365 보안
 - SaaS 보안 승인
+- 금융 SaaS 보안
+- Microsoft 365 보안 사례
+- 조건부 액세스 아키텍처
 
-## Reference Snapshot
+## 사례 요약 {/* #reference-snapshot */}
 
-<div aria-label="Financial SaaS security reference snapshot" className="kc-outcome-grid">
+<div aria-label="금융 SaaS 보안 사례 요약" className="kc-outcome-grid">
   <div className="kc-outcome-card">
-    <small>CHALLENGE</small>
-    <strong>Security assurance pressure</strong>
-    <span>Customer due diligence, identity controls and data protection evidence must be presented clearly.</span>
+    <small>과제</small>
+    <strong>보안 보증 요구</strong>
+    <span>고객 실사, ID 통제와 데이터 보호 증적을 명확하게 제시해야 했습니다.</span>
   </div>
   <div className="kc-outcome-card">
-    <small>APPROACH</small>
-    <strong>Evidence-ready design</strong>
-    <span>Map Conditional Access, Defender, Purview, audit and exception process into an approval-ready story.</span>
+    <small>접근 방식</small>
+    <strong>증적 중심 설계</strong>
+    <span>Conditional Access, Defender, Purview, 감사와 예외 절차를 승인 심의에 맞는 흐름으로 정리했습니다.</span>
   </div>
   <div className="kc-outcome-card">
-    <small>OUTCOME</small>
-    <strong>Review cycle tracking</strong>
-    <span>Reuse approved evidence where applicable and measure the time spent answering security questionnaires.</span>
+    <small>결과</small>
+    <strong>검토 주기 추적</strong>
+    <span>해당하는 경우 승인된 증적을 재사용하고, 보안 질의서 답변에 드는 시간을 측정합니다.</span>
   </div>
 </div>
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
-- [Security Modernization Program](./security-modernization-program)
-- [Security Reference Architecture](../architecture/security-reference-architecture)
-- [Conditional Access](../security/conditional-access)
-- [Zero Trust Framework](../security/zero-trust-framework)
-- [Microsoft 365 Security](../search/microsoft-365-security)
-- [Contact and Asset Request](../contact)
+- [보안 현대화 프로그램](./security-modernization-program)
+- [보안 참조 아키텍처](../architecture/security-reference-architecture)
+- [조건부 액세스](../security/conditional-access)
+- [Zero Trust 참조 아키텍처](../security/zero-trust-framework)
+- [Microsoft 365 보안](../search/microsoft-365-security)
+- [문의와 자료 요청](../contact)

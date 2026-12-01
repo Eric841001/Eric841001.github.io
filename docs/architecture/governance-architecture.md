@@ -2,65 +2,65 @@
 id: governance-architecture
 title: "거버넌스 아키텍처"
 sidebar_label: "거버넌스 아키텍처"
-description: Enterprise governance architecture for Microsoft 365, Azure, Security, Copilot, lifecycle management, policy ownership and operating model.
+description: Microsoft 365, Azure, 보안, Copilot 환경의 의사결정 구조, 정책 담당자, 예외 처리, 수명 주기 관리와 운영 모델을 정하는 엔터프라이즈 거버넌스 아키텍처입니다.
 toc_max_heading_level: 2
 ---
 
 # 거버넌스 아키텍처
 
-<section aria-label="Governance architecture hero" className="kc-topic-hero">
+<section aria-label="거버넌스 아키텍처 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Enterprise Governance Architecture</span>
-    <h2>Keep the platform healthy with owners, cadence and evidence</h2>
-    <p>Good governance connects policy, ownership, exception handling, review cadence and audit-ready evidence instead of relying on one-time configuration.</p>
-    <div aria-label="Governance architecture signals" className="kc-hero-signal-row">
-      <span>Owners</span>
-      <span>Policy</span>
-      <span>Cadence</span>
-      <span>Evidence</span>
+    <span className="kc-topic-hero__eyebrow">엔터프라이즈 거버넌스 아키텍처</span>
+    <h2>담당자, 점검 주기, 증거로 플랫폼을 건강하게 유지하기</h2>
+    <p>좋은 거버넌스는 한 번의 설정에 의존하지 않고 정책, 담당자, 예외 처리, 검토 주기, 감사에 제출할 수 있는 증거를 연결합니다.</p>
+    <div aria-label="거버넌스 아키텍처 주요 요소" className="kc-hero-signal-row">
+      <span>담당자</span>
+      <span>정책</span>
+      <span>주기</span>
+      <span>증거</span>
     </div>
   </div>
-  <div aria-label="Governance operating model" className="kc-factory-panel">
+  <div aria-label="거버넌스 운영 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Governance Control Plane</span>
-      <strong>Policy decisions to operational evidence</strong>
+      <span>거버넌스 통제 계층</span>
+      <strong>정책 결정에서 운영 증거까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#governance-architecture-overview" className="kc-factory-card">
         <small>01</small>
-        <strong>Board</strong>
-        <span>Executive and enterprise governance decision structure.</span>
+        <strong>위원회</strong>
+        <span>경영진과 전사 거버넌스 의사결정 구조.</span>
       </a>
       <a href="#governance-domains" className="kc-factory-card">
         <small>02</small>
-        <strong>Domains</strong>
-        <span>Identity, collaboration, data, security, Azure and Copilot governance.</span>
+        <strong>영역</strong>
+        <span>ID, 협업, 데이터, 보안, Azure, Copilot 거버넌스.</span>
       </a>
       <a href="#decision-checklist" className="kc-factory-card">
         <small>03</small>
-        <strong>Decisions</strong>
-        <span>Policy baseline, exception process, lifecycle and review cadence.</span>
+        <strong>결정</strong>
+        <span>정책 기준, 예외 절차, 수명 주기, 검토 주기.</span>
       </a>
       <a href="#operating-model" className="kc-factory-card">
         <small>04</small>
-        <strong>Operate</strong>
-        <span>Owners, service desk, dashboard, evidence and improvement backlog.</span>
+        <strong>운영</strong>
+        <span>담당자, 서비스 데스크, 대시보드, 증거, 개선 과제 목록.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Governance rule</strong>
-      <span>Every policy needs an owner, review date, exception path and evidence model.</span>
+      <strong>거버넌스 원칙</strong>
+      <span>모든 정책에는 담당자, 검토일, 예외 경로, 증거 관리 방식이 있어야 합니다.</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Governance architecture defines how Microsoft 365, Azure, Security and Copilot environments are controlled, operated and continuously improved.
+거버넌스 아키텍처는 Microsoft 365, Azure, 보안, Copilot 환경을 어떻게 통제하고 운영하며 지속적으로 개선할지 정합니다.
 
-A successful governance model clarifies decision ownership, policy standards, operational roles, exception handling, lifecycle management and executive reporting.
+잘 작동하는 거버넌스 모델은 의사결정 책임, 정책 기준, 운영 역할, 예외 처리, 수명 주기 관리, 경영진 보고를 명확히 합니다.
 
-The objective is to prevent platform sprawl, reduce security risk and keep cloud services aligned with business objectives.
+플랫폼이 무분별하게 늘어나는 것을 막고, 보안 위험을 줄이며, 클라우드 서비스를 업무 목표에 맞게 유지하는 것이 목적입니다.
 
 ## 한국어 요약
 
@@ -68,115 +68,115 @@ Microsoft 365와 Azure를 운영할 때 필요한 의사결정과 책임을 정�
 
 서비스별 담당자, 정책 변경 승인자, 예외 처리 절차와 정기 점검 일정을 정합니다. Teams, SharePoint, Azure 구독과 AI 에이전트에도 같은 기준을 적용하되 제품별 설정은 따로 확인해야 합니다.
 
-## Business Scenario
+## 업무 시나리오 {/* #business-scenario */}
 
-Typical governance initiatives include:
+일반적인 거버넌스 과제는 다음과 같습니다.
 
-- Microsoft 365 tenant governance
-- Teams lifecycle management
-- SharePoint external sharing control
-- Azure subscription governance
-- Copilot readiness governance
-- Security and compliance policy management
-- Global subsidiary governance standardization
-- License and cost optimization
-- AI Agent lifecycle and approval model
+- Microsoft 365 테넌트 거버넌스
+- Teams 수명 주기 관리
+- SharePoint 외부 공유 통제
+- Azure 구독 거버넌스
+- Copilot 준비 거버넌스
+- 보안·규정 준수 정책 관리
+- 해외 자회사 거버넌스 표준화
+- 라이선스와 비용 최적화
+- AI 에이전트 수명 주기와 승인 모델
 
-## Governance Architecture Overview
+## 거버넌스 아키텍처 개요 {/* #governance-architecture-overview */}
 
-<div aria-label="Governance architecture overview" className="kc-journey-map">
+<div aria-label="거버넌스 아키텍처 개요" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Governance Architecture Overview</span>
-    <strong>Steering committee to evidence-backed improvement loop</strong>
+    <span>거버넌스 아키텍처 개요</span>
+    <strong>운영 위원회에서 증거 기반 개선 순환까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Steering</strong>
-      <span>Executive committee sets priority, funding, escalation and risk appetite.</span>
+      <strong>운영 위원회</strong>
+      <span>경영진 위원회가 우선순위, 예산, 에스컬레이션, 위험 허용 수준을 정합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Governance board</strong>
-      <span>Cross-domain board owns policy decisions and exception handling.</span>
+      <strong>거버넌스 위원회</strong>
+      <span>영역을 아우르는 위원회가 정책 결정과 예외 처리를 맡습니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Domains</strong>
-      <span>Identity, security, collaboration, data, Azure and Copilot governance.</span>
+      <strong>영역</strong>
+      <span>ID, 보안, 협업, 데이터, Azure, Copilot 거버넌스.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Operations</strong>
-      <span>Operational teams execute policy, support users and manage lifecycle.</span>
+      <strong>운영</strong>
+      <span>운영팀이 정책을 실행하고 사용자를 지원하며 수명 주기를 관리합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Evidence</strong>
-      <span>Metrics, exceptions, reviews and improvement backlog feed the board.</span>
+      <strong>증거</strong>
+      <span>지표, 예외, 검토 결과, 개선 과제 목록을 위원회에 보고합니다.</span>
     </div>
   </div>
 </div>
 
-## Governance Domains
+## 거버넌스 영역 {/* #governance-domains */}
 
-| Domain | Scope | Primary Decision |
+| 영역 | 범위 | 핵심 결정 |
 |---|---|---|
-| Identity Governance | Entra ID, MFA, Conditional Access, guest access | Who can access what, under which condition |
-| Collaboration Governance | Teams, SharePoint, OneDrive | How workspaces are created, shared and retired |
-| Data Governance | Purview, labels, DLP, retention | How sensitive data is classified and protected |
-| Security Governance | Defender, incident process, exceptions | Which controls are mandatory and how exceptions are approved |
-| Azure Governance | Management groups, subscriptions, policy, cost | How cloud resources are standardized and controlled |
-| Copilot Governance | Copilot readiness, agents, adoption | How AI capabilities are enabled, measured and governed |
+| ID 거버넌스 | Entra ID, MFA, Conditional Access, 게스트 접근 | 누가 어떤 조건에서 무엇에 접근할 수 있는가 |
+| 협업 거버넌스 | Teams, SharePoint, OneDrive | 작업 공간을 어떻게 만들고 공유하고 폐기하는가 |
+| 데이터 거버넌스 | Purview, 레이블, DLP, 보존 | 민감한 데이터를 어떻게 분류하고 보호하는가 |
+| 보안 거버넌스 | Defender, 인시던트 처리 절차, 예외 | 어떤 통제가 필수이며 예외를 어떻게 승인하는가 |
+| Azure 거버넌스 | 관리 그룹, 구독, 정책, 비용 | 클라우드 리소스를 어떻게 표준화하고 통제하는가 |
+| Copilot 거버넌스 | Copilot 준비, 에이전트, 도입 | AI 기능을 어떻게 켜고 측정하고 관리하는가 |
 
-## Decision Checklist
+## 의사결정 체크리스트 {/* #decision-checklist */}
 
-| Decision | Recommended Question |
+| 결정 사항 | 권장 질문 |
 |---|---|
-| Governance board | Who owns cross-platform policy decisions? |
-| Policy baseline | Which controls are mandatory for all users and workloads? |
-| Exception process | Who approves exceptions, and when do they expire? |
-| Workspace lifecycle | How are Teams, sites, groups and agents created and retired? |
-| Evidence model | What metrics prove governance is operating effectively? |
-| Review cadence | How often are policies, risks and exceptions reviewed? |
+| 거버넌스 위원회 | 플랫폼 전반의 정책 결정은 누가 책임집니까? |
+| 정책 기준 | 모든 사용자와 워크로드에 필수인 통제는 무엇입니까? |
+| 예외 절차 | 예외는 누가 승인하며 언제 만료됩니까? |
+| 작업 공간 수명 주기 | 팀, 사이트, 그룹, 에이전트를 어떻게 만들고 폐기합니까? |
+| 증거 모델 | 거버넌스가 효과적으로 운영되고 있음을 어떤 지표로 증명합니까? |
+| 검토 주기 | 정책, 위험, 예외를 얼마나 자주 검토합니까? |
 
-## Anti-Patterns
+## 피해야 할 방식 {/* #anti-patterns */}
 
-- Creating policies without accountable owners
-- Allowing permanent security exceptions
-- Treating Teams and SharePoint governance as an admin-only task
-- Measuring governance only by license usage
-- Launching Copilot or AI Agents without data and lifecycle governance
+- 책임 담당자 없이 정책을 만듭니다
+- 보안 예외를 기한 없이 허용합니다
+- Teams와 SharePoint 거버넌스를 관리자만의 일로 다룹니다
+- 거버넌스를 라이선스 사용량으로만 측정합니다
+- 데이터와 수명 주기 거버넌스 없이 Copilot이나 AI 에이전트를 출시합니다
 
-## Delivery Artifacts
+## 수행 산출물 {/* #delivery-artifacts */}
 
-- Enterprise governance charter
-- Policy baseline matrix
-- RACI and decision authority model
-- Teams and SharePoint lifecycle policy
-- Azure subscription and tagging standard
-- Copilot and AI Agent governance model
-- Exception register and review cadence
-- Executive governance dashboard
+- 전사 거버넌스 헌장
+- 정책 기준 매트릭스
+- RACI와 의사결정 권한 모델
+- Teams·SharePoint 수명 주기 정책
+- Azure 구독·태그 표준
+- Copilot과 AI 에이전트 거버넌스 모델
+- 예외 대장과 검토 주기
+- 경영진 거버넌스 대시보드
 
-## Operating Model
+## 운영 모델 {/* #operating-model */}
 
-| Role | Responsibility |
+| 역할 | 책임 |
 |---|---|
-| Executive Sponsor | Business priority, funding and escalation |
-| Governance Board | Cross-domain policy decision and risk acceptance |
-| Platform Owner | Microsoft 365, Azure or Security service ownership |
-| Security Owner | Control baseline, incident process and exception approval |
-| Compliance Owner | Data protection, retention, audit and regulatory alignment |
-| Service Desk | User support, intake and operational feedback |
+| 경영진 후원자 | 업무 우선순위, 예산, 에스컬레이션 |
+| 거버넌스 위원회 | 영역을 아우르는 정책 결정과 위험 수용 |
+| 플랫폼 담당자 | Microsoft 365, Azure 또는 보안 서비스 운영 책임 |
+| 보안 담당자 | 통제 기준, 인시던트 처리 절차, 예외 승인 |
+| 규정 준수 담당자 | 데이터 보호, 보존, 감사, 규제 대응 |
+| 서비스 데스크 | 사용자 지원, 요청 접수, 운영 의견 전달 |
 
-## Lessons Learned
+## 교훈 {/* #lessons-learned */}
 
-- Governance must be simple enough to operate repeatedly.
-- Policies need owners, evidence and review dates.
-- Exception handling is as important as policy design.
-- Copilot governance depends on existing data and collaboration governance.
-- Executive visibility turns governance from documentation into an operating rhythm.
+- 거버넌스는 반복해서 운영할 수 있을 만큼 단순해야 합니다.
+- 정책에는 담당자, 증거, 검토일이 필요합니다.
+- 예외 처리는 정책 설계만큼 중요합니다.
+- Copilot 거버넌스는 기존 데이터·협업 거버넌스를 바탕으로 합니다.
+- 경영진이 현황을 볼 수 있어야 거버넌스가 문서에 머물지 않고 정기 운영 업무가 됩니다.
 
 ## 검색 키워드
 
@@ -187,15 +187,21 @@ Typical governance initiatives include:
 - SharePoint external sharing governance
 - Microsoft Purview governance
 - Enterprise cloud governance
+- Microsoft 365 거버넌스 아키텍처
+- Azure 거버넌스
+- Copilot 거버넌스 모델
+- Teams 수명 주기 관리
+- SharePoint 외부 공유 통제
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Azure Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
-- [Microsoft 365 service descriptions](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-service-descriptions-technet-library)
-- [Microsoft 365 Reference Architecture](./m365-reference-architecture)
-- [Security Reference Architecture](./security-reference-architecture)
-- [Copilot Architecture](./copilot-architecture)
-- [Executive Architecture Blueprint](./executive-architecture-blueprint)
+- [Microsoft 365 서비스 설명](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-service-descriptions-technet-library)
+- [Microsoft 365 참조 아키텍처](./m365-reference-architecture)
+- [보안 참조 아키텍처](./security-reference-architecture)
+- [Copilot 아키텍처](./copilot-architecture)
+- [경영진용 아키텍처 청사진](./executive-architecture-blueprint)
+
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
 <BriefingCTA />

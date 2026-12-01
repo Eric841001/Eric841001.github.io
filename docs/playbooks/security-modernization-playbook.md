@@ -1,7 +1,7 @@
 ---
 id: security-modernization-playbook
 title: "보안 현대화 플레이북"
-description: "Security Modernization Playbook - Security modernization is not a product deployment initiative."
+description: "ID, 엔드포인트, 메일, 데이터 보호와 보안 운영을 진단하고 Zero Trust 원칙에 따라 단계별로 Microsoft 보안 기능을 설계·구현하는 방법을 정리합니다."
 sidebar_label: "보안 현대화"
 ---
 
@@ -9,84 +9,82 @@ sidebar_label: "보안 현대화"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">SECURITY MODERNIZATION PLAYBOOK</span>
-    <h2>Move from product deployment to Zero Trust operating maturity</h2>
-    <p>Security modernization should connect identity, endpoint, data, threat detection, compliance and SOC operations into a phased roadmap.</p>
+    <span className="kc-eyebrow">보안 현대화 플레이북</span>
+    <h2>제품 배포 단계를 넘어 Zero Trust 운영 성숙도를 높이세요</h2>
+    <p>보안 현대화는 ID, 엔드포인트, 데이터, 위협 탐지, 규정 준수와 SOC 운영을 단계별 로드맵으로 연결해야 합니다.</p>
   </div>
-  <div aria-label="Security modernization focus" className="kc-hero-metrics">
+  <div aria-label="보안 현대화 핵심 영역" className="kc-hero-metrics">
     <div>
       <strong>ID</strong>
-      <span>Identity</span>
+      <span>ID 보안</span>
     </div>
     <div>
       <strong>EDR</strong>
-      <span>Endpoint</span>
+      <span>엔드포인트</span>
     </div>
     <div>
-      <strong>Data</strong>
+      <strong>데이터</strong>
       <span>Purview</span>
     </div>
     <div>
       <strong>SOC</strong>
-      <span>Operate</span>
+      <span>운영</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Security modernization is not a product deployment initiative.
+보안 현대화의 목표는 보안 제품을 배포하는 데서 끝나지 않습니다. ID, 기기, 애플리케이션, 데이터와 업무 프로세스를 지속적으로 보호하는 Zero Trust 보안 아키텍처를 구축해야 합니다.
 
-The objective is to establish a Zero Trust security architecture that continuously protects identities, devices, applications, data and business processes.
-
-This playbook provides a structured framework for assessing, designing and implementing Microsoft security capabilities across the enterprise.
+이 플레이북은 전사에 Microsoft 보안 기능을 진단, 설계, 구현하는 단계별 체계를 제공합니다.
 
 ---
 
-## Program Objectives
+## 프로그램 목표 {/* #program-objectives */}
 
-The program should achieve:
+프로그램에서 달성할 목표는 다음과 같습니다.
 
-- Identity protection
-- Device protection
-- Data protection
-- Threat detection
-- Incident response readiness
-- Regulatory compliance
-- Security operations maturity
+- ID 보호
+- 기기 보호
+- 데이터 보호
+- 위협 탐지
+- 사고 대응 준비
+- 규정 준수
+- 보안 운영 성숙도
 
 ---
 
-## Modernization Framework
+## 현대화 체계 {/* #modernization-framework */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>Modernization framework</span>
-  <strong>Assess, design, deploy, operate</strong>
-</div><div aria-label="Security modernization framework" className="kc-journey-map"><div className="kc-journey-node is-source">
+  <span>현대화 체계</span>
+  <strong>진단, 설계, 배포, 운영</strong>
+</div><div aria-label="보안 현대화 체계" className="kc-journey-map"><div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Current state</strong>
-  <span>Assess identity, endpoint, data, threat posture, compliance and operational ownership.</span>
+  <strong>현재 상태</strong>
+  <span>ID, 엔드포인트, 데이터, 위협 대응 수준, 규정 준수와 운영 담당자를 진단합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>02</small>
-  <strong>Risk and target architecture</strong>
-  <span>Map exposure, impact, control gaps and target Zero Trust architecture.</span>
+  <strong>위험과 목표 아키텍처</strong>
+  <span>노출, 영향, 통제 공백과 목표 Zero Trust 아키텍처를 매핑합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>03</small>
-  <strong>Roadmap and deployment</strong>
-  <span>Plan phases, dependencies, policy rollout, onboarding, validation and owner alignment.</span>
+  <strong>로드맵과 배포</strong>
+  <span>단계, 의존성, 정책 배포, 온보딩, 검증과 담당자 합의를 계획합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Operationalization</strong>
-  <span>Run SOC cadence, review exceptions, collect evidence and tune controls continuously.</span>
+  <strong>운영 정착</strong>
+  <span>SOC 운영 주기를 돌리고, 예외를 검토하고, 증적을 수집하며 통제를 지속적으로 조정합니다.</span>
 </div></div></div>
 
 ---
 
-## Assessment Scope
+## 진단 범위 {/* #assessment-scope */}
 
-### Identity Security
+### ID 보안 {/* #identity-security */}
 
-Review:
+검토 대상:
 
 - Entra ID
 - MFA
@@ -95,88 +93,88 @@ Review:
 - PIM
 - Access Reviews
 
-### Endpoint Security
+### 엔드포인트 보안 {/* #endpoint-security */}
 
-Review:
+검토 대상:
 
 - Intune
 - Defender for Endpoint
-- Compliance Policies
-- Device Management
-- Patch Management
+- 규정 준수 정책
+- 기기 관리
+- 패치 관리
 
-### Email Security
+### 메일 보안 {/* #email-security */}
 
-Review:
+검토 대상:
 
 - Exchange Online Protection
 - Defender for Office 365
-- Anti-Phishing
+- 피싱 방지(Anti-Phishing)
 - Safe Links
 - Safe Attachments
 
-### Data Protection
+### 데이터 보호 {/* #data-protection */}
 
-Review:
+검토 대상:
 
 - Microsoft Purview
-- Sensitivity Labels
+- 민감도 레이블
 - DLP
-- Retention
+- 보존
 - Insider Risk
 
-### Security Operations
+### 보안 운영 {/* #security-operations */}
 
-Review:
+검토 대상:
 
 - Defender XDR
 - Microsoft Sentinel
-- Incident Response
-- Threat Hunting
-- SOC Maturity
+- 사고 대응
+- 위협 헌팅
+- SOC 성숙도
 
 ---
 
-## Security Maturity Model
+## 보안 성숙도 모델 {/* #security-maturity-model */}
 
-The following levels are an author-proposed planning scale, not a Microsoft certification.
+아래 단계는 작성자가 제안하는 계획용 척도이며, Microsoft 인증 기준이 아닙니다.
 
-| Level | Description |
+| 단계 | 설명 |
 |---------|-------------|
-| Level 1 | Basic Security |
-| Level 2 | Managed Security |
-| Level 3 | Standardized Security |
-| Level 4 | Optimized Security |
-| Level 5 | Zero Trust Mature |
+| 1단계 | 기본 보안 |
+| 2단계 | 관리되는 보안 |
+| 3단계 | 표준화된 보안 |
+| 4단계 | 최적화된 보안 |
+| 5단계 | Zero Trust 성숙 |
 
 ---
 
-## Recommended Implementation Sequence
+## 권장 구현 순서 {/* #recommended-implementation-sequence */}
 
-### Phase 1
+### 1단계 {/* #phase-1 */}
 
-Identity Security Foundation
+ID 보안 기반
 
 - MFA
 - Conditional Access
-- Legacy Authentication Block
+- 레거시 인증 차단
 - PIM
 
 ---
 
-### Phase 2
+### 2단계 {/* #phase-2 */}
 
-Endpoint Security
+엔드포인트 보안
 
-- Intune Enrollment
-- Compliance Policies
+- Intune 등록
+- 규정 준수 정책
 - Defender for Endpoint
 
 ---
 
-### Phase 3
+### 3단계 {/* #phase-3 */}
 
-Email Protection
+메일 보호
 
 - Defender for Office 365
 - Safe Links
@@ -184,102 +182,103 @@ Email Protection
 
 ---
 
-### Phase 4
+### 4단계 {/* #phase-4 */}
 
-Data Protection
+데이터 보호
 
-- Sensitivity Labels
+- 민감도 레이블
 - DLP
-- Retention Policies
+- 보존 정책
 
 ---
 
-### Phase 5
+### 5단계 {/* #phase-5 */}
 
-Security Operations
+보안 운영
 
 - Defender XDR
 - Sentinel
-- Incident Management
+- 사고 관리
 
 ---
 
-## Zero Trust Model
+## Zero Trust 모델 {/* #zero-trust-model */}
 
-Core principles:
+핵심 원칙:
 
-### Verify Explicitly
+### 명시적 확인(Verify explicitly) {/* #verify-explicitly */}
 
-Always authenticate and authorize.
+항상 인증하고 권한을 확인합니다.
 
-### Use Least Privilege
+### 최소 권한 사용(Use least privilege) {/* #use-least-privilege */}
 
-Minimize permissions.
+권한을 최소화합니다.
 
-### Assume Compromise {/* #assume-breach */}
+### 침해 가정(Assume compromise) {/* #assume-breach */}
 
-Design for the possibility that part of the environment is compromised: limit its impact and prepare detection, response and recovery. Microsoft’s [current Zero Trust guidance](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview#zero-trust-principles) calls this principle **Assume compromise**, previously **Assume breach**.
+환경의 일부가 이미 침해되었을 가능성을 전제로 설계하세요. 피해 범위를 제한하고 탐지, 대응과 복구를 준비합니다. Microsoft의 [현재 Zero Trust 안내](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview#zero-trust-principles)는 이 원칙을 **Assume compromise**라고 부르며, 이전 이름은 **Assume breach**입니다.
 
 ---
 
-## Deliverables
+## 산출물 {/* #deliverables */}
 
-| Deliverable | Description |
+| 산출물 | 설명 |
 |---|---|
-| Current State Assessment | Security review |
-| Security Gap Analysis | Risk identification |
-| Target Architecture | Future-state design |
-| Security Roadmap | Prioritized implementation plan |
-| Risk Register | Identified risks |
-| Governance Framework | Security operating model |
-| Executive Report | Strategic recommendations |
+| 현재 상태 진단 | 보안 현황 검토 |
+| 보안 공백 분석 | 위험 식별 |
+| 목표 아키텍처 | 향후 상태 설계 |
+| 보안 로드맵 | 우선순위가 정해진 구현 계획 |
+| 위험 관리 대장 | 식별된 위험 |
+| 거버넌스 체계 | 보안 운영 모델 |
+| 경영진 보고서 | 전략적 권고 사항 |
 
 ---
 
-## KPI Framework
+## KPI 체계 {/* #kpi-framework */}
 
-| Area | KPI |
+| 영역 | KPI |
 |---|---|
-| Identity | MFA coverage |
-| Endpoint | Managed device percentage |
-| Email | Phishing detection rate |
-| Data | Labeled data percentage |
-| Security Operations | Mean Time To Detect |
-| Compliance | Policy compliance score |
+| ID | MFA 적용률 |
+| 엔드포인트 | 관리 기기 비율 |
+| 메일 | 피싱 탐지율 |
+| 데이터 | 레이블 적용 데이터 비율 |
+| 보안 운영 | 평균 탐지 시간(MTTD) |
+| 규정 준수 | 정책 준수 점수 |
 
 ---
 
-## Common Risks
+## 주요 위험 {/* #common-risks */}
 
-| Risk | Potential impact | Mitigation to evaluate |
+| 위험 | 예상 영향 | 검토할 완화 방안 |
 |---|---|---|
-| Weak identity controls | Account compromise | MFA and CA |
-| Unmanaged devices | Data leakage | Intune |
-| Poor email protection | Phishing attacks | MDO |
-| No data classification | Compliance gaps | Purview |
-| No monitoring | Delayed detection | Sentinel |
+| 취약한 ID 통제 | 계정 탈취 | MFA와 CA |
+| 관리되지 않는 기기 | 데이터 유출 | Intune |
+| 부족한 메일 보호 | 피싱 공격 | MDO |
+| 데이터 분류 부재 | 규정 준수 공백 | Purview |
+| 모니터링 부재 | 탐지 지연 | Sentinel |
 
 ---
 
-## Lessons Learned
+## 교훈 {/* #lessons-learned */}
 
-- Review identity alongside device, application, network and data controls
-- Security transformation should be phased
-- DLP requires business engagement
-- Test whether compliance evaluation and access controls block the agreed noncompliant scenarios
-- Security operations require process as well as technology
-- Assign an executive sponsor to resolve ownership, budget and policy decisions
+- ID는 기기, 애플리케이션, 네트워크와 데이터 통제와 함께 검토합니다.
+- 보안 전환은 단계적으로 진행합니다.
+- DLP에는 현업 부서의 참여가 필요합니다.
+- 규정 준수 평가와 접근 통제가 합의한 미준수 시나리오를 실제로 차단하는지 시험합니다.
+- 보안 운영에는 기술과 함께 프로세스가 필요합니다.
+- 담당자, 예산과 정책 결정을 해결할 경영진 후원자를 지정합니다.
 
 ---
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Microsoft Zero Trust guidance](https://learn.microsoft.com/en-us/security/zero-trust/)
 - [Microsoft Defender XDR overview](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender)
 - Microsoft Zero Trust Framework
 - Microsoft Security Adoption Framework
-- Microsoft Defender Documentation
-- Microsoft Purview Documentation
+- Microsoft Defender 문서
+- Microsoft Purview 문서
+
 ## 검색 키워드
 
 - Microsoft 365 playbook
@@ -289,6 +288,9 @@ Design for the possibility that part of the environment is compromised: limit it
 - change management playbook
 - Microsoft 365 구축 방법론
 - Copilot 도입 방법론
+- 보안 현대화
+- Zero Trust 로드맵
+- 보안 성숙도 모델
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

@@ -95,27 +95,27 @@ Microsoft는 2026년 11월 18일 To Do 앱 종료를 발표했습니다. **To Do
 
 <div aria-label="Microsoft 365 비즈니스 시나리오" className="kc-entry-hub">
   <a href="/knowledge/microsoft365/teams">
-    <small>Collaboration</small>
+    <small>협업</small>
     <strong>협업 환경 현대화</strong>
     <span>소유권, 수명 주기, 외부 공유를 위한 Teams, SharePoint, OneDrive 거버넌스.</span>
   </a>
   <a href="/knowledge/migration/overview">
-    <small>Migration</small>
+    <small>마이그레이션</small>
     <strong>레거시 플랫폼에서 이전</strong>
     <span>메일, 파일 서버, NAS, Google Workspace 또는 테넌트 간 마이그레이션 계획.</span>
   </a>
   <a href="/knowledge/search/microsoft-365-security">
-    <small>Security</small>
+    <small>보안</small>
     <strong>보안 상태 개선</strong>
     <span>Conditional Access, Defender, 엔드포인트 규정 준수, Purview, 감사 통제.</span>
   </a>
   <a href="/knowledge/security/purview">
-    <small>Compliance</small>
+    <small>규정 준수</small>
     <strong>정보 보호 체계 수립</strong>
     <span>민감도 레이블, DLP, 보존, eDiscovery, 규정 준수 준비.</span>
   </a>
   <a href="/knowledge/microsoft365/licensing">
-    <small>Licensing</small>
+    <small>라이선스</small>
     <strong>라이선스 구성 최적화</strong>
     <span>E3·E5·E7, Business Premium·F3와 Copilot 구독을 사용자별 업무에 맞춰 비교합니다.</span>
   </a>
@@ -130,22 +130,22 @@ Microsoft는 2026년 11월 18일 To Do 앱 종료를 발표했습니다. **To Do
 
 <div aria-label="Microsoft 365 컨설팅 작업 흐름 모델" className="kc-operating-model">
   <div className="kc-operating-stage">
-    <small>Discover</small>
+    <small>조사</small>
     <strong>현재 상태 조사</strong>
     <span>테넌트 상태, 라이선스, ID, 메일, 파일, 장치, 보안·규정 준수 요구사항.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Assess</small>
+    <small>평가</small>
     <strong>격차와 위험 검토</strong>
     <span>라이선스 적합성 격차, 보안 성숙도, 협업 거버넌스, 마이그레이션 준비 상태.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Design</small>
+    <small>설계</small>
     <strong>목표 아키텍처</strong>
     <span>거버넌스 모델, 기본 보안 기준, 마이그레이션 방식, 운영 모델.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Deliver</small>
+    <small>수행</small>
     <strong>구현과 인계</strong>
     <span>정책 구성, 파일럿, 마이그레이션, 도입 지원, 관리자 가이드, 로드맵.</span>
   </div>
@@ -155,32 +155,32 @@ Microsoft는 2026년 11월 18일 To Do 앱 종료를 발표했습니다. **To Do
 
 <div aria-label="Microsoft 365 아키텍처 계층" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-    <small>Identity</small>
+    <small>ID</small>
     <strong>액세스 제어와 ID 거버넌스</strong>
     <span>Microsoft Entra ID, Hybrid Identity, MFA, Conditional Access, 관리자 역할 통제.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Endpoint</small>
+    <small>엔드포인트</small>
     <strong>장치 규정 준수와 엔드포인트 관리</strong>
     <span>Intune, Windows, macOS, 모바일 장치, 규정 준수 정책, 앱 보호.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Collaboration</small>
+    <small>협업</small>
     <strong>생산성과 커뮤니케이션</strong>
     <span>Exchange Online, Teams, SharePoint, OneDrive, 수명 주기, 외부 공유, 게스트 액세스.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Security</small>
+    <small>보안</small>
     <strong>위협 방어와 보안 운영</strong>
     <span>Microsoft Defender, Secure Score, 감사 로그, 인시던트 대응, 보안 보고.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Compliance</small>
+    <small>규정 준수</small>
     <strong>데이터 거버넌스와 규제 대응 준비</strong>
     <span>Microsoft Purview, DLP, 보존, eDiscovery, 민감도 레이블, 데이터 수명 주기.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Adoption</small>
+    <small>도입</small>
     <strong>지속 가능한 운영</strong>
     <span>교육, 챔피언, 헬프데스크, 사용 현황 분석, 공지, 지원 모델.</span>
   </div>
@@ -192,17 +192,17 @@ Microsoft 365 라이선스는 기능 비교와 함께 비즈니스 요구사항�
 
 <div aria-label="Microsoft 365 라이선스 결정 모델" className="kc-maturity-ladder">
   <div className="kc-maturity-step">
-    <small>Persona</small>
+    <small>사용자 유형</small>
     <strong>사용자를 업무 패턴에 매핑</strong>
     <span>지식 근로자, 현장 근로자, 관리자, 임원, 규제 대상 사용자에게는 서로 다른 통제가 필요합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Security</small>
+    <small>보안</small>
     <strong>보안 요구사항에 맞추기</strong>
     <span>기본 보안, 고급 위협 방어, 장치 관리, ID 통제 요구에 따라 적합한 라이선스가 달라집니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Compliance</small>
+    <small>규정 준수</small>
     <strong>규정 준수 요구 검토</strong>
     <span>Purview, DLP, 보존, eDiscovery, 내부자 위험, 감사 요구사항에 따라 목표 플랜이 바뀔 수 있습니다.</span>
   </div>
@@ -212,7 +212,7 @@ Microsoft 365 라이선스는 기능 비교와 함께 비즈니스 요구사항�
     <span>Copilot 라이선스는 데이터, 보안, 도입, 지원 준비를 마친 뒤에 배정합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Roadmap</small>
+    <small>로드맵</small>
     <strong>마이그레이션과 운영에 맞추기</strong>
     <span>마이그레이션 계획, 운영 성숙도, 향후 로드맵을 고려해 라이선스 도입 순서를 정합니다.</span>
   </div>
@@ -222,13 +222,13 @@ Microsoft 365 라이선스는 기능 비교와 함께 비즈니스 요구사항�
 
 <div aria-label="Microsoft 365 기본 보안 기준" className="kc-context-panel">
   <div className="kc-context-panel__lead">
-    <small>Security Baseline</small>
+    <small>기본 보안 기준</small>
     <strong>보안은 단계적으로 적용하고, 측정할 수 있어야 하며, 비즈니스 위험에 맞춰야 합니다.</strong>
     <span>충분한 안내 없이 지나치게 제한적인 통제를 적용하면 사용자 반발이 생길 수 있습니다. 좋은 기본 기준은 ID, 엔드포인트, 협업, 데이터 보호, 운영 사이의 균형을 맞춥니다.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="/knowledge/security/conditional-access">
-      <small>Identity</small>
+      <small>ID</small>
       <strong>MFA와 Conditional Access</strong>
       <span>정책 범위, 제외 대상, 로그인 위험, 관리자 액세스 통제.</span>
     </a>
@@ -243,12 +243,12 @@ Microsoft 365 라이선스는 기능 비교와 함께 비즈니스 요구사항�
       <span>민감도 레이블, DLP 정책, 보존, 정보 보호.</span>
     </a>
     <a href="/knowledge/microsoft365/sharepoint">
-      <small>Sharing</small>
+      <small>공유</small>
       <strong>외부 공유 거버넌스</strong>
       <span>SharePoint, OneDrive, Teams 게스트 액세스와 장치 기반 액세스 제어.</span>
     </a>
     <a href="/knowledge/knowledge-center/intune-ios-compliance">
-      <small>Endpoint</small>
+      <small>엔드포인트</small>
       <strong>장치 규정 준수</strong>
       <span>등록, 규정 준수 정책, 앱 보호, 플랫폼 제한.</span>
     </a>
@@ -299,27 +299,27 @@ Microsoft 365 라이선스는 기능 비교와 함께 비즈니스 요구사항�
 
 <div aria-label="Microsoft 365 운영 교훈" className="kc-maturity-ladder">
   <div className="kc-maturity-step">
-    <small>Lesson 1</small>
+    <small>교훈 1</small>
     <strong>라이선스 배포 계획에 운영 기준을 포함합니다</strong>
     <span>배포 계획에 담당자, 정책 검증, 사용자 지원, 성과 측정 방법을 포함합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Lesson 2</small>
+    <small>교훈 2</small>
     <strong>ID와 장치 준비 상태가 보안 성과를 좌우합니다</strong>
     <span>보안 프로젝트는 정확한 ID 정보, 장치 규정 준수, 정책 범위 설정에 달려 있습니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Lesson 3</small>
+    <small>교훈 3</small>
     <strong>Copilot보다 데이터 거버넌스를 먼저 정비합니다</strong>
     <span>AI를 확대하기 전에 권한 정리, 콘텐츠 소유권, Purview 통제를 검토해야 합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Lesson 4</small>
+    <small>교훈 4</small>
     <strong>마이그레이션에는 현업 담당자가 필요합니다</strong>
     <span>업무 연속성, 롤백, 공지, 집중 지원에는 IT 실행 담당자 외에 현업 책임자가 필요합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Lesson 5</small>
+    <small>교훈 5</small>
     <strong>경영진 보고는 성과를 중심으로 합니다</strong>
     <span>기술 작업 건수보다 위험 감소, 생산성, 도입 수준, 운영 성숙도를 보고합니다.</span>
   </div>
@@ -329,7 +329,7 @@ Microsoft 365 라이선스는 기능 비교와 함께 비즈니스 요구사항�
 
 <div aria-label="Microsoft 365 추천 문서" className="kc-entry-hub">
   <a href="/knowledge/microsoft365/e3-vs-e5">
-    <small>Decision</small>
+    <small>결정</small>
     <strong>E3·E5·E7 비교</strong>
     <span>업무 앱·보안·Copilot·에이전트 관리와 구독 비용을 비교합니다.</span>
   </a>
@@ -354,7 +354,7 @@ Microsoft 365 라이선스는 기능 비교와 함께 비즈니스 요구사항�
     <span>개인 파일 협업, 동기화, 공유, 거버넌스 지침.</span>
   </a>
   <a href="/knowledge/downloads/m365-assessment-workbook">
-    <small>Asset</small>
+    <small>자료</small>
     <strong>M365 평가 워크북</strong>
     <span>현재 상태 검토와 개선 로드맵에 쓰는 요청형 워크북.</span>
   </a>

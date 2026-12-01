@@ -18,7 +18,7 @@ toc_max_heading_level: 2
 
 <section className="kc-topic-hero" aria-label="아키텍처 빌더 소개">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Enterprise Architecture Builder</span>
+    <span className="kc-topic-hero__eyebrow">엔터프라이즈 아키텍처 빌더</span>
     <h2>요구사항을 목표 아키텍처와 실행 로드맵으로 바꿉니다</h2>
     <div className="kc-topic-hero__lede">아키텍처 빌더는 Microsoft 클라우드 프로젝트에서 비즈니스 요구사항, 현재 상태, 격차 분석, 목표 설계, 거버넌스, 위험, 운영 인계를 같은 형식으로 정리합니다.</div>
     <div className="kc-hero-signal-row" aria-label="아키텍처 빌더 단계">

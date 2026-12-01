@@ -1,306 +1,306 @@
 ---
 id: risk-register-template
 title: "위험 관리 대장 양식"
-description: "Risk Register Template - This Risk Register provides a structured framework for identifying, assessing, tracking and mitigating project risks."
+description: "프로젝트 위험을 식별하고 평가하고 추적하고 완화하는 위험 관리 대장 양식입니다. 등급 기준, 위험 매트릭스, Microsoft 365 주요 위험과 에스컬레이션 모델을 담았습니다."
 sidebar_label: "위험 관리 대장"
 toc_max_heading_level: 2
 ---
 
 # 위험 관리 대장 양식
 
-<section aria-label="Risk Register asset hero" className="kc-topic-hero">
+<section aria-label="위험 관리 대장 자료 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Requestable Consulting Asset</span>
-    <h2>Make project risk visible before delivery is blocked</h2>
-    <p>A practical risk register connects risk source, probability, impact, mitigation, owner, escalation trigger, residual risk and closure evidence.</p>
-    <div aria-label="Risk register signals" className="kc-hero-signal-row">
-      <span>Identify</span>
-      <span>Assess</span>
-      <span>Mitigate</span>
-      <span>Track</span>
+    <span className="kc-topic-hero__eyebrow">요청 가능한 컨설팅 자료</span>
+    <h2>수행이 막히기 전에 프로젝트 위험을 드러냅니다</h2>
+    <p>실무에서 쓰는 위험 관리 대장은 위험 원인, 발생 가능성, 영향, 완화 조치, 담당자, 에스컬레이션 조건, 잔여 위험, 종료 근거를 연결합니다.</p>
+    <div aria-label="위험 관리 대장 주요 단계" className="kc-hero-signal-row">
+      <span>식별</span>
+      <span>평가</span>
+      <span>완화</span>
+      <span>추적</span>
     </div>
   </div>
-  <div aria-label="Risk Register request model" className="kc-factory-panel">
+  <div aria-label="위험 관리 대장 요청 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Risk Loop</span>
-      <strong>Executive-visible</strong>
+      <span>위험 관리 순환</span>
+      <strong>경영진에게 보이는 위험</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#risk-classification" className="kc-factory-card">
         <small>01</small>
-        <strong>Classify</strong>
-        <span>Critical, high, medium and low risk levels.</span>
+        <strong>분류</strong>
+        <span>심각, 높음, 보통, 낮음 위험 등급.</span>
       </a>
       <a href="#probability-rating" className="kc-factory-card">
         <small>02</small>
-        <strong>Assess</strong>
-        <span>Probability, impact, exposure and residual risk.</span>
+        <strong>평가</strong>
+        <span>발생 가능성, 영향, 노출도, 잔여 위험.</span>
       </a>
       <a href="#risk-matrix" className="kc-factory-card">
         <small>03</small>
-        <strong>Prioritize</strong>
-        <span>Escalation path, owner, due date and decision trigger.</span>
+        <strong>우선순위</strong>
+        <span>에스컬레이션 경로, 담당자, 기한, 의사결정 조건.</span>
       </a>
       <a href="../contact" className="kc-factory-card">
         <small>04</small>
-        <strong>Request</strong>
-        <span>Editable workbook can be shared after confirming project scenario.</span>
+        <strong>요청</strong>
+        <span>프로젝트 시나리오를 확인한 뒤 편집 가능한 워크북을 공유할 수 있습니다.</span>
       </a>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-This Risk Register provides a structured framework for identifying, assessing, tracking and mitigating project risks.
+이 위험 관리 대장은 프로젝트 위험을 식별, 평가, 추적, 완화하기 위한 구조화된 틀입니다.
 
-The objective is to improve project predictability, support executive decision-making and reduce delivery risk.
+목표는 프로젝트 예측 가능성을 높이고, 경영진 의사결정을 지원하며, 수행 위험을 줄이는 것입니다.
 
-> **Executive lens:** A risk register is not a passive list. It should connect risk level, owner, mitigation, decision trigger and escalation path so executives can act before delivery is blocked.
+> **경영진 관점:** 위험 관리 대장에는 위험 등급, 담당자, 완화 조치, 의사결정 조건, 에스컬레이션 경로를 함께 적어야 합니다. 그래야 경영진이 수행이 막히기 전에 조치할 수 있습니다.
 
-> **Asset preview:** Public examples show the structure and risk logic. Editable risk register workbooks should be requested through [Contact and Asset Request](../contact) when the project scenario and confidentiality boundary are clear.
+> **자료 미리 보기:** 공개 예시는 구조와 위험 판단 기준만 보여 줍니다. 편집 가능한 위험 관리 대장 워크북은 프로젝트 시나리오와 기밀 범위가 정해진 뒤 [문의 및 자료 요청](../contact)으로 요청하세요.
 
 ---
 
-## Risk Management Process
+## 위험 관리 절차 {/* #risk-management-process */}
 
-<div aria-label="Risk management process" className="kc-journey-map">
+<div aria-label="위험 관리 절차" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Risk Management Process</span>
-    <strong>Identify to evidence-based closure</strong>
+    <span>위험 관리 절차</span>
+    <strong>식별에서 근거 기반 종료까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Identify Risk</strong>
-      <span>Source, trigger, affected workstream and business impact.</span>
+      <strong>위험 식별</strong>
+      <span>원인, 발생 계기, 영향을 받는 워크스트림, 업무 영향.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Assess Impact</strong>
-      <span>Probability, severity, exposure and residual risk.</span>
+      <strong>영향 평가</strong>
+      <span>발생 가능성, 심각도, 노출도, 잔여 위험.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>03</small>
-      <strong>Define Mitigation</strong>
-      <span>Action, fallback, decision point and escalation trigger.</span>
+      <strong>완화 조치 정의</strong>
+      <span>조치, 대체 방안, 의사결정 시점, 에스컬레이션 조건.</span>
     </div>
     <div className="kc-journey-node">
       <small>04</small>
-      <strong>Assign Owner</strong>
-      <span>Accountability, due date, review cadence and dependency owner.</span>
+      <strong>담당자 지정</strong>
+      <span>책임자, 기한, 검토 주기, 의존 항목 담당자.</span>
     </div>
     <div className="kc-journey-node">
       <small>05</small>
-      <strong>Track Status</strong>
-      <span>Trend, escalation, blocker state and mitigation evidence.</span>
+      <strong>상태 추적</strong>
+      <span>추세, 에스컬레이션, 차단 여부, 완화 근거.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>06</small>
-      <strong>Close Risk</strong>
-      <span>Evidence, decision record, lessons learned and remaining exposure.</span>
+      <strong>위험 종료</strong>
+      <span>근거, 의사결정 기록, 교훈, 남은 노출.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## Risk Classification
+## 위험 등급 분류 {/* #risk-classification */}
 
-| Level | Description |
+| 등급 | 설명 |
 |---|---|
-| Critical | Immediate executive action required |
-| High | Significant project impact |
-| Medium | Manageable with mitigation |
-| Low | Minimal impact |
+| 심각(Critical) | 경영진의 즉각적인 조치가 필요합니다 |
+| 높음(High) | 프로젝트에 큰 영향을 줍니다 |
+| 보통(Medium) | 완화 조치로 관리할 수 있습니다 |
+| 낮음(Low) | 영향이 작습니다 |
 
 ---
 
-## Probability Rating
+## 발생 가능성 등급 {/* #probability-rating */}
 
-| Score | Description |
+| 점수 | 설명 |
 |---|---|
-| 1 | Very Low |
-| 2 | Low |
-| 3 | Medium |
-| 4 | High |
-| 5 | Very High |
+| 1 | 매우 낮음 |
+| 2 | 낮음 |
+| 3 | 보통 |
+| 4 | 높음 |
+| 5 | 매우 높음 |
 
 ---
 
-## Impact Rating
+## 영향도 등급 {/* #impact-rating */}
 
-| Score | Description |
+| 점수 | 설명 |
 |---|---|
-| 1 | Negligible |
-| 2 | Minor |
-| 3 | Moderate |
-| 4 | Major |
-| 5 | Critical |
+| 1 | 무시할 수준 |
+| 2 | 경미 |
+| 3 | 보통 |
+| 4 | 중대 |
+| 5 | 심각 |
 
 ---
 
-## Risk Matrix
+## 위험 매트릭스 {/* #risk-matrix */}
 
-| Impact \ Probability | 1 | 2 | 3 | 4 | 5 |
+| 영향 \ 발생 가능성 | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|
-| 5 | Medium | High | High | Critical | Critical |
-| 4 | Medium | Medium | High | High | Critical |
-| 3 | Low | Medium | Medium | High | High |
-| 2 | Low | Low | Medium | Medium | High |
-| 1 | Low | Low | Low | Medium | Medium |
+| 5 | 보통 | 높음 | 높음 | 심각 | 심각 |
+| 4 | 보통 | 보통 | 높음 | 높음 | 심각 |
+| 3 | 낮음 | 보통 | 보통 | 높음 | 높음 |
+| 2 | 낮음 | 낮음 | 보통 | 보통 | 높음 |
+| 1 | 낮음 | 낮음 | 낮음 | 보통 | 보통 |
 
 ---
 
-## Project Risk Register
+## 프로젝트 위험 관리 대장 {/* #project-risk-register */}
 
-| ID | Risk Description | Probability | Impact | Rating | Mitigation | Owner | Status |
+| ID | 위험 설명 | 발생 가능성 | 영향 | 등급 | 완화 조치 | 담당자 | 상태 |
 |---|---|---:|---:|---|---|---|---|
-| R-001 | | | | | | | Open |
-| R-002 | | | | | | | Open |
-| R-003 | | | | | | | Open |
-| R-004 | | | | | | | Open |
-| R-005 | | | | | | | Open |
+| R-001 | | | | | | | 미해결 |
+| R-002 | | | | | | | 미해결 |
+| R-003 | | | | | | | 미해결 |
+| R-004 | | | | | | | 미해결 |
+| R-005 | | | | | | | 미해결 |
 
 ---
 
-## Common Microsoft 365 Risks
+## Microsoft 365 프로젝트의 주요 위험 {/* #common-microsoft-365-risks */}
 
-## Identity Risks
+## ID 위험 {/* #identity-risks */}
 
-| Risk | Mitigation |
+| 위험 | 완화 조치 |
 |---|---|
-| MFA not enabled | MFA rollout before production |
-| Legacy authentication enabled | Identify dependent clients, migrate them to modern authentication and block legacy authentication; assess OAuth-based protocol use separately |
-| Excessive admin privileges | Implement PIM and RBAC |
-| Guest access uncontrolled | Guest governance review |
+| MFA 미적용 | 운영 전환 전에 MFA 배포 |
+| 레거시 인증 허용 | 레거시 인증에 의존하는 클라이언트를 찾아 최신 인증으로 전환한 뒤 레거시 인증을 차단합니다. OAuth 기반 프로토콜 사용은 별도로 평가합니다 |
+| 과도한 관리자 권한 | PIM과 RBAC 적용 |
+| 통제되지 않는 게스트 접근 | 게스트 거버넌스 검토 |
 
 ---
 
-## Security Risks
+## 보안 위험 {/* #security-risks */}
 
-| Risk | Mitigation |
+| 위험 | 완화 조치 |
 |---|---|
-| Conditional Access misconfiguration | Pilot and staged deployment |
-| Weak endpoint compliance | Intune compliance baseline |
-| Defender not deployed | Security modernization roadmap |
-| Lack of monitoring | Implement Sentinel or SOC process |
+| Conditional Access 설정 오류 | 파일럿과 단계별 배포 |
+| 약한 엔드포인트 준수 기준 | Intune 준수 기준(baseline) 적용 |
+| Defender 미배포 | 보안 현대화 로드맵 |
+| 모니터링 부재 | Sentinel 또는 SOC 절차 도입 |
 
 ---
 
-## Collaboration Risks
+## 협업 위험 {/* #collaboration-risks */}
 
-| Risk | Mitigation |
+| 위험 | 완화 조치 |
 |---|---|
-| SharePoint permission sprawl | Permission review |
-| Excessive external sharing | External sharing governance |
-| Ownerless Teams | Ownership review |
-| Information architecture issues | Governance redesign |
+| SharePoint 권한 난립 | 권한 검토 |
+| 과도한 외부 공유 | 외부 공유 거버넌스 |
+| 소유자 없는 Teams | 소유자 검토 |
+| 정보 구조(Information architecture) 문제 | 거버넌스 재설계 |
 
 ---
 
-## Migration Risks
+## 마이그레이션 위험 {/* #migration-risks */}
 
-| Risk | Mitigation |
+| 위험 | 완화 조치 |
 |---|---|
-| Incomplete discovery | Discovery workshop |
-| Domain conflicts | Domain strategy review |
-| Permission mismatch | Pilot migration |
-| Executive user disruption | Dedicated migration wave |
-| Application dependency issues | Dependency assessment |
+| 불완전한 사전 조사 | 사전 조사(Discovery) 워크숍 |
+| 도메인 충돌 | 도메인 전략 검토 |
+| 권한 불일치 | 파일럿 마이그레이션 |
+| 경영진 사용자 업무 중단 | 경영진 전용 마이그레이션 웨이브 |
+| 애플리케이션 의존성 문제 | 의존성 평가 |
 
 ---
 
-## Copilot Risks
+## Copilot 위험 {/* #copilot-risks */}
 
-| Risk | Mitigation |
+| 위험 | 완화 조치 |
 |---|---|
-| Oversharing exposure | Permission cleanup |
-| Poor content quality | Information architecture review |
-| Weak governance | Copilot governance framework |
-| Low adoption | Champion program |
-| Limited executive support | Executive sponsorship plan |
+| 과다 공유로 인한 노출 | 권한 정리 |
+| 낮은 콘텐츠 품질 | 정보 구조 검토 |
+| 약한 거버넌스 | Copilot 거버넌스 프레임워크 |
+| 낮은 활용도 | 챔피언 프로그램 |
+| 경영진 지원 부족 | 경영진 후원 계획 |
 
 ---
 
-## Risk Escalation Model
+## 위험 에스컬레이션 모델 {/* #risk-escalation-model */}
 
-## Level 1
+## 1단계 {/* #level-1 */}
 
-Project Team
+프로젝트 팀
 
-Examples:
+예시:
 
-- Minor delays
-- Documentation issues
-- Small configuration issues
-
----
-
-## Level 2
-
-Project Steering Committee
-
-Examples:
-
-- Scope changes
-- Timeline impact
-- Resource constraints
+- 경미한 지연
+- 문서 관련 문제
+- 작은 설정 문제
 
 ---
 
-## Level 3
+## 2단계 {/* #level-2 */}
 
-Executive Escalation
+프로젝트 운영위원회
 
-Examples:
+예시:
 
-- Critical business impact
-- Regulatory concerns
-- Security incidents
-- Budget overruns
-
----
-
-## Weekly Risk Review
-
-Review the following:
-
-- New risks identified
-- Existing risk status
-- Mitigation progress
-- Escalation requirements
-- Executive decisions required
+- 범위 변경
+- 일정 영향
+- 인력·자원 제약
 
 ---
 
-## Risk Dashboard
+## 3단계 {/* #level-3 */}
 
-| Category | Open | Mitigated | Closed |
+경영진 에스컬레이션
+
+예시:
+
+- 심각한 업무 영향
+- 규제 관련 우려
+- 보안 인시던트
+- 예산 초과
+
+---
+
+## 주간 위험 검토 {/* #weekly-risk-review */}
+
+다음 항목을 검토합니다.
+
+- 새로 식별된 위험
+- 기존 위험의 상태
+- 완화 조치 진행 상황
+- 에스컬레이션 필요 여부
+- 경영진 결정이 필요한 사항
+
+---
+
+## 위험 대시보드 {/* #risk-dashboard */}
+
+| 분류 | 미해결 | 완화됨 | 종료 |
 |---|---:|---:|---:|
-| Identity | | | |
-| Security | | | |
-| Collaboration | | | |
-| Migration | | | |
+| ID | | | |
+| 보안 | | | |
+| 협업 | | | |
+| 마이그레이션 | | | |
 | Copilot | | | |
-| Operations | | | |
+| 운영 | | | |
 
 ---
 
-## Lessons Learned
+## 운영 교훈 {/* #lessons-learned */}
 
-- Risks should be identified early
-- Mitigation should be assigned to specific owners
-- High risks should be reviewed weekly
-- Send unresolved risks to the accountable decision maker with options and a due date
-- Risks should be linked to project decisions
-- Closed risks should be documented for future projects
+- 위험은 초기에 식별합니다
+- 완화 조치마다 구체적인 담당자를 지정합니다
+- 높은 위험은 매주 검토합니다
+- 해결되지 않은 위험은 선택지와 기한을 붙여 책임 있는 의사결정자에게 전달합니다
+- 위험을 프로젝트 의사결정과 연결합니다
+- 종료된 위험은 다음 프로젝트를 위해 기록으로 남깁니다
 
 ---
 
-See [Conditional Access legacy authentication controls](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-legacy-authentication) and [SMTP AUTH with OAuth](https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission). Blocking basic authentication and disabling a protocol are different configuration decisions.
+[Conditional Access 레거시 인증 차단](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-legacy-authentication)과 [OAuth를 사용하는 SMTP AUTH](https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission)를 참고하세요. 기본 인증 차단과 프로토콜 비활성화는 서로 다른 설정 결정입니다.
 
-## References
+## 참고 자료 {/* #references */}
 
 - PMBOK Risk Management
 - Microsoft Cloud Adoption Framework
@@ -316,3 +316,6 @@ See [Conditional Access legacy authentication controls](https://learn.microsoft.
 - assessment workbook
 - Microsoft 365 산출물
 - 컨설팅 템플릿
+- risk register
+- 위험 관리 대장
+- 프로젝트 위험 관리

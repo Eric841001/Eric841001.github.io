@@ -9,7 +9,7 @@ sidebar_label: "랜딩 존"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">AZURE LANDING ZONE BLUEPRINT</span>
+    <span className="kc-eyebrow">Azure 랜딩 존 설계도</span>
     <h2>워크로드 팀이 들어오기 전에 플랫폼 기준을 표준화합니다</h2>
     <p>랜딩 존은 모든 워크로드에 구독, 정책, 네트워크, 모니터링, 보안, 비용 통제를 같은 방식으로 적용하는 기준을 제공합니다.</p>
   </div>

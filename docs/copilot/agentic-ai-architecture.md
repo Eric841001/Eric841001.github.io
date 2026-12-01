@@ -1,7 +1,7 @@
 ---
 id: agentic-ai-architecture
 title: "에이전트형 AI 아키텍처"
-description: "Agentic AI Architecture - Agentic AI represents the shift from prompt based assistance to goal oriented, context aware and action capable AI systems."
+description: "Microsoft 365 Copilot, Copilot Studio, Foundry, MCP로 에이전트형 AI를 설계할 때 계층 구조, 지식 근거, 도구 실행, 보안 통제, 거버넌스와 운영 모델을 설명합니다."
 sidebar_label: "에이전트형 AI 아키텍처"
 toc_max_heading_level: 2
 ---
@@ -29,38 +29,38 @@ Microsoft 생태계에서는 Microsoft 365 Copilot, Copilot Studio, Agent Builde
 
 <div aria-label="에이전트형 AI 경영진 아키텍처" className="kc-context-panel">
   <div className="kc-context-panel__lead">
-    <small>Executive Architecture</small>
+    <small>경영진 아키텍처</small>
     <strong>경험, 에이전트, 데이터, 통제, 성과를 함께 설계합니다.</strong>
     <span>에이전트는 채팅 화면에 그치지 않습니다. 사용자, 데이터, 도구, 정책, 측정 가능한 비즈니스 가치와 연결된 관리 대상 운영 객체로 다룹니다.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="#core-architecture">
-      <small>Experience</small>
+      <small>경험</small>
       <strong>업무가 시작되는 곳</strong>
       <span>Microsoft 365 Copilot, Teams, 업무 앱, 워크플로 트리거, 사용자 요청.</span>
     </a>
     <a href="#core-architecture">
-      <small>Agent layer</small>
+      <small>에이전트 계층</small>
       <strong>업무를 추론하는 방식</strong>
       <span>지시, 스킬, 메모리, 라우팅, 오케스트레이션, 전문 에이전트.</span>
     </a>
     <a href="#knowledge-grounding">
-      <small>Knowledge</small>
+      <small>지식</small>
       <strong>에이전트가 알 수 있는 것</strong>
       <span>Microsoft Graph, SharePoint, Dataverse, Fabric, 승인된 외부 데이터.</span>
     </a>
     <a href="#tool-use-and-action-execution">
-      <small>Tools</small>
+      <small>도구</small>
       <strong>에이전트가 할 수 있는 것</strong>
       <span>커넥터, API, Power Automate, Logic Apps, MCP, 컴퓨터 사용 패턴.</span>
     </a>
     <a href="#security-control-plane">
-      <small>Control</small>
+      <small>통제</small>
       <strong>위험을 관리하는 방식</strong>
       <span>Entra ID, Purview, Defender, DLP, 감사, 승인, 원격 분석.</span>
     </a>
     <a href="#kpi-framework">
-      <small>Outcome</small>
+      <small>성과</small>
       <strong>에이전트가 필요한 이유</strong>
       <span>자동화, 인사이트, 의사결정 지원, 품질 개선, 비즈니스 가치.</span>
     </a>
@@ -80,7 +80,7 @@ Microsoft 생태계에서는 Microsoft 365 Copilot, Copilot Studio, Agent Builde
 
 <section aria-label="에이전트형 AI 아키텍처 소개" className="kc-topic-hero kc-topic-hero--agent">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Agentic AI Reference Architecture</span>
+    <span className="kc-topic-hero__eyebrow">에이전트형 AI 참조 아키텍처</span>
     <h2>에이전트를 통제되는 업무 시스템으로 설계합니다</h2>
     <p>에이전트형 AI는 프롬프트 지원을 넘어 추론하고, 도구를 사용하고, 맥락을 유지하고, 업무를 조율하고, 측정 가능한 비즈니스 성과를 만드는 시스템입니다. 아키텍처는 에이전트가 무엇을 알 수 있는지, 무엇을 할 수 있는지, 누가 소유하는지, 어떻게 관리되는지 설명해야 합니다.</p>
     <div aria-label="에이전트형 아키텍처 구성 요소" className="kc-hero-signal-row">
@@ -134,49 +134,49 @@ Microsoft 생태계에서는 Microsoft 365 Copilot, Copilot Studio, Agent Builde
 <ReadingSection>
 <ReadingSummary>
 
-## From Copilot to Agentic AI
+## Copilot에서 에이전트형 AI로 {/* #from-copilot-to-agentic-ai */}
 
 </ReadingSummary>
 
-Traditional Copilot usage is primarily user-initiated.
+기존 Copilot 사용은 주로 사용자가 먼저 요청하는 방식입니다.
 
-Agentic AI introduces agents that can understand goals, maintain context, use enterprise knowledge, call tools, coordinate with other agents, escalate exceptions and supply telemetry for operator-led improvements.
+에이전트형 AI에서는 에이전트가 목표를 이해하고, 맥락을 유지하고, 기업 지식을 사용하고, 도구를 호출하고, 다른 에이전트와 협업하고, 예외를 에스컬레이션하고, 운영자가 개선 작업에 쓸 원격 분석 데이터를 제공합니다.
 
-<div aria-label="From Copilot to Agentic AI journey" className="kc-journey-map">
+<div aria-label="Copilot에서 에이전트형 AI로 가는 과정" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Adoption Journey</span>
-    <strong>From assistance to governed automation</strong>
+    <span>도입 과정</span>
+    <strong>업무 지원에서 관리되는 자동화로</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
       <strong>Copilot Chat</strong>
-      <span>User-led prompts for everyday work.</span>
+      <span>일상 업무를 위해 사용자가 직접 입력하는 프롬프트.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Assistant</strong>
-      <span>Reusable work patterns for meetings, documents and analysis.</span>
+      <strong>어시스턴트</strong>
+      <span>회의, 문서, 분석에 재사용하는 업무 패턴.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Task Agent</strong>
-      <span>Grounded agent with tools and a defined business scope.</span>
+      <strong>작업 에이전트</strong>
+      <span>도구와 정해진 업무 범위를 갖춘 근거 기반 에이전트.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Governed Agent</strong>
-      <span>Owner, policy, approval, cost and telemetry are in place.</span>
+      <strong>관리형 에이전트</strong>
+      <span>담당자, 정책, 승인, 비용, 원격 분석이 갖춰진 상태.</span>
     </div>
     <div className="kc-journey-node">
       <small>05</small>
-      <strong>Multi-Agent</strong>
-      <span>Coordinator and specialist agents work together with boundaries.</span>
+      <strong>멀티 에이전트</strong>
+      <span>조정 에이전트와 전문 에이전트가 정해진 경계 안에서 함께 일합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>06</small>
-      <strong>AI Operating Model</strong>
-      <span>Portfolio governance, adoption and value realization run continuously.</span>
+      <strong>AI 운영 모델</strong>
+      <span>포트폴리오 거버넌스, 도입, 가치 실현을 지속적으로 운영합니다.</span>
     </div>
   </div>
 </div>
@@ -188,40 +188,40 @@ Agentic AI introduces agents that can understand goals, maintain context, use en
 <ReadingSection>
 <ReadingSummary>
 
-## Core Architecture
+## 핵심 아키텍처 {/* #core-architecture */}
 
 </ReadingSummary>
 
-<div aria-label="Agentic AI core architecture layers" className="kc-platform-fit">
+<div aria-label="에이전트형 AI 핵심 아키텍처 계층" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-    <small>Experience Layer</small>
-    <strong>Where users meet AI</strong>
-    <span>Microsoft 365 Copilot, Teams, Outlook, business apps and workflow triggers.</span>
+    <small>경험 계층</small>
+    <strong>사용자가 AI를 만나는 곳</strong>
+    <span>Microsoft 365 Copilot, Teams, Outlook, 업무 앱, 워크플로 트리거.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Agent Layer</small>
-    <strong>Where tasks are interpreted</strong>
-    <span>Agent Builder, Copilot Studio, Microsoft Foundry and Microsoft 365 Agents SDK.</span>
+    <small>에이전트 계층</small>
+    <strong>작업을 해석하는 곳</strong>
+    <span>Agent Builder, Copilot Studio, Microsoft Foundry, Microsoft 365 Agents SDK.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Orchestration Layer</small>
-    <strong>Where work is routed</strong>
-    <span>Reasoning, instructions, skills, memory, tool selection and multi-agent coordination.</span>
+    <small>오케스트레이션 계층</small>
+    <strong>업무를 배분하는 곳</strong>
+    <span>추론, 지시, 스킬, 메모리, 도구 선택, 멀티 에이전트 조정.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Knowledge Layer</small>
-    <strong>Where context is grounded</strong>
-    <span>Microsoft Graph, SharePoint, Dataverse, Fabric, business systems and approved external data.</span>
+    <small>지식 계층</small>
+    <strong>맥락의 근거를 두는 곳</strong>
+    <span>Microsoft Graph, SharePoint, Dataverse, Fabric, 업무 시스템, 승인된 외부 데이터.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Action Layer</small>
-    <strong>Where work happens</strong>
-    <span>Connectors, APIs, Power Automate, Logic Apps, MCP servers and computer use.</span>
+    <small>실행 계층</small>
+    <strong>작업이 실행되는 곳</strong>
+    <span>커넥터, API, Power Automate, Logic Apps, MCP 서버, 컴퓨터 사용.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Control Plane</small>
-    <strong>Where risk is managed</strong>
-    <span>Entra ID, Purview, Defender, DLP, approval, audit, telemetry and cost controls.</span>
+    <small>통제 평면</small>
+    <strong>위험을 관리하는 곳</strong>
+    <span>Entra ID, Purview, Defender, DLP, 승인, 감사, 원격 분석, 비용 통제.</span>
   </div>
 </div>
 
@@ -232,19 +232,19 @@ Agentic AI introduces agents that can understand goals, maintain context, use en
 <ReadingSection>
 <ReadingSummary>
 
-## Architecture Layers
+## 아키텍처 계층 {/* #architecture-layers */}
 
 </ReadingSummary>
 
-| Layer | Purpose | Microsoft Capabilities |
+| 계층 | 목적 | Microsoft 기능 |
 |---|---|---|
-| Experience Layer | User interaction and agent access | Microsoft 365 Copilot, Teams, Outlook, Business Apps |
-| Agent Layer | Agent creation and runtime | Agent Builder, Copilot Studio, Microsoft Foundry, Agents SDK |
-| Orchestration Layer | Reasoning, routing, tool calling and workflow execution | Copilot Studio, Power Automate, Logic Apps |
-| Knowledge Layer | Enterprise grounding and context | Microsoft Graph, SharePoint, Dataverse, Fabric, external data |
-| Tool Layer | Business actions and system integration | Connectors, APIs, MCP servers |
-| Control Plane | Security, compliance and governance | Entra ID, Purview, Defender, DLP, Audit, Agent365 |
-| Analytics Layer | Measurement and optimization | Copilot Analytics, Power BI, operational reporting |
+| Experience Layer | 사용자 상호작용과 에이전트 접근 | Microsoft 365 Copilot, Teams, Outlook, 업무 앱 |
+| Agent Layer | 에이전트 생성과 런타임 | Agent Builder, Copilot Studio, Microsoft Foundry, Agents SDK |
+| Orchestration Layer | 추론, 라우팅, 도구 호출, 워크플로 실행 | Copilot Studio, Power Automate, Logic Apps |
+| Knowledge Layer | 기업 데이터 기반 근거와 맥락 | Microsoft Graph, SharePoint, Dataverse, Fabric, 외부 데이터 |
+| Tool Layer | 업무 작업과 시스템 통합 | 커넥터, API, MCP 서버 |
+| Control Plane | 보안, 규정 준수, 거버넌스 | Entra ID, Purview, Defender, DLP, Audit, Agent365 |
+| Analytics Layer | 측정과 최적화 | Copilot Analytics, Power BI, 운영 보고 |
 
 ---
 
@@ -253,20 +253,20 @@ Agentic AI introduces agents that can understand goals, maintain context, use en
 <ReadingSection>
 <ReadingSummary>
 
-## Agentic AI Design Principles
+## 에이전트형 AI 설계 원칙 {/* #agentic-ai-design-principles */}
 
 </ReadingSummary>
 
-| Principle | Description |
+| 원칙 | 설명 |
 |---|---|
-| Human-in-the-loop | Critical decisions should remain reviewable by humans |
-| Least privilege | Agents should only access and execute what is required |
-| Observable by design | Agent actions must be logged, monitored and reviewable |
-| Business-owned | Every agent needs a business owner and IT owner |
-| Secure by default | Identity, data and tool access must be governed |
-| Task-specific | Agents should have clear purpose and boundaries |
-| Reusable | Tools, prompts, workflows and knowledge should be reusable |
-| Continuously improved | Usage, VOC and analytics should feed improvement cycles |
+| Human-in-the-loop | 중요한 결정은 사람이 검토할 수 있어야 합니다 |
+| 최소 권한 | 에이전트는 필요한 범위만 액세스하고 실행해야 합니다 |
+| 설계 단계부터 관찰 가능 | 에이전트 작업은 기록, 모니터링, 검토할 수 있어야 합니다 |
+| 현업 소유 | 모든 에이전트에는 현업 담당자와 IT 담당자가 필요합니다 |
+| 기본 보안 적용 | ID, 데이터, 도구 액세스를 관리해야 합니다 |
+| 작업별 설계 | 에이전트마다 목적과 경계가 분명해야 합니다 |
+| 재사용 | 도구, 프롬프트, 워크플로, 지식을 재사용할 수 있어야 합니다 |
+| 지속 개선 | 사용 현황, 사용자 의견(VOC), 분석 결과를 개선 주기에 반영해야 합니다 |
 
 ---
 
@@ -275,77 +275,77 @@ Agentic AI introduces agents that can understand goals, maintain context, use en
 <ReadingSection>
 <ReadingSummary>
 
-## Agent Types
+## 에이전트 유형 {/* #agent-types */}
 
 </ReadingSummary>
 
-### Personal Agent
+### 개인 에이전트 {/* #personal-agent */}
 
-Supports individual productivity.
+개인 생산성을 지원합니다.
 
-Examples:
+예시:
 
-- Meeting preparation
-- Email prioritization
-- Follow-up tracking
-- Personal task management
+- 회의 준비
+- 이메일 우선순위 지정
+- 후속 조치 추적
+- 개인 작업 관리
 
-### Business Process Agent
+### 비즈니스 프로세스 에이전트 {/* #business-process-agent */}
 
-Supports department or workflow automation.
+부서 업무나 워크플로 자동화를 지원합니다.
 
-Examples:
+예시:
 
-- HR onboarding
-- IT service desk
-- Finance close process
-- Sales proposal support
+- HR 입사 처리
+- IT 서비스 데스크
+- 재무 결산 프로세스
+- 영업 제안 지원
 
-### Knowledge Agent
+### 지식 에이전트 {/* #knowledge-agent */}
 
-Answers questions from approved enterprise knowledge sources.
+승인된 기업 지식 원본을 바탕으로 질문에 답합니다.
 
-Examples:
+예시:
 
-- Policy agent
-- Compliance agent
-- Product documentation agent
-- Project knowledge agent
+- 정책 에이전트
+- 규정 준수 에이전트
+- 제품 문서 에이전트
+- 프로젝트 지식 에이전트
 
-### Action Agent
+### 실행 에이전트 {/* #action-agent */}
 
-Executes business actions through tools and APIs.
+도구와 API로 업무 작업을 실행합니다.
 
-Examples:
+예시:
 
-- Create ticket
-- Update CRM
-- Submit approval
-- Generate report
-- Notify stakeholders
+- 티켓 생성
+- CRM 업데이트
+- 승인 요청 제출
+- 보고서 생성
+- 이해관계자 알림
 
-### Autonomous Agent
+### 자율 에이전트 {/* #autonomous-agent */}
 
-Operates based on trigger, event or schedule.
+트리거, 이벤트, 일정에 따라 동작합니다.
 
-Examples:
+예시:
 
-- Daily status monitoring
-- Exception detection
-- Report generation
-- Risk escalation
+- 일일 상태 모니터링
+- 예외 탐지
+- 보고서 생성
+- 위험 에스컬레이션
 
-### Multi-Agent System
+### 멀티 에이전트 시스템 {/* #multi-agent-system */}
 
-Coordinates multiple specialized agents to complete complex work.
+여러 전문 에이전트를 조율해 복잡한 업무를 완료합니다.
 
-Examples:
+예시:
 
-- Research Agent
-- Drafting Agent
-- Review Agent
-- Compliance Agent
-- Coordinator Agent
+- 조사 에이전트
+- 초안 작성 에이전트
+- 검토 에이전트
+- 규정 준수 에이전트
+- 조정 에이전트
 
 ---
 
@@ -354,56 +354,56 @@ Examples:
 <ReadingSection>
 <ReadingSummary>
 
-## Agent Build Spectrum
+## 에이전트 구축 스펙트럼 {/* #agent-build-spectrum */}
 
 </ReadingSummary>
 
-<div aria-label="Agent build spectrum" className="kc-journey-map">
+<div aria-label="에이전트 구축 스펙트럼" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Agent Build Spectrum</span>
-    <strong>Match the platform to persona, complexity and control needs</strong>
+    <span>에이전트 구축 스펙트럼</span>
+    <strong>사용자 유형, 복잡도, 통제 요구에 맞는 플랫폼을 고릅니다</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>General user</strong>
-      <span>Agent Builder for simple personal or team agents.</span>
+      <strong>일반 사용자</strong>
+      <span>간단한 개인·팀 에이전트에는 Agent Builder.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Power user</strong>
-      <span>Copilot Studio for business agents and low-code automation.</span>
+      <strong>파워 유저</strong>
+      <span>업무 에이전트와 로우코드 자동화에는 Copilot Studio.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Automation owner</strong>
-      <span>Power Automate for workflow, approval and process automation.</span>
+      <strong>자동화 담당자</strong>
+      <span>워크플로, 승인, 프로세스 자동화에는 Power Automate.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Developer</strong>
-      <span>Microsoft 365 Agents SDK, Logic Apps and governed connectors.</span>
+      <strong>개발자</strong>
+      <span>Microsoft 365 Agents SDK, Logic Apps, 관리되는 커넥터.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>AI engineer</strong>
-      <span>Microsoft Foundry for advanced orchestration, model and agent engineering.</span>
+      <strong>AI 엔지니어</strong>
+      <span>고급 오케스트레이션, 모델·에이전트 엔지니어링에는 Microsoft Foundry.</span>
     </div>
   </div>
 </div>
 
-| Persona | Platform | Primary Use Case |
+| 사용자 유형 | 플랫폼 | 주요 사용 사례 |
 |---|---|---|
-| General User | Agent Builder | Simple personal or team agent |
-| Power User | Copilot Studio | Business agent and low-code automation |
-| Automation Owner | Power Automate | Workflow and process automation |
-| Developer | Microsoft 365 Agents SDK | Custom Microsoft 365 agent |
-| AI Engineer | Microsoft Foundry | Advanced AI agent and model orchestration |
-| Integration Team | Logic Apps | Enterprise integration and workflow engine |
+| 일반 사용자 | Agent Builder | 간단한 개인·팀 에이전트 |
+| 파워 유저 | Copilot Studio | 업무 에이전트와 로우코드 자동화 |
+| 자동화 담당자 | Power Automate | 워크플로와 프로세스 자동화 |
+| 개발자 | Microsoft 365 Agents SDK | 사용자 지정 Microsoft 365 에이전트 |
+| AI 엔지니어 | Microsoft Foundry | 고급 AI 에이전트와 모델 오케스트레이션 |
+| 통합 팀 | Logic Apps | 기업 통합과 워크플로 엔진 |
 
 ### Agent Builder 배포와 업데이트 {/* #agent-builder-distribution */}
 
-> **Agent Builder distribution:** An admin reviews an Agent Builder submission and publishes approved agents under **Built by your org**. Admin availability settings control who can find and add the Agent Store version. Selecting **Update** changes the directly shared version immediately; the Agent Store version changes only after resubmission and admin approval. Intended users must also have access to the underlying knowledge sources. See [submission and update guidance](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-submit-to-org-catalog).
+> **Agent Builder 배포:** 관리자가 Agent Builder 제출 내용을 검토하고, 승인한 에이전트를 **Built by your org**에 게시합니다. 관리자의 사용 가능 범위 설정에 따라 Agent Store 버전을 찾고 추가할 수 있는 사용자가 정해집니다. **Update**를 선택하면 직접 공유한 버전은 즉시 바뀌지만, Agent Store 버전은 다시 제출하고 관리자가 승인한 뒤에만 바뀝니다. 대상 사용자는 기반 지식 원본에 대한 액세스 권한도 있어야 합니다. [제출과 업데이트 안내](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-submit-to-org-catalog)를 참고하세요.
 >
 > **한국어 요약:** 직접 공유한 버전과 조직 Agent Store 게시본은 따로 관리됩니다. **Update**를 누르면 공유받은 사용자에게는 변경 내용이 바로 적용됩니다. 조직 게시본에 반영하려면 다시 제출하고 관리자 승인을 받아야 하며, 승인 전에는 기존 게시본이 유지됩니다. 게시 대상은 관리자의 사용 가능 범위 설정을 따릅니다. 게시 승인과 자료 접근 권한은 별개이므로, 사용할 계정으로 지식 원본을 열 수 있는지도 확인하세요.
 
@@ -414,53 +414,53 @@ Examples:
 <ReadingSection>
 <ReadingSummary>
 
-## Work IQ and Context
+## Work IQ와 맥락 {/* #work-iq-and-context */}
 
 </ReadingSummary>
 
-Agentic AI depends on context.
+에이전트형 AI는 맥락에 의존합니다.
 
-Work IQ provides organizational and work context such as:
+Work IQ는 다음과 같은 조직·업무 맥락을 제공합니다.
 
-- People
-- Meetings
-- Emails
-- Files
-- Teams conversations
-- Calendar
-- Organizational relationships
-- Work patterns
+- 사람
+- 회의
+- 이메일
+- 파일
+- Teams 대화
+- 일정
+- 조직 관계
+- 업무 패턴
 
-<div aria-label="Work IQ and agent context" className="kc-journey-map">
+<div aria-label="Work IQ와 에이전트 맥락" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Work IQ and Context</span>
-    <strong>Organizational signals ground agent reasoning</strong>
+    <span>Work IQ와 맥락</span>
+    <strong>조직 신호가 에이전트 추론의 근거가 됩니다</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>People</strong>
-      <span>Roles, relationships, teams, ownership and collaboration patterns.</span>
+      <strong>사람</strong>
+      <span>역할, 관계, 팀, 담당 범위, 협업 패턴.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Work artifacts</strong>
-      <span>Meetings, email, files, Teams conversations and calendar context.</span>
+      <strong>업무 자료</strong>
+      <span>회의, 이메일, 파일, Teams 대화, 일정 맥락.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Business context</strong>
-      <span>Customer, project, policy, architecture and operating model knowledge.</span>
+      <strong>비즈니스 맥락</strong>
+      <span>고객, 프로젝트, 정책, 아키텍처, 운영 모델에 관한 지식.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Permission boundary</strong>
-      <span>Agents reason only over data the user or agent is allowed to access.</span>
+      <strong>권한 경계</strong>
+      <span>에이전트는 사용자나 에이전트가 액세스할 수 있는 데이터만 근거로 추론합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Agent reasoning</strong>
-      <span>Context is converted into recommendations, actions and outputs.</span>
+      <strong>에이전트 추론</strong>
+      <span>맥락을 권장 사항, 작업, 결과물로 바꿉니다.</span>
     </div>
   </div>
 </div>
@@ -476,32 +476,32 @@ Work IQ provides organizational and work context such as:
 
 </ReadingSummary>
 
-The [official Microsoft reference implementation](https://github.com/microsoft/microsoft-iq-solution-accelerator) combines Fabric IQ business data, Foundry IQ enterprise knowledge and Work IQ work context. Its supply-chain scenario links disruption signals, risk assessment and coordinated response through agents and workflows.
+[Microsoft의 공식 참조 구현](https://github.com/microsoft/microsoft-iq-solution-accelerator)은 Fabric IQ의 비즈니스 데이터, Foundry IQ의 기업 지식, Work IQ의 업무 맥락을 결합합니다. 공급망 시나리오에서는 에이전트와 워크플로로 공급 차질 신호, 위험 평가, 조율된 대응을 연결합니다.
 
-Some platform features and MCP integrations remain preview. Use the implementation for evaluation and demonstrations; validate production support separately. Adapt data models, contract and policy sources, workflow approvals, identity permissions and consumption budgets before using operational data.
+일부 플랫폼 기능과 MCP 통합은 아직 미리 보기입니다. 이 구현은 평가와 시연에 사용하고, 운영 환경 지원 여부는 따로 검증하세요. 운영 데이터를 사용하기 전에 데이터 모델, 계약·정책 원본, 워크플로 승인, ID 권한, 사용량 예산을 조직에 맞게 조정합니다.
 
 </ReadingSection>
 
 <ReadingSection>
 <ReadingSummary>
 
-## Knowledge Grounding
+## 지식 근거 {/* #knowledge-grounding */}
 
 </ReadingSummary>
 
-Agents must be grounded in trusted knowledge.
+에이전트는 신뢰할 수 있는 지식을 근거로 동작해야 합니다.
 
-Recommended grounding sources:
+권장 근거 원본:
 
-| Source | Use Case |
+| 원본 | 사용 사례 |
 |---|---|
-| SharePoint | Policies, procedures, templates, project documents |
-| Microsoft Graph | Work context across Microsoft 365 |
-| Dataverse | Structured business data |
-| Microsoft Fabric | Analytical and operational data |
-| Websites | Public or internal web content |
-| Files | Manuals, guides, SOPs and playbooks |
-| External Systems | CRM, ERP, ITSM, HR and finance platforms |
+| SharePoint | 정책, 절차, 템플릿, 프로젝트 문서 |
+| Microsoft Graph | Microsoft 365 전반의 업무 맥락 |
+| Dataverse | 구조화된 업무 데이터 |
+| Microsoft Fabric | 분석 데이터와 운영 데이터 |
+| 웹 사이트 | 공개 또는 내부 웹 콘텐츠 |
+| 파일 | 매뉴얼, 가이드, SOP, 플레이북 |
+| 외부 시스템 | CRM, ERP, ITSM, HR, 재무 플랫폼 |
 
 ---
 
@@ -510,56 +510,56 @@ Recommended grounding sources:
 <ReadingSection>
 <ReadingSummary>
 
-## Tool Use and Action Execution
+## 도구 사용과 작업 실행 {/* #tool-use-and-action-execution */}
 
 </ReadingSummary>
 
-Use tools when a scenario requires a system action; keep information-only agents read-only.
+시나리오에 시스템 작업이 필요할 때 도구를 사용하고, 정보만 제공하는 에이전트는 읽기 전용으로 유지합니다.
 
-<div aria-label="Agent tool use and action execution" className="kc-journey-map">
+<div aria-label="에이전트 도구 사용과 작업 실행" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Tool Use and Action Execution</span>
-    <strong>Reason, choose a tool, act and review</strong>
+    <span>도구 사용과 작업 실행</span>
+    <strong>추론하고, 도구를 고르고, 실행하고, 검토합니다</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Intent</strong>
-      <span>User or workflow provides the objective, constraints and expected outcome.</span>
+      <strong>의도</strong>
+      <span>사용자나 워크플로가 목표, 제약 조건, 기대 결과를 제공합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Reason</strong>
-      <span>Agent interprets context, determines steps and selects the right tool.</span>
+      <strong>추론</strong>
+      <span>에이전트가 맥락을 해석하고, 단계를 정하고, 알맞은 도구를 고릅니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Act</strong>
-      <span>Power Automate, connector, API, MCP server or Logic Apps executes the action.</span>
+      <strong>실행</strong>
+      <span>Power Automate, 커넥터, API, MCP 서버 또는 Logic Apps가 작업을 실행합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Review</strong>
-      <span>Human confirmation or policy control applies to sensitive actions.</span>
+      <strong>검토</strong>
+      <span>민감한 작업에는 사람의 확인이나 정책 통제를 적용합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Result</strong>
-      <span>Outcome, audit signal and next-step recommendation are returned.</span>
+      <strong>결과</strong>
+      <span>결과, 감사 신호, 다음 단계 권장 사항을 반환합니다.</span>
     </div>
   </div>
 </div>
 
-Examples:
+예시:
 
-| Tool | Business Action |
+| 도구 | 업무 작업 |
 |---|---|
-| Power Automate | Approval, notification, ticket creation |
-| Connector | CRM, ERP, ITSM integration |
-| REST API | Custom business system action |
-| MCP Server | Reusable external tools and resources |
-| Logic Apps | Enterprise workflow and integration |
-| Prompt Tool | Reusable reasoning task |
+| Power Automate | 승인, 알림, 티켓 생성 |
+| 커넥터 | CRM, ERP, ITSM 통합 |
+| REST API | 사용자 지정 업무 시스템 작업 |
+| MCP 서버 | 재사용 가능한 외부 도구와 리소스 |
+| Logic Apps | 기업 워크플로와 통합 |
+| 프롬프트 도구 | 재사용 가능한 추론 작업 |
 
 ---
 
@@ -568,153 +568,50 @@ Examples:
 <ReadingSection>
 <ReadingSummary>
 
-## MCP in Agentic AI
+## 에이전트형 AI의 MCP {/* #mcp-in-agentic-ai */}
 
 </ReadingSummary>
 
-Model Context Protocol provides a way to connect agents to external tools and resources. MCP defines the exchange protocol; it does not automatically enforce the DLP, approval and audit controls in this reference design. Configure those controls in the host, server, connector and underlying business system, and test each permission boundary. See the [MCP architecture scope](https://modelcontextprotocol.io/docs/learn/architecture).
+Model Context Protocol(MCP)은 에이전트를 외부 도구와 리소스에 연결하는 방법을 제공합니다. MCP는 교환 프로토콜을 정의할 뿐이며, 이 참조 설계의 DLP, 승인, 감사 통제를 자동으로 적용하지 않습니다. 이러한 통제는 호스트, 서버, 커넥터, 기반 업무 시스템에서 구성하고, 권한 경계마다 시험하세요. [MCP 아키텍처 범위](https://modelcontextprotocol.io/docs/learn/architecture)를 참고하세요.
 
-MCP is important because it can help organizations:
+MCP를 사용하면 조직은 다음을 할 수 있습니다.
 
-- Standardize tool integration
-- Reuse capabilities across agents
-- Connect to non-Microsoft systems
-- Reduce one-off integration patterns
-- Support scalable agent ecosystems
+- 도구 통합 표준화
+- 여러 에이전트에서 기능 재사용
+- Microsoft 이외 시스템 연결
+- 일회성 통합 방식 축소
+- 확장 가능한 에이전트 생태계 지원
 
-<div aria-label="MCP in Agentic AI" className="kc-journey-map">
+<div aria-label="에이전트형 AI의 MCP" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>MCP in Agentic AI</span>
-    <strong>Reusable connector layer for enterprise tools and resources</strong>
+    <span>에이전트형 AI의 MCP</span>
+    <strong>기업 도구와 리소스를 위한 재사용 가능한 연결 계층</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Agent</strong>
-      <span>Needs an approved tool or knowledge resource to complete work.</span>
+      <strong>에이전트</strong>
+      <span>업무를 완료하는 데 승인된 도구나 지식 리소스가 필요합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>MCP server</strong>
-      <span>Provides standardized tool contracts and resource access.</span>
+      <strong>MCP 서버</strong>
+      <span>표준화된 도구 계약과 리소스 액세스를 제공합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Enterprise tool</strong>
-      <span>CRM, ERP, ITSM, HR, finance or custom business systems.</span>
+      <strong>기업 도구</strong>
+      <span>CRM, ERP, ITSM, HR, 재무 또는 사용자 지정 업무 시스템.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Governance</strong>
-      <span>Configure and test permissions, data policies, logging, approvals and connector policy at each boundary.</span>
+      <strong>거버넌스</strong>
+      <span>경계마다 권한, 데이터 정책, 로깅, 승인, 커넥터 정책을 구성하고 시험합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Reuse</strong>
-      <span>Multiple agents use the same governed integration pattern.</span>
-    </div>
-  </div>
-</div>
-
----
-
-</ReadingSection>
-
-<ReadingSection>
-<ReadingSummary>
-
-## Multi-Agent Reference Model
-
-</ReadingSummary>
-
-<div aria-label="Multi-agent reference model" className="kc-journey-map">
-  <div className="kc-journey-map__header">
-    <span>Multi-Agent Reference Model</span>
-    <strong>Coordinator routes work to specialist agents and synthesizes the result</strong>
-  </div>
-  <div className="kc-journey-track">
-    <div className="kc-journey-node kc-journey-node--demand">
-      <small>01</small>
-      <strong>User request</strong>
-      <span>Business user submits a goal, question, task or workflow trigger.</span>
-    </div>
-    <div className="kc-journey-node">
-      <small>02</small>
-      <strong>Coordinator</strong>
-      <span>Decomposes intent, assigns work and keeps shared context.</span>
-    </div>
-    <div className="kc-journey-node">
-      <small>03</small>
-      <strong>Specialists</strong>
-      <span>Knowledge, task, review, compliance and reporting agents execute scoped work.</span>
-    </div>
-    <div className="kc-journey-node kc-journey-node--control">
-      <small>04</small>
-      <strong>Validation</strong>
-      <span>Quality, policy, data and risk checks are applied before output.</span>
-    </div>
-    <div className="kc-journey-node kc-journey-node--outcome">
-      <small>05</small>
-      <strong>Final output</strong>
-      <span>Response, action, report, approval request or work package is returned.</span>
-    </div>
-  </div>
-</div>
-
-### Agent Roles
-
-| Agent | Responsibility |
-|---|---|
-| Coordinator Agent | Understands the request and routes work |
-| Knowledge Agent | Retrieves and summarizes enterprise knowledge |
-| Task Agent | Executes workflow or system actions |
-| Review Agent | Checks quality and completeness |
-| Compliance Agent | Flags potential policy issues for review by the responsible owner |
-| Reporting Agent | Generates output and management reporting |
-
----
-
-</ReadingSection>
-
-<ReadingSection>
-<ReadingSummary>
-
-## Security Control Plane
-
-</ReadingSummary>
-
-Agentic AI requires stronger governance than simple chat experiences.
-
-<div aria-label="Agentic AI security control plane" className="kc-journey-map">
-  <div className="kc-journey-map__header">
-    <span>Security Control Plane</span>
-    <strong>Every agent needs identity, data, tool, audit and risk controls</strong>
-  </div>
-  <div className="kc-journey-track">
-    <div className="kc-journey-node kc-journey-node--demand">
-      <small>01</small>
-      <strong>Identity</strong>
-      <span>Entra ID authentication, authorization, owner and least privilege.</span>
-    </div>
-    <div className="kc-journey-node">
-      <small>02</small>
-      <strong>Data</strong>
-      <span>Purview labels, DLP, retention and permission boundaries.</span>
-    </div>
-    <div className="kc-journey-node">
-      <small>03</small>
-      <strong>Tools</strong>
-      <span>Approved connectors, MCP servers, APIs, flows and action policies.</span>
-    </div>
-    <div className="kc-journey-node kc-journey-node--control">
-      <small>04</small>
-      <strong>Audit and risk</strong>
-      <span>Logs, reviews, Defender signals, anomaly detection and escalation.</span>
-    </div>
-    <div className="kc-journey-node kc-journey-node--outcome">
-      <small>05</small>
-      <strong>Governed agent</strong>
-      <span>Agent can operate with traceability, monitoring and retirement path.</span>
+      <strong>재사용</strong>
+      <span>여러 에이전트가 같은 관리형 통합 패턴을 사용합니다.</span>
     </div>
   </div>
 </div>
@@ -726,159 +623,98 @@ Agentic AI requires stronger governance than simple chat experiences.
 <ReadingSection>
 <ReadingSummary>
 
-## Governance Requirements
+## 멀티 에이전트 참조 모델 {/* #multi-agent-reference-model */}
 
 </ReadingSummary>
 
-| Area | Requirement |
-|---|---|
-| Identity | Entra ID authentication and authorization |
-| Permissions | Least privilege access to data and tools |
-| Data Protection | Sensitivity labels, DLP and retention |
-| Tool Governance | Approved connectors, APIs, MCP servers and flows |
-| Agent Ownership | Business owner and IT owner assigned |
-| Monitoring | Usage, quality, cost and security monitoring |
-| Audit | Agent actions must be logged and reviewable |
-| Lifecycle | Agents must be reviewed, updated and retired |
-
----
-
-</ReadingSection>
-
-<ReadingSection>
-<ReadingSummary>
-
-## Human-in-the-Loop Model
-
-</ReadingSummary>
-
-Not every action should be autonomous. The following approval tiers are a proposed design; the responsible owners must adapt them to the process and applicable obligations.
-
-| Risk Level | Recommended Control |
-|---|---|
-| Low-risk information retrieval | Fully automated response |
-| Medium-risk workflow action | User confirmation required |
-| High-risk business action | Manager approval required |
-| Regulated or financial action | Formal approval and audit required |
-| Security-sensitive action | Security review and escalation required |
-
----
-
-</ReadingSection>
-
-<ReadingSection>
-<ReadingSummary>
-
-## Enterprise Use Cases
-
-</ReadingSummary>
-
-### Executive Assistant Agent
-
-- Meeting preparation
-- Action item follow-up
-- Email prioritization
-- Calendar conflict detection
-
-### Sales Pursuit Agent
-
-- Account research
-- Proposal preparation
-- Opportunity summary
-- Follow-up drafting
-
-### IT Operations Agent
-
-- Incident intake
-- Knowledge article search
-- Ticket classification
-- Resolution recommendation
-
-### Security Operations Agent
-
-- Alert triage
-- Policy guidance
-- Incident summarization
-- Escalation recommendation
-
-### Finance Agent
-
-- Variance analysis
-- Forecast review
-- Report preparation
-- Control checklist validation
-
-### Project Management Agent
-
-- Meeting summary
-- Risk tracking
-- Deliverable status
-- Stakeholder reporting
-
----
-
-</ReadingSection>
-
-<ReadingSection>
-<ReadingSummary>
-
-## Adoption and Operating Model
-
-</ReadingSummary>
-
-Agentic AI adoption requires operating discipline.
-
-| Operating Area | Requirement |
-|---|---|
-| Strategy | Define target business outcomes |
-| Portfolio | Maintain agent use case backlog |
-| Governance | Establish AI governance board |
-| Delivery | Use phased pilot-to-scale model |
-| Support | Provide help desk and maker support |
-| Analytics | Track usage, quality, risk and ROI |
-| Improvement | Review VOC and update agents regularly |
-
----
-
-</ReadingSection>
-
-<ReadingSection>
-<ReadingSummary>
-
-## Agentic AI Roadmap
-
-</ReadingSummary>
-
-<div aria-label="Agentic AI enterprise roadmap" className="kc-journey-map">
+<div aria-label="멀티 에이전트 참조 모델" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Agentic AI Roadmap</span>
-    <strong>Governance first, agent factory next, multi-agent scale later</strong>
+    <span>멀티 에이전트 참조 모델</span>
+    <strong>조정 에이전트가 전문 에이전트에 업무를 배분하고 결과를 종합합니다</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Foundation</strong>
-      <span>AI strategy, governance, data readiness and security baseline.</span>
+      <strong>사용자 요청</strong>
+      <span>현업 사용자가 목표, 질문, 작업 또는 워크플로 트리거를 제출합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Pilot</strong>
-      <span>Use case discovery, value criteria, pilot agents and human review process.</span>
+      <strong>조정 에이전트</strong>
+      <span>의도를 나누고, 업무를 배정하고, 공유 맥락을 유지합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Factory</strong>
-      <span>Intake, assessment, design, build, validate and operate model.</span>
+      <strong>전문 에이전트</strong>
+      <span>지식, 작업, 검토, 규정 준수, 보고 에이전트가 정해진 범위의 업무를 수행합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Scale</strong>
-      <span>Department agent rollout, portfolio governance and cost monitoring.</span>
+      <strong>검증</strong>
+      <span>결과를 내기 전에 품질, 정책, 데이터, 위험 점검을 적용합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Optimize</strong>
-      <span>Multi-agent architecture, operating model and continuous improvement loop.</span>
+      <strong>최종 결과</strong>
+      <span>응답, 작업, 보고서, 승인 요청 또는 작업 패키지를 반환합니다.</span>
+    </div>
+  </div>
+</div>
+
+### 에이전트 역할 {/* #agent-roles */}
+
+| 에이전트 | 책임 |
+|---|---|
+| 조정 에이전트 | 요청을 이해하고 업무를 배분합니다 |
+| 지식 에이전트 | 기업 지식을 검색하고 요약합니다 |
+| 작업 에이전트 | 워크플로나 시스템 작업을 실행합니다 |
+| 검토 에이전트 | 품질과 완성도를 점검합니다 |
+| 규정 준수 에이전트 | 정책 위반 가능성을 표시해 책임 담당자가 검토하게 합니다 |
+| 보고 에이전트 | 결과물과 경영 보고를 생성합니다 |
+
+---
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 보안 통제 평면 {/* #security-control-plane */}
+
+</ReadingSummary>
+
+에이전트형 AI에는 단순한 채팅 경험보다 강한 거버넌스가 필요합니다.
+
+<div aria-label="에이전트형 AI 보안 통제 평면" className="kc-journey-map">
+  <div className="kc-journey-map__header">
+    <span>보안 통제 평면</span>
+    <strong>모든 에이전트에 ID, 데이터, 도구, 감사, 위험 통제가 필요합니다</strong>
+  </div>
+  <div className="kc-journey-track">
+    <div className="kc-journey-node kc-journey-node--demand">
+      <small>01</small>
+      <strong>ID</strong>
+      <span>Entra ID 인증, 권한 부여, 담당자, 최소 권한.</span>
+    </div>
+    <div className="kc-journey-node">
+      <small>02</small>
+      <strong>데이터</strong>
+      <span>Purview 레이블, DLP, 보존, 권한 경계.</span>
+    </div>
+    <div className="kc-journey-node">
+      <small>03</small>
+      <strong>도구</strong>
+      <span>승인된 커넥터, MCP 서버, API, 흐름, 작업 정책.</span>
+    </div>
+    <div className="kc-journey-node kc-journey-node--control">
+      <small>04</small>
+      <strong>감사와 위험</strong>
+      <span>로그, 검토, Defender 신호, 이상 탐지, 에스컬레이션.</span>
+    </div>
+    <div className="kc-journey-node kc-journey-node--outcome">
+      <small>05</small>
+      <strong>관리형 에이전트</strong>
+      <span>추적성, 모니터링, 폐기 절차를 갖춘 상태로 에이전트를 운영할 수 있습니다.</span>
     </div>
   </div>
 </div>
@@ -890,21 +726,20 @@ Agentic AI adoption requires operating discipline.
 <ReadingSection>
 <ReadingSummary>
 
-## Agent Factory Model
+## 거버넌스 요구사항 {/* #governance-requirements */}
 
 </ReadingSummary>
 
-An Agent Factory provides repeatable delivery.
-
-| Capability | Description |
+| 영역 | 요구사항 |
 |---|---|
-| Intake | Capture and prioritize agent ideas |
-| Assessment | Evaluate value, feasibility and risk |
-| Design | Define data, tools, UX and governance |
-| Build | Develop agent and automation |
-| Validate | Test quality, security and permissions |
-| Deploy | Publish to selected channels |
-| Operate | Monitor and improve |
+| ID | Entra ID 인증과 권한 부여 |
+| 권한 | 데이터와 도구에 대한 최소 권한 액세스 |
+| 데이터 보호 | 민감도 레이블, DLP, 보존 |
+| 도구 거버넌스 | 승인된 커넥터, API, MCP 서버, 흐름 |
+| 에이전트 소유권 | 현업 담당자와 IT 담당자 지정 |
+| 모니터링 | 사용 현황, 품질, 비용, 보안 모니터링 |
+| 감사 | 에이전트 작업을 기록하고 검토할 수 있어야 합니다 |
+| 수명 주기 | 에이전트를 검토, 업데이트, 폐기해야 합니다 |
 
 ---
 
@@ -913,19 +748,19 @@ An Agent Factory provides repeatable delivery.
 <ReadingSection>
 <ReadingSummary>
 
-## Maturity Model
+## Human-in-the-Loop 모델 {/* #human-in-the-loop-model */}
 
 </ReadingSummary>
 
-The levels, weights and thresholds in this guide are author-proposed planning aids. They do not represent Microsoft certification, a product prerequisite or a guarantee of readiness.
+모든 작업을 자율적으로 처리해서는 안 됩니다. 아래 승인 단계는 이 문서에서 제안하는 설계이며, 책임 담당자가 프로세스와 적용되는 의무에 맞게 조정해야 합니다.
 
-| Level | Description |
+| 위험 수준 | 권장 통제 |
 |---|---|
-| Level 1 | Individual Copilot usage |
-| Level 2 | Personal and team agents |
-| Level 3 | Department business process agents |
-| Level 4 | Governed agent portfolio |
-| Level 5 | Multi-agent enterprise operating model |
+| 위험이 낮은 정보 검색 | 완전 자동 응답 |
+| 위험이 중간인 워크플로 작업 | 사용자 확인 필요 |
+| 위험이 높은 업무 작업 | 관리자 승인 필요 |
+| 규제 대상 또는 재무 작업 | 공식 승인과 감사 필요 |
+| 보안에 민감한 작업 | 보안 검토와 에스컬레이션 필요 |
 
 ---
 
@@ -934,20 +769,51 @@ The levels, weights and thresholds in this guide are author-proposed planning ai
 <ReadingSection>
 <ReadingSummary>
 
-## KPI Framework
+## 기업 사용 사례 {/* #enterprise-use-cases */}
 
 </ReadingSummary>
 
-| KPI | Purpose |
-|---|---|
-| Agent Active Users | Adoption tracking |
-| Task Completion Rate | Effectiveness |
-| Human Escalation Rate | Automation quality |
-| Average Handling Time Reduction | Productivity improvement |
-| Business Process Cycle Time | Process impact |
-| User Satisfaction | Experience quality |
-| Cost Avoidance | Financial benefit |
-| Risk Events | Governance effectiveness |
+### 임원 비서 에이전트 {/* #executive-assistant-agent */}
+
+- 회의 준비
+- 실행 항목 후속 조치
+- 이메일 우선순위 지정
+- 일정 충돌 탐지
+
+### 영업 기회 추진 에이전트 {/* #sales-pursuit-agent */}
+
+- 고객사 조사
+- 제안서 준비
+- 영업 기회 요약
+- 후속 메일 초안 작성
+
+### IT 운영 에이전트 {/* #it-operations-agent */}
+
+- 인시던트 접수
+- 지식 문서 검색
+- 티켓 분류
+- 해결 방법 권장
+
+### 보안 운영 에이전트 {/* #security-operations-agent */}
+
+- 경고 분류
+- 정책 안내
+- 인시던트 요약
+- 에스컬레이션 권장
+
+### 재무 에이전트 {/* #finance-agent */}
+
+- 차이 분석
+- 예측 검토
+- 보고서 준비
+- 통제 체크리스트 검증
+
+### 프로젝트 관리 에이전트 {/* #project-management-agent */}
+
+- 회의 요약
+- 위험 추적
+- 산출물 진행 상태
+- 이해관계자 보고
 
 ---
 
@@ -956,18 +822,152 @@ The levels, weights and thresholds in this guide are author-proposed planning ai
 <ReadingSection>
 <ReadingSummary>
 
-## Risk Register
+## 도입과 운영 모델 {/* #adoption-and-operating-model */}
 
 </ReadingSummary>
 
-| Risk | Impact | Mitigation |
+에이전트형 AI를 도입하려면 체계적인 운영이 필요합니다.
+
+| 운영 영역 | 요구사항 |
+|---|---|
+| 전략 | 목표 비즈니스 성과를 정의합니다 |
+| 포트폴리오 | 에이전트 사용 사례 백로그를 관리합니다 |
+| 거버넌스 | AI 거버넌스 위원회를 구성합니다 |
+| 수행 | 파일럿에서 확대로 가는 단계별 모델을 사용합니다 |
+| 지원 | 헬프데스크와 제작자 지원을 제공합니다 |
+| 분석 | 사용 현황, 품질, 위험, ROI를 추적합니다 |
+| 개선 | 사용자 의견(VOC)을 검토하고 에이전트를 정기적으로 업데이트합니다 |
+
+---
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 에이전트형 AI 로드맵 {/* #agentic-ai-roadmap */}
+
+</ReadingSummary>
+
+<div aria-label="에이전트형 AI 기업 로드맵" className="kc-journey-map">
+  <div className="kc-journey-map__header">
+    <span>에이전트형 AI 로드맵</span>
+    <strong>거버넌스를 먼저, 에이전트 팩토리를 다음에, 멀티 에이전트 확대는 그 뒤에</strong>
+  </div>
+  <div className="kc-journey-track">
+    <div className="kc-journey-node kc-journey-node--demand">
+      <small>01</small>
+      <strong>기반</strong>
+      <span>AI 전략, 거버넌스, 데이터 준비, 기본 보안 기준.</span>
+    </div>
+    <div className="kc-journey-node">
+      <small>02</small>
+      <strong>파일럿</strong>
+      <span>사용 사례 발굴, 가치 기준, 파일럿 에이전트, 사람의 검토 절차.</span>
+    </div>
+    <div className="kc-journey-node">
+      <small>03</small>
+      <strong>팩토리</strong>
+      <span>접수, 평가, 설계, 구축, 검증, 운영 모델.</span>
+    </div>
+    <div className="kc-journey-node kc-journey-node--control">
+      <small>04</small>
+      <strong>확대</strong>
+      <span>부서별 에이전트 배포, 포트폴리오 거버넌스, 비용 모니터링.</span>
+    </div>
+    <div className="kc-journey-node kc-journey-node--outcome">
+      <small>05</small>
+      <strong>최적화</strong>
+      <span>멀티 에이전트 아키텍처, 운영 모델, 지속 개선 순환.</span>
+    </div>
+  </div>
+</div>
+
+---
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 에이전트 팩토리 모델 {/* #agent-factory-model */}
+
+</ReadingSummary>
+
+에이전트 팩토리는 반복 가능한 수행 방식을 제공합니다.
+
+| 기능 | 설명 |
+|---|---|
+| 접수 | 에이전트 아이디어를 수집하고 우선순위를 정합니다 |
+| 평가 | 가치, 실현 가능성, 위험을 평가합니다 |
+| 설계 | 데이터, 도구, 사용자 경험, 거버넌스를 정의합니다 |
+| 구축 | 에이전트와 자동화를 개발합니다 |
+| 검증 | 품질, 보안, 권한을 시험합니다 |
+| 배포 | 선택한 채널에 게시합니다 |
+| 운영 | 모니터링하고 개선합니다 |
+
+---
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 성숙도 모델 {/* #maturity-model */}
+
+</ReadingSummary>
+
+이 가이드의 단계, 가중치, 기준값은 이 문서에서 제안하는 계획 보조 자료입니다. Microsoft 인증, 제품 선행 조건, 준비 상태 보장을 뜻하지 않습니다.
+
+| 단계 | 설명 |
+|---|---|
+| Level 1 | 개인 Copilot 사용 |
+| Level 2 | 개인·팀 에이전트 |
+| Level 3 | 부서 비즈니스 프로세스 에이전트 |
+| Level 4 | 관리되는 에이전트 포트폴리오 |
+| Level 5 | 멀티 에이전트 기반 전사 운영 모델 |
+
+---
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## KPI 프레임워크 {/* #kpi-framework */}
+
+</ReadingSummary>
+
+| KPI | 목적 |
+|---|---|
+| 에이전트 활성 사용자 수 | 도입 추적 |
+| 작업 완료율 | 효과성 |
+| 사람에게 넘긴 비율 | 자동화 품질 |
+| 평균 처리 시간 감소 | 생산성 향상 |
+| 비즈니스 프로세스 주기 시간 | 프로세스 영향 |
+| 사용자 만족도 | 경험 품질 |
+| 비용 회피 | 재무 효과 |
+| 위험 이벤트 | 거버넌스 효과 |
+
+---
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 위험 등록부 {/* #risk-register */}
+
+</ReadingSummary>
+
+| 위험 | 영향 | 완화 방안 |
 |---|---|---|
-| Uncontrolled agent creation | Governance and security risk | Establish agent approval model |
-| Excessive permissions | Data leakage | Apply least privilege and permission review |
-| Unapproved tools | Business process risk | Govern connectors, APIs and MCP servers |
-| Poor knowledge quality | Wrong or low-quality output | Curate approved knowledge sources |
-| No monitoring | Agent degradation | Implement analytics and review cadence |
-| Over-automation | Business control risk | Apply human-in-the-loop controls |
+| 통제되지 않는 에이전트 생성 | 거버넌스·보안 위험 | 에이전트 승인 모델 수립 |
+| 과도한 권한 | 데이터 유출 | 최소 권한과 권한 검토 적용 |
+| 승인되지 않은 도구 | 비즈니스 프로세스 위험 | 커넥터, API, MCP 서버 관리 |
+| 낮은 지식 품질 | 틀리거나 품질이 낮은 결과 | 승인된 지식 원본 선별·관리 |
+| 모니터링 부재 | 에이전트 품질 저하 | 분석과 검토 주기 도입 |
+| 과도한 자동화 | 업무 통제 위험 | Human-in-the-loop 통제 적용 |
 
 ---
 
@@ -976,19 +976,19 @@ The levels, weights and thresholds in this guide are author-proposed planning ai
 <ReadingSection>
 <ReadingSummary>
 
-## Executive Decision Points
+## 경영진 결정 사항 {/* #executive-decision-points */}
 
 </ReadingSummary>
 
-Leadership should confirm:
+경영진이 확인할 질문:
 
-- Which business processes should be agent-enabled first?
-- Who owns the enterprise agent strategy?
-- What level of autonomy is acceptable?
-- Which systems and data can agents access?
-- How will risk and compliance be governed?
-- What is the target operating model?
-- How will business value be measured?
+- 어떤 비즈니스 프로세스에 에이전트를 먼저 적용해야 합니까?
+- 전사 에이전트 전략은 누가 책임집니까?
+- 어느 수준의 자율성을 허용할 수 있습니까?
+- 에이전트가 어떤 시스템과 데이터에 액세스할 수 있습니까?
+- 위험과 규정 준수는 어떻게 관리합니까?
+- 목표 운영 모델은 무엇입니까?
+- 비즈니스 가치는 어떻게 측정합니까?
 
 ---
 
@@ -997,21 +997,21 @@ Leadership should confirm:
 <ReadingSection>
 <ReadingSummary>
 
-## Deliverables
+## 산출물 {/* #deliverables */}
 
 </ReadingSummary>
 
-An Agentic AI architecture engagement should produce:
+에이전트형 AI 아키텍처 프로젝트에서는 다음 산출물을 만들어야 합니다.
 
-- Agentic AI Strategy
-- Enterprise Agent Reference Architecture
-- Agent Governance Model
-- Use Case Portfolio
-- Agent Factory Operating Model
-- Security and Compliance Baseline
-- Pilot Agent Design
-- Multi-Agent Roadmap
-- KPI and ROI Framework
+- 에이전트형 AI 전략
+- 기업 에이전트 참조 아키텍처
+- 에이전트 거버넌스 모델
+- 사용 사례 포트폴리오
+- 에이전트 팩토리 운영 모델
+- 보안 및 규정 준수 기본 기준
+- 파일럿 에이전트 설계
+- 멀티 에이전트 로드맵
+- KPI 및 ROI 프레임워크
 
 ---
 
@@ -1020,7 +1020,7 @@ An Agentic AI architecture engagement should produce:
 <ReadingSection>
 <ReadingSummary>
 
-## References
+## 참고 자료 {/* #references */}
 
 </ReadingSummary>
 
@@ -1049,6 +1049,9 @@ An Agentic AI architecture engagement should produce:
 - Copilot readiness
 - Copilot 도입
 - AI 에이전트 운영 모델
+- 에이전트형 AI 아키텍처
+- AI 에이전트 거버넌스
+- Copilot 준비 상태
 
 </ReadingSection>
 

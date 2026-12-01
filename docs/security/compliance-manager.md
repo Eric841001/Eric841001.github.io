@@ -8,7 +8,7 @@ sidebar_label: "Compliance Manager"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">PURVIEW COMPLIANCE OPERATIONS</span>
+    <span className="kc-eyebrow">Purview 규정 준수 운영</span>
     <h2>규정 준수 상태를 담당자가 있는 개선 작업으로 관리합니다</h2>
     <p>평가, 책임 담당자, 조치 증거, 경영진 위험 검토를 반복 가능한 하나의 운영 모델로 연결합니다.</p>
   </div>

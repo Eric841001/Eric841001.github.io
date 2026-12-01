@@ -313,7 +313,7 @@ AI -> User
 
 ## 관련 글 {/* #related-articles */}
 
-- Copilot 준비도 진단
+- Copilot 도입 준비도 평가
 - Copilot 도입 프로그램
 - Excel Copilot 스킬
 - Microsoft 365 Copilot 거버넌스

@@ -1,7 +1,7 @@
 ---
 id: readiness
 title: "Copilot 도입 준비도 평가"
-description: "Copilot Readiness Assessment Framework - Microsoft 365 Copilot adoption should not begin with license assignment."
+description: "Microsoft 365 Copilot 라이선스를 할당하기 전에 ID, 보안, 데이터, 규정 준수, 사용 정착, 거버넌스 준비 상태를 점수로 평가하고 파일럿 범위를 정하는 방법을 정리했습니다."
 sidebar_label: "도입 준비도 평가"
 toc_max_heading_level: 2
 ---
@@ -12,66 +12,66 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 <UpdateBrief />
 
-<section aria-label="Copilot readiness assessment hero" className="kc-topic-hero kc-topic-hero--agent">
+<section aria-label="Copilot 도입 준비도 평가 소개" className="kc-topic-hero kc-topic-hero--agent">
   <div className="kc-topic-hero__content">
     <span className="kc-topic-hero__eyebrow">Microsoft 365 Copilot Readiness</span>
-    <h2>Prove readiness before assigning licenses</h2>
-    <p>Copilot readiness should prove that people, data and controls are ready for AI-assisted work. License assignment should follow evidence across identity, security, data governance, compliance, adoption and operating support.</p>
-    <div aria-label="Copilot readiness signals" className="kc-hero-signal-row">
-      <span>Identity</span>
-      <span>Data</span>
-      <span>Security</span>
-      <span>Adoption</span>
+    <h2>라이선스를 할당하기 전에 준비 상태를 확인합니다</h2>
+    <p>Copilot 준비도 평가는 사람, 데이터, 통제가 AI 지원 업무에 대비되어 있는지 확인하는 과정입니다. 라이선스 할당은 ID, 보안, 데이터 거버넌스, 규정 준수, 사용 정착, 운영 지원 전반의 근거를 확인한 뒤에 진행해야 합니다.</p>
+    <div aria-label="Copilot 준비도 핵심 영역" className="kc-hero-signal-row">
+      <span>ID</span>
+      <span>데이터</span>
+      <span>보안</span>
+      <span>사용 정착</span>
     </div>
-    <div aria-label="Copilot readiness related pages" className="kc-topic-hero__actions">
-      <a href="/knowledge/copilot/adoption-program" className="kc-topic-button kc-topic-button--primary">Adoption Program</a>
+    <div aria-label="Copilot 준비도 관련 문서" className="kc-topic-hero__actions">
+      <a href="/knowledge/copilot/adoption-program" className="kc-topic-button kc-topic-button--primary">도입 프로그램</a>
       <a href="/knowledge/security/purview" className="kc-topic-button">Purview</a>
-      <a href="/knowledge/microsoft365/sharepoint" className="kc-topic-button">SharePoint IA</a>
+      <a href="/knowledge/microsoft365/sharepoint" className="kc-topic-button">SharePoint 정보 아키텍처</a>
     </div>
   </div>
-  <div aria-label="Copilot readiness domain visual" className="kc-factory-panel">
+  <div aria-label="Copilot 준비도 평가 영역" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Readiness Domains</span>
-      <strong>AI-safe rollout evidence</strong>
+      <span>평가 영역</span>
+      <strong>안전한 AI 배포를 위한 근거</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#1-identity-readiness" className="kc-factory-card">
         <small>15%</small>
-        <strong>Identity</strong>
-        <span>Entra ID, MFA, Conditional Access and privileged access.</span>
+        <strong>ID</strong>
+        <span>Entra ID, MFA, Conditional Access, 권한 있는 접근</span>
       </a>
       <a href="#2-security-readiness" className="kc-factory-card">
         <small>20%</small>
-        <strong>Security</strong>
-        <span>Defender, device compliance, monitoring and incident response.</span>
+        <strong>보안</strong>
+        <span>Defender, 장치 규정 준수, 모니터링, 인시던트 대응</span>
       </a>
       <a href="#3-data-readiness" className="kc-factory-card">
         <small>25%</small>
-        <strong>Data</strong>
-        <span>SharePoint, Teams, OneDrive, permissions and content quality.</span>
+        <strong>데이터</strong>
+        <span>SharePoint, Teams, OneDrive, 권한, 콘텐츠 품질</span>
       </a>
       <a href="#5-adoption-readiness" className="kc-factory-card">
         <small>15%</small>
-        <strong>Adoption</strong>
-        <span>Training, champions, support, use cases and user confidence.</span>
+        <strong>사용 정착</strong>
+        <span>교육, 챔피언, 지원, 사용 사례, 사용자의 활용 자신감</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Readiness rule</strong>
-      <span>Do not use Copilot as a shortcut around data governance. Review permissions, labels and ownership for every model used in the pilot.</span>
+      <strong>준비도 원칙</strong>
+      <span>Copilot을 데이터 거버넌스를 건너뛰는 지름길로 쓰지 마세요. 파일럿에서 사용하는 모든 모델에 대해 권한, 레이블, 소유자를 검토합니다.</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Microsoft 365 Copilot adoption should not begin with license assignment.
+Microsoft 365 Copilot 도입을 라이선스 할당부터 시작하지 마세요.
 
-This assessment recommends preparation across identity, security, data governance, SharePoint permissions, information architecture, user adoption and operational support. These recommendations are separate from the [product prerequisites](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements): eligible licensing, an Entra ID account, supported apps and network access. Mailbox-grounded features also need an Exchange Online mailbox.
+이 평가는 ID, 보안, 데이터 거버넌스, SharePoint 권한, 정보 아키텍처, 사용자 정착, 운영 지원 전반의 준비를 권장합니다. 이 권장 사항은 [제품 사전 요구 사항](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements)과 별개입니다. 제품 사전 요구 사항은 적격 라이선스, Entra ID 계정, 지원되는 앱, 네트워크 접근입니다. 사서함 데이터를 근거로 쓰는 기능에는 Exchange Online 사서함도 필요합니다.
 
-This framework provides a standardized assessment model to evaluate enterprise readiness before Copilot pilot or enterprise rollout.
+이 프레임워크는 Copilot 파일럿이나 전사 배포 전에 조직의 준비 상태를 평가하는 표준 평가 모델을 제공합니다.
 
-> **Executive lens:** Copilot readiness should prove that people, data and controls are ready for AI-assisted work. License assignment should follow readiness evidence, not replace it.
+> **경영진 관점:** Copilot 준비도 평가는 사람, 데이터, 통제가 AI 지원 업무에 대비되어 있는지 확인하는 과정입니다. 라이선스 할당은 준비 상태의 근거를 확인한 뒤에 진행하며, 할당 자체가 근거를 대신하지는 않습니다.
 
 ---
 
@@ -79,26 +79,26 @@ This framework provides a standardized assessment model to evaluate enterprise r
 
 Copilot Chat이나 Copilot Studio 에이전트의 응답 링크를 눌렀을 때 **Unable to verify link**가 나타나면 브라우저의 타사 쿠키 정책을 확인하세요. Safe Links 검사에 필요한 `[*.]safelinks.protection.outlook.com`의 쿠키가 차단되면 링크가 열리지 않을 수 있습니다. Edge·Chrome에서는 `CookiesAllowedForUrls` 정책의 해당 사이트 예외를 검토합니다. [Copilot 브라우저 요구사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements#operating-system-requirements)을 참고하세요.
 
-## Current Model Readiness Addendum {/* #gpt-56-readiness-addendum */}
+## 현재 모델 준비도 추가 점검 {/* #gpt-56-readiness-addendum */}
 
-Evaluate each available reasoning model with representative tasks before rollout. Compare accuracy, completeness and review effort using content that the intended users are allowed to access. Model availability alone does not demonstrate better results for your workload.
+배포 전에 사용할 수 있는 추론 모델마다 대표 업무로 평가하세요. 대상 사용자가 접근할 수 있는 콘텐츠로 정확성, 완결성, 검토에 드는 노력을 비교합니다. 모델을 사용할 수 있다는 사실만으로 우리 업무에서 더 나은 결과가 나온다고 볼 수는 없습니다.
 
-Add the following checks before broad communication or executive demonstrations:
+전사 공지나 경영진 시연 전에 다음 점검을 추가하세요.
 
-| Readiness Check | Why It Matters |
+| 준비도 점검 | 필요한 이유 |
 |---|---|
-| Model selector guidance | Users need to know when available reasoning models are appropriate and when standard Copilot interaction is enough. |
-| Data boundary review | Review overshared SharePoint, Teams and OneDrive content before testing any reasoning model. |
-| Prompt pattern update | Training should include reasoning tasks such as compare, synthesize, critique, plan and decide. |
-| Executive demo control | Demonstrations should use sanitized data and realistic scenarios, not confidential customer files. |
-| Evaluation baseline | Measure output quality, rework reduction, analysis accuracy and user trust. |
-| Cowork escalation rule | Define when a request becomes long-running work that needs Copilot Cowork approval, owner and cost controls. |
+| 모델 선택 안내 | 사용자는 언제 추론 모델이 적합하고 언제 일반 Copilot 상호 작용으로 충분한지 알아야 합니다. |
+| 데이터 경계 검토 | 추론 모델을 시험하기 전에 과다 공유된 SharePoint, Teams, OneDrive 콘텐츠를 검토합니다. |
+| 프롬프트 패턴 갱신 | 교육에 비교, 종합, 비판적 검토, 계획, 의사 결정 같은 추론 과제를 포함합니다. |
+| 경영진 시연 통제 | 시연에는 기밀 고객 파일 대신 민감 정보를 제거한 데이터와 현실적인 시나리오를 사용합니다. |
+| 평가 기준값 | 결과물 품질, 재작업 감소, 분석 정확도, 사용자 신뢰도를 측정합니다. |
+| Cowork 전환 기준 | 요청이 언제 Copilot Cowork의 승인, 담당자, 비용 통제가 필요한 장시간 작업이 되는지 정합니다. |
 
-The readiness question is no longer only "Can we enable Copilot?" It is "Can we safely scale AI-assisted reasoning across real business work?"
+준비도 질문은 이제 "Copilot을 켤 수 있는가?"에서 "실제 업무 전반에서 AI 지원 추론을 안전하게 확대할 수 있는가?"로 바뀌었습니다.
 
 ---
 
-## Readiness Architecture
+## 준비도 아키텍처 {/* #readiness-architecture */}
 
 <ArchitectureFigure
   id="copilot-readiness-architecture"
@@ -116,391 +116,392 @@ The readiness question is no longer only "Can we enable Copilot?" It is "Can we 
 
 ---
 
-## Assessment Domains
+## 평가 영역 {/* #assessment-domains */}
 
-| Domain | Weight | Description |
+| 영역 | 가중치 | 설명 |
 |---|---:|---|
-| Identity Readiness | 15% | Entra ID, MFA, Conditional Access, privileged access |
-| Security Readiness | 20% | Defender, device compliance, threat protection |
-| Data Readiness | 25% | SharePoint, OneDrive, Teams, permissions, content quality |
-| Compliance Readiness | 15% | Purview, sensitivity labels, DLP, retention |
-| Adoption Readiness | 15% | training, champions, help desk, business use cases |
-| Governance Readiness | 10% | AI policy, risk management, operating model |
+| ID 준비도 | 15% | Entra ID, MFA, Conditional Access, 권한 있는 접근 |
+| 보안 준비도 | 20% | Defender, 장치 규정 준수, 위협 보호 |
+| 데이터 준비도 | 25% | SharePoint, OneDrive, Teams, 권한, 콘텐츠 품질 |
+| 규정 준수 준비도 | 15% | Purview, 민감도 레이블, DLP, 보존 |
+| 사용 정착 준비도 | 15% | 교육, 챔피언, 헬프데스크, 업무 사용 사례 |
+| 거버넌스 준비도 | 10% | AI 정책, 위험 관리, 운영 모델 |
 
 ---
 
-## Readiness Score Model
+## 준비도 점수 모델 {/* #readiness-score-model */}
 
-The levels, weights and thresholds in this guide are author-proposed planning aids. They do not represent Microsoft certification, a product prerequisite or a guarantee of readiness.
+이 가이드의 등급, 가중치, 기준값은 계획 수립을 돕기 위해 이 가이드에서 제안하는 값입니다. Microsoft 인증이나 제품 사전 요구 사항이 아니며 준비 완료를 보장하지 않습니다.
 
-| Score | Readiness Level | Meaning |
+| 점수 | 준비 등급 | 의미 |
 |---:|---|---|
-| 0-40 | Not Ready | High risk. Remediation required before pilot. |
-| 41-60 | Partially Ready | Pilot possible only with limited scope and risk controls. |
-| 61-80 | Ready with Improvements | Pilot recommended with targeted remediation. |
-| 81-100 | Enterprise Ready | Ready for structured rollout and adoption program. |
+| 0-40 | 준비 안 됨(Not Ready) | 위험이 높습니다. 파일럿 전에 개선이 필요합니다. |
+| 41-60 | 일부 준비(Partially Ready) | 범위를 제한하고 위험 통제를 갖춘 경우에만 파일럿이 가능합니다. |
+| 61-80 | 개선 후 준비(Ready with Improvements) | 대상 영역을 개선하면서 파일럿을 진행하도록 권장합니다. |
+| 81-100 | 전사 준비 완료(Enterprise Ready) | 체계적인 배포와 정착 프로그램을 진행할 수 있습니다. |
 
 ---
 
-## 1. Identity Readiness
+## 1. ID 준비도 {/* #1-identity-readiness */}
 
-### Assessment Areas
+### 평가 항목 {/* #assessment-areas */}
 
-- Microsoft Entra ID configuration
-- MFA coverage
-- Conditional Access policy maturity
-- Legacy authentication blocking
+- Microsoft Entra ID 구성
+- MFA 적용 범위
+- Conditional Access 정책 성숙도
+- 레거시 인증 차단
 - Privileged Identity Management
-- Guest access governance
-- Break-glass account configuration
+- 게스트 접근 거버넌스
+- 비상 접근(break-glass) 계정 구성
 
-### Recommended Baseline
+### 권장 기준 {/* #recommended-baseline */}
 
-| Control Area | Recommendation |
+| 통제 영역 | 권장 사항 |
 |---|---|
 | MFA | 일반 사용자 MFA 적용 및 긴급 계정 별도 보호 |
-| Conditional Access | Apply risk-based and device-based access policies |
-| Legacy Authentication | Block legacy authentication |
-| Admin Access | Use least privilege and PIM where available |
-| Guest Access | Review and govern external identities |
+| Conditional Access | 위험 기반·장치 기반 접근 정책을 적용합니다 |
+| 레거시 인증 | 레거시 인증을 차단합니다 |
+| 관리자 접근 | 최소 권한 원칙을 적용하고, 사용할 수 있다면 PIM을 사용합니다 |
+| 게스트 접근 | 외부 ID를 검토하고 관리합니다 |
 
-### Key Questions
+### 핵심 질문 {/* #key-questions */}
 
-- Are all Copilot users protected by MFA?
-- Are unmanaged or non-compliant devices restricted?
-- Are privileged roles reviewed regularly?
-- Are guest users and external collaborators governed?
+- 모든 Copilot 사용자가 MFA로 보호됩니까?
+- 관리되지 않거나 규정을 준수하지 않는 장치를 제한합니까?
+- 권한 있는 역할을 정기적으로 검토합니까?
+- 게스트 사용자와 외부 협업자를 관리합니까?
 
 ---
 
-## 2. Security Readiness
+## 2. 보안 준비도 {/* #2-security-readiness */}
 
-### Assessment Areas
+### 평가 항목 {/* #assessment-areas-1 */}
 
-- Microsoft Defender deployment
-- Defender for Endpoint readiness
-- Defender for Office 365 readiness
-- Defender XDR visibility
-- Endpoint compliance
-- Security operations process
-- Incident response process
+- Microsoft Defender 배포
+- Defender for Endpoint 준비 상태
+- Defender for Office 365 준비 상태
+- Defender XDR 가시성
+- 엔드포인트 규정 준수
+- 보안 운영 절차
+- 인시던트 대응 절차
 
-### Recommended Baseline
+### 권장 기준 {/* #recommended-baseline-1 */}
 
-| Control Area | Recommendation |
+| 통제 영역 | 권장 사항 |
 |---|---|
-| Endpoint Security | Deploy Defender for Endpoint or equivalent EDR |
-| Email Security | Enable advanced anti-phishing and Safe Links / Safe Attachments where licensed |
-| XDR | Centralize incident visibility |
-| Device Compliance | Enforce compliant-device access for sensitive workloads |
-| Monitoring | Establish incident review and escalation process |
+| 엔드포인트 보안 | Defender for Endpoint 또는 동등한 EDR을 배포합니다 |
+| 이메일 보안 | 라이선스가 있다면 고급 피싱 방지와 Safe Links / Safe Attachments를 사용하도록 설정합니다 |
+| XDR | 인시던트 가시성을 한곳으로 모읍니다 |
+| 장치 규정 준수 | 민감한 워크로드에는 규정을 준수하는 장치만 접근하게 합니다 |
+| 모니터링 | 인시던트 검토와 에스컬레이션 절차를 마련합니다 |
 
-### Key Questions
+### 핵심 질문 {/* #key-questions-1 */}
 
-- Are target Copilot users on managed and secure devices?
-- Are security alerts monitored?
-- Is there a process to respond to oversharing or sensitive data exposure?
-- Are high-risk users and sign-ins reviewed?
+- 대상 Copilot 사용자가 관리되고 안전한 장치를 사용합니까?
+- 보안 경고를 모니터링합니까?
+- 과다 공유나 민감한 데이터 노출에 대응하는 절차가 있습니까?
+- 위험도가 높은 사용자와 로그인을 검토합니까?
 
 ---
 
-## 3. Data Readiness
+## 3. 데이터 준비도 {/* #3-data-readiness */}
 
-### Assessment Areas
+### 평가 항목 {/* #assessment-areas-2 */}
 
-- SharePoint site structure
-- Teams data structure
-- OneDrive sharing policy
-- Permission model
-- External sharing
-- Anonymous link usage
-- Orphaned sites and ownerless Teams
-- Content quality
-- Duplicate and obsolete content
+- SharePoint 사이트 구조
+- Teams 데이터 구조
+- OneDrive 공유 정책
+- 권한 모델
+- 외부 공유
+- 익명 링크 사용
+- 소유자 없는 사이트와 팀
+- 콘텐츠 품질
+- 중복되거나 더 이상 쓰지 않는 콘텐츠
 
-### Copilot Risk Focus
+### Copilot 위험 초점 {/* #copilot-risk-focus */}
 
-Copilot uses Microsoft Graph to reason over content that users already have access to.
+Copilot은 Microsoft Graph를 사용해 사용자가 이미 접근할 수 있는 콘텐츠를 바탕으로 답을 만듭니다.
 
-Therefore, excessive permissions, poorly governed SharePoint sites and unmanaged sharing links can increase the risk of information exposure.
+따라서 과도한 권한, 관리가 부실한 SharePoint 사이트, 관리되지 않는 공유 링크는 정보 노출 위험을 키울 수 있습니다.
 
-### Recommended Baseline
+### 권장 기준 {/* #recommended-baseline-2 */}
 
-| Area | Recommendation |
+| 영역 | 권장 사항 |
 |---|---|
-| SharePoint Permissions | Review high-risk sites before rollout |
-| External Sharing | Restrict based on business need and sensitivity |
-| Anonymous Links | Disable or tightly control |
-| Ownerless Sites | Assign accountable owners |
-| Stale Content | Archive or remove obsolete content |
-| Sensitive Data | Identify and classify sensitive repositories |
+| SharePoint 권한 | 배포 전에 위험도가 높은 사이트를 검토합니다 |
+| 외부 공유 | 업무상 필요와 민감도에 따라 제한합니다 |
+| 익명 링크 | 사용하지 않도록 설정하거나 엄격하게 통제합니다 |
+| 소유자 없는 사이트 | 책임질 소유자를 지정합니다 |
+| 오래된 콘텐츠 | 더 이상 쓰지 않는 콘텐츠를 보관하거나 삭제합니다 |
+| 민감한 데이터 | 민감한 저장소를 식별하고 분류합니다 |
 
-### Key Questions
+### 핵심 질문 {/* #key-questions-2 */}
 
-- Do users have access to more SharePoint content than required?
-- Are sensitive documents stored in broadly accessible sites?
-- Are external sharing and anonymous links controlled?
-- Are Teams and SharePoint owners accountable for content?
+- 사용자가 필요한 것보다 많은 SharePoint 콘텐츠에 접근할 수 있습니까?
+- 민감한 문서가 접근 범위가 넓은 사이트에 저장되어 있습니까?
+- 외부 공유와 익명 링크를 통제합니까?
+- Teams와 SharePoint 소유자가 콘텐츠에 책임을 집니까?
 
 ---
 
-## 4. Compliance Readiness
+## 4. 규정 준수 준비도 {/* #4-compliance-readiness */}
 
-### Assessment Areas
+### 평가 항목 {/* #assessment-areas-3 */}
 
-- Microsoft Purview readiness
-- Sensitivity labels
-- Label publishing policy
-- DLP policies
-- Retention policies
-- Audit readiness
-- eDiscovery requirements
-- Regulatory requirements
+- Microsoft Purview 준비 상태
+- 민감도 레이블
+- 레이블 게시 정책
+- DLP 정책
+- 보존 정책
+- 감사 준비 상태
+- eDiscovery 요구 사항
+- 규제 요구 사항
 
-### Recommended Baseline
+### 권장 기준 {/* #recommended-baseline-3 */}
 
-| Control Area | Recommendation |
+| 통제 영역 | 권장 사항 |
 |---|---|
-| Sensitivity Labels | Define and publish label taxonomy |
-| DLP | Apply policies for sensitive information types |
-| Retention | Align with business and legal requirements |
-| Audit | Ensure audit log availability |
-| Compliance Ownership | Assign compliance owners |
+| 민감도 레이블 | 레이블 체계를 정의하고 게시합니다 |
+| DLP | 민감한 정보 유형에 정책을 적용합니다 |
+| 보존 | 업무·법적 요구 사항에 맞춥니다 |
+| 감사 | 감사 로그를 사용할 수 있는지 확인합니다 |
+| 규정 준수 담당 | 규정 준수 담당자를 지정합니다 |
 
-### Key Questions
+### 핵심 질문 {/* #key-questions-3 */}
 
-- Are sensitivity labels defined and deployed?
-- Are DLP policies configured for critical data types?
-- Are retention and audit requirements understood?
-- Are regulated data repositories identified?
+- 민감도 레이블을 정의하고 배포했습니까?
+- 중요한 데이터 유형에 DLP 정책을 구성했습니까?
+- 보존과 감사 요구 사항을 파악했습니까?
+- 규제 대상 데이터 저장소를 식별했습니까?
 
 ---
 
-## 5. Adoption Readiness
+## 5. 사용 정착 준비도 {/* #5-adoption-readiness */}
 
-### Assessment Areas
+### 평가 항목 {/* #assessment-areas-4 */}
 
-- Executive sponsorship
-- Target user selection
-- Business use case definition
-- Training program
-- Prompt guidance
-- Champion program
-- Help desk support
-- Success metrics
+- 경영진 후원
+- 대상 사용자 선정
+- 업무 사용 사례 정의
+- 교육 프로그램
+- 프롬프트 안내
+- 챔피언 프로그램
+- 헬프데스크 지원
+- 성공 지표
 
-### Recommended Baseline
+### 권장 기준 {/* #recommended-baseline-4 */}
 
-| Area | Recommendation |
+| 영역 | 권장 사항 |
 |---|---|
-| Executive Sponsorship | Secure visible leadership support |
-| Use Cases | Define role-based and department-based scenarios |
-| Training | Provide practical prompt and workflow training |
-| Champions | Establish business champions by department |
-| Support | Prepare help desk and FAQ process |
-| Metrics | Track active usage and business outcomes |
+| 경영진 후원 | 리더십이 눈에 보이게 지원하도록 확보합니다 |
+| 사용 사례 | 역할별·부서별 시나리오를 정의합니다 |
+| 교육 | 실무 중심의 프롬프트·워크플로 교육을 제공합니다 |
+| 챔피언 | 부서별 현업 챔피언을 지정합니다 |
+| 지원 | 헬프데스크와 FAQ 절차를 준비합니다 |
+| 지표 | 활성 사용량과 업무 성과를 추적합니다 |
 
-### Key Questions
+### 핵심 질문 {/* #key-questions-4 */}
 
-- Which business functions will use Copilot first?
-- Are high-value use cases defined?
-- Is there a training plan for executives, knowledge workers and champions?
-- Is there a support model for user questions and adoption issues?
+- 어떤 업무 부서가 Copilot을 먼저 사용합니까?
+- 가치가 높은 사용 사례를 정의했습니까?
+- 경영진, 지식 근로자, 챔피언을 위한 교육 계획이 있습니까?
+- 사용자 질문과 정착 문제를 지원할 모델이 있습니까?
 
 ---
 
-## 6. Governance Readiness
+## 6. 거버넌스 준비도 {/* #6-governance-readiness */}
 
-### Assessment Areas
+### 평가 항목 {/* #assessment-areas-5 */}
 
-- AI usage policy
-- Responsible AI principles
-- Data handling policy
-- Prompt usage guidance
-- Risk escalation model
-- Adoption governance
-- Reporting model
-- Continuous improvement process
+- AI 사용 정책
+- 책임 있는 AI 원칙
+- 데이터 취급 정책
+- 프롬프트 사용 안내
+- 위험 에스컬레이션 모델
+- 정착 거버넌스
+- 보고 모델
+- 지속적인 개선 절차
 
-### Recommended Governance Model
+### 권장 거버넌스 모델 {/* #recommended-governance-model */}
 
 <div className="kc-factory-panel">
   <div className="kc-panel-header">
-    <span>Copilot governance model</span>
-    <strong>Business adoption with accountable control</strong>
+    <span>Copilot 거버넌스 모델</span>
+    <strong>책임 있는 통제 아래의 업무 정착</strong>
   </div>
-  <div className="kc-journey-map" aria-label="Copilot governance model">
+  <div className="kc-journey-map" aria-label="Copilot 거버넌스 모델">
     <div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Executive steering</strong>
-  <span>Set value thesis, risk appetite, sponsorship, adoption priorities and decision rights.</span>
+  <strong>경영진 운영위원회</strong>
+  <span>가치 가설, 위험 수용 수준, 후원, 정착 우선순위, 결정 권한을 정합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>02</small>
-  <strong>AI governance board</strong>
-  <span>Coordinate IT platform, security, compliance, privacy and business champions.</span>
+  <strong>AI 거버넌스 위원회</strong>
+  <span>IT 플랫폼, 보안, 규정 준수, 개인정보 보호, 현업 챔피언을 조율합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>03</small>
-  <strong>Operations and support</strong>
-  <span>Run help desk, policy exceptions, feedback intake, training and service improvement.</span>
+  <strong>운영과 지원</strong>
+  <span>헬프데스크, 정책 예외, 피드백 접수, 교육, 서비스 개선을 운영합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Adoption feedback loop</strong>
-  <span>Return usage, risk, satisfaction and business outcome signals to governance decisions.</span>
+  <strong>정착 피드백 순환</strong>
+  <span>사용량, 위험, 만족도, 업무 성과 신호를 거버넌스 결정에 반영합니다.</span>
 </div>
   </div>
 </div>
 
-### Key Questions
+### 핵심 질문 {/* #key-questions-5 */}
 
-- Is there an AI usage policy?
-- Who approves Copilot rollout scope?
-- Who owns security and compliance risk decisions?
-- How will feedback and risks be reported?
+- AI 사용 정책이 있습니까?
+- Copilot 배포 범위는 누가 승인합니까?
+- 보안·규정 준수 위험에 대한 결정은 누가 맡습니까?
+- 피드백과 위험은 어떻게 보고합니까?
 
 ---
 
-## Copilot Readiness Scorecard
+## Copilot 준비도 성과표 {/* #copilot-readiness-scorecard */}
 
-| Domain | Weight | Score | Weighted Score | Key Risk |
+| 영역 | 가중치 | 점수 | 가중 점수 | 주요 위험 |
 |---|---:|---:|---:|---|
-| Identity Readiness | 15% | | | |
-| Security Readiness | 20% | | | |
-| Data Readiness | 25% | | | |
-| Compliance Readiness | 15% | | | |
-| Adoption Readiness | 15% | | | |
-| Governance Readiness | 10% | | | |
-| **Total** | **100%** | | | |
+| ID 준비도 | 15% | | | |
+| 보안 준비도 | 20% | | | |
+| 데이터 준비도 | 25% | | | |
+| 규정 준수 준비도 | 15% | | | |
+| 사용 정착 준비도 | 15% | | | |
+| 거버넌스 준비도 | 10% | | | |
+| **합계** | **100%** | | | |
 
 ---
 
-## Risk Register
+## 위험 관리 대장 {/* #risk-register */}
 
-| ID | Risk | Impact | Mitigation |
+| ID | 위험 | 영향 | 완화 방안 |
 |---|---|---|---|
-| R-001 | Excessive SharePoint permissions | Sensitive information exposure | Permission review and access cleanup |
-| R-002 | No sensitivity label strategy | Weak data classification | Define label taxonomy and publishing policy |
-| R-003 | Weak DLP coverage | Data leakage risk | Implement priority DLP policies |
-| R-004 | Low user readiness | Poor adoption and limited business value | Role-based training and champion program |
-| R-005 | No AI governance model | Inconsistent usage and risk handling | Establish governance board and policy |
+| R-001 | 과도한 SharePoint 권한 | 민감한 정보 노출 | 권한을 검토하고 접근 권한을 정리합니다 |
+| R-002 | 민감도 레이블 전략 없음 | 데이터 분류 미흡 | 레이블 체계와 게시 정책을 정의합니다 |
+| R-003 | DLP 적용 범위 부족 | 데이터 유출 위험 | 우선순위가 높은 DLP 정책을 구현합니다 |
+| R-004 | 사용자 준비 부족 | 낮은 정착률과 제한된 업무 가치 | 역할별 교육과 챔피언 프로그램을 운영합니다 |
+| R-005 | AI 거버넌스 모델 없음 | 일관되지 않은 사용과 위험 처리 | 거버넌스 위원회와 정책을 마련합니다 |
 
 ---
 
-## Pilot Strategy
+## 파일럿 전략 {/* #pilot-strategy */}
 
-### Pilot Objectives
+### 파일럿 목표 {/* #pilot-objectives */}
 
-- Validate Copilot business value
-- Identify data and permission risks
-- Test support model
-- Capture high-value use cases
-- Establish adoption metrics
+- Copilot의 업무 가치 검증
+- 데이터·권한 위험 식별
+- 지원 모델 시험
+- 가치가 높은 사용 사례 수집
+- 정착 지표 수립
 
-### Pilot User Selection
+### 파일럿 사용자 선정 {/* #pilot-user-selection */}
 
-Recommended pilot group:
+권장 파일럿 그룹:
 
-| User Group | Purpose |
+| 사용자 그룹 | 목적 |
 |---|---|
-| Executives | Validate decision support and meeting productivity |
-| Sales / Presales | Validate proposal and customer communication use cases |
-| IT | Validate technical documentation and support use cases |
-| Security / Compliance | Validate risk and governance use cases |
-| Business Champions | Validate department-specific adoption |
+| 경영진 | 의사 결정 지원과 회의 생산성 검증 |
+| 영업 / 프리세일즈 | 제안서와 고객 커뮤니케이션 사용 사례 검증 |
+| IT | 기술 문서와 지원 사용 사례 검증 |
+| 보안 / 규정 준수 | 위험·거버넌스 사용 사례 검증 |
+| 현업 챔피언 | 부서별 정착 검증 |
 
 ---
 
-## Implementation Roadmap
+## 구현 로드맵 {/* #implementation-roadmap */}
 
 <div className="kc-factory-panel">
   <div className="kc-panel-header">
-    <span>Copilot readiness roadmap</span>
-    <strong>Assessment to enterprise rollout</strong>
+    <span>Copilot 준비 로드맵</span>
+    <strong>평가부터 전사 배포까지</strong>
   </div>
-  <div className="kc-journey-map" aria-label="Copilot readiness roadmap">
+  <div className="kc-journey-map" aria-label="Copilot 준비 로드맵">
     <div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>Readiness assessment</strong>
-  <span>Score identity, security, data, compliance, adoption and governance readiness.</span>
+  <strong>준비도 평가</strong>
+  <span>ID, 보안, 데이터, 규정 준수, 사용 정착, 거버넌스 준비도를 점수로 매깁니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>02</small>
-  <strong>Risk remediation</strong>
-  <span>Clean permissions, tune labels and DLP, align AI policy and prepare support model.</span>
+  <strong>위험 개선</strong>
+  <span>권한을 정리하고, 레이블과 DLP를 조정하고, AI 정책을 맞추고, 지원 모델을 준비합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>03</small>
-  <strong>Pilot and adoption</strong>
-  <span>Run controlled pilot, collect feedback, train champions and prove business scenarios.</span>
+  <strong>파일럿과 정착</strong>
+  <span>통제된 파일럿을 운영하고, 피드백을 모으고, 챔피언을 교육하고, 업무 시나리오의 효과를 확인합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Enterprise rollout</strong>
-  <span>Scale by persona, measure outcomes, operate governance and continuously improve prompts and workflows.</span>
+  <strong>전사 배포</strong>
+  <span>페르소나별로 확대하고, 성과를 측정하고, 거버넌스를 운영하며 프롬프트와 워크플로를 계속 개선합니다.</span>
 </div>
   </div>
 </div>
 
 ---
 
-## Deliverables
+## 산출물 {/* #deliverables */}
 
-Copilot readiness engagement should produce:
+Copilot 준비도 평가 프로젝트는 다음을 산출해야 합니다.
 
-- Current State Assessment
-- Copilot Readiness Scorecard
-- Risk Register
-- Data and Permission Risk Summary
-- Purview and DLP Readiness Review
-- Pilot Strategy
-- Adoption Roadmap
-- Executive Briefing
-
----
-
-## Executive Decision Points
-
-Before Copilot rollout, leadership should confirm:
-
-- Target user groups
-- Security and data risk tolerance
-- Required remediation scope
-- Pilot timeline
-- Adoption investment
-- Governance ownership
-- Success metrics
+- 현황 평가
+- Copilot 준비도 성과표
+- 위험 관리 대장
+- 데이터·권한 위험 요약
+- Purview·DLP 준비 상태 검토
+- 파일럿 전략
+- 정착 로드맵
+- 경영진 브리핑
 
 ---
 
-## Recommended Next Actions
+## 경영진 결정 사항 {/* #executive-decision-points */}
 
-1. Run Copilot readiness assessment.
-2. Review SharePoint and Teams permission exposure.
-3. Define sensitivity label and DLP baseline.
-4. Identify pilot users and business use cases.
-5. Establish AI governance and support model.
-6. Execute controlled pilot before enterprise rollout.
+Copilot 배포 전에 경영진은 다음을 확정해야 합니다.
+
+- 대상 사용자 그룹
+- 보안·데이터 위험 허용 수준
+- 필요한 개선 범위
+- 파일럿 일정
+- 정착 투자
+- 거버넌스 책임
+- 성공 지표
+
+---
+
+## 권장 다음 조치 {/* #recommended-next-actions */}
+
+1. Copilot 준비도 평가를 진행합니다.
+2. SharePoint와 Teams의 권한 노출을 검토합니다.
+3. 민감도 레이블과 DLP 기준을 정의합니다.
+4. 파일럿 사용자와 업무 사용 사례를 정합니다.
+5. AI 거버넌스와 지원 모델을 마련합니다.
+6. 전사 배포 전에 통제된 파일럿을 진행합니다.
 
 ---
 
 긴급 액세스 계정은 일반 사용자의 차단·제한 조건부 액세스 정책에서 제외합니다. MFA를 없애는 대신 평소 관리자와 다른 피싱 방지 인증 수단을 준비하고 로그인 경보와 정기 접속 시험을 운영하세요. [Microsoft 긴급 액세스 계정 지침](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)을 따릅니다.
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
 - [Microsoft Copilot release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
-- Microsoft 365 Copilot Documentation
-- Microsoft Purview Documentation
-- Microsoft Entra Documentation
-- Microsoft Zero Trust Guidance
+- Microsoft 365 Copilot 문서
+- Microsoft Purview 문서
+- Microsoft Entra 문서
+- Microsoft Zero Trust 가이드
+
 ## 검색 키워드
 
 - Microsoft 365 Copilot
@@ -510,6 +511,9 @@ Before Copilot rollout, leadership should confirm:
 - Copilot readiness
 - Copilot 도입
 - AI 에이전트 운영 모델
+- Copilot 준비도 평가
+- Copilot readiness assessment
+- Copilot 파일럿
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

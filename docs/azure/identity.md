@@ -18,7 +18,7 @@ sidebar_label: "ID 관리"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">AZURE IDENTITY CONTROL PLANE</span>
+    <span className="kc-eyebrow">Azure ID 통제 기준</span>
     <h2>모든 Azure 작업의 책임자를 분명히 합니다</h2>
     <p>Azure ID 설계는 플랫폼, 보안, 워크로드 팀 가운데 누가 클라우드 리소스를 관리, 배포, 자동화, 운영할 수 있는지 정합니다.</p>
   </div>

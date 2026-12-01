@@ -1,7 +1,7 @@
 ---
 id: adoption-program
 title: "기업용 Copilot 도입 프로그램"
-description: "Enterprise Copilot Adoption Program Framework - Microsoft 365 Copilot adoption is not a one time training program."
+description: "Microsoft 365 Copilot을 기업 전체에 정착시키는 운영 모델을 정리했습니다. 교육, 챔피언, 사용자 지원, VOC, 거버넌스, KPI와 12개월 로드맵을 다룹니다."
 sidebar_label: "Copilot 도입 프로그램"
 toc_max_heading_level: 2
 ---
@@ -17,17 +17,17 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 <ReadingSection open>
 <ReadingSummary>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
 </ReadingSummary>
 
-Microsoft 365 Copilot adoption is not a one-time training program.
+Microsoft 365 Copilot 도입은 한 번의 교육으로 끝나지 않습니다.
 
-This proposed operating model combines education, champions, user support, feedback, governance and measurement. Adjust staffing and review cadence to the rollout scope.
+이 문서에서 제안하는 운영 모델은 교육, 챔피언, 사용자 지원, 피드백, 거버넌스, 측정을 함께 운영합니다. 인력 규모와 검토 주기는 배포 범위에 맞춰 조정하세요.
 
-This framework provides a reusable operating model for planning, scaling and sustaining Copilot adoption across large enterprise organizations.
+이 프레임워크는 대규모 기업에서 Copilot 도입을 계획하고, 확대하고, 유지하는 데 재사용할 수 있는 운영 모델을 제공합니다.
 
-> **Executive lens:** Copilot adoption should be managed as a repeatable change system: business scenarios, champions, governance, support, measurement and continuous improvement must move together.
+> **경영진 관점:** Copilot 도입은 반복 가능한 변화 관리 체계로 운영해야 합니다. 업무 시나리오, 챔피언, 거버넌스, 지원, 측정, 지속적인 개선을 함께 진행하세요.
 
 </ReadingSection>
 
@@ -38,53 +38,53 @@ This framework provides a reusable operating model for planning, scaling and sus
 
 </ReadingSummary>
 
-<section aria-label="Enterprise Copilot adoption hero" className="kc-topic-hero kc-topic-hero--agent">
+<section aria-label="기업용 Copilot 도입 프로그램 소개" className="kc-topic-hero kc-topic-hero--agent">
   <div className="kc-topic-hero__content">
     <span className="kc-topic-hero__eyebrow">AI Adoption and Change Management</span>
-    <h2>Move from Copilot usage to measurable behavior change</h2>
-    <p>Measure how Copilot changes meetings, document writing, analysis and customer responses, including review effort and mistakes. The program must connect AI capability, change management, champions, support and executive value measurement.</p>
-    <div aria-label="Copilot adoption signals" className="kc-hero-signal-row">
-      <span>Scenario</span>
-      <span>Champion</span>
-      <span>Support</span>
-      <span>Value</span>
+    <h2>Copilot 사용량에서 측정 가능한 업무 방식 변화로</h2>
+    <p>Copilot이 회의, 문서 작성, 분석, 고객 응대를 어떻게 바꾸는지 검토에 드는 노력과 오류까지 포함해 측정하세요. 프로그램은 AI 기능, 변화 관리, 챔피언, 지원, 경영진 관점의 가치 측정을 연결해야 합니다.</p>
+    <div aria-label="Copilot 도입 핵심 요소" className="kc-hero-signal-row">
+      <span>시나리오</span>
+      <span>챔피언</span>
+      <span>지원</span>
+      <span>가치</span>
     </div>
-    <div aria-label="Copilot adoption related pages" className="kc-topic-hero__actions">
-      <a href="/knowledge/search/copilot-adoption" className="kc-topic-button kc-topic-button--primary">Copilot Adoption Landing</a>
-      <a href="/knowledge/copilot/readiness" className="kc-topic-button">Readiness</a>
-      <a href="/knowledge/playbooks/change-management-playbook" className="kc-topic-button">Change Playbook</a>
+    <div aria-label="Copilot 도입 관련 문서" className="kc-topic-hero__actions">
+      <a href="/knowledge/search/copilot-adoption" className="kc-topic-button kc-topic-button--primary">Copilot 도입 안내</a>
+      <a href="/knowledge/copilot/readiness" className="kc-topic-button">도입 준비도 평가</a>
+      <a href="/knowledge/playbooks/change-management-playbook" className="kc-topic-button">변화 관리 플레이북</a>
     </div>
   </div>
-  <div aria-label="Copilot adoption system visual" className="kc-factory-panel">
+  <div aria-label="Copilot 도입 체계" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Adoption System</span>
-      <strong>Behavior to business value</strong>
+      <span>도입 체계</span>
+      <strong>업무 방식 변화에서 업무 가치까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#why-copilot-adoption-fails" className="kc-factory-card">
         <small>01</small>
-        <strong>Reality</strong>
-        <span>Understand why feature training alone does not create value.</span>
+        <strong>현실</strong>
+        <span>기능 교육만으로는 가치가 생기지 않는 이유를 이해합니다.</span>
       </a>
       <a href="#operating-model-components" className="kc-factory-card">
         <small>02</small>
-        <strong>System</strong>
-        <span>Combine education, champions, support, VOC and analytics.</span>
+        <strong>체계</strong>
+        <span>교육, 챔피언, 지원, VOC, 분석을 함께 운영합니다.</span>
       </a>
       <a href="#managed-service-framework" className="kc-factory-card">
         <small>03</small>
-        <strong>Support</strong>
-        <span>Operate Q&amp;A, coaching, issue handling and improvement loops.</span>
+        <strong>지원</strong>
+        <span>Q&amp;A, 코칭, 문제 처리, 개선 순환을 운영합니다.</span>
       </a>
       <a href="#adoption-analytics-and-kpi-framework" className="kc-factory-card">
         <small>04</small>
-        <strong>Value</strong>
-        <span>Measure quality, confidence, time saved and business outcomes.</span>
+        <strong>가치</strong>
+        <span>품질, 활용 자신감, 절약 시간, 업무 성과를 측정합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Change principle</strong>
-      <span>Do not sell Copilot as a feature. Show how work changes, how users get help and how leaders see value.</span>
+      <strong>변화 원칙</strong>
+      <span>Copilot을 기능으로 홍보하지 마세요. 업무가 어떻게 바뀌는지, 사용자가 어디서 도움을 받는지, 경영진이 가치를 어떻게 확인하는지 보여 주세요.</span>
     </div>
   </div>
 </section>
@@ -94,60 +94,60 @@ This framework provides a reusable operating model for planning, scaling and sus
 <ReadingSection>
 <ReadingSummary>
 
-## Current Model Adoption Signal {/* #gpt-56-adoption-signal */}
+## 현재 모델과 도입 방향 {/* #gpt-56-adoption-signal */}
 
 </ReadingSummary>
 
-available reasoning models change the adoption conversation from "Can users prompt Copilot?" to "Can users apply stronger reasoning to real work with the right model, data boundary and review behavior?"
+사용할 수 있는 추론 모델이 생기면서 도입 논의의 질문이 "사용자가 Copilot에 프롬프트를 입력할 수 있는가?"에서 "사용자가 적절한 모델, 데이터 경계, 검토 습관을 갖추고 실제 업무에 더 깊은 추론을 적용할 수 있는가?"로 바뀝니다.
 
-For enterprise rollout, treat available reasoning models as a change-management moment:
+전사 배포에서는 추론 모델 도입을 변화 관리가 필요한 시점으로 다루세요.
 
-| Adoption Area | What To Update |
+| 도입 영역 | 갱신할 내용 |
 |---|---|
-| User guidance | Explain when to use available reasoning models through the model selector where it is available. |
-| Scenario library | Add deeper reasoning scenarios for document drafting, spreadsheet analysis, presentation refinement and decision support. |
-| Champion enablement | Train champions to demonstrate before/after work patterns rather than isolated prompt tricks. |
-| Governance message | Explain which configured security, compliance and privacy controls cover the selected Copilot experience, including their limits. |
-| Measurement | Track task quality, decision speed, rework reduction and user confidence, not only active usage. |
-| Cowork bridge | Explain when work should move from Copilot chat to Copilot Studio agents or Copilot Cowork. |
+| 사용자 안내 | 모델 선택기를 사용할 수 있는 경우, 언제 추론 모델을 선택해야 하는지 설명합니다. |
+| 시나리오 라이브러리 | 문서 초안 작성, 스프레드시트 분석, 프레젠테이션 다듬기, 의사 결정 지원에 쓸 심층 추론 시나리오를 추가합니다. |
+| 챔피언 역량 강화 | 단편적인 프롬프트 요령 대신 도입 전후의 업무 방식을 시연하도록 챔피언을 교육합니다. |
+| 거버넌스 메시지 | 선택한 Copilot 경험에 어떤 보안·규정 준수·개인정보 보호 통제가 구성되어 있는지, 그 한계까지 설명합니다. |
+| 측정 | 활성 사용량과 함께 작업 품질, 의사 결정 속도, 재작업 감소, 사용자의 활용 자신감을 추적합니다. |
+| Cowork 연계 | 작업을 언제 Copilot 채팅에서 Copilot Studio 에이전트나 Copilot Cowork로 옮겨야 하는지 설명합니다. |
 
-The best message for users is simple: start with everyday work, use the right model for deeper reasoning, and escalate repeatable or long-running work into governed agents.
+사용자에게 전할 메시지는 간단합니다. 일상 업무부터 시작하고, 깊은 추론이 필요하면 적절한 모델을 선택하고, 반복되거나 오래 걸리는 작업은 관리되는 에이전트로 넘기세요.
 
-<div aria-label="Copilot adoption loop" className="kc-journey-map">
+<div aria-label="Copilot 도입 순환" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Adoption Loop</span>
-    <strong>Scenario to scaled behavior change</strong>
+    <span>도입 순환</span>
+    <strong>시나리오에서 확산된 업무 방식 변화까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Scenario</strong>
-      <span>Real work, role fit and value hypothesis.</span>
+      <strong>시나리오</strong>
+      <span>실제 업무, 역할 적합성, 가치 가설</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Enable</strong>
-      <span>Training, prompt patterns and manager reinforcement.</span>
+      <strong>역량 강화</strong>
+      <span>교육, 프롬프트 패턴, 관리자의 독려</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Support</strong>
-      <span>Q&amp;A, coaching, issue handling and guided practice.</span>
+      <strong>지원</strong>
+      <span>Q&amp;A, 코칭, 문제 처리, 안내 실습</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Measure</strong>
-      <span>Usage, satisfaction, quality, confidence and time saved.</span>
+      <strong>측정</strong>
+      <span>사용량, 만족도, 품질, 활용 자신감, 절약 시간</span>
     </div>
     <div className="kc-journey-node">
       <small>05</small>
-      <strong>Improve</strong>
-      <span>VOC insights, content updates and scenario refinement.</span>
+      <strong>개선</strong>
+      <span>VOC 인사이트, 콘텐츠 갱신, 시나리오 개선</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>06</small>
-      <strong>Scale</strong>
-      <span>Champion playbooks, new use cases and executive storytelling.</span>
+      <strong>확산</strong>
+      <span>챔피언 플레이북, 새 사용 사례, 경영진 대상 성과 공유</span>
     </div>
   </div>
 </div>
@@ -159,22 +159,22 @@ The best message for users is simple: start with everyday work, use the right mo
 <ReadingSection>
 <ReadingSummary>
 
-## Why Copilot Adoption Fails
+## Copilot 도입이 실패하는 이유 {/* #why-copilot-adoption-fails */}
 
 </ReadingSummary>
 
-Review these potential adoption risks during planning:
+계획 단계에서 다음 도입 위험을 검토하세요.
 
-| Potential gap | Review question |
+| 예상되는 공백 | 검토 질문 |
 |---|---|
-| Feature-based training only | Can trainees complete their actual tasks after training? |
-| No champion network | Who will support teams beyond the pilot? |
-| No VOC feedback loop | Where will user issues and suggestions be recorded? |
-| No KPI model | Which baseline and outcome measures will be used? |
-| No operating team | Who owns support and training after rollout? |
-| No PMO control tower | Who records decisions, responsibilities and dependencies? |
+| 기능 중심 교육만 진행 | 교육 후 참가자가 실제 업무를 완료할 수 있습니까? |
+| 챔피언 네트워크 없음 | 파일럿 이후 팀은 누가 지원합니까? |
+| VOC 피드백 순환 없음 | 사용자 문제와 제안은 어디에 기록합니까? |
+| KPI 모델 없음 | 어떤 기준값과 성과 지표를 사용합니까? |
+| 운영 팀 없음 | 배포 후 지원과 교육은 누가 맡습니까? |
+| PMO 컨트롤 타워 없음 | 결정, 책임, 의존성은 누가 기록합니까? |
 
-Copilot adoption should be managed as an operating system, not as a temporary project.
+Copilot 도입은 일회성 프로젝트로 끝내지 말고 상시 운영 체계로 관리하세요.
 
 ---
 
@@ -183,40 +183,40 @@ Copilot adoption should be managed as an operating system, not as a temporary pr
 <ReadingSection>
 <ReadingSummary>
 
-## Adoption Operating System
+## 도입 운영 체계 {/* #adoption-operating-system */}
 
 </ReadingSummary>
 
-<div aria-label="Copilot adoption operating system" className="kc-journey-map">
+<div aria-label="Copilot 도입 운영 체계" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Adoption Operating System</span>
-    <strong>Capability building to measurable business value</strong>
+    <span>도입 운영 체계</span>
+    <strong>역량 강화에서 측정 가능한 업무 가치까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Educate</strong>
-      <span>Role-based training, scenarios, prompts and champion enablement.</span>
+      <strong>교육</strong>
+      <span>역할별 교육, 시나리오, 프롬프트, 챔피언 역량 강화</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Use</strong>
-      <span>Apply Copilot in meetings, documents, email, analysis and workflows.</span>
+      <strong>사용</strong>
+      <span>회의, 문서, 이메일, 분석, 워크플로에 Copilot을 적용합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Listen</strong>
-      <span>Collect VOC from helpdesk, champions, surveys and business reviews.</span>
+      <strong>청취</strong>
+      <span>헬프데스크, 챔피언, 설문, 업무 검토 회의에서 VOC를 수집합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Improve</strong>
-      <span>Update training, prompt patterns, governance and support content.</span>
+      <strong>개선</strong>
+      <span>교육, 프롬프트 패턴, 거버넌스, 지원 콘텐츠를 갱신합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Measure</strong>
-      <span>Track usage, satisfaction, productivity impact and validated business value.</span>
+      <strong>측정</strong>
+      <span>사용량, 만족도, 생산성 영향, 검증된 업무 가치를 추적합니다.</span>
     </div>
   </div>
 </div>
@@ -228,18 +228,18 @@ Copilot adoption should be managed as an operating system, not as a temporary pr
 <ReadingSection>
 <ReadingSummary>
 
-## Operating Model Components
+## 운영 모델 구성 요소 {/* #operating-model-components */}
 
 </ReadingSummary>
 
-| Component | Purpose |
+| 구성 요소 | 목적 |
 |---|---|
-| Education | Build user capability through role-based learning |
-| Champion Network | Scale adoption through peer influence |
-| Managed Service | Provide user support, prompt coaching and issue handling |
-| VOC Feedback Loop | Capture user feedback and convert it into improvement actions |
-| Governance | Align stakeholders, risks, decisions and operating cadence |
-| Analytics | Track usage, adoption, satisfaction and business value |
+| 교육 | 역할별 교육으로 사용자 역량을 키웁니다 |
+| 챔피언 네트워크 | 동료의 영향력으로 도입을 확산합니다 |
+| 관리형 서비스 | 사용자 지원, 프롬프트 코칭, 문제 처리를 제공합니다 |
+| VOC 피드백 순환 | 사용자 피드백을 모아 개선 조치로 바꿉니다 |
+| 거버넌스 | 이해관계자, 위험, 결정, 운영 주기를 맞춥니다 |
+| 분석 | 사용량, 정착, 만족도, 업무 가치를 추적합니다 |
 
 ---
 
@@ -248,20 +248,20 @@ Copilot adoption should be managed as an operating system, not as a temporary pr
 <ReadingSection>
 <ReadingSummary>
 
-## PMO and Orchestration Model
+## PMO와 조율 모델 {/* #pmo-and-orchestration-model */}
 
 </ReadingSummary>
 
-A dedicated PMO should operate as the control tower for the adoption program.
+전담 PMO가 도입 프로그램의 컨트롤 타워 역할을 맡아야 합니다.
 
-### PMO Responsibilities
+### PMO 역할 {/* #pmo-responsibilities */}
 
-| Role | Responsibility |
+| 역할 | 책임 |
 |---|---|
-| Lead PM | Executive communication, stakeholder alignment, governance, reporting |
-| Operations PM | Training operations, managed service coordination, VOC tracking, KPI management |
+| 총괄 PM | 경영진 커뮤니케이션, 이해관계자 합의, 거버넌스, 보고 |
+| 운영 PM | 교육 운영, 관리형 서비스 조율, VOC 추적, KPI 관리 |
 
-The PMO should connect leadership, business units, IT, security, Microsoft stakeholders and delivery teams into a single operating rhythm.
+PMO는 경영진, 사업부, IT, 보안, Microsoft 측 관계자, 수행 팀을 하나의 운영 주기로 묶어야 합니다.
 
 ---
 
@@ -270,20 +270,20 @@ The PMO should connect leadership, business units, IT, security, Microsoft stake
 <ReadingSection>
 <ReadingSummary>
 
-## Capability-Based Resource Model
+## 역량 기반 인력 모델 {/* #capability-based-resource-model */}
 
 </ReadingSummary>
 
-The adoption team should be structured by capability, not only by headcount.
+도입 팀은 인원수만 보지 말고 필요한 역량을 기준으로 구성하세요.
 
-| Capability Area | Primary Responsibility |
+| 역량 영역 | 주요 책임 |
 |---|---|
-| PMO | Program governance, stakeholder coordination, executive reporting |
-| Training & Adoption Team | Customized training, scenario workshops, adoption coaching |
-| Managed Service Team | User support, prompt coaching, VOC collection, usage guidance |
-| Global Support Team | Regional coordination, timezone support, multi-language support |
-| Content Development Team | Training content, FAQ, prompt library and use case updates |
-| Analytics Team | Usage reporting, KPI dashboard and adoption insights |
+| PMO | 프로그램 거버넌스, 이해관계자 조율, 경영진 보고 |
+| 교육·도입 팀 | 맞춤형 교육, 시나리오 워크숍, 도입 코칭 |
+| 관리형 서비스 팀 | 사용자 지원, 프롬프트 코칭, VOC 수집, 사용 안내 |
+| 글로벌 지원 팀 | 지역 간 조율, 시간대별 지원, 다국어 지원 |
+| 콘텐츠 개발 팀 | 교육 콘텐츠, FAQ, 프롬프트 라이브러리, 사용 사례 갱신 |
+| 분석 팀 | 사용량 보고, KPI 대시보드, 도입 인사이트 |
 
 ---
 
@@ -292,49 +292,49 @@ The adoption team should be structured by capability, not only by headcount.
 <ReadingSection>
 <ReadingSummary>
 
-## Champion Program Framework
+## 챔피언 프로그램 프레임워크 {/* #champion-program-framework */}
 
 </ReadingSummary>
 
-Adoption requires both top-down sponsorship and bottom-up engagement.
+도입에는 위에서의 후원과 현장에서의 참여가 모두 필요합니다.
 
-<div aria-label="Copilot champion program framework" className="kc-journey-map">
+<div aria-label="Copilot 챔피언 프로그램 프레임워크" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Champion Program</span>
-    <strong>Executive sponsorship plus peer-led behavior change</strong>
+    <span>챔피언 프로그램</span>
+    <strong>경영진 후원과 동료가 이끄는 업무 방식 변화</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Executive sponsor</strong>
-      <span>Sets direction, value narrative, investment priority and leadership message.</span>
+      <strong>경영진 후원자</strong>
+      <span>방향, 가치 설명, 투자 우선순위, 리더십 메시지를 정합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Champion community</strong>
-      <span>Connects adoption PMO, business units and real user feedback.</span>
+      <strong>챔피언 커뮤니티</strong>
+      <span>도입 PMO, 사업부, 실제 사용자 피드백을 연결합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>03</small>
-      <strong>BU champions</strong>
-      <span>Translate Copilot into local scenarios, rituals and team coaching.</span>
+      <strong>사업부 챔피언</strong>
+      <span>Copilot을 부서의 시나리오, 정례 활동, 팀 코칭에 맞게 적용합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>04</small>
-      <strong>All users</strong>
-      <span>Adopt daily work patterns and feed new use cases back into the program.</span>
+      <strong>전체 사용자</strong>
+      <span>일상 업무 방식에 적용하고 새 사용 사례를 프로그램에 다시 공유합니다.</span>
     </div>
   </div>
 </div>
 
-### Champion Tiers
+### 챔피언 계층 {/* #champion-tiers */}
 
-| Tier | Role |
+| 계층 | 역할 |
 |---|---|
-| Executive Sponsor | Vision, endorsement, investment and leadership messaging |
-| Champion Community | Enterprise-wide adoption network |
-| Business Unit Champion | Department-level support and use case discovery |
-| All Users | Daily Copilot usage and feedback |
+| 경영진 후원자 | 비전 제시, 지지 표명, 투자, 리더십 메시지 |
+| 챔피언 커뮤니티 | 전사 도입 네트워크 |
+| 사업부 챔피언 | 부서 단위 지원과 사용 사례 발굴 |
+| 전체 사용자 | 일상적인 Copilot 사용과 피드백 |
 
 ---
 
@@ -343,19 +343,19 @@ Adoption requires both top-down sponsorship and bottom-up engagement.
 <ReadingSection>
 <ReadingSummary>
 
-## Champion Responsibilities
+## 챔피언의 역할 {/* #champion-responsibilities */}
 
 </ReadingSummary>
 
-Champions should:
+챔피언은 다음 활동을 맡습니다.
 
-- Promote Copilot best practices
-- Support peer users
-- Identify department use cases
-- Collect feedback
-- Share success stories
-- Support prompt improvement
-- Participate in community activities
+- Copilot 모범 사례 확산
+- 동료 사용자 지원
+- 부서별 사용 사례 발굴
+- 피드백 수집
+- 성공 사례 공유
+- 프롬프트 개선 지원
+- 커뮤니티 활동 참여
 
 ---
 
@@ -364,19 +364,19 @@ Champions should:
 <ReadingSection>
 <ReadingSummary>
 
-## Education Framework
+## 교육 프레임워크 {/* #education-framework */}
 
 </ReadingSummary>
 
-Copilot education should be customized by role, maturity and scenario.
+Copilot 교육은 역할, 숙련도, 시나리오에 맞춰 구성해야 합니다.
 
-| Audience | Learning Outcome |
+| 대상 | 학습 목표 |
 |---|---|
-| Executives | Strategy, business value, AI transformation direction |
-| Managers | Team productivity, decision support, use case leadership |
-| Knowledge Workers | Daily productivity, prompt design, scenario application |
-| Champions | Peer coaching, use case discovery, community leadership |
-| Administrators | Tenant governance, security, compliance, analytics |
+| 경영진 | 전략, 업무 가치, AI 전환 방향 |
+| 관리자 | 팀 생산성, 의사 결정 지원, 사용 사례 주도 |
+| 지식 근로자 | 일상 업무 생산성, 프롬프트 설계, 시나리오 적용 |
+| 챔피언 | 동료 코칭, 사용 사례 발굴, 커뮤니티 운영 |
+| 관리자(IT) | 테넌트 거버넌스, 보안, 규정 준수, 분석 |
 
 ---
 
@@ -385,53 +385,53 @@ Copilot education should be customized by role, maturity and scenario.
 <ReadingSection>
 <ReadingSummary>
 
-## Customized Learning Model
+## 맞춤형 학습 모델 {/* #customized-learning-model */}
 
 </ReadingSummary>
 
-Training should be based on real business scenarios.
+교육은 실제 업무 시나리오를 바탕으로 구성해야 합니다.
 
-<div aria-label="Copilot customized learning model" className="kc-journey-map">
+<div aria-label="Copilot 맞춤형 학습 모델" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Customized Learning Model</span>
-    <strong>Business interview to field adoption</strong>
+    <span>맞춤형 학습 모델</span>
+    <strong>현업 인터뷰에서 현장 적용까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Interview</strong>
-      <span>Capture role, pain point, work artifact, data source and success criteria.</span>
+      <strong>인터뷰</strong>
+      <span>역할, 불편 사항, 업무 산출물, 데이터 출처, 성공 기준을 파악합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Scenario</strong>
-      <span>Convert pain points into Copilot use cases and prompt patterns.</span>
+      <strong>시나리오</strong>
+      <span>불편 사항을 Copilot 사용 사례와 프롬프트 패턴으로 바꿉니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Workshop</strong>
-      <span>Practice with real tasks, reusable examples and department context.</span>
+      <strong>워크숍</strong>
+      <span>실제 업무, 재사용 가능한 예시, 부서 맥락으로 실습합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Adopt</strong>
-      <span>Embed the scenario into meetings, documents, reporting and collaboration routines.</span>
+      <strong>적용</strong>
+      <span>시나리오를 회의, 문서, 보고, 협업 업무에 정착시킵니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Improve</strong>
-      <span>Use VOC and analytics to refine content and repeat the cycle.</span>
+      <strong>개선</strong>
+      <span>VOC와 분석 결과로 콘텐츠를 다듬고 이 과정을 반복합니다.</span>
     </div>
   </div>
 </div>
 
-### Learning Principles
+### 학습 원칙 {/* #learning-principles */}
 
-| Principle | Description |
+| 원칙 | 설명 |
 |---|---|
-| Scenario-driven | Training must start from business pain points |
-| Role-customized | Curriculum must be customized by user role |
-| Continuously improved | VOC and analytics should update training content |
+| 시나리오 중심 | 교육은 업무상의 불편 사항에서 시작해야 합니다 |
+| 역할별 맞춤 | 교육 과정은 사용자 역할에 맞춰 구성해야 합니다 |
+| 지속적인 개선 | VOC와 분석 결과로 교육 콘텐츠를 갱신해야 합니다 |
 
 ---
 
@@ -440,16 +440,16 @@ Training should be based on real business scenarios.
 <ReadingSection>
 <ReadingSummary>
 
-## Training Delivery Model
+## 교육 운영 모델 {/* #training-delivery-model */}
 
 </ReadingSummary>
 
-| Dimension | Options |
+| 구분 | 선택지 |
 |---|---|
-| Training Coverage | Executive briefing, champion training, end-user training, admin training, refresher sessions |
-| Delivery Method | Online, offline, hybrid, live workshop, self-paced learning, coaching |
-| Geography | HQ, regional offices, global subsidiaries |
-| Support Capability | Timezone support, onsite support, local enablement, regional champion network |
+| 교육 범위 | 경영진 브리핑, 챔피언 교육, 최종 사용자 교육, 관리자 교육, 보수 교육 |
+| 진행 방식 | 온라인, 오프라인, 하이브리드, 라이브 워크숍, 자기 주도 학습, 코칭 |
+| 지역 | 본사, 지역 사무소, 해외 법인 |
+| 지원 역량 | 시간대별 지원, 현장 지원, 현지 역량 강화, 지역 챔피언 네트워크 |
 
 ---
 
@@ -458,55 +458,55 @@ Training should be based on real business scenarios.
 <ReadingSection>
 <ReadingSummary>
 
-## Community Engagement Model
+## 커뮤니티 참여 모델 {/* #community-engagement-model */}
 
 </ReadingSummary>
 
-A Copilot community should be operated as an always-on adoption hub.
+Copilot 커뮤니티는 상시 운영되는 도입 허브로 운영해야 합니다.
 
-<div aria-label="Copilot community engagement model" className="kc-journey-map">
+<div aria-label="Copilot 커뮤니티 참여 모델" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Community Hub</span>
-    <strong>Always-on enablement instead of one-time training</strong>
+    <span>커뮤니티 허브</span>
+    <strong>일회성 교육 대신 상시 역량 강화</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
       <strong>Q&amp;A</strong>
-      <span>User questions, expert responses and champion-assisted troubleshooting.</span>
+      <span>사용자 질문, 전문가 답변, 챔피언이 돕는 문제 해결</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
       <strong>FAQ</strong>
-      <span>Reusable answers from tickets, training sessions and office hours.</span>
+      <span>지원 요청, 교육 세션, 오피스 아워에서 나온 재사용 가능한 답변</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Tips</strong>
-      <span>Prompt examples, best practices, scenario cards and productivity patterns.</span>
+      <strong>팁</strong>
+      <span>프롬프트 예시, 모범 사례, 시나리오 카드, 생산성 패턴</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Learning</strong>
-      <span>Micro videos, how-to guides, workshops and champion activities.</span>
+      <strong>학습</strong>
+      <span>짧은 영상, 사용 방법 가이드, 워크숍, 챔피언 활동</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Scale</strong>
-      <span>Turn common questions into training updates and adoption campaigns.</span>
+      <strong>확산</strong>
+      <span>자주 나오는 질문을 교육 갱신과 도입 캠페인에 반영합니다.</span>
     </div>
   </div>
 </div>
 
-### Community Pillars
+### 커뮤니티의 축 {/* #community-pillars */}
 
-| Pillar | Purpose |
+| 축 | 목적 |
 |---|---|
-| Q&A | User questions, expert answers, champion support |
-| Ticket & FAQ | Helpdesk integration and self-service support |
-| Tips & Best Practices | Prompt tips, productivity scenarios, success stories |
-| Video Library | Micro learning and how-to guides |
-| Champion Activities | Peer learning, recognition and community leadership |
+| Q&A | 사용자 질문, 전문가 답변, 챔피언 지원 |
+| 지원 요청과 FAQ | 헬프데스크 연동과 셀프서비스 지원 |
+| 팁과 모범 사례 | 프롬프트 팁, 생산성 시나리오, 성공 사례 |
+| 영상 라이브러리 | 짧은 학습 콘텐츠와 사용 방법 가이드 |
+| 챔피언 활동 | 동료 학습, 포상, 커뮤니티 운영 |
 
 ---
 
@@ -515,56 +515,56 @@ A Copilot community should be operated as an always-on adoption hub.
 <ReadingSection>
 <ReadingSummary>
 
-## Promptathon and Agentathon Program
+## 프롬프톤과 에이전톤 프로그램 {/* #promptathon-and-agentathon-program */}
 
 </ReadingSummary>
 
-Test workshop outputs in real tasks and measure their effect before expanding them.
+워크숍 결과물은 확대하기 전에 실제 업무에서 시험하고 효과를 측정하세요.
 
-<div aria-label="Promptathon and Agentathon program" className="kc-journey-map">
+<div aria-label="프롬프톤과 에이전톤 프로그램" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Promptathon to Agentathon</span>
-    <strong>Turn learning energy into reusable business assets</strong>
+    <span>프롬프톤에서 에이전톤까지</span>
+    <strong>학습 열기를 재사용 가능한 업무 자산으로 바꿉니다</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Learn</strong>
-      <span>Build shared AI literacy and Copilot work patterns.</span>
+      <strong>학습</strong>
+      <span>공통 AI 활용 역량과 Copilot 업무 패턴을 익힙니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Practice</strong>
-      <span>Apply prompts to real tasks and refine reusable examples.</span>
+      <strong>실습</strong>
+      <span>프롬프트를 실제 업무에 적용하고 재사용 가능한 예시를 다듬습니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
       <strong>Promptathon</strong>
-      <span>Discover high-value prompts and scenario templates.</span>
+      <span>가치가 높은 프롬프트와 시나리오 템플릿을 찾습니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
       <strong>Agentathon</strong>
-      <span>Identify automation candidates and Copilot Studio agent opportunities.</span>
+      <span>자동화 후보와 Copilot Studio 에이전트 기회를 찾습니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Showcase</strong>
-      <span>Recognize teams, publish assets and scale proven use cases.</span>
+      <strong>발표</strong>
+      <span>팀을 포상하고, 자산을 공개하고, 효과가 확인된 사용 사례를 확산합니다.</span>
     </div>
   </div>
 </div>
 
-### Program Stages
+### 프로그램 단계 {/* #program-stages */}
 
-| Stage | Objective |
+| 단계 | 목표 |
 |---|---|
-| Learn | Build AI fundamentals and Copilot usage skills |
-| Practice | Apply prompts to real business tasks |
-| Promptathon | Discover and improve high-value prompts |
-| Agentathon | Identify automation and Copilot Studio opportunities |
-| Showcase | Share best practices and business value |
-| Recognition | Reward teams and scale successful use cases |
+| 학습 | AI 기초와 Copilot 사용 역량을 갖춥니다 |
+| 실습 | 프롬프트를 실제 업무에 적용합니다 |
+| Promptathon | 가치가 높은 프롬프트를 찾고 개선합니다 |
+| Agentathon | 자동화와 Copilot Studio 적용 기회를 찾습니다 |
+| 발표 | 모범 사례와 업무 가치를 공유합니다 |
+| 포상 | 팀을 포상하고 성공한 사용 사례를 확산합니다 |
 
 ---
 
@@ -573,55 +573,55 @@ Test workshop outputs in real tasks and measure their effect before expanding th
 <ReadingSection>
 <ReadingSummary>
 
-## Managed Service Framework
+## 관리형 서비스 프레임워크 {/* #managed-service-framework */}
 
 </ReadingSummary>
 
-Managed service should not be limited to ticket processing.
+관리형 서비스를 지원 요청 처리에만 한정하지 마세요.
 
-It should operate as an adoption enablement function.
+도입을 돕는 역량 강화 기능으로 운영해야 합니다.
 
-<div aria-label="Copilot managed service framework" className="kc-journey-map">
+<div aria-label="Copilot 관리형 서비스 프레임워크" className="kc-journey-map">
   <div className="kc-journey-map__header">
-    <span>Managed Service Framework</span>
-    <strong>Support, coaching and feedback in one loop</strong>
+    <span>관리형 서비스 프레임워크</span>
+    <strong>지원, 코칭, 피드백을 하나의 순환으로</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>User inquiry</strong>
-      <span>Questions, prompt issues, scenario blockers, access issues and product feedback.</span>
+      <strong>사용자 문의</strong>
+      <span>질문, 프롬프트 문제, 시나리오 진행 장애, 접근 문제, 제품 피드백</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>L1 support</strong>
-      <span>Basic usage guidance, FAQ, known issues and prompt coaching triage.</span>
+      <strong>L1 지원</strong>
+      <span>기본 사용 안내, FAQ, 알려진 문제, 프롬프트 코칭 분류</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>L2 specialist</strong>
-      <span>Advanced scenarios, adoption coaching, analytics review and pattern creation.</span>
+      <strong>L2 전문가</strong>
+      <span>고급 시나리오, 도입 코칭, 분석 검토, 패턴 작성</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>L3 escalation</strong>
-      <span>Tenant, product, security or Microsoft escalation path.</span>
+      <strong>L3 에스컬레이션</strong>
+      <span>테넌트, 제품, 보안, Microsoft 에스컬레이션 경로</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Training update</strong>
-      <span>Feed common issues into content, workshops, FAQ and champion briefings.</span>
+      <strong>교육 갱신</strong>
+      <span>자주 발생하는 문제를 콘텐츠, 워크숍, FAQ, 챔피언 브리핑에 반영합니다.</span>
     </div>
   </div>
 </div>
 
-### Support Levels
+### 지원 수준 {/* #support-levels */}
 
-| Level | Scope |
+| 수준 | 범위 |
 |---|---|
-| L1 | General user support, basic usage guidance, prompt coaching |
-| L2 | Advanced scenario support, adoption coaching, usage analysis |
-| L3 | Product issue, tenant issue, Microsoft escalation |
+| L1 | 일반 사용자 지원, 기본 사용 안내, 프롬프트 코칭 |
+| L2 | 고급 시나리오 지원, 도입 코칭, 사용량 분석 |
+| L3 | 제품 문제, 테넌트 문제, Microsoft 에스컬레이션 |
 
 ---
 
@@ -630,19 +630,19 @@ It should operate as an adoption enablement function.
 <ReadingSection>
 <ReadingSummary>
 
-## Engagement and Support Channels
+## 참여와 지원 채널 {/* #engagement-and-support-channels */}
 
 </ReadingSummary>
 
-Recommended user support channels include:
+권장 사용자 지원 채널은 다음과 같습니다.
 
-- Microsoft Teams support channel
-- Dedicated helpdesk mailbox
-- Service request portal
-- Champion community
-- Office hours
-- FAQ repository
-- Prompt library
+- Microsoft Teams 지원 채널
+- 전용 헬프데스크 사서함
+- 서비스 요청 포털
+- 챔피언 커뮤니티
+- 오피스 아워
+- FAQ 저장소
+- 프롬프트 라이브러리
 
 ---
 
@@ -651,11 +651,11 @@ Recommended user support channels include:
 <ReadingSection>
 <ReadingSummary>
 
-## VOC and Feedback Management
+## VOC와 피드백 관리 {/* #voc-and-feedback-management */}
 
 </ReadingSummary>
 
-VOC should be treated as an adoption improvement engine.
+VOC는 도입을 개선하는 핵심 동력으로 다뤄야 합니다.
 
 ### Feedback Sources
 

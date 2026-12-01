@@ -1,123 +1,123 @@
 ---
 id: m365-assessment-workbook
 title: "Microsoft 365 진단표"
-description: "Microsoft 365 Assessment Workbook - This workbook provides a structured framework for assessing Microsoft 365 environments across identity,..."
+description: "ID, 협업, 보안, 규정 준수, 거버넌스, Copilot 준비 상태를 점검하는 Microsoft 365 진단표입니다. 영역별 검토 항목, 준비 상태 점수, 위험과 로드맵 양식을 담았습니다."
 sidebar_label: "M365 진단표"
 toc_max_heading_level: 2
 ---
 
 # Microsoft 365 진단표
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-This workbook provides a structured framework for assessing Microsoft 365 environments across identity, collaboration, security, compliance, governance and Copilot readiness.
+이 진단표는 ID, 협업, 보안, 규정 준수, 거버넌스, Copilot 준비 상태 전반에서 Microsoft 365 환경을 진단하기 위한 구조화된 틀입니다.
 
-The objective is to identify risks, optimization opportunities and strategic recommendations that support business transformation and cloud modernization.
+목표는 업무 혁신과 클라우드 현대화를 지원할 위험, 최적화 기회, 전략적 권고 사항을 찾는 것입니다.
 
-> **Executive lens:** Use this workbook to move from raw tenant observations to a decision-ready assessment. Scope, evidence, maturity score, risk, recommendation and roadmap should stay connected.
+> **경영진 관점:** 이 진단표로 테넌트에서 관찰한 원자료를 의사결정에 쓸 수 있는 진단 결과로 정리합니다. 범위, 근거, 성숙도 점수, 위험, 권고, 로드맵이 서로 연결되어 있어야 합니다.
 
-<section className="kc-topic-hero" aria-label="M365 Assessment Workbook hero">
+<section className="kc-topic-hero" aria-label="M365 진단표 소개">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Assessment Workbook</span>
-    <h2>Turn tenant observations into a decision-ready roadmap</h2>
-    <div className="kc-topic-hero__lede">The workbook connects scope, tenant evidence, maturity scoring, risks, recommendations and executive roadmap into one reusable assessment structure.</div>
-    <div className="kc-hero-signal-row" aria-label="Assessment workbook signals">
-      <span>Scope</span>
-      <span>Evidence</span>
-      <span>Risk</span>
-      <span>Roadmap</span>
+    <span className="kc-topic-hero__eyebrow">진단 워크북</span>
+    <h2>테넌트 관찰 결과를 의사결정용 로드맵으로 정리합니다</h2>
+    <div className="kc-topic-hero__lede">범위, 테넌트 근거, 성숙도 점수, 위험, 권고, 경영진 로드맵을 재사용 가능한 하나의 진단 구조로 연결합니다.</div>
+    <div className="kc-hero-signal-row" aria-label="진단표 주요 단계">
+      <span>범위</span>
+      <span>근거</span>
+      <span>위험</span>
+      <span>로드맵</span>
     </div>
   </div>
-  <div className="kc-factory-panel" aria-label="Assessment workbook operating model">
+  <div className="kc-factory-panel" aria-label="진단표 운영 모델">
     <div className="kc-factory-panel__header">
-      <span>Assessment Operating Model</span>
-      <strong>Evidence to executive recommendations</strong>
+      <span>진단 운영 모델</span>
+      <strong>근거에서 경영진 권고까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#assessment-scope" className="kc-factory-card">
         <small>01</small>
-        <strong>Scope</strong>
-        <span>Confirm identity, collaboration, security, compliance, governance and Copilot readiness.</span>
+        <strong>범위</strong>
+        <span>ID, 협업, 보안, 규정 준수, 거버넌스, Copilot 준비 상태를 확인합니다.</span>
       </a>
       <a href="#copilot-readiness-assessment" className="kc-factory-card">
         <small>02</small>
-        <strong>Score</strong>
-        <span>Score readiness and maturity across identity, security, data and adoption domains.</span>
+        <strong>점수</strong>
+        <span>ID, 보안, 데이터, 활용 영역별로 준비 상태와 성숙도에 점수를 매깁니다.</span>
       </a>
       <a href="#risk-register" className="kc-factory-card">
         <small>03</small>
-        <strong>Risk</strong>
-        <span>Track business impact, mitigation, owner, priority and executive decisions.</span>
+        <strong>위험</strong>
+        <span>업무 영향, 완화 조치, 담당자, 우선순위, 경영진 결정 사항을 추적합니다.</span>
       </a>
       <a href="#roadmap" className="kc-factory-card">
         <small>04</small>
-        <strong>Roadmap</strong>
-        <span>Translate findings into remediation, governance, modernization and Copilot readiness waves.</span>
+        <strong>로드맵</strong>
+        <span>진단 결과를 개선, 거버넌스, 현대화, Copilot 준비 단계로 나눕니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Assessment rule</strong>
-      <span>Do not report observations without evidence, risk meaning, recommendation and owner-ready next action.</span>
+      <strong>진단 원칙</strong>
+      <span>근거, 위험의 의미, 권고, 담당자가 바로 실행할 다음 조치 없이 관찰 결과만 보고하지 않습니다.</span>
     </div>
   </div>
 </section>
 
-<div className="kc-journey-map" aria-label="Assessment workbook flow">
+<div className="kc-journey-map" aria-label="진단표 작성 흐름">
   <div className="kc-journey-map__header">
-    <span>Assessment Flow</span>
-    <strong>Scope to executive workbook and next actions</strong>
+    <span>진단 흐름</span>
+    <strong>범위 설정에서 경영진 진단표와 다음 조치까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Scope</strong>
-      <span>Identity, devices, collaboration, security, compliance and Copilot readiness.</span>
+      <strong>범위</strong>
+      <span>ID, 기기, 협업, 보안, 규정 준수, Copilot 준비 상태.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Collect</strong>
-      <span>Tenant settings, licenses, policies, evidence screenshots and stakeholder input.</span>
+      <strong>수집</strong>
+      <span>테넌트 설정, 라이선스, 정책, 근거 화면 캡처, 이해관계자 의견.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Score</strong>
-      <span>Maturity, readiness, risk, dependency and operational gap scoring.</span>
+      <strong>점수화</strong>
+      <span>성숙도, 준비 상태, 위험, 의존성, 운영 격차 점수.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Recommend</strong>
-      <span>Quick wins, strategic improvements, priorities and licensing recommendations.</span>
+      <strong>권고</strong>
+      <span>빠른 개선 과제, 전략적 개선, 우선순위, 라이선스 권고.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Handover</strong>
-      <span>Executive workbook with findings, decisions, roadmap and next actions.</span>
+      <strong>인계</strong>
+      <span>진단 결과, 의사결정, 로드맵, 다음 조치를 담은 경영진 진단표.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## Customer Information
+## 고객 정보 {/* #customer-information */}
 
-| Item | Value |
+| 항목 | 값 |
 |---|---|
-| Customer Name | |
-| Assessment Date | |
-| Assessment Team | |
-| Executive Sponsor | |
-| Project Manager | |
-| Number of Users | |
-| Number of Devices | |
-| Current Licenses | |
+| 고객명 | |
+| 진단 일자 | |
+| 진단 팀 | |
+| 경영진 스폰서 | |
+| 프로젝트 관리자 | |
+| 사용자 수 | |
+| 기기 수 | |
+| 현재 라이선스 | |
 
 ---
 
-## Assessment Scope
+## 진단 범위 {/* #assessment-scope */}
 
-### Included Areas
+### 포함 영역 {/* #included-areas */}
 
-- Identity and Access
+- ID 및 접근
 - Exchange Online
 - Microsoft Teams
 - SharePoint Online
@@ -125,317 +125,317 @@ The objective is to identify risks, optimization opportunities and strategic rec
 - Microsoft Defender
 - Microsoft Purview
 - Intune
-- Governance
-- Copilot Readiness
+- 거버넌스
+- Copilot 준비 상태
 
 ---
 
-## Identity Assessment
+## ID 진단 {/* #identity-assessment */}
 
-### Environment Summary
+### 환경 요약 {/* #environment-summary */}
 
-| Area | Status | Notes |
+| 영역 | 상태 | 메모 |
 |---|---|---|
 | Entra ID | | |
 | MFA | | |
 | Conditional Access | | |
 | Identity Protection | | |
 | PIM | | |
-| Guest Access | | |
+| 게스트 접근 | | |
 
 ---
 
-### Findings
+### 진단 결과 {/* #findings */}
 
-### Strengths
-
-- 
-
-### Risks
+### 강점 {/* #strengths */}
 
 - 
 
-### Recommendations
+### 위험 {/* #risks */}
+
+- 
+
+### 권고 사항 {/* #recommendations */}
 
 - 
 
 ---
 
-## Exchange Online Assessment
+## Exchange Online 진단 {/* #exchange-online-assessment */}
 
-### Review Areas
+### 검토 영역 {/* #review-areas */}
 
-| Area | Status | Notes |
+| 영역 | 상태 | 메모 |
 |---|---|---|
-| Mail Flow | | |
-| Anti-Spam | | |
-| Anti-Phishing | | |
-| External Forwarding | | |
-| Shared Mailboxes | | |
-| Transport Rules | | |
+| 메일 흐름 | | |
+| 스팸 방지 | | |
+| 피싱 방지 | | |
+| 외부 전달 | | |
+| 공유 사서함 | | |
+| 전송 규칙 | | |
 
 ---
 
-### Findings
+### 진단 결과 {/* #findings-1 */}
 
-### Strengths
-
-- 
-
-### Risks
+### 강점 {/* #strengths-1 */}
 
 - 
 
-### Recommendations
+### 위험 {/* #risks-1 */}
+
+- 
+
+### 권고 사항 {/* #recommendations-1 */}
 
 - 
 
 ---
 
-## Microsoft Teams Assessment
+## Microsoft Teams 진단 {/* #microsoft-teams-assessment */}
 
-### Review Areas
+### 검토 영역 {/* #review-areas-1 */}
 
-| Area | Status | Notes |
+| 영역 | 상태 | 메모 |
 |---|---|---|
-| Teams Governance | | |
-| External Access | | |
-| Guest Access | | |
-| Lifecycle Management | | |
-| Meeting Policies | | |
-| Team Ownership | | |
+| Teams 거버넌스 | | |
+| 외부 접근 | | |
+| 게스트 접근 | | |
+| 수명 주기 관리 | | |
+| 회의 정책 | | |
+| 팀 소유자 | | |
 
 ---
 
-### Findings
+### 진단 결과 {/* #findings-2 */}
 
-### Strengths
-
-- 
-
-### Risks
+### 강점 {/* #strengths-2 */}
 
 - 
 
-### Recommendations
+### 위험 {/* #risks-2 */}
+
+- 
+
+### 권고 사항 {/* #recommendations-2 */}
 
 - 
 
 ---
 
-## SharePoint Online Assessment
+## SharePoint Online 진단 {/* #sharepoint-online-assessment */}
 
-### Review Areas
+### 검토 영역 {/* #review-areas-2 */}
 
-| Area | Status | Notes |
+| 영역 | 상태 | 메모 |
 |---|---|---|
-| Site Architecture | | |
-| Permission Model | | |
-| External Sharing | | |
-| Information Architecture | | |
-| Search Experience | | |
-| Site Ownership | | |
+| 사이트 구조 | | |
+| 권한 모델 | | |
+| 외부 공유 | | |
+| 정보 구조 | | |
+| 검색 환경 | | |
+| 사이트 소유자 | | |
 
 ---
 
-### Findings
+### 진단 결과 {/* #findings-3 */}
 
-### Strengths
-
-- 
-
-### Risks
+### 강점 {/* #strengths-3 */}
 
 - 
 
-### Recommendations
+### 위험 {/* #risks-3 */}
+
+- 
+
+### 권고 사항 {/* #recommendations-3 */}
 
 - 
 
 ---
 
-## OneDrive Assessment
+## OneDrive 진단 {/* #onedrive-assessment */}
 
-### Review Areas
+### 검토 영역 {/* #review-areas-3 */}
 
-| Area | Status | Notes |
+| 영역 | 상태 | 메모 |
 |---|---|---|
-| Storage Utilization | | |
-| Sharing Configuration | | |
-| Ownership Model | | |
-| External Sharing | | |
-| Retention | | |
+| 저장 공간 사용률 | | |
+| 공유 설정 | | |
+| 소유 모델 | | |
+| 외부 공유 | | |
+| 보존 | | |
 
 ---
 
-### Findings
+### 진단 결과 {/* #findings-4 */}
 
-### Strengths
-
-- 
-
-### Risks
+### 강점 {/* #strengths-4 */}
 
 - 
 
-### Recommendations
+### 위험 {/* #risks-4 */}
+
+- 
+
+### 권고 사항 {/* #recommendations-4 */}
 
 - 
 
 ---
 
-## Security Assessment
+## 보안 진단 {/* #security-assessment */}
 
-### Microsoft Defender
+### Microsoft Defender {/* #microsoft-defender */}
 
-| Area | Status | Notes |
+| 영역 | 상태 | 메모 |
 |---|---|---|
 | Defender for Endpoint | | |
 | Defender for Office 365 | | |
 | Defender XDR | | |
 | Secure Score | | |
-| Incident Management | | |
+| 인시던트 관리 | | |
 
 ---
 
-### Findings
+### 진단 결과 {/* #findings-5 */}
 
-### Strengths
-
-- 
-
-### Risks
+### 강점 {/* #strengths-5 */}
 
 - 
 
-### Recommendations
+### 위험 {/* #risks-5 */}
+
+- 
+
+### 권고 사항 {/* #recommendations-5 */}
 
 - 
 
 ---
 
-## Compliance Assessment
+## 규정 준수 진단 {/* #compliance-assessment */}
 
-### Microsoft Purview
+### Microsoft Purview {/* #microsoft-purview */}
 
-| Area | Status | Notes |
+| 영역 | 상태 | 메모 |
 |---|---|---|
-| Sensitivity Labels | | |
+| 민감도 레이블 | | |
 | DLP | | |
-| Retention Policies | | |
-| Audit | | |
+| 보존 정책 | | |
+| 감사 | | |
 | eDiscovery | | |
 
 ---
 
-### Findings
+### 진단 결과 {/* #findings-6 */}
 
-### Strengths
-
-- 
-
-### Risks
+### 강점 {/* #strengths-6 */}
 
 - 
 
-### Recommendations
+### 위험 {/* #risks-6 */}
+
+- 
+
+### 권고 사항 {/* #recommendations-6 */}
 
 - 
 
 ---
 
-## Intune Assessment
+## Intune 진단 {/* #intune-assessment */}
 
-### Review Areas
+### 검토 영역 {/* #review-areas-4 */}
 
-| Area | Status | Notes |
+| 영역 | 상태 | 메모 |
 |---|---|---|
-| Enrollment | | |
-| Compliance Policies | | |
-| Configuration Profiles | | |
-| Application Deployment | | |
+| 등록 | | |
+| 준수 정책 | | |
+| 구성 프로필 | | |
+| 앱 배포 | | |
 | Windows Update for Business | | |
 
 ---
 
-### Findings
+### 진단 결과 {/* #findings-7 */}
 
-### Strengths
-
-- 
-
-### Risks
+### 강점 {/* #strengths-7 */}
 
 - 
 
-### Recommendations
+### 위험 {/* #risks-7 */}
+
+- 
+
+### 권고 사항 {/* #recommendations-7 */}
 
 - 
 
 ---
 
-## Governance Assessment
+## 거버넌스 진단 {/* #governance-assessment */}
 
-### Review Areas
+### 검토 영역 {/* #review-areas-5 */}
 
-| Area | Status | Notes |
+| 영역 | 상태 | 메모 |
 |---|---|---|
-| Ownership Model | | |
-| Teams Governance | | |
-| SharePoint Governance | | |
-| Security Governance | | |
-| Change Management | | |
+| 소유 모델 | | |
+| Teams 거버넌스 | | |
+| SharePoint 거버넌스 | | |
+| 보안 거버넌스 | | |
+| 변화 관리 | | |
 
 ---
 
-### Findings
+### 진단 결과 {/* #findings-8 */}
 
-### Strengths
-
-- 
-
-### Risks
+### 강점 {/* #strengths-8 */}
 
 - 
 
-### Recommendations
+### 위험 {/* #risks-8 */}
+
+- 
+
+### 권고 사항 {/* #recommendations-8 */}
 
 - 
 
 ---
 
-## Copilot Readiness Assessment
+## Copilot 준비 상태 진단 {/* #copilot-readiness-assessment */}
 
-### Readiness Scorecard
+### 준비 상태 평가표 {/* #readiness-scorecard */}
 
-| Area | Score (1-5) | Notes |
+| 영역 | 점수(1-5) | 메모 |
 |---|---:|---|
-| Identity | | |
-| Security | | |
-| Governance | | |
+| ID | | |
+| 보안 | | |
+| 거버넌스 | | |
 | SharePoint | | |
 | Teams | | |
-| Compliance | | |
-| User Readiness | | |
+| 규정 준수 | | |
+| 사용자 준비 상태 | | |
 
 ---
 
-### Overall Readiness
+### 종합 준비 수준 {/* #overall-readiness */}
 
-For this author-proposed scorecard, score each assessed domain from 1 to 5, then calculate `(average domain score - 1) / 4 × 100`. Round to the nearest whole number before applying the bands below. Mark missing evidence as not assessed and report coverage separately; do not treat a partial score as permission to deploy. The bands are planning examples, rather than a Microsoft readiness certification.
+이 평가표는 작성자가 제안하는 방식입니다. 진단한 영역마다 1~5점을 매긴 뒤 `(average domain score - 1) / 4 × 100`을 계산합니다. 아래 구간을 적용하기 전에 가장 가까운 정수로 반올림합니다. 근거가 없는 영역은 미진단으로 표시하고 진단 범위를 따로 보고하세요. 일부 영역만 진단한 점수를 배포 허가로 보지 않습니다. 아래 구간은 계획 수립용 예시이며 Microsoft의 준비 상태 인증이 아닙니다.
 
-| Score | Readiness Level |
+| 점수 | 준비 수준 |
 |---|---|
-| 0-40 | Not Ready |
-| 41-60 | Partially Ready |
-| 61-80 | Ready with Improvements |
-| 81-100 | Enterprise Ready |
+| 0-40 | 준비 안 됨 |
+| 41-60 | 일부 준비됨 |
+| 61-80 | 개선 후 준비됨 |
+| 81-100 | 전사 적용 준비됨 |
 
 ---
 
-## Risk Register
+## 위험 관리 대장 {/* #risk-register */}
 
-| ID | Risk | Impact | Mitigation |
+| ID | 위험 | 영향 | 완화 조치 |
 |---|---|---|---|
 | R-001 | | | |
 | R-002 | | | |
@@ -443,67 +443,67 @@ For this author-proposed scorecard, score each assessed domain from 1 to 5, then
 
 ---
 
-## Executive Recommendations
+## 경영진 권고 사항 {/* #executive-recommendations */}
 
-### Priority 1 – Critical Actions
-
-- 
-
-### Priority 2 – Strategic Improvements
+### 우선순위 1 – 긴급 조치 {/* #priority-1--critical-actions */}
 
 - 
 
-### Priority 3 – Optimization Opportunities
+### 우선순위 2 – 전략적 개선 {/* #priority-2--strategic-improvements */}
+
+- 
+
+### 우선순위 3 – 최적화 기회 {/* #priority-3--optimization-opportunities */}
 
 - 
 
 ---
 
-## Roadmap
+## 로드맵 {/* #roadmap */}
 
-### Phase 1
+### 1단계 {/* #phase-1 */}
 
-Critical Risk Remediation
+심각한 위험 개선
 
-### Phase 2
+### 2단계 {/* #phase-2 */}
 
-Governance Foundation
+거버넌스 기반 마련
 
-### Phase 3
+### 3단계 {/* #phase-3 */}
 
-Security Modernization
+보안 현대화
 
-### Phase 4
+### 4단계 {/* #phase-4 */}
 
-Operational Optimization
+운영 최적화
 
-### Phase 5
+### 5단계 {/* #phase-5 */}
 
-Copilot Readiness
-
----
-
-## Deliverables
-
-Assessment output should include:
-
-- Executive Summary
-- Current State Assessment
-- Gap Analysis
-- Risk Register
-- Target-State Recommendations
-- Strategic Roadmap
-- Licensing Recommendations
-- Copilot Readiness Report
+Copilot 준비
 
 ---
 
-## References
+## 산출물 {/* #deliverables */}
+
+진단 결과물에는 다음이 포함되어야 합니다.
+
+- 핵심 요약
+- 현재 상태 진단
+- 격차 분석
+- 위험 관리 대장
+- 목표 상태 권고
+- 전략 로드맵
+- 라이선스 권고
+- Copilot 준비 상태 보고서
+
+---
+
+## 참고 자료 {/* #references */}
 
 - Microsoft Cloud Adoption Framework
 - Microsoft Well-Architected Framework
 - Microsoft Security Adoption Framework
-- Microsoft 365 Documentation
+- Microsoft 365 문서
 - Microsoft Learn
 
 ## 검색 키워드
@@ -515,6 +515,8 @@ Assessment output should include:
 - assessment workbook
 - Microsoft 365 산출물
 - 컨설팅 템플릿
+- Microsoft 365 진단표
+- Copilot 준비 상태 진단
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

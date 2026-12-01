@@ -9,7 +9,7 @@ sidebar_label: "macOS 온보딩"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">MDE MACOS ONBOARDING</span>
+    <span className="kc-eyebrow">MDE macOS 온보딩</span>
     <h2>Mac 엔드포인트를 같은 Defender 운영 모델에 포함합니다</h2>
     <p>macOS 온보딩에서는 Intune 관리, Defender 센서 상태, 시스템 확장 권한, 인벤토리 가시성, XDR 인시던트 맥락을 함께 맞춥니다.</p>
   </div>

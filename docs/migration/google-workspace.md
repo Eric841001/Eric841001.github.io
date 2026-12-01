@@ -8,7 +8,7 @@ sidebar_label: "Google Workspace"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">GOOGLE WORKSPACE MIGRATION</span>
+    <span className="kc-eyebrow">Google Workspace 마이그레이션</span>
     <h2>ID, 데이터, 사용자 업무 방식을 하나의 프로그램으로 이전합니다</h2>
     <p>메일만 옮기는 작업으로 보지 말고 Gmail, Calendar, Drive, 도메인, 협업, 보안, 사용자 적응을 함께 조율합니다.</p>
   </div>

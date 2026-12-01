@@ -2,65 +2,65 @@
 id: security-reference-architecture
 title: "보안 참조 아키텍처"
 sidebar_label: "보안 아키텍처"
-description: Microsoft Security reference architecture for Zero Trust, Entra ID, Conditional Access, Defender, Purview, DLP and security operations.
+description: "Zero Trust 모델로 Entra ID, Conditional Access, Defender, Purview, DLP, 보안 운영을 하나의 운영 모델로 묶는 Microsoft 보안 참조 아키텍처입니다."
 toc_max_heading_level: 2
 ---
 
 # 보안 참조 아키텍처
 
-<section aria-label="Security reference architecture hero" className="kc-topic-hero">
+<section aria-label="보안 참조 아키텍처 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Microsoft Security Reference Architecture</span>
-    <h2>Make security controls measurable, operable and evidence-backed</h2>
-    <p>Zero Trust, identity, endpoint, email, data, cloud and monitoring controls should map to owners, evidence, response process and improvement cadence.</p>
-    <div aria-label="Security reference signals" className="kc-hero-signal-row">
-      <span>Prevent</span>
-      <span>Detect</span>
-      <span>Respond</span>
-      <span>Improve</span>
+    <span className="kc-topic-hero__eyebrow">Microsoft 보안 참조 아키텍처</span>
+    <h2>보안 통제를 측정하고 운영할 수 있게, 증적으로 뒷받침되게 만들기</h2>
+    <p>Zero Trust, ID, 엔드포인트, 메일, 데이터, 클라우드, 모니터링 통제마다 소유자, 증적, 대응 절차, 개선 주기를 연결해야 합니다.</p>
+    <div aria-label="보안 참조 단계" className="kc-hero-signal-row">
+      <span>예방</span>
+      <span>탐지</span>
+      <span>대응</span>
+      <span>개선</span>
     </div>
   </div>
-  <div aria-label="Security reference operating model" className="kc-factory-panel">
+  <div aria-label="보안 참조 운영 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Security Control Plane</span>
-      <strong>Identity, data, endpoint and operations in one model</strong>
+      <span>보안 통제 영역</span>
+      <strong>ID, 데이터, 엔드포인트, 운영을 하나의 모델로</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#security-architecture-overview" className="kc-factory-card">
         <small>01</small>
-        <strong>Verify</strong>
-        <span>Entra ID, MFA, Conditional Access, PIM and device trust.</span>
+        <strong>확인</strong>
+        <span>Entra ID, MFA, Conditional Access, PIM, 디바이스 신뢰.</span>
       </a>
       <a href="#security-domains" className="kc-factory-card">
         <small>02</small>
-        <strong>Protect</strong>
-        <span>Defender, Purview, DLP, labels, email and collaboration controls.</span>
+        <strong>보호</strong>
+        <span>Defender, Purview, DLP, 레이블, 메일·협업 통제.</span>
       </a>
       <a href="#decision-checklist" className="kc-factory-card">
         <small>03</small>
-        <strong>Decide</strong>
-        <span>Security baseline, SOC process, exception and deployment sequence.</span>
+        <strong>결정</strong>
+        <span>보안 기준선, SOC 절차, 예외, 배포 순서.</span>
       </a>
       <a href="#lessons-learned" className="kc-factory-card">
         <small>04</small>
-        <strong>Operate</strong>
-        <span>Alert triage, evidence, tuning, review and continuous improvement.</span>
+        <strong>운영</strong>
+        <span>경고 분류, 증적, 조정, 검토, 지속적 개선.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Security rule</strong>
-      <span>Do not deploy controls without owners, pilot validation, exception expiry and response process.</span>
+      <strong>보안 원칙</strong>
+      <span>소유자, 파일럿 검증, 예외 만료일, 대응 절차 없이 통제를 배포하지 마세요.</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Enterprise security architecture should be designed using a Zero Trust model.
+엔터프라이즈 보안 아키텍처는 Zero Trust 모델로 설계해야 합니다.
 
-The objective is to continuously verify users, devices, applications and data access while reducing cyber risk and enabling secure productivity.
+목표는 사용자, 디바이스, 애플리케이션, 데이터 접근을 계속 확인하면서 사이버 위험을 줄이고 안전하게 일할 수 있게 하는 것입니다.
 
-Microsoft security architecture integrates identity, endpoint, email, collaboration, cloud applications, data protection and security operations into a unified operating model.
+Microsoft 보안 아키텍처는 ID, 엔드포인트, 메일, 협업, 클라우드 앱, 데이터 보호, 보안 운영을 하나의 운영 모델로 통합합니다.
 
 ## 한국어 요약
 
@@ -68,21 +68,21 @@ Microsoft 제품으로 Zero Trust 보안을 구성할 때 참고할 수 있는 �
 
 Entra ID와 Conditional Access로 접근을 제어하고, Intune과 Defender로 기기 상태를 확인하며, Purview로 데이터를 보호합니다. 제품별 담당자와 사고 대응 절차도 함께 정합니다.
 
-## Business Scenario
+## 비즈니스 시나리오 {/* #business-scenario */}
 
-Typical security initiatives include:
+대표적인 보안 과제는 다음과 같습니다.
 
-- Zero Trust transformation
-- Conditional Access implementation
-- Microsoft Defender XDR deployment
-- Endpoint security modernization
-- Email threat protection
-- Microsoft Purview implementation
-- DLP and information protection
-- Security operations improvement
-- Copilot security readiness
+- Zero Trust 전환
+- Conditional Access 구현
+- Microsoft Defender XDR 배포
+- 엔드포인트 보안 현대화
+- 메일 위협 방어
+- Microsoft Purview 구현
+- DLP와 정보 보호
+- 보안 운영 개선
+- Copilot 보안 준비
 
-## Security Architecture Overview
+## 보안 아키텍처 개요 {/* #security-architecture-overview */}
 
 <ArchitectureFigure
   id="security-architecture-overview"
@@ -97,54 +97,54 @@ Typical security initiatives include:
   ]}
 />
 
-## Security Domains
+## 보안 영역 {/* #security-domains */}
 
-| Domain | Microsoft Capability | Design Focus |
+| 영역 | Microsoft 기능 | 설계 초점 |
 |---|---|---|
-| Identity Security | Entra ID, MFA, Conditional Access, PIM | Verify user, role, risk and session |
-| Endpoint Security | Intune, Defender for Endpoint | Validate device trust and posture |
-| Email Security | Defender for Office 365, EOP | Reduce phishing and malicious content |
-| Collaboration Security | Teams, SharePoint, OneDrive controls | Control external sharing and access |
-| Data Security | Purview, DLP, Sensitivity Labels | Protect sensitive information |
-| Cloud App Security | Defender for Cloud Apps | Control SaaS and session risk |
-| Security Operations | Defender XDR, Sentinel | Detect, investigate and respond |
+| ID 보안 | Entra ID, MFA, Conditional Access, PIM | 사용자, 역할, 위험, 세션 확인 |
+| 엔드포인트 보안 | Intune, Defender for Endpoint | 디바이스 신뢰와 보안 상태 검증 |
+| 메일 보안 | Defender for Office 365, EOP | 피싱과 악성 콘텐츠 감소 |
+| 협업 보안 | Teams, SharePoint, OneDrive 통제 | 외부 공유와 접근 통제 |
+| 데이터 보안 | Purview, DLP, 민감도 레이블 | 민감한 정보 보호 |
+| 클라우드 앱 보안 | Defender for Cloud Apps | SaaS와 세션 위험 통제 |
+| 보안 운영 | Defender XDR, Sentinel | 탐지, 조사, 대응 |
 
-## Decision Checklist
+## 의사 결정 점검표 {/* #decision-checklist */}
 
-| Decision | Recommended Question |
+| 결정 사항 | 확인할 질문 |
 |---|---|
-| Identity baseline | Are MFA, Conditional Access and break-glass accounts defined? |
-| Device trust | Which workloads require compliant or managed devices? |
-| Email protection | Which users require Defender for Office 365 P2 controls? |
-| Data protection | Which information types require labels, DLP or encryption? |
-| SOC process | Who triages Defender XDR alerts and how are incidents escalated? |
-| Exception handling | Who approves security exceptions and when are they reviewed? |
+| ID 기준선 | MFA, Conditional Access, 긴급 접근(break-glass) 계정이 정의되어 있는가? |
+| 디바이스 신뢰 | 어떤 워크로드에 준수 디바이스나 관리 디바이스가 필요한가? |
+| 메일 보호 | 어떤 사용자에게 Defender for Office 365 P2 통제가 필요한가? |
+| 데이터 보호 | 어떤 정보 유형에 레이블, DLP 또는 암호화가 필요한가? |
+| SOC 절차 | Defender XDR 경고는 누가 분류하고, 인시던트는 어떻게 에스컬레이션하는가? |
+| 예외 처리 | 보안 예외는 누가 승인하고, 언제 검토하는가? |
 
-## Anti-Patterns
+## 피해야 할 패턴 {/* #anti-patterns */}
 
-- Enforcing every security control at once without pilot validation
-- Allowing broad Conditional Access exclusions without owner and expiry date
-- Treating DLP as a technical setting instead of a business policy
-- Deploying Defender without alert triage ownership
-- Running security assessment without documenting risk acceptance
+- 파일럿 검증 없이 모든 보안 통제를 한 번에 강제 적용
+- 소유자와 만료일 없이 Conditional Access 제외 대상을 넓게 허용
+- DLP를 비즈니스 정책이 아닌 기술 설정으로만 취급
+- 경고 분류 담당자 없이 Defender 배포
+- 위험 수용 결정을 문서화하지 않고 보안 평가 진행
 
-## Delivery Artifacts
+## 수행 산출물 {/* #delivery-artifacts */}
 
-- Security reference architecture
-- Conditional Access policy matrix
-- Defender onboarding plan
-- Purview and DLP readiness matrix
-- Security exception register
-- Incident response operating model
-- Executive security review pack
+- 보안 참조 아키텍처
+- Conditional Access 정책 매트릭스
+- Defender 온보딩 계획
+- Purview·DLP 준비도 매트릭스
+- 보안 예외 대장
+- 인시던트 대응 운영 모델
+- 경영진 보안 검토 자료
 
-## Licensing Considerations
+## 라이선스 고려 사항 {/* #licensing-considerations */}
 
-| Capability | Typical License Dependency |
+| 기능 | 일반적으로 필요한 라이선스 |
 |---|---|
 | Conditional Access | Microsoft Entra ID P1 |
 | Identity Protection | Microsoft Entra ID P2 |
-| Privileged Identity Management | Microsoft Entra ID P2 or Microsoft Entra ID Governance |
+| Privileged Identity Management | Microsoft Entra ID P2 또는 Microsoft Entra ID Governance |
 | Defender for Endpoint P2 | Microsoft 365 E5·E7 또는 해당 기능을 포함하는 적격 보안 구독 |
 | Defender for Office 365 P2 | Microsoft 365 E5·E7 또는 해당 기능을 포함하는 적격 보안 구독 |
 | Defender XDR | Microsoft 365 E5·E7에 포함된 고급 보안 기능 |
@@ -152,14 +152,14 @@ Typical security initiatives include:
 
 E7에는 E5의 보호 기능과 Copilot·Entra Suite·Agent 365가 포함됩니다. 보안 기능만 필요한 사용자와 AI·에이전트 관리까지 필요한 사용자를 구분하세요. [공식 플랜 비교](https://learn.microsoft.com/en-us/microsoft-365/copilot/compare-copilot-e3-e5-e7)와 [Entra 라이선스](https://learn.microsoft.com/en-us/entra/fundamentals/licensing)에서 포함 범위를 확인합니다. 이 표는 가능한 구독 예시이며 모든 대체 구독을 나열하지는 않습니다.
 
-## Lessons Learned
+## 교훈 {/* #lessons-learned */}
 
-- Identity security is the foundation of Zero Trust.
-- Conditional Access policies must be deployed in phases.
-- Test whether the chosen compliance and Conditional Access policies block the intended device scenarios.
-- DLP requires business alignment and tuning.
-- Security operations need both technology and process.
-- Assess E5 value using the Defender and Purview capabilities actually deployed, operating effort and measured outcomes.
+- ID 보안은 Zero Trust의 기반입니다.
+- Conditional Access 정책은 단계적으로 배포해야 합니다.
+- 선택한 준수 정책과 Conditional Access 정책이 의도한 디바이스 시나리오를 실제로 차단하는지 테스트하세요.
+- DLP는 현업과의 합의와 조정이 필요합니다.
+- 보안 운영에는 기술과 절차가 모두 필요합니다.
+- E5의 가치는 실제로 배포한 Defender·Purview 기능, 운영 공수, 측정한 결과로 평가하세요.
 
 ## 검색 키워드
 
@@ -170,15 +170,20 @@ E7에는 E5의 보호 기능과 Copilot·Entra Suite·Agent 365가 포함됩니�
 - Microsoft Purview DLP
 - Microsoft 365 보안 아키텍처
 - Copilot data protection
+- Microsoft 보안 아키텍처
+- Zero Trust 아키텍처
+- Defender XDR 아키텍처
+- Copilot 데이터 보호
 
-## References
+## 참고 자료 {/* #references */}
 
-- [Microsoft Zero Trust guidance](https://learn.microsoft.com/en-us/security/zero-trust/)
-- [Microsoft Defender XDR overview](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender)
-- [Security Overview](../security/overview)
+- [Microsoft Zero Trust 지침](https://learn.microsoft.com/en-us/security/zero-trust/)
+- [Microsoft Defender XDR 개요](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender)
+- [보안 개요](../security/overview)
 - [Conditional Access](../security/conditional-access)
 - [Purview](../security/purview)
-- [Executive Architecture Blueprint](./executive-architecture-blueprint)
+- [경영진용 아키텍처 청사진](./executive-architecture-blueprint)
+
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
 <BriefingCTA />

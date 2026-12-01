@@ -2,16 +2,16 @@
 id: intune-ios-compliance
 title: "Intune iOS 규정 준수 정책"
 sidebar_label: "iOS 규정 준수"
-description: Intune iOS compliance policy guide for passcode, OS version, jailbreak detection, encryption, Conditional Access and mobile governance.
+description: Intune iOS/iPadOS 규정 준수 정책에서 암호, OS 버전, 탈옥 탐지, 암호화, 위협 신호 연동과 Conditional Access 적용을 설계하고 검증하는 방법을 안내합니다.
 ---
 
 # Intune iOS 규정 준수 정책
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Compliance policies evaluate device posture. Access enforcement requires a separately assigned Conditional Access policy that requires a compliant device; creating a compliance policy alone does not block access.
+규정 준수 정책은 기기 보안 상태를 평가합니다. 접근을 실제로 제한하려면 준수 기기를 요구하는 Conditional Access 정책을 별도로 할당해야 하며, 규정 준수 정책을 만드는 것만으로는 접근이 차단되지 않습니다.
 
-For enterprise environments, iOS compliance should be designed with Conditional Access, device ownership, user experience and exception handling. The objective is to protect Microsoft 365 access without creating unnecessary mobile support friction.
+기업 환경에서는 iOS 규정 준수를 Conditional Access, 기기 소유 형태, 사용자 경험과 예외 처리와 함께 설계해야 합니다. 불필요한 모바일 지원 부담을 만들지 않으면서 Microsoft 365 접근을 보호하는 것이 목표입니다.
 
 ## 한국어 요약
 
@@ -21,28 +21,28 @@ Intune iOS Compliance Policy는 iPhone과 iPad가 회사 리소스에 접근하�
 
 ---
 
-## Typical Requirements
+## 일반적인 요구 사항 {/* #typical-requirements */}
 
-- Passcode required
-- Minimum OS version
-- Jailbreak detection
-- Encryption resulting from the device passcode requirement
-- Optional threat evaluation after the selected MTD/Defender integration is configured
+- 암호 필수
+- 최소 OS 버전
+- 탈옥 탐지
+- 기기 암호 요구에 따른 암호화
+- 선택한 MTD/Defender 연동을 구성한 뒤 적용하는 위협 평가(선택)
 
 ---
 
-## Sample Compliance Controls
+## 준수 통제 예시 {/* #sample-compliance-controls */}
 
-The following is a pilot design example, not a universal Microsoft security baseline. Use the actual iOS/iPadOS compliance setting names from the [official settings reference](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-ios-ipados-settings).
+아래는 파일럿 설계 예시이며, 모든 조직에 적용되는 Microsoft 보안 기준선이 아닙니다. 실제 iOS/iPadOS 규정 준수 설정 이름은 [공식 설정 참조 문서](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-ios-ipados-settings)를 따르세요.
 
-| Setting or outcome | Pilot choice and prerequisite |
+| 설정 또는 결과 | 파일럿 선택과 사전 조건 |
 |---|---|
-| Require a password to unlock mobile devices | Require; choose password complexity and grace periods for the target population |
-| Passcode-driven encryption | iOS/iPadOS starts encryption when a passcode is set; there is no separate **Encryption = Required** switch in this compliance settings list |
-| Jailbroken devices | Block after testing detection and remediation on supported devices |
-| Minimum OS version | Set an explicit supported version approved by the organization; recheck Intune support and app requirements |
-| Require the device to be at or under the Device Threat Level | Only with a configured mobile threat defense service; choose Secured/Low/Medium/High after testing signal delivery and remediation |
-| Require the device to be at or under the machine risk score | Separate Microsoft Defender for Endpoint risk evaluation; requires the Defender–Intune integration and applicable entitlement |
+| Require a password to unlock mobile devices | 필수로 설정합니다. 대상 사용자군에 맞춰 암호 복잡도와 유예 기간을 정합니다 |
+| 암호 설정에 따른 암호화 | iOS/iPadOS는 암호가 설정되면 암호화를 시작합니다. 이 규정 준수 설정 목록에는 별도의 **Encryption = Required** 스위치가 없습니다 |
+| Jailbroken devices | 지원되는 기기에서 탐지와 복구 절차를 시험한 뒤 차단합니다 |
+| Minimum OS version | 조직이 승인한 지원 버전을 명시적으로 설정합니다. Intune 지원 범위와 앱 요구 사항을 다시 확인합니다 |
+| Require the device to be at or under the Device Threat Level | 모바일 위협 방어(MTD) 서비스를 구성한 경우에만 사용합니다. 신호 전달과 복구를 시험한 뒤 Secured/Low/Medium/High 중에서 선택합니다 |
+| Require the device to be at or under the machine risk score | Microsoft Defender for Endpoint의 별도 위험 평가입니다. Defender–Intune 연동과 해당 사용 권리가 필요합니다 |
 
 ### 어떤 OS 버전을 기준으로 점검할까
 
@@ -55,80 +55,80 @@ The following is a pilot design example, not a universal Microsoft security base
 
 Intune에 기기가 준수 상태로 표시돼도 앱 보호 정책이 파일 전송을 제한할 수 있습니다. 업무 계정으로 원본 앱에서 같은 파일을 열고, 정책으로 관리하는 앱과 개인 앱에 각각 공유해 보세요. 결과가 다르면 원본 앱에 적용된 **Send org data to other apps**와 대상 앱의 관리 상태를 확인하세요. 공유 메뉴에 앱 이름이 보이더라도 그 앱이 암호화된 파일을 읽을 수 있는지는 별도로 확인해야 합니다. [iOS 앱 간 데이터 전송 설정](https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-ios)
 
-### Threat integration prerequisites
+### 위협 신호 연동 사전 조건(Threat integration prerequisites) {/* #threat-integration-prerequisites */}
 
-**Device Threat Level** is supplied by the configured mobile threat defense (MTD) service. **Machine risk score** is supplied by Microsoft Defender for Endpoint. They are distinct settings; do not treat them as interchangeable signals or require both without an intentional design. Microsoft's [example iOS/iPadOS configurations](https://learn.microsoft.com/en-us/intune/device-security/security-configurations/ios-ipados-compliance) explicitly identify the MTD dependency.
+**Device Threat Level**은 구성한 모바일 위협 방어(MTD) 서비스가 제공합니다. **Machine risk score**는 Microsoft Defender for Endpoint가 제공합니다. 두 설정은 서로 다르므로 같은 신호로 취급하지 말고, 의도한 설계 없이 둘 다 요구하지 마세요. Microsoft의 [iOS/iPadOS 구성 예시](https://learn.microsoft.com/en-us/intune/device-security/security-configurations/ios-ipados-compliance)는 MTD 의존성을 명시합니다.
 
-Before requiring either signal, confirm the product subscription, Intune connector configuration, platform support, security app deployment/onboarding, policy assignment and end-to-end risk reporting. Validate a risk change, the resulting compliance state, Conditional Access decision and recovery on pilot devices. See [MTD integration](https://learn.microsoft.com/en-us/intune/intune-service/protect/mobile-threat-defense) and [Defender–Intune integration](https://learn.microsoft.com/en-us/intune/intune-service/protect/microsoft-defender-with-intune).
+어느 신호든 요구하기 전에 제품 구독, Intune 커넥터 구성, 플랫폼 지원, 보안 앱 배포·온보딩, 정책 할당과 위험 보고가 처음부터 끝까지 동작하는지 확인하세요. 파일럿 기기에서 위험 수준 변경, 그에 따른 준수 상태, Conditional Access 결정과 복구 과정을 검증합니다. [MTD 연동](https://learn.microsoft.com/en-us/intune/intune-service/protect/mobile-threat-defense)과 [Defender–Intune 연동](https://learn.microsoft.com/en-us/intune/intune-service/protect/microsoft-defender-with-intune)을 참고하세요.
 
-If no threat service is integrated, leave its dependent compliance setting **Not configured** while using the approved passcode/OS/jailbreak controls. This means that threat signal is not evaluated; it is not evidence of a low-risk device. Record the coverage gap and obtain the organization's security decision before broad enforcement.
+위협 서비스를 연동하지 않았다면 해당 서비스에 의존하는 준수 설정은 **Not configured**로 두고, 승인된 암호·OS·탈옥 통제를 사용하세요. 이 경우 위협 신호를 평가하지 않는다는 뜻이며, 기기의 위험이 낮다는 근거가 아닙니다. 전사 적용 전에 적용 범위의 공백을 기록하고 조직의 보안 결정을 받으세요.
 
 ---
 
-## Architecture
+## 아키텍처 {/* #architecture */}
 
 <div className="kc-factory-panel"><div className="kc-panel-header">
-  <span>iOS compliance control path</span>
-  <strong>Device trust before access</strong>
-</div><div aria-label="Intune iOS compliance control path" className="kc-journey-map"><div className="kc-journey-node is-source">
+  <span>iOS 규정 준수 통제 경로</span>
+  <strong>접근 전에 기기 신뢰를 확인합니다</strong>
+</div><div aria-label="Intune iOS 규정 준수 통제 경로" className="kc-journey-map"><div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>iPhone or iPad</strong>
-  <span>Managed or enrolled mobile device requests access to corporate resources.</span>
+  <strong>iPhone 또는 iPad</strong>
+  <span>관리 또는 등록된 모바일 기기가 회사 리소스 접근을 요청합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>02</small>
-  <strong>Intune compliance</strong>
-  <span>Evaluate passcode, OS version and jailbreak status; add threat signals only after integration.</span>
+  <strong>Intune 규정 준수</strong>
+  <span>암호, OS 버전, 탈옥 상태를 평가합니다. 위협 신호는 연동을 마친 뒤에만 추가합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node">
   <small>03</small>
   <strong>Conditional Access</strong>
-  <span>Entra ID uses compliant state to allow, block or require remediation.</span>
+  <span>Entra ID가 준수 상태를 사용해 허용, 차단 또는 복구 조치 요구를 결정합니다.</span>
 </div><div aria-hidden="true" className="kc-journey-arrow"/><div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Governed access</strong>
-  <span>Assigned Conditional Access policies enforce the configured compliance requirement.</span>
+  <strong>통제된 접근</strong>
+  <span>할당된 Conditional Access 정책이 구성한 준수 요구 사항을 적용합니다.</span>
 </div></div></div>
 
 ---
 
-## Operational Benefits
+## 운영상 이점 {/* #operational-benefits */}
 
-- Zero Trust Alignment
-- Device Hygiene
-- Secure Mobile Access
-
----
-
-## Validation
-
-- Device compliant
-- Conditional Access enforced
-- User access verified
+- Zero Trust 원칙에 맞춘 운영
+- 기기 보안 상태 관리
+- 안전한 모바일 접근
 
 ---
 
-## Deliverables
+## 검증 {/* #validation */}
 
-- Compliance Policy Design
-- Compliance Report
-- Mobile Governance Guide
+- 기기가 준수 상태인지 확인
+- Conditional Access 적용 확인
+- 사용자 접근 확인
 
-## Decision Checklist
+---
 
-| Decision | Recommended Question |
+## 산출물 {/* #deliverables */}
+
+- 규정 준수 정책 설계서
+- 규정 준수 보고서
+- 모바일 거버넌스 가이드
+
+## 결정 체크리스트 {/* #decision-checklist */}
+
+| 결정 항목 | 확인할 질문 |
 |---|---|
-| Device ownership | Are devices corporate-owned, BYOD or mixed? |
-| OS baseline | Which iOS/iPadOS versions and app builds are currently supported? |
-| Threat service | Is MTD device threat level or Defender machine risk configured, licensed and reporting correctly? |
-| Access enforcement | Which apps or services require compliant device access? |
-| Exception | How are executive, field or legacy device exceptions approved? |
-| User impact | What message and support path do users receive when non-compliant? |
+| 기기 소유 형태 | 회사 소유 기기, BYOD 또는 혼합 환경인가요? |
+| OS 기준선 | 현재 지원하는 iOS/iPadOS 버전과 앱 빌드는 무엇인가요? |
+| 위협 서비스 | MTD 기기 위협 수준이나 Defender machine risk가 구성되고, 라이선스가 있고, 정상적으로 보고되나요? |
+| 접근 적용 | 어떤 앱이나 서비스에 준수 기기 접근을 요구하나요? |
+| 예외 | 경영진, 현장 또는 구형 기기의 예외는 어떻게 승인하나요? |
+| 사용자 영향 | 준수하지 않은 사용자에게 어떤 안내와 지원 경로를 제공하나요? |
 
-## Common Risks
+## 주요 위험 {/* #common-risks */}
 
-- Applying strict compliance controls without pilot validation
-- Blocking mobile access before users understand remediation steps
-- Allowing old OS versions without expiry date
-- Not aligning compliance policy with Conditional Access
+- 파일럿 검증 없이 엄격한 준수 통제를 적용하는 경우
+- 사용자가 복구 방법을 알기 전에 모바일 접근을 차단하는 경우
+- 만료일 없이 오래된 OS 버전을 허용하는 경우
+- 규정 준수 정책과 Conditional Access를 맞추지 않는 경우
 
 ## 검색 키워드
 
@@ -137,23 +137,25 @@ If no threat service is integrated, leave its dependent compliance setting **Not
 - Intune mobile compliance
 - iPhone compliance policy
 - Intune iOS 보안 정책
+- iOS 규정 준수 정책
+- 모바일 기기 준수
 
-## Validation Evidence
+## 검증 증적 {/* #validation-evidence */}
 
-| Evidence | Purpose |
+| 증적 | 목적 |
 |---|---|
-| Policy assignment screenshot | Confirms the target user or device group |
-| Device compliance state | Shows the iOS/iPadOS device is compliant or non-compliant |
-| Conditional Access sign-in log | Verifies the assigned policy enforces the compliant-device requirement |
-| Threat connector and device risk evidence | Confirms the chosen service reports risk, changes compliance and recovers after remediation |
-| User remediation message | Records the instructions shown to the user; confirm understanding and successful recovery during the pilot |
+| 정책 할당 화면 캡처 | 대상 사용자 또는 기기 그룹을 확인합니다 |
+| 기기 준수 상태 | iOS/iPadOS 기기가 준수 또는 미준수 상태인지 보여줍니다 |
+| Conditional Access 로그인 로그 | 할당된 정책이 준수 기기 요구 사항을 적용하는지 검증합니다 |
+| 위협 커넥터와 기기 위험 증적 | 선택한 서비스가 위험을 보고하고, 준수 상태를 바꾸고, 복구 후 정상으로 돌아오는지 확인합니다 |
+| 사용자 복구 안내 메시지 | 사용자에게 표시된 안내를 기록합니다. 파일럿에서 사용자가 이해하고 실제로 복구했는지 확인하세요 |
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
 - [Conditional Access](../security/conditional-access)
-- [Microsoft 365 Overview](../microsoft365/overview)
-- [Intune USB Whitelist](./intune-usb-whitelist)
-- [Contact and Asset Request](../contact)
+- [Microsoft 365 개요](../microsoft365/overview)
+- [Intune USB 허용 목록](./intune-usb-whitelist)
+- [문의·자료 요청](../contact)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

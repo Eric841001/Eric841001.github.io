@@ -190,7 +190,7 @@ OneDrive의 동기화, 외부 공유, 데이터 보존과 퇴사자 파일 처�
 - [SharePoint](./sharepoint)
 - [Microsoft 365 개요](./overview)
 - [Purview Information Protection](../security/purview-information-protection)
-- [Copilot 준비도 진단](../copilot/readiness)
+- [Copilot 도입 준비도 평가](../copilot/readiness)
 - [문의와 자료 요청](../contact)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}

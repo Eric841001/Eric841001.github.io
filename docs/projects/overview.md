@@ -32,17 +32,17 @@ hide_title: true
 
 <div aria-label="프로젝트 사례 품질 기준" className="kc-outcome-grid">
   <div className="kc-outcome-card">
-    <small>INDUSTRY</small>
+    <small>산업</small>
     <strong>공개 가능한 맥락</strong>
     <span>고객 이름 대신 산업, 운영 모델, 비즈니스 시나리오로 사례를 설명합니다.</span>
   </div>
   <div className="kc-outcome-card">
-    <small>DELIVERY</small>
+    <small>수행</small>
     <strong>재사용 가능한 패턴</strong>
     <span>각 사례는 과제, Microsoft 워크로드, 수행 방법, 위험, 인계 산출물을 연결합니다.</span>
   </div>
   <div className="kc-outcome-card">
-    <small>ASSET</small>
+    <small>자료</small>
     <strong>컨설팅 산출물</strong>
     <span>패턴을 SOW, WBS, 평가 워크북, 거버넌스 모델, 경영진 보고 스토리로 바꿀 수 있습니다.</span>
   </div>
@@ -50,17 +50,17 @@ hide_title: true
 
 <div aria-label="프로젝트 사례 시작점" className="kc-signal-grid">
   <a href="./customer-success-reference-patterns" className="kc-signal-card">
-    <small>REFERENCE</small>
+    <small>참조</small>
     <strong>고객 성공 패턴</strong>
     <span>경영진 논의, 아키텍처 방향 설정, 공개 가능한 사례 설명에 쓰는 익명화 패턴입니다.</span>
   </a>
   <a href="./case-study-enterprise-ai-agent-factory" className="kc-signal-card">
-    <small>AI AGENT</small>
+    <small>AI 에이전트</small>
     <strong>Enterprise AI Agent Factory</strong>
     <span>에이전트 포트폴리오 거버넌스, Copilot Studio 운영 모델, 재사용 가능한 수행 구조.</span>
   </a>
   <a href="./case-study-retail-m365-security-policy" className="kc-signal-card">
-    <small>SECURITY</small>
+    <small>보안</small>
     <strong>유통 기업 M365 보안 정책</strong>
     <span>Entra ID, Intune, Defender, Purview, 협업 통제 전반의 정책 현대화 패턴입니다.</span>
   </a>

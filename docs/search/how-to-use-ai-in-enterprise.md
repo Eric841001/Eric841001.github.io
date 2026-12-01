@@ -23,7 +23,7 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 <section aria-label="기업 AI 활용 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Enterprise AI Usage Architecture</span>
+    <span className="kc-topic-hero__eyebrow">기업 AI 활용 아키텍처</span>
     <h2>실제 업무 방식이 바뀌는 곳부터 AI를 적용합니다</h2>
     <p>기업의 AI 도입은 문서 작성, 분석, 회의, 의사결정, 후속 조치, 오래 걸리는 작업 실행 같은 업무 패턴에서 시작합니다. 그다음 Copilot, 사용 가능한 추론 모델, Copilot Studio, Microsoft 365 Agents, Copilot Cowork, 변화 관리를 연결합니다.</p>
     <div aria-label="기업 AI 활용 시작점" className="kc-topic-hero__actions">
@@ -68,23 +68,23 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 <div aria-label="기업 AI 활용 맥락" className="kc-context-panel">
   <div className="kc-context-panel__lead">
-    <small>Executive View</small>
+    <small>경영진 관점</small>
     <strong>어떤 AI 도구를 살지보다 어떤 업무를 먼저 바꿀지 정합니다.</strong>
     <span>반복되는 비즈니스 시나리오부터 고르고, 그 업무에 Copilot, 사용 가능한 추론 모델, Copilot Studio, Microsoft 365 Agents, Copilot Cowork 중 무엇이 맞는지 판단합니다.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="../copilot/governance">
-      <small>Governance</small>
+      <small>거버넌스</small>
       <strong>AI 거버넌스</strong>
       <span>데이터 경계, 담당자, 정책, 비용, 도입 통제를 정합니다.</span>
     </a>
     <a href="../copilot/adoption-program">
-      <small>Adoption</small>
+      <small>도입</small>
       <strong>업무 방식 변화</strong>
       <span>AI 기능을 역할별 시나리오, 교육, 챔피언, KPI로 바꿉니다.</span>
     </a>
     <a href="../contact">
-      <small>Request</small>
+      <small>요청</small>
       <strong>재사용 자료</strong>
       <span>워크숍 템플릿, 시나리오 라이브러리, 경영진 대상 도입 브리핑을 요청합니다.</span>
     </a>
@@ -141,32 +141,32 @@ AI를 사용할 업무를 먼저 고릅니다. 문서 작성, 자료 분석, 회
 
 <div aria-label="기업 AI 시작 지점" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-    <small>Start</small>
+    <small>시작</small>
     <strong>AI를 쓰고 싶지만 어디서 시작할지 모르는 경우</strong>
     <span>역할별 Copilot 시나리오와 준비 상태 평가부터 시작합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Value</small>
+    <small>가치</small>
     <strong>Copilot을 쓰고 있지만 효과가 분명하지 않은 경우</strong>
     <span>사용 사례, 기준 지표, 챔피언 네트워크, ROI 모델을 정합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Reasoning</small>
+    <small>추론</small>
     <strong>문서와 분석에 더 깊은 추론이 필요한 경우</strong>
     <span>제공되는 경우 Copilot 모델 선택 지침과 시나리오 예시를 추가합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Repeat</small>
+    <small>반복</small>
     <strong>같은 요청 처리 과정이 반복되는 경우</strong>
     <span>Copilot Studio Agent나 Microsoft 365 Agent 패턴을 검토합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Workflow</small>
+    <small>워크플로</small>
     <strong>업무가 여러 도구와 승인에 걸쳐 있는 경우</strong>
     <span>비용, 승인, 담당자 거버넌스와 함께 Copilot Cowork를 검토합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Security</small>
+    <small>보안</small>
     <strong>데이터 노출이 우려되는 경우</strong>
     <span>권한, Purview, DLP, 감사, 허용 사용 지침을 검토합니다.</span>
   </div>
@@ -176,27 +176,27 @@ AI를 사용할 업무를 먼저 고릅니다. 문서 작성, 자료 분석, 회
 
 <div aria-label="기업 AI 성숙도 단계" className="kc-maturity-ladder">
   <div className="kc-maturity-step">
-    <small>Level 1</small>
+    <small>1단계</small>
     <strong>기능 시험</strong>
     <span>사용자가 Copilot을 시험하지만 비즈니스 시나리오는 아직 정하지 않았습니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Level 2</small>
+    <small>2단계</small>
     <strong>안내형 도입</strong>
     <span>역할별 시나리오, 챔피언 교육, 프롬프트 패턴이 준비되어 있습니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Level 3</small>
+    <small>3단계</small>
     <strong>통제된 에이전트 사용</strong>
     <span>Copilot Studio 에이전트마다 담당자, 승인, 지식 범위, 모니터링이 있습니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Level 4</small>
+    <small>4단계</small>
     <strong>AI 업무 확대</strong>
     <span>Copilot, 사용 가능한 추론 모델, M365 Agents, Copilot Cowork가 측정 가능한 성과와 연결됩니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Level 5</small>
+    <small>5단계</small>
     <strong>지속 개선</strong>
     <span>사용자 의견(VOC), 분석 데이터, 비용, 보안 신호, 시나리오 백로그를 정기적으로 검토합니다.</span>
   </div>
@@ -206,22 +206,22 @@ AI를 사용할 업무를 먼저 고릅니다. 문서 작성, 자료 분석, 회
 
 <div aria-label="AI 도입 운영 모델" className="kc-operating-model">
   <div className="kc-operating-stage">
-    <small>Scenario</small>
+    <small>시나리오</small>
     <strong>비즈니스 시나리오</strong>
     <span>어떤 실제 업무를 먼저 바꿔야 합니까?</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Boundary</small>
+    <small>경계</small>
     <strong>데이터 경계</strong>
     <span>AI가 어떤 SharePoint, Teams, OneDrive, Exchange 콘텐츠를 근거로 추론할 수 있습니까?</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Model</small>
+    <small>모델</small>
     <strong>모델 선택 지침</strong>
     <span>사용자는 언제 사용 가능한 추론 모델을 고르고, 언제 일반 Copilot 대화를 사용해야 합니까?</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Change</small>
+    <small>변화</small>
     <strong>통제된 도입</strong>
     <span>정책, 승인, 비용, 위험, 수명 주기, 업무 방식 변화는 누가 책임집니까?</span>
   </div>
@@ -253,27 +253,27 @@ AI 도입을 업무 방식의 변화로 다룹니다. 교육에서는 실제 업
 
 <div aria-label="기업 AI 추천 시작점" className="kc-entry-hub">
   <a href="../copilot/overview">
-    <small>Start</small>
+    <small>시작</small>
     <strong>Copilot 개요</strong>
   </a>
   <a href="./copilot-adoption">
-    <small>Adopt</small>
+    <small>도입</small>
     <strong>Copilot 도입</strong>
   </a>
   <a href="../copilot/readiness">
-    <small>Ready</small>
+    <small>준비</small>
     <strong>Copilot 준비 상태</strong>
   </a>
   <a href="../copilot/copilot-studio-2026-platform-update">
-    <small>Build</small>
+    <small>구축</small>
     <strong>Copilot Studio 2026 업데이트</strong>
   </a>
   <a href="./ai-agent-factory">
-    <small>Scale</small>
+    <small>확대</small>
     <strong>AI Agent Factory</strong>
   </a>
   <a href="../copilot/copilot-cowork-cost-governance">
-    <small>Operate</small>
+    <small>운영</small>
     <strong>Copilot Cowork 거버넌스</strong>
   </a>
 </div>
@@ -281,7 +281,7 @@ AI 도입을 업무 방식의 변화로 다룹니다. 교육에서는 실제 업
 ## 요청 가능한 자료 {/* #requestable-assets */}
 
 <div className="kc-request-panel">
-  <small>Asset Request</small>
+  <small>자료 요청</small>
   <strong>시나리오와 기밀 유지 범위가 정해진 뒤 실무 자료를 요청하세요.</strong>
   <span>기업 AI 도입 로드맵, Copilot 모델 선택 가이드, Copilot 역할별 시나리오 라이브러리, AI 에이전트 기회 평가, Copilot Studio Agent 접수 템플릿, Copilot Cowork 거버넌스 체크리스트, 경영진 대상 AI 도입 브리핑은 <a href="../contact">Contact and Asset Request</a>에서 요청할 수 있습니다.</span>
 </div>
