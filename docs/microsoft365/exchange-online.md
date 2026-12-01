@@ -557,19 +557,19 @@ Microsoft의 일정 안내(2026-01-29 개정 3.0)에 따르면 **2026년 12월 �
 
 - **사용처 찾기:** 메일 발송 계정과 장치 목록을 담당 부서별로 정리하고, 메일 흐름 보고서와 로그인 로그에서 기본 인증으로 SMTP에 접속한 기록을 찾습니다.
 - **전환:** 앱은 OAuth로 바꾸고, OAuth를 지원하지 않는 장치는 커넥터를 이용한 직접 전송이나 사내 릴레이 같은 다른 발송 방식을 검토합니다. 이때 [Reject Direct Send](#reject-direct-send)를 켜거나 켤 예정이라면, 새 발송 경로의 메일이 커넥터에 귀속되는지 먼저 시험하세요. 그렇지 않으면 장치가 보낸 메일이 거부될 수 있습니다.
-- **임시 재활성화:** 관리자가 다시 켤 수 있으며, Microsoft는 구체적인 절차를 따로 안내할 예정입니다. 다시 켜는 것은 전환이 끝날 때까지의 임시 조치로만 쓰고, 담당자와 종료 시점을 정해 두세요.
+- **임시 재활성화:** 관리자가 다시 켤 수 있습니다. 일정 안내 본문에는 설정 절차가 없고, 게시글 댓글에서 Microsoft 담당자가 절차를 따로 안내하겠다고 답했습니다. 다시 켜는 것은 전환이 끝날 때까지의 임시 조치로만 쓰고, 담당자와 종료 시점을 정해 두세요.
 
 출처: [Updated Exchange Online SMTP AUTH Basic Authentication deprecation timeline](https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835).
 
 ## Exchange Online EWS 종료 — 2027년 4월 {/* #ews-retirement-2027 */}
 
-Exchange Online의 EWS(Exchange Web Services)는 **2026년 10월부터 모든 조직에서 단계적으로 꺼지고 있고, 2027년 4월에 완전히 종료**됩니다. 그 전까지는 관리자가 `EWSEnabled`를 True로 설정해 임시로 다시 켤 수 있지만, 2027년 4월 1일부터는 이 설정을 관리자가 바꿀 수 없게 되고 예외도 없습니다. EWS를 쓰는 사내 앱과 외부 업체 앱은 Microsoft Graph로 옮겨야 합니다. 온-프레미스 Exchange Server의 EWS는 이번 종료 대상이 아닙니다.
+Exchange Online의 EWS(Exchange Web Services)는 **2026년 10월부터 모든 조직에서 단계적으로 꺼지고 있고, 2027년 4월에 완전히 종료**됩니다. 그 전까지는 관리자가 `EWSEnabled`를 Null로 되돌려 제한 없이 다시 켜거나, True로 두고 AppID 허용 목록에 있는 앱만 허용할 수 있습니다. True로 두었는데 목록이 비어 있으면 어떤 앱도 EWS를 쓸 수 없습니다. 2027년 4월 1일부터는 이 설정을 관리자가 바꿀 수 없게 되고 예외도 없습니다. EWS를 쓰는 사내 앱과 외부 업체 앱은 Microsoft Graph로 옮겨야 합니다. 온-프레미스 Exchange Server의 EWS는 이번 종료 대상이 아닙니다.
 
 - **사용처 찾기:** Microsoft 365 관리 센터의 EWS 사용 보고서와 EWS Analyzer로 EWS를 쓰는 앱과 사용자를 확인합니다. Microsoft Mission Critical 블로그는 사용 보고서를 90일 동안 계속 확인하라고 권합니다.
 - **단계적 비활성화:** `EWSEnabled`를 설정하지 않은(Null) 테넌트는 배포 순서에 따라 False로 바뀝니다. 같은 블로그(2026-11-18)는 여러 차례로 나눠 끄며 그때마다 Message center에 7일 전 예고가 올라온다고 설명합니다. Microsoft는 테넌트별 EWS 사용 현황을 매월 Message center로 알리므로, 테넌트별 일정과 사용 현황은 Message center에서 확인하세요.
-- **허용 목록:** EWS를 당분간 유지하려면 `EWSEnabled`를 True로 두고, EWS 사용을 허용할 앱의 AppID 허용 목록(`EWSAllowedAppIDs`)을 관리해야 합니다. 목록을 켜면 목록에 있는 앱만 EWS에 접근할 수 있습니다. 기존 `EwsApplicationAccessPolicy`의 `EWSAllowList`·`EWSBlockList`와는 다른 설정입니다. 목록에 있는 앱은 모두 2027년 4월 전에 Graph로 옮겨야 할 대상입니다. 이전이 끝난 앱은 목록에서 지우세요.
+- **허용 목록:** EWS를 당분간 유지하려면 `EWSEnabled`를 True로 두고, EWS 사용을 허용할 앱의 AppID 허용 목록(`EWSAllowedAppIDs`)을 관리해야 합니다. 목록을 켜면 목록에 있는 앱만 EWS에 접근할 수 있습니다. 기존 `EwsApplicationAccessPolicy`의 `EWSAllowList`·`EWSBlockList`와는 다른 설정이며, 두 설정을 함께 쓰면 앱은 두 검사를 모두 통과해야 합니다. 목록에 있는 앱은 모두 2027년 4월 전에 Graph로 옮겨야 할 대상입니다. 이전이 끝난 앱은 목록에서 지우세요.
 - **다른 테넌트와의 일정 공유:** 다른 Microsoft 365 테넌트와의 일정(free/busy)·MailTips 공유도 EWS를 사용합니다. 2027년 4월 전에 테넌트 간 액세스 정책으로 옮겨야 하며, 사용자에게 영향이 없도록 상대 테넌트와 일정을 협의해 함께 전환하세요.
-- **하이브리드 환경:** Exchange Online 호출에 Graph를 지원하는 온-프레미스 서버는 Exchange Server SE뿐이므로 하이브리드 환경은 Exchange Server SE가 필요합니다. Microsoft Mission Critical 블로그는 온-프레미스와 클라우드 사서함 사이의 일정·MailTips에 2027년 4월까지 Graph를 쓰는 Exchange Server SE가 필요하고, 지원이 끝난 Exchange 2016·2019는 2027년 4월에 완전히 멈춘다고 설명합니다. 하이브리드 일정 공유에 2016·2019를 쓰고 있다면 그 전에 Exchange Server SE로 업그레이드하세요.
+- **하이브리드 환경:** Exchange Online 호출에 Graph를 지원하는 온-프레미스 서버는 Exchange Server SE뿐이므로, 하이브리드 일정(free/busy)·MailTips를 계속 쓰려면 Exchange Server SE가 필요합니다. Microsoft Mission Critical 블로그는 온-프레미스와 클라우드 사서함 사이의 일정·MailTips에 2027년 4월까지 Graph를 쓰는 Exchange Server SE가 필요하고, 지원이 끝난 Exchange 2016·2019는 2027년 4월에 완전히 멈춘다고 설명합니다. 하이브리드 일정 공유에 2016·2019를 쓰고 있다면 그 전에 Exchange Server SE로 업그레이드하세요.
 - **시험:** 4월 전에 시험 비활성화 기간을 두어 문제를 미리 찾으라고 권합니다.
 
 출처: [Deprecation of EWS in Exchange Online](https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-ews-exchange-online), [Exchange Online EWS, Your Time is Almost Up(2026-10-27 개정)](https://techcommunity.microsoft.com/blog/exchange/exchange-online-ews-your-time-is-almost-up/4492361), [Coffee Corner: November 2026 — EWS countdown(2026-11-18)](https://techcommunity.microsoft.com/blog/microsoftmissioncriticalblog/coffee-corner-november-2026-%E2%80%93-ews-countdown-teams-versions-and-guest-invitation-/4574377).

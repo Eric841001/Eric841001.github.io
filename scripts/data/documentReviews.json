@@ -2663,7 +2663,7 @@
       {
         "title": "smtp-auth-timeline",
         "url": "https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835",
-        "checkedFor": "12월 말 기존 테넌트 기본 비활성화와 관리자 재활성화 가능, 새 테넌트 OAuth만 지원, 2027년 하반기 최종 제거일 발표를 대조했다. 재활성화 절차와 사용처 보고서는 원문에 없다."
+        "checkedFor": "12월 말 기존 테넌트 기본 비활성화와 관리자 재활성화 가능, 새 테넌트 OAuth만 지원, 2027년 하반기 최종 제거일 발표를 대조했다. 재활성화 절차와 사용처 보고서는 원문에 없다. 재활성화 절차 안내 예정은 본문이 아니라 Microsoft 담당자 댓글(11월 19일)이므로 문서에 그렇게 구분했다."
       },
       {
         "title": "ews-deprecation",
@@ -2683,7 +2683,7 @@
       {
         "title": "ews-time-almost-up",
         "url": "https://techcommunity.microsoft.com/blog/exchange/exchange-online-ews-your-time-is-almost-up/4492361",
-        "checkedFor": "AppID 허용 목록과 EWSEnabled=True, Null 테넌트의 False 전환, 월간 Message center 사용 현황, 2027-04-01 이후 EWSEnabled 관리 불가·예외 없음, 온-프레미스 EWS 비대상, 하이브리드의 Exchange SE 필요를 대조했다."
+        "checkedFor": "EWSEnabled Null(제한 없음)·True(AppID 허용 목록만, 빈 목록은 전부 차단)·False 동작, 2027-04-01 이후 관리 불가·예외 없음, 온-프레미스 EWS 비대상, 하이브리드 free/busy·MailTips의 Exchange SE 필요, 기존 정책과 이중 검사를 대조했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
