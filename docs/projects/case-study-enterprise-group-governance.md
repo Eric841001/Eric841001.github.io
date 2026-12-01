@@ -11,7 +11,7 @@ toc_max_heading_level: 2
 
 <section aria-label="그룹사 거버넌스 사례 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Enterprise Group Governance Pattern</span>
+    <span className="kc-topic-hero__eyebrow">그룹사 거버넌스 패턴</span>
     <h2>사업부 전반의 ID, 장치, 협업 거버넌스를 표준화합니다</h2>
     <p>이 익명화 패턴은 그룹사가 흩어져 있던 테넌트, ID, Intune, 협업 관련 결정을 추적 가능한 정책 워크북과 운영 모델로 정리한 방법을 보여 줍니다.</p>
     <div aria-label="그룹사 거버넌스 영역" className="kc-hero-signal-row">
@@ -211,17 +211,17 @@ toc_max_heading_level: 2
 
 <div aria-label="그룹사 거버넌스 참고 요약" className="kc-outcome-grid">
   <div className="kc-outcome-card">
-    <small>CHALLENGE</small>
+    <small>과제</small>
     <strong>그룹 전체의 불일치</strong>
     <span>계열사마다 정책, 테넌트 설정, 책임 모델이 다릅니다.</span>
   </div>
   <div className="kc-outcome-card">
-    <small>APPROACH</small>
+    <small>접근 방식</small>
     <strong>거버넌스 기준 수립</strong>
     <span>공통 테넌트 표준, 예외 절차, 정책 워크북, 운영 주기를 정합니다.</span>
   </div>
   <div className="kc-outcome-card">
-    <small>OUTCOME</small>
+    <small>성과</small>
     <strong>재사용 가능한 통제 모델</strong>
     <span>중앙 IT가 현지 사업 요구를 막지 않으면서 현지 운영을 안내할 수 있습니다.</span>
   </div>

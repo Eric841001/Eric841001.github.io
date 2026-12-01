@@ -10,7 +10,7 @@ toc_max_heading_level: 2
 
 <section aria-label="제안 위험 관리 대장 소개" className="kc-topic-hero">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Proposal Center Asset</span>
+    <span className="kc-topic-hero__eyebrow">제안 센터 자료</span>
     <h2>실행 전에 프로젝트 위험, 담당자, 에스컬레이션 경로를 드러냅니다</h2>
     <p>제안 단계의 위험 관리 대장은 기술, 라이선스, 업무 준비, 변화 관리, 경영진 결정에 걸린 의존성을 하나의 통제 모델로 묶습니다.</p>
     <div aria-label="위험 관리 대장 단계" className="kc-hero-signal-row">
@@ -51,7 +51,7 @@ toc_max_heading_level: 2
 </section>
 
 <div aria-label="위험 관리 대장 편집본 요청" className="kc-request-panel">
-  <small>REQUESTABLE ASSET</small>
+  <small>요청 가능한 자료</small>
   <strong>위험 관리 대장과 이슈 통제 양식</strong>
   <span>위험, 발생 가능성, 영향, 담당자, 완화 방안, 결정 상태, 에스컬레이션 경로를 기록할 때 사용합니다. 편집본은 시나리오, 대상 독자, 기밀 유지 범위, 원하는 산출물 형식을 정한 뒤 요청하세요.</span>
 </div>

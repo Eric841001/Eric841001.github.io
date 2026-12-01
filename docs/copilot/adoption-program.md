@@ -40,7 +40,7 @@ Microsoft 365 Copilot 도입은 한 번의 교육으로 끝나지 않습니다.
 
 <section aria-label="기업용 Copilot 도입 프로그램 소개" className="kc-topic-hero kc-topic-hero--agent">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">AI Adoption and Change Management</span>
+    <span className="kc-topic-hero__eyebrow">AI 도입과 변화 관리</span>
     <h2>Copilot 사용량에서 측정 가능한 업무 방식 변화로</h2>
     <p>Copilot이 회의, 문서 작성, 분석, 고객 응대를 어떻게 바꾸는지 검토에 드는 노력과 오류까지 포함해 측정하세요. 프로그램은 AI 기능, 변화 관리, 챔피언, 지원, 경영진 관점의 가치 측정을 연결해야 합니다.</p>
     <div aria-label="Copilot 도입 핵심 요소" className="kc-hero-signal-row">

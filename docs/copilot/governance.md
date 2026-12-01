@@ -147,7 +147,7 @@ Copilot을 도입하기 전에 자료 접근 권한과 운영 절차를 정합�
 ## 커뮤니티 및 공식 참고 자료
 
 - [Microsoft 365 for IT Pros](https://office365itpros.com/)
-- [Microsoft 365 Copilot data, privacy and security](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy)
+- [Microsoft 365 Copilot의 데이터, 개인정보, 보안](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy)
 - [MVP·커뮤니티 리서치 지도](../knowledge-center/mvp-community-research-map)
 
 ## 검색 키워드 {/* #search-keywords */}

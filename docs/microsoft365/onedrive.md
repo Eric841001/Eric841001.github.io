@@ -8,7 +8,7 @@ sidebar_label: "OneDrive"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">ONEDRIVE ENTERPRISE GOVERNANCE</span>
+    <span className="kc-eyebrow">OneDrive 엔터프라이즈 거버넌스</span>
     <h2>개인 업무 파일도 협업 아키텍처의 일부로 관리합니다</h2>
     <p>OneDrive는 동기화, 외부 공유, 보존, DLP, 퇴사자 처리, 마이그레이션, Copilot 준비에 영향을 주므로 엔터프라이즈 통제를 갖춰 설계해야 합니다.</p>
   </div>

@@ -9,7 +9,7 @@ sidebar_label: "OMEv2 암호 해제 규칙"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">EXCHANGE ONLINE ENCRYPTION EXCEPTION</span>
+    <span className="kc-eyebrow">Exchange Online 암호화 예외</span>
     <h2>OMEv2·RMS 암호화 해제는 통제된 예외로 다룹니다</h2>
     <p>암호화를 해제하는 전송 규칙은 데이터 유출 위험을 높일 수 있습니다. 범위를 좁히고, 승인을 받고, 감사할 수 있게 만들고, 명확한 업무 절차에 연결해야 합니다.</p>
   </div>

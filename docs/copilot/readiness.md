@@ -14,7 +14,7 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 <section aria-label="Copilot 도입 준비도 평가 소개" className="kc-topic-hero kc-topic-hero--agent">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Microsoft 365 Copilot Readiness</span>
+    <span className="kc-topic-hero__eyebrow">Microsoft 365 Copilot 도입 준비</span>
     <h2>라이선스를 할당하기 전에 준비 상태를 확인합니다</h2>
     <p>Copilot 준비도 평가는 사람, 데이터, 통제가 AI 지원 업무에 대비되어 있는지 확인하는 과정입니다. 라이선스 할당은 ID, 보안, 데이터 거버넌스, 규정 준수, 사용 정착, 운영 지원 전반의 근거를 확인한 뒤에 진행해야 합니다.</p>
     <div aria-label="Copilot 준비도 핵심 영역" className="kc-hero-signal-row">

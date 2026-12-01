@@ -18,7 +18,7 @@ toc_max_heading_level: 2
 
 <section className="kc-topic-hero" aria-label="변화 관리 소개">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Microsoft 365 Change Management</span>
+    <span className="kc-topic-hero__eyebrow">Microsoft 365 변화 관리</span>
     <h2>배포에서 측정 가능한 사용 정착으로 넘어갑니다</h2>
     <div className="kc-topic-hero__lede">사용 정착에 성공하려면 리더십의 방향 합의, 역할별 커뮤니케이션, 교육, 챔피언 네트워크, 오피스 아워, 지원, 지속적인 개선을 함께 운영해야 합니다.</div>
     <div className="kc-hero-signal-row" aria-label="변화 관리 핵심 요소">

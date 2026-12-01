@@ -2,65 +2,65 @@
 id: copilot-architecture
 title: "Microsoft Copilot 아키텍처"
 sidebar_label: "Copilot 아키텍처"
-description: Microsoft 365 Copilot architecture guide for Graph, permissions, Purview, DLP, Copilot Studio, AI Agents and adoption governance.
+description: Microsoft 365 Copilot 도입 전에 확인할 Graph 데이터 접근, 권한 정리, Purview와 DLP, Copilot Studio 에이전트 관리, 사용 확산 운영 모델을 정리했습니다.
 toc_max_heading_level: 2
 ---
 
 # Microsoft Copilot 아키텍처
 
-<section aria-label="Copilot architecture hero" className="kc-topic-hero kc-topic-hero--agent">
+<section aria-label="Copilot 아키텍처 소개" className="kc-topic-hero kc-topic-hero--agent">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Microsoft Copilot Architecture</span>
-    <h2>Start with data boundaries, adoption intent and agent governance</h2>
-    <p>A strong Copilot design connects Microsoft Graph, permissions, Purview, user scenarios, Copilot Studio, AI agents, telemetry and measurable business value.</p>
-    <div aria-label="Copilot architecture signals" className="kc-hero-signal-row">
-      <span>Readiness</span>
-      <span>Adoption</span>
-      <span>Governance</span>
-      <span>Value</span>
+    <span className="kc-topic-hero__eyebrow">Microsoft Copilot 아키텍처</span>
+    <h2>데이터 범위, 도입 목적, 에이전트 관리 기준부터 정하기</h2>
+    <p>Copilot 설계에서는 Microsoft Graph, 권한, Purview, 사용자 시나리오, Copilot Studio, AI 에이전트, 사용 데이터와 측정 가능한 업무 가치를 함께 연결해야 합니다.</p>
+    <div aria-label="Copilot 아키텍처 핵심 영역" className="kc-hero-signal-row">
+      <span>준비</span>
+      <span>사용 확산</span>
+      <span>관리</span>
+      <span>가치</span>
     </div>
   </div>
-  <div aria-label="Copilot architecture operating model" className="kc-factory-panel">
+  <div aria-label="Copilot 아키텍처 운영 모델" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Copilot Control Plane</span>
-      <strong>Secure knowledge work to governed agents</strong>
+      <span>Copilot 컨트롤 플레인</span>
+      <strong>안전한 지식 업무에서 관리되는 에이전트까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#copilot-architecture-overview" className="kc-factory-card">
         <small>01</small>
-        <strong>Ground</strong>
-        <span>Microsoft Graph, Exchange, Teams, SharePoint, OneDrive and Planner.</span>
+        <strong>근거 자료</strong>
+        <span>Microsoft Graph, Exchange, Teams, SharePoint, OneDrive와 Planner.</span>
       </a>
       <a href="#core-components" className="kc-factory-card">
         <small>02</small>
-        <strong>Protect</strong>
-        <span>Entra ID, Conditional Access, Purview, DLP, Defender and audit.</span>
+        <strong>보호</strong>
+        <span>Entra ID, Conditional Access, Purview, DLP, Defender와 감사.</span>
       </a>
       <a href="#adoption-operating-model" className="kc-factory-card">
         <small>03</small>
-        <strong>Adopt</strong>
-        <span>Executive sponsorship, champions, training, office hours and analytics.</span>
+        <strong>도입</strong>
+        <span>경영진 후원, 챔피언, 교육, 오피스 아워와 분석.</span>
       </a>
       <a href="#delivery-artifacts" className="kc-factory-card">
         <small>04</small>
-        <strong>Scale</strong>
-        <span>Agent lifecycle, governance charter, roadmap and value dashboard.</span>
+        <strong>확대</strong>
+        <span>에이전트 수명 주기, 관리 헌장, 로드맵과 가치 대시보드.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Copilot rule</strong>
-      <span>Do not assign broad licenses before permission cleanup, data protection and adoption ownership are ready.</span>
+      <strong>Copilot 운영 원칙</strong>
+      <span>권한 정리, 데이터 보호와 사용 확산 책임자가 준비되기 전에는 라이선스를 넓게 할당하지 마세요.</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-This guide covers identity, data access and operating responsibilities for Microsoft 365 Copilot.
+이 가이드는 Microsoft 365 Copilot의 ID, 데이터 접근과 운영 책임을 다룹니다.
 
-Successful adoption requires a secure architecture that combines identity, permissions, information architecture, governance, compliance and change management.
+Copilot을 성공적으로 도입하려면 ID, 권한, 정보 아키텍처, 관리 체계, 규정 준수와 변화 관리를 묶은 안전한 아키텍처가 필요합니다.
 
-This reference architecture provides a framework for enterprise Copilot readiness and long-term AI adoption.
+이 참조 아키텍처는 기업의 Copilot 도입 준비와 장기적인 AI 도입을 위한 기준을 제공합니다.
 
 ## 한국어 요약
 
@@ -70,20 +70,20 @@ Copilot을 도입할 때는 사용자가 어떤 Microsoft 365 자료에 접근�
 
 업무 자료를 참조하는 범위는 Copilot 라이선스와 설정에 따라 다릅니다. Copilot 채팅에서 **Work IQ를 끄면 Microsoft Graph와 Work IQ를 통한 업무 자료 참조도 꺼집니다**. 첨부한 파일이나 앱에서 열어 둔 자료를 사용하는 방식은 별도로 구분해야 합니다. [Copilot의 라이선스별 기능과 Work IQ 설정](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-overview)을 확인하세요.
 
-## Business Scenario
+## 업무 시나리오 {/* #business-scenario */}
 
-Typical Copilot initiatives include:
+대표적인 Copilot 도입 과제:
 
-- Microsoft 365 Copilot deployment
-- AI transformation programs
-- Executive productivity improvement
-- Knowledge management modernization
-- Employee experience enhancement
-- Secure AI adoption
-- Copilot governance implementation
-- Global AI rollout
+- Microsoft 365 Copilot 배포
+- AI 전환 프로그램
+- 경영진 업무 생산성 향상
+- 지식 관리 현대화
+- 직원 경험 개선
+- 안전한 AI 도입
+- Copilot 관리 체계 구축
+- 해외 법인 AI 배포
 
-## Copilot Architecture Overview
+## Copilot 아키텍처 개요 {/* #copilot-architecture-overview */}
 
 <ArchitectureFigure
   id="copilot-architecture-overview"
@@ -98,67 +98,67 @@ Typical Copilot initiatives include:
   ]}
 />
 
-## Core Components
+## 핵심 구성 요소 {/* #core-components */}
 
-| Component | Purpose | Architecture Concern |
+| 구성 요소 | 역할 | 아키텍처 검토 사항 |
 |---|---|---|
-| Microsoft Graph | Data access layer | Permission and content quality |
-| Copilot Service | AI orchestration | User experience and response quality |
-| Exchange Online | Email intelligence | Mailbox governance and retention |
-| Teams | Meeting and collaboration intelligence | Team lifecycle and external access |
-| SharePoint Online | Organizational knowledge | Oversharing and information architecture |
-| OneDrive | Personal knowledge repository | Sharing, retention and ownership |
-| Purview | Data governance and protection | Labels, DLP, audit and compliance |
-| Entra ID | Identity and access control | MFA, Conditional Access and risk |
-| Copilot Studio | Agent extension model | Approval, lifecycle and ownership |
+| Microsoft Graph | 데이터 접근 계층 | 권한과 콘텐츠 품질 |
+| Copilot 서비스 | AI 오케스트레이션 | 사용자 경험과 응답 품질 |
+| Exchange Online | 메일 자료 활용 | 사서함 관리와 보존 |
+| Teams | 회의·협업 자료 활용 | 팀 수명 주기와 외부 접근 |
+| SharePoint Online | 조직 지식 | 과잉 공유와 정보 아키텍처 |
+| OneDrive | 개인 자료 저장소 | 공유, 보존과 소유권 |
+| Purview | 데이터 관리와 보호 | 레이블, DLP, 감사와 규정 준수 |
+| Entra ID | ID와 접근 제어 | MFA, Conditional Access와 위험 |
+| Copilot Studio | 에이전트 확장 방식 | 승인, 수명 주기와 소유권 |
 
-## Decision Checklist
+## 결정 점검표 {/* #decision-checklist */}
 
-| Decision | Recommended Question |
+| 결정 사항 | 확인할 질문 |
 |---|---|
-| Pilot scope | Which user personas and departments validate Copilot first? |
-| Data readiness | Which SharePoint and Teams areas need permission cleanup before rollout? |
-| Security baseline | Are Conditional Access, Purview, DLP and audit controls ready? |
-| Agent governance | Who can create, approve, publish and retire Copilot Studio agents? |
-| Adoption model | Which training, champion and office-hour model supports users? |
-| Value tracking | Which business scenarios prove measurable Copilot value? |
+| 파일럿 범위 | 어떤 사용자 유형과 부서가 Copilot을 먼저 검증합니까? |
+| 데이터 준비 | 배포 전에 권한을 정리해야 할 SharePoint와 Teams 영역은 어디입니까? |
+| 보안 기준선 | Conditional Access, Purview, DLP와 감사 통제가 준비되었습니까? |
+| 에이전트 관리 | 누가 Copilot Studio 에이전트를 만들고 승인하고 게시하고 폐기할 수 있습니까? |
+| 사용 확산 모델 | 어떤 교육, 챔피언, 오피스 아워 방식으로 사용자를 지원합니까? |
+| 가치 추적 | 어떤 업무 시나리오에서 Copilot의 가치를 측정해 보여 줄 수 있습니까? |
 
-## Anti-Patterns
+## 피해야 할 방식 {/* #anti-patterns */}
 
-- Assigning Copilot licenses before permission and data readiness review
-- Treating Copilot as a generic training program instead of role-based adoption
-- Allowing agent creation without approval, lifecycle and ownership rules
-- Measuring only active users without business outcome metrics
-- Ignoring user trust issues caused by overshared or outdated content
+- 권한과 데이터 준비 상태를 검토하기 전에 Copilot 라이선스 할당
+- 역할별 도입 계획 없이 Copilot을 일반 교육 프로그램으로만 운영
+- 승인, 수명 주기와 소유권 규칙 없이 에이전트 생성 허용
+- 업무 성과 지표 없이 활성 사용자 수만 측정
+- 과잉 공유되거나 오래된 콘텐츠 때문에 생기는 사용자 신뢰 문제 방치
 
-## Delivery Artifacts
+## 산출물 {/* #delivery-artifacts */}
 
-- Copilot readiness assessment
-- Oversharing and permission review report
-- Copilot governance charter
-- Agent lifecycle and approval model
-- Adoption roadmap and champion plan
-- Use case prioritization matrix
-- Value tracking dashboard
+- Copilot 도입 준비 평가
+- 과잉 공유와 권한 검토 보고서
+- Copilot 관리 헌장
+- 에이전트 수명 주기와 승인 모델
+- 사용 확산 로드맵과 챔피언 계획
+- 활용 사례 우선순위 매트릭스
+- 가치 추적 대시보드
 
-## Adoption Operating Model
+## 사용 확산 운영 모델 {/* #adoption-operating-model */}
 
-| Workstream | Focus |
+| 작업 영역 | 중점 |
 |---|---|
-| Executive sponsorship | Business priority, communication and funding support |
-| Champion network | Department use cases, local support and feedback |
-| Training | Role-based prompt and workflow enablement |
-| Office hours | Prompt coaching and use case support |
-| Governance forum | Security, compliance, agent and adoption decisions |
-| Analytics | Usage, satisfaction, use case value and support trends |
+| 경영진 후원 | 업무 우선순위, 커뮤니케이션과 예산 지원 |
+| 챔피언 네트워크 | 부서별 활용 사례, 현장 지원과 피드백 |
+| 교육 | 역할별 프롬프트와 업무 흐름 교육 |
+| 오피스 아워 | 프롬프트 코칭과 활용 사례 지원 |
+| 관리 협의체 | 보안, 규정 준수, 에이전트와 사용 확산 관련 결정 |
+| 분석 | 사용량, 만족도, 활용 사례 가치와 지원 요청 추이 |
 
-## Lessons Learned
+## 얻은 교훈 {/* #lessons-learned */}
 
-- Secure before scaling.
-- Clean up permissions before broad license assignment.
-- Establish governance before agent creation.
-- Treat adoption as role-based behavior change.
-- Measure business value, not only usage.
+- 확대하기 전에 보안을 갖추세요.
+- 라이선스를 넓게 할당하기 전에 권한을 정리하세요.
+- 에이전트를 만들기 전에 관리 체계를 세우세요.
+- 사용 확산은 역할별 업무 방식 변화로 다루세요.
+- 사용량과 함께 업무 가치도 측정하세요.
 
 ## 검색 키워드
 
@@ -169,15 +169,18 @@ Typical Copilot initiatives include:
 - Microsoft Graph Copilot data access
 - Copilot data protection
 - Copilot 도입 아키텍처
+- Copilot 도입 준비
+- Copilot 거버넌스
+- 에이전트 관리
 
-## References
+## 참고 자료 {/* #references */}
 
-- [Microsoft Copilot adoption and onboarding](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
-- [Copilot Studio current updates](https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new)
-- [Copilot Overview](../copilot/overview)
-- [Copilot Governance](../copilot/governance)
-- [Agent Factory Operating Model](../copilot/agent-factory-operating-model)
-- [Executive Architecture Blueprint](./executive-architecture-blueprint)
+- [Microsoft Copilot 도입과 온보딩](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-enablement-resources)
+- [Copilot Studio 최신 업데이트](https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new)
+- [Copilot 개요](../copilot/overview)
+- [Copilot 거버넌스](../copilot/governance)
+- [에이전트 팩토리와 AI 운영 모델](../copilot/agent-factory-operating-model)
+- [경영진용 아키텍처 청사진](./executive-architecture-blueprint)
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
 <BriefingCTA />

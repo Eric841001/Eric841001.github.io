@@ -22,7 +22,7 @@ Autopilot은 지속적으로 동작하는 개인 에이전트 경험입니다. �
 
 <section className="kc-topic-hero kc-topic-hero--agent" aria-label="Microsoft Autopilot 소개">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Microsoft Autopilot Concept</span>
+    <span className="kc-topic-hero__eyebrow">Microsoft Autopilot 개념</span>
     <h2>사용자가 시작하는 Copilot에서 선제적으로 일하는 업무 에이전트로</h2>
     <div className="kc-topic-hero__lede">Autopilot 방식의 에이전트는 Microsoft 365 거버넌스 경계 안에서 회의를 준비하고, 약속한 일을 추적하고, 후속 조치를 조율하고, 결정할 사항을 알려 주는 상시 업무 지원을 지향합니다.</div>
     <div className="kc-hero-signal-row" aria-label="Microsoft Autopilot 핵심 요소">

@@ -30,7 +30,7 @@ Teams를 성공적으로 배포하려면 다음 영역 전반에 거버넌스가
 
 <section className="kc-topic-hero" aria-label="Teams 거버넌스 소개">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Microsoft Teams Governance</span>
+    <span className="kc-topic-hero__eyebrow">Microsoft Teams 거버넌스</span>
     <h2>통제를 유지하면서 빠른 협업을 지원합니다</h2>
     <div className="kc-topic-hero__lede">Teams 거버넌스는 팀 생성, 소유자, 게스트 접근, Information Protection, Information Barriers, 수명 주기, Copilot 준비를 하나로 연결해야 합니다.</div>
     <div className="kc-hero-signal-row" aria-label="Teams 거버넌스 핵심 요소">

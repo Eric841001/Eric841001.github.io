@@ -9,7 +9,7 @@ description: "Microsoft 365 Copilot의 투자 효과를 생산성, 품질, 사�
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">COPILOT VALUE REALIZATION</span>
+    <span className="kc-eyebrow">Copilot 가치 실현</span>
     <h2>Copilot은 라이선스 할당 수보다 업무 성과로 측정합니다</h2>
     <p>ROI는 절약한 시간, 업무 품질, 의사 결정 속도, 사용 정착도, 거버넌스 신호, 반복 적용할 수 있는 사용 사례를 함께 봐야 합니다.</p>
   </div>
