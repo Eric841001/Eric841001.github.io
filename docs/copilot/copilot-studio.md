@@ -28,7 +28,7 @@ toc_max_heading_level: 2
 
 Microsoft Copilot Studio는 기업에서 AI 에이전트를 만들고 확장하고 배포하며 관리하는 플랫폼입니다.
 
-현업 사용자, 파워 유저와 개발자가 사내 지식에 연결하고, 워크플로를 자동화하고, 업무 시스템을 호출하고, Microsoft 365 Copilot을 확장하는 에이전트를 만들 수 있습니다.
+현업 사용자, 파워 유저와 개발자가 사내 지식에 연결하고, 워크플로를 자동화하고, 업무 시스템을 호출하고, Microsoft Copilot(이전 이름 Microsoft 365 Copilot)을 확장하는 에이전트를 만들 수 있습니다.
 
 Copilot Studio는 챗봇 제작 도구로도 쓰이지만, 기업 규모의 에이전트형 AI(Agentic AI)를 운영하는 Microsoft Agent Platform의 핵심 구성 요소로 계획하세요.
 
@@ -146,6 +146,16 @@ Copilot Studio는 챗봇 제작 도구로도 쓰이지만, 기업 규모의 에�
 
 Copilot Studio는 2026년에 크게 바뀌었습니다. 이제 새 에이전트 환경, Work IQ, 재사용 가능한 스킬, 메모리, 컴퓨터 사용(computer use), 에이전트 인벤토리, Entra 에이전트 ID, 에이전트 간 연결과 Copilot Credit 예측을 함께 검토해야 합니다.
 
+Copilot Studio에서 만드는 에이전트와 워크플로는 하네스(harness) 위에서 실행됩니다. 하네스는 모델을 언제 호출하고 어떤 도구를 쓸지 정하는 실행 환경이며, 현재 세 가지가 있습니다.
+
+| 하네스 | 맞는 업무 | 과금 |
+|---|---|---|
+| Microsoft Copilot | 목표를 단계로 나눠 처리하는 여러 단계 업무, Word·Excel·PowerPoint·PDF 파일 작업 | Copilot Credits |
+| Customer Conversation | 웹 채팅이나 전화로 고객 문의를 처리하고 필요하면 상담원에게 넘기는 업무 | Copilot Credits(사용량 기반) |
+| Standard | 토픽과 규칙을 정해 둔 대화, 반복되는 정형 업무 흐름 | 표준 하네스용 Copilot Studio 라이선스 기준 |
+
+하네스에 따라 쓸 수 있는 기능과 과금 방식이 다르므로 에이전트를 만들기 전에 고르세요. [Copilot Studio 하네스 비교](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview)를 참고하세요.
+
 현재 아키텍처와 관리 측면의 영향은 다음 문서에서 먼저 확인하세요. [Copilot Studio 2026 플랫폼 업데이트](./copilot-studio-2026-platform-update)
 
 ---
@@ -222,7 +232,7 @@ Copilot Studio는 로우코드로 에이전트를 만들 수 있게 하면서, �
 
 | 플랫폼 | 주 사용자 | 용도 |
 |---|---|---|
-| Agent Builder | 일반 사용자 | Microsoft 365 Copilot에서 간단한 에이전트 만들기 |
+| Agent Builder | 일반 사용자 | Microsoft Copilot에서 간단한 에이전트 만들기 |
 | Copilot Studio | 파워 유저와 현업 제작자 | 업무 에이전트 구축과 배포 |
 | Power Automate | 자동화 제작자 | 워크플로와 승인 자동화 |
 | Power Apps | 앱 제작자 | 업무 앱과 화면 구축 |
@@ -273,7 +283,7 @@ Copilot Studio는 에이전트와 에이전트 흐름(agent flow)을 만드는 �
   title="Copilot Studio 구성"
   edges={[["channels", "agent", "요청"], ["agent", "knowledge", "근거 검색"], ["agent", "tools", "도구 호출"], ["tools", "automation", "흐름 실행"]]}
   nodes={[
-    ["channels","배포 채널","사용자가 접근할 곳에 맞춰 Teams, Microsoft 365 Copilot, 웹사이트, 데모 사이트 또는 자체 앱을 선택합니다."],
+    ["channels","배포 채널","사용자가 접근할 곳에 맞춰 Teams, Microsoft Copilot, 웹사이트, 데모 사이트 또는 자체 앱을 선택합니다."],
     ["agent","에이전트","에이전트가 요청의 의도를 파악하고 토픽과 작업 순서를 조정합니다."],
     ["knowledge","지식 원본","SharePoint, 파일, 웹사이트, Dataverse, Microsoft Graph 등 답변의 근거가 될 자료를 연결합니다."],
     ["tools","도구","커넥터, 프롬프트, REST API, MCP 서버, 컴퓨터 사용 또는 에이전트 흐름을 연결합니다."],
@@ -573,7 +583,7 @@ MCP로 에이전트를 외부 도구와 리소스에 재사용 가능한 방식�
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
       <strong>사용자 환경</strong>
-      <span>Microsoft 365 Copilot, Teams, 웹사이트와 업무 앱.</span>
+      <span>Microsoft Copilot, Teams, 웹사이트와 업무 앱.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
@@ -706,7 +716,7 @@ Copilot Studio 에이전트는 여러 채널로 배포할 수 있습니다.
 | 채널 | 용도 |
 |---|---|
 | Microsoft Teams | 사내 직원 지원 |
-| Microsoft 365 Copilot | M365 Copilot 환경 확장 |
+| Microsoft Copilot | Microsoft Copilot 환경 확장 |
 | 웹사이트 | 고객 또는 직원 대상 웹 지원 |
 | 데모 사이트 | 파일럿과 검증 |
 | 사용자 지정 앱 | 업무 프로세스에 포함 |
@@ -749,6 +759,8 @@ Copilot Studio 에이전트는 여러 채널로 배포할 수 있습니다.
 
 </ReadingSummary>
 
+<span id="한국어-요약" />
+
 ### IT 헬프데스크 에이전트 {/* #it-helpdesk-agent */}
 
 안내 기능과 상태를 바꾸는 작업을 분리합니다.
@@ -758,14 +770,6 @@ Copilot Studio 에이전트는 여러 채널로 배포할 수 있습니다.
 - **통제 경로:** Power Platform 데이터 정책으로 채널, 커넥터와 HTTP 요청을 통제하고, Microsoft Purview 감사 로그로 Copilot Studio 활동을 기록하며, 에이전트가 요청을 끝낼 수 없을 때 상담원에게 넘기도록 구성합니다.
 
 Microsoft 참고 문서: [도구 사용자 인증](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-enduser-authentication), [자격 증명 제한](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-no-maker-authentication), [데이터 정책](https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-data-loss-prevention), [감사](https://learn.microsoft.com/en-us/purview/audit-copilot), [상담원 연결](https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-hand-off)
-
-#### 한국어 요약
-
-안내와 상태 변경 작업을 구분합니다.
-
-- **안내 경로:** 승인된 지식과 출처 링크를 바탕으로 암호 도움말과 서비스 문의에 답변하며 계정, 티켓 또는 자산 상태를 변경하지 않습니다.
-- **실행 경로:** 티켓 생성이나 계정 재설정은 승인된 도구, 커넥터, API 또는 흐름을 호출합니다. 에이전트가 사용자를 식별해야 하면 최종 사용자 인증을 구성하고, 해당 제한이 필요한 지원 커넥터에서는 제작자가 자신의 자격 증명을 제공하지 못하도록 차단합니다. 환경 또는 환경 그룹에 적용한 설정은 기존 에이전트와 Power Automate 도구에도 영향을 줍니다. 최종 사용자 인증을 강제하면 로그인할 사용자가 없는 예약·자율 실행 작업이 실패할 수 있으므로, 변경 전에 해당 작업을 시험하세요.
-- **통제 경로:** Power Platform 데이터 정책으로 채널, 커넥터와 HTTP 요청을 제어하고, Microsoft Purview 감사 로그로 Copilot Studio 활동을 확인하며, 에이전트가 요청을 완료할 수 없을 때 상담원에게 대화를 넘기도록 구성합니다.
 
 ### HR 에이전트 {/* #hr-agent */}
 
@@ -834,7 +838,7 @@ Microsoft 참고 문서: [도구 사용자 인증](https://learn.microsoft.com/e
 
 검토할 항목:
 
-- Microsoft 365 Copilot 라이선스
+- Microsoft Copilot 라이선스
 - Copilot Studio 라이선스
 - Copilot Credits와 선택한 하네스의 사용량 기반 청구
 - Power Platform 용량
@@ -997,14 +1001,15 @@ Copilot Studio 프로젝트에서는 다음 산출물을 만들어야 합니다.
 
 </ReadingSummary>
 
-- Microsoft Copilot Studio 문서
+- [Microsoft Copilot Studio 문서](https://learn.microsoft.com/en-us/microsoft-copilot-studio/)
+- [Copilot Studio 하네스 비교](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview)
 - [Copilot Studio 2026 플랫폼 업데이트](./copilot-studio-2026-platform-update)
-- Power Platform 문서
-- Microsoft 365 Agents SDK
-- Microsoft Foundry
-- Microsoft Entra
-- Microsoft Purview
-- Microsoft Defender
+- [Power Platform 문서](https://learn.microsoft.com/en-us/power-platform/)
+- [Microsoft 365 Agents SDK](https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/)
+- [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/)
+- [Microsoft Entra](https://learn.microsoft.com/en-us/entra/)
+- [Microsoft Purview](https://learn.microsoft.com/en-us/purview/)
+- [Microsoft Defender](https://learn.microsoft.com/en-us/defender/)
 
 </ReadingSection>
 
@@ -1015,6 +1020,7 @@ Copilot Studio 프로젝트에서는 다음 산출물을 만들어야 합니다.
 
 </ReadingSummary>
 
+- Microsoft Copilot
 - Microsoft 365 Copilot
 - Copilot Studio
 - AI Agent governance

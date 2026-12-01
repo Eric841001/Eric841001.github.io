@@ -273,11 +273,11 @@ ID 보안 기반
 ## 참고 자료 {/* #references */}
 
 - [Microsoft Zero Trust guidance](https://learn.microsoft.com/en-us/security/zero-trust/)
+- [Zero Trust 개요와 원칙](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview)
 - [Microsoft Defender XDR overview](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender)
-- Microsoft Zero Trust Framework
-- Microsoft Security Adoption Framework
-- Microsoft Defender 문서
-- Microsoft Purview 문서
+- [Microsoft Security Adoption Framework(SAF)](https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-model)
+- [Microsoft Defender 문서](https://learn.microsoft.com/en-us/defender/)
+- [Microsoft Purview 문서](https://learn.microsoft.com/en-us/purview/)
 
 ## 검색 키워드
 

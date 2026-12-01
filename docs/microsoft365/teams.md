@@ -24,7 +24,7 @@ Teams를 성공적으로 배포하려면 다음 영역 전반에 거버넌스가
 - 정보 보호(Information Protection)
 - Information Barriers
 - 수명 주기 관리
-- Microsoft 365 Copilot
+- Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 준비
 
 목표는 협업의 민첩성과 보안·운영 통제 사이에서 균형을 잡는 것입니다.
 
@@ -591,26 +591,29 @@ Copilot을 사용하도록 설정하기 전에 다음을 확인합니다.
 ## 참고 자료 {/* #references */}
 
 - [Microsoft Teams administration](https://learn.microsoft.com/en-us/microsoftteams/teams-overview)
-- Microsoft Teams 거버넌스 가이드
-- Microsoft Purview 문서
-- Microsoft Entra 문서
-- Microsoft Copilot 준비 가이드
-- Microsoft Cloud Adoption Framework
+- [Plan for governance in Teams](https://learn.microsoft.com/en-us/microsoftteams/plan-teams-governance)
+- [Archive or delete a team](https://learn.microsoft.com/en-us/microsoftteams/archive-or-delete-a-team)
+- [Sensitivity labels for Teams, groups and sites](https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites)
+- [Microsoft Entra access reviews](https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview)
+- [Secure and governed data foundation for Microsoft Copilot](https://learn.microsoft.com/en-us/copilot/plan/secure-govern-copilot-foundational-deployment-guidance)
 
 ## 검색 키워드
 
-- Microsoft 365 architecture
-- Microsoft 365 governance
-- Teams SharePoint OneDrive
-- Exchange Online
-- Microsoft 365 security
-- Microsoft 365 컨설팅
-- Microsoft 365 운영 모델
 - Microsoft Teams governance
 - Teams 거버넌스
+- Teams 팀 생성 승인
+- Teams 명명 규칙
+- 소유자 없는 팀
 - Teams 게스트 접근
+- Teams 외부 협업
 - Teams 수명 주기 관리
+- Teams 보관
+- Microsoft 365 그룹 만료
+- Teams 비공개 채널
 - Teams 공유 채널
+- B2B direct connect
+- Teams 민감도 레이블
+- Teams Rooms 시간대
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

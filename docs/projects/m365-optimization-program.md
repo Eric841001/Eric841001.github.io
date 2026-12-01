@@ -51,7 +51,9 @@ toc_max_heading_level: 2
   </div>
 </section>
 
-Microsoft 365 최적화 프로그램은 이미 Microsoft 365를 보유하고 있지만 거버넌스, 보안, 도입·정착과 운영 원칙을 강화해야 하는 조직을 위한 재사용 가능한 프로젝트 모델입니다.
+<span id="한국어-요약" />
+
+Microsoft 365 최적화 프로그램은 이미 Microsoft 365를 보유하고 있지만 거버넌스, 보안, 도입·정착과 운영 원칙을 강화해야 하는 조직을 위한 재사용 가능한 프로젝트 모델입니다. 사용 중인 설정과 운영 절차를 점검하고, Teams, SharePoint, OneDrive, Exchange Online과 보안 제품별 담당자와 정책을 확인합니다. 발견한 문제는 영향, 우선순위, 조치 담당자와 완료 조건을 붙여 개선 과제로 기록합니다.
 
 ## 최적화 주기 {/* #visual-optimization-loop */}
 
@@ -93,12 +95,6 @@ Microsoft 365 최적화 프로그램은 이미 Microsoft 365를 보유하고 있
     </div>
   </div>
 </div>
-
-## 한국어 요약
-
-이미 사용 중인 Microsoft 365의 설정과 운영 절차를 점검하고 개선할 작업을 정리합니다.
-
-Teams, SharePoint, OneDrive, Exchange Online과 보안 제품의 담당자와 정책을 확인합니다. 발견한 문제는 영향과 우선순위, 조치 담당자와 완료 조건으로 기록하세요.
 
 ## 대표 고객 상황 {/* #typical-customer-context */}
 

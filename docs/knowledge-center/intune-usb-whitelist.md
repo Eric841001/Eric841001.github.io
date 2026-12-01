@@ -7,19 +7,15 @@ description: Intune과 Defender Device Control로 승인된 USB 저장장치만 
 
 # Intune USB 장치 허용 목록 제어
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
 
 조직은 승인된 회사 USB 장치는 허용하면서 승인되지 않은 USB 저장장치는 차단해야 하는 경우가 많습니다.
 
 Microsoft Intune과 Microsoft Defender Device Control을 사용하면 USB 접근 정책을 세밀하게 구현할 수 있습니다.
 
-차단을 적용하기 전에 감사 증적, 승인된 장치 목록과 예외 처리 절차를 검토하세요. 파일럿 결과로 제안한 제한이 어떤 업무 흐름을 중단시키는지 확인합니다.
-
-## 한국어 요약
-
-승인된 USB 저장장치의 접근을 허용하고 나머지 이동식 저장장치를 제한하는 방법을 설명합니다.
-
-Defender Device Control과 Intune으로 사용 기록을 수집한 뒤 허용 목록과 예외 처리 절차를 정합니다. 업무에 미치는 영향을 확인한 다음 차단 정책을 적용하세요.
+먼저 Defender Device Control과 Intune으로 USB 사용 기록을 수집하고, 승인된 장치 목록과 예외 처리 절차를 정합니다. 차단을 적용하기 전에 감사 증적을 검토하고, 파일럿 결과로 제안한 제한이 어떤 업무 흐름을 중단시키는지 확인하세요.
 
 ---
 
@@ -94,7 +90,7 @@ Defender Device Control과 Intune으로 사용 기록을 수집한 뒤 허용 �
 
 ### 감사 규칙과 기본 적용 동작 {/* #audit-rules-and-default-enforcement */}
 
-감사 규칙은 활동을 기록할 뿐, 그 자체로 접근을 허용하거나 거부하지 않습니다. 감사 규칙만 구성하면 접근은 기본 적용 설정(default enforcement)을 따릅니다. Intune은 정책 목록에 표시된 순서를 유지하지 않으므로, Allow 규칙이 먼저 표시된다고 기대하지 말고 겹치는 Deny 규칙에서 승인된 장치를 명시적으로 제외하세요. Intune 그래픽 인터페이스에서는 기본 적용 설정을 바꿀 수 없습니다. 배포 전에 실제 적용되는 기본값을 확인하고, 승인된 저장장치와 승인되지 않은 저장장치를 모두 시험하세요. [Device Control 규칙 동작](https://learn.microsoft.com/en-us/defender-endpoint/device-control-configure)을 참고하세요.
+감사 규칙은 활동을 기록할 뿐, 그 자체로 접근을 허용하거나 거부하지 않습니다. 감사 규칙만 구성하면 접근은 기본 적용 설정(default enforcement)을 따릅니다. Intune은 정책 목록에 표시된 순서를 유지하지 않으므로, Allow 규칙이 먼저 표시된다고 기대하지 말고 겹치는 Deny 규칙에서 승인된 장치를 명시적으로 제외하세요. Intune 그래픽 인터페이스에서는 기본 적용 설정을 바꿀 수 없습니다. 다른 방법으로 기본값을 Deny로 바꾸고 특정 장치만 Allow하면 나머지 장치는 모두 차단되며, 기본 Deny는 이동식 저장장치뿐 아니라 CD/DVD, Windows Portable Device와 프린터에도 적용될 수 있습니다. 배포 전에 실제 적용되는 기본값을 확인하고, 승인된 저장장치와 승인되지 않은 저장장치를 모두 시험하세요. [Device Control 규칙 동작](https://learn.microsoft.com/en-us/defender-endpoint/device-control-configure)을 참고하세요.
 
 ## 구현 방식 {/* #implementation-approach */}
 

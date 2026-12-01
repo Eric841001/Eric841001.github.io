@@ -7,17 +7,15 @@ description: Intune iOS/iPadOS 규정 준수 정책에서 암호, OS 버전, 탈
 
 # Intune iOS 규정 준수 정책
 
+<span id="한국어-요약" />
+
 ## 핵심 요약 {/* #executive-summary */}
+
+Intune iOS/iPadOS 규정 준수 정책은 iPhone과 iPad가 회사 리소스에 접근하기 전에 암호, OS 버전, 탈옥 여부 같은 최소 보안 조건을 만족하는지 평가합니다. 기기에 암호를 설정하면 iOS/iPadOS 암호화가 자동으로 시작되며, 위협 수준 평가는 MTD 또는 Defender 연동을 구성한 환경에만 추가합니다.
 
 규정 준수 정책은 기기 보안 상태를 평가합니다. 접근을 실제로 제한하려면 준수 기기를 요구하는 Conditional Access 정책을 별도로 할당해야 하며, 규정 준수 정책을 만드는 것만으로는 접근이 차단되지 않습니다.
 
 기업 환경에서는 iOS 규정 준수를 Conditional Access, 기기 소유 형태, 사용자 경험과 예외 처리와 함께 설계해야 합니다. 불필요한 모바일 지원 부담을 만들지 않으면서 Microsoft 365 접근을 보호하는 것이 목표입니다.
-
-## 한국어 요약
-
-Intune iOS Compliance Policy는 iPhone과 iPad가 회사 리소스에 접근하기 전에 최소 보안 조건을 만족하는지 확인하는 정책입니다.
-
-암호·OS 버전·탈옥 여부를 평가하고, 규정 준수 디바이스를 요구하는 Conditional Access 정책으로 접근을 제어합니다. iOS/iPadOS 암호를 설정하면 암호화가 시작됩니다. 위협 수준 평가는 별도 MTD 또는 Defender 연동을 구성한 환경에만 추가합니다.
 
 ---
 
@@ -49,7 +47,7 @@ Intune iOS Compliance Policy는 iPhone과 iPad가 회사 리소스에 접근하�
 - **사용자 계정과 연결해 등록한 기기** — Intune의 기기 관리 지원 기준은 iOS/iPadOS 18 이상입니다. 일부 준수 설정 설명에 나오는 17.0은 해당 설정의 버전 기준입니다.
 - **사용자 계정과 연결하지 않은 공용 기기** — ADE 또는 Apple Configurator로 등록한 경우 18 이상은 지원 버전, 16·17은 등록이 허용되는 버전입니다. 허용 버전에서는 기능이 예상대로 동작한다는 보장이 없습니다.
 
-회사 포털이나 Defender를 사용한다면 기기의 등록 방식과 함께 해당 앱의 설치 요건도 확인하세요. [Intune의 등록 방식별 OS 지원표](https://learn.microsoft.com/en-us/intune/fundamentals/ref-supported-platforms)
+앱 보호 정책과 앱 구성 정책은 iOS/iPadOS 17 이상이 필요합니다. 회사 포털이나 Defender를 사용한다면 기기의 등록 방식과 함께 해당 앱의 설치 요건도 확인하세요. [Intune의 등록 방식별 OS 지원표](https://learn.microsoft.com/en-us/intune/fundamentals/ref-supported-platforms)
 
 ### 준수 기기에서 업무 파일을 다른 앱으로 열 수 없을 때
 

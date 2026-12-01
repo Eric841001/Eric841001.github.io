@@ -114,7 +114,7 @@ Intune Customer Success 블로그(2026-11-23)에 따르면, **2027년 초**부�
 10월에는 보안 기준, Apple 앱 할당, Windows 원격 지원과 Android eSIM 관리에 변경이 있습니다. [Intune 공식 변경 기록](https://learn.microsoft.com/en-us/intune/whats-new/)에서 사용하는 기능의 적용 조건을 확인하고 배포 계획에 반영하세요.
 
 - **Windows 11 26H2 보안 기준:** 10월 5일 주간에 새 기준이 추가됐습니다. 기존 보안 기준 프로필은 자동으로 새 버전이 되지 않습니다. 기존 사용자 지정 값을 비교하고 시험한 뒤 새 프로필을 만들거나 버전을 갱신하세요. NetBIOS 구성 정책은 이 기준에 포함되지 않으므로 배포 항목에 넣기 전에 현재 지원 여부를 확인해야 합니다.
-- **Apple 앱 할당:** 10월 19일 주간부터 Apple Business Manager와 Apple School Manager에서 무제한 라이선스로 제공한 VPP 앱을 iOS/iPadOS·macOS 기기에 할당할 수 있습니다. 모든 앱을 수량 제한 없이 구매·사용할 수 있다는 뜻은 아닙니다. 앱의 라이선스 유형과 할당 결과를 확인하세요.
+- **Apple 앱 할당:** 10월 19일 주간부터 Apple Business(이전 이름 Apple Business Manager)와 Apple School Manager에서 무제한 라이선스로 제공한 VPP 앱을 iOS/iPadOS·macOS 기기에 할당할 수 있습니다. 모든 앱을 수량 제한 없이 구매·사용할 수 있다는 뜻은 아닙니다. 앱의 라이선스 유형과 할당 결과를 확인하세요.
 - **Windows Remote Help:** 10월 12일 주간에 5.2.1210.0 버전이 나왔습니다. 이 기능을 사용하는 조직은 사용 권한과 배포 정책을 확인하고 연결·지원 동작을 시험한 뒤 업데이트하세요.
 
 Intune 서비스 변경은 순차 배포됩니다. 발표 날짜만으로 모든 테넌트에 기능이 적용됐다고 판단하지 말고 실제 관리 화면과 시험 기기에서 확인하세요.
@@ -432,9 +432,11 @@ Microsoft Entra join은 기기 ID를 나타내고, Intune 등록은 기기 관�
 <ReadingSection>
 <ReadingSummary>
 
-## Windows Update for Business {/* #windows-update-for-business */}
+## Windows 업데이트 정책 {/* #windows-update-for-business */}
 
 </ReadingSummary>
+
+Intune에서는 업데이트 링과 기능·품질·드라이버 업데이트 정책으로 Windows 업데이트를 관리합니다. Windows Autopatch로 관리하는 기기는 서비스가 업데이트 링을 만들고 유지할 수 있으므로, 사용자 지정 업데이트 링을 따로 할당하지 않습니다. [Intune 업데이트 링 정책](https://learn.microsoft.com/en-us/intune/device-updates/windows/manage-update-rings)을 참고하세요.
 
 권장 설정:
 
@@ -662,11 +664,11 @@ IT 팀
 
 </ReadingSummary>
 
-- Microsoft Intune 문서
-- Microsoft Learn
-- Microsoft Entra 문서
-- Microsoft Defender 문서
-- Microsoft Security Adoption Framework
+- [Microsoft Intune 문서](https://learn.microsoft.com/en-us/intune/)
+- [Intune Windows 업데이트 링 정책](https://learn.microsoft.com/en-us/intune/device-updates/windows/manage-update-rings)
+- [Microsoft Entra 문서](https://learn.microsoft.com/en-us/entra/)
+- [Microsoft Defender 문서](https://learn.microsoft.com/en-us/defender/)
+- [Microsoft Security Adoption Framework](https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-model)
 
 </ReadingSection>
 
@@ -686,6 +688,8 @@ IT 팀
 - Copilot 도입 방법론
 - Intune deployment playbook
 - Intune 배포 플레이북
+- Windows Update for Business
+- Intune 업데이트 링
 - 엔드포인트 관리
 
 </ReadingSection>
