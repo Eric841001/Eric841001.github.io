@@ -1,7 +1,7 @@
 ---
 id: defender-xdr
 title: "Microsoft Defender XDR 아키텍처와 보안 관제 운영"
-description: Microsoft Defender XDR architecture, incident correlation, SOC operating model, hunting, response and executive security reporting guide.
+description: "Microsoft Defender XDR 아키텍처, 인시던트 상관 분석, SOC 운영 모델, 헌팅, 대응 자동화, 경영진 보안 보고를 실무 운영 관점에서 정리한 가이드입니다."
 sidebar_label: "Defender XDR"
 ---
 
@@ -9,57 +9,57 @@ sidebar_label: "Defender XDR"
 
 <section className="kc-topic-hero">
   <div>
-    <span className="kc-eyebrow">SECURITY OPERATIONS ARCHITECTURE</span>
-    <h2>From security alerts to one connected attack story</h2>
-    <p>Microsoft Defender XDR should be designed as a security operations platform, not as another alert console. The goal is to connect endpoint, identity, email, collaboration, cloud app and data signals into incidents that analysts can triage, investigate and remediate with clear ownership.</p>
+    <span className="kc-eyebrow">보안 운영 아키텍처</span>
+    <h2>흩어진 보안 경고를 하나의 공격 흐름으로 연결하세요</h2>
+    <p>Microsoft Defender XDR는 경고를 확인하는 콘솔 하나를 더하는 용도로 두지 말고 보안 운영 플랫폼으로 설계하세요. 엔드포인트, ID, 메일, 협업, 클라우드 앱, 데이터 신호를 인시던트로 연결해 분석가가 명확한 담당자 아래에서 분류, 조사, 조치할 수 있게 하는 것이 목표입니다.</p>
   </div>
   <div className="kc-hero-metrics">
     <div>
-      <strong>Signal</strong>
-      <span>Endpoint, identity, email, SaaS and cloud activity</span>
+      <strong>신호</strong>
+      <span>엔드포인트, ID, 메일, SaaS, 클라우드 활동</span>
     </div>
     <div>
-      <strong>Story</strong>
-      <span>Related alerts grouped into one incident view</span>
+      <strong>공격 흐름</strong>
+      <span>관련 경고를 하나의 인시던트 보기로 묶음</span>
     </div>
     <div>
-      <strong>Action</strong>
-      <span>Automated investigation, response and handover</span>
+      <strong>조치</strong>
+      <span>자동 조사, 대응, 인수인계</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Microsoft Defender XDR is Microsoft’s unified pre- and post-breach defense suite. In enterprise consulting, the practical value is not only tool consolidation. The value comes from designing a repeatable operating model where signals are correlated, incidents are assigned, high-confidence actions are automated, and lessons learned are turned into better detection and prevention.
+Microsoft Defender XDR는 침해 전 방어와 침해 후 대응을 통합한 Microsoft의 보안 제품군입니다. 기업 컨설팅에서는 도구 통합과 함께 반복 가능한 운영 모델을 설계해야 실제 효과가 납니다. 신호를 상관 분석하고, 인시던트에 담당자를 지정하고, 신뢰도가 높은 조치를 자동화하고, 사고에서 얻은 교훈을 탐지와 예방 개선으로 연결하는 구조입니다.
 
-This guide explains how to position Defender XDR as the SOC layer for Microsoft 365, Copilot readiness and Zero Trust operations.
+이 가이드는 Defender XDR를 Microsoft 365, Copilot 도입 준비, Zero Trust 운영을 위한 SOC 계층으로 배치하는 방법을 설명합니다.
 
 <div className="kc-factory-panel">
   <div className="kc-factory-panel__header">
-    <span>Defender XDR operating chain</span>
-    <strong>Detect, correlate, investigate, respond, improve</strong>
+    <span>Defender XDR 운영 흐름</span>
+    <strong>탐지, 상관 분석, 조사, 대응, 개선</strong>
   </div>
   <div className="kc-factory-grid">
     <a href="/knowledge/security/conditional-access" className="kc-factory-card">
       <small>01</small>
-      <strong>Identity control</strong>
-      <span>Conditional Access, risky users, privileged access and sign-in patterns.</span>
+      <strong>ID 통제</strong>
+      <span>조건부 액세스, 위험한 사용자, 권한 있는 액세스, 로그인 패턴</span>
     </a>
     <a href="/knowledge/security/defender-for-endpoint" className="kc-factory-card">
       <small>02</small>
-      <strong>Endpoint signal</strong>
-      <span>Device onboarding, EDR evidence, vulnerability context and response action.</span>
+      <strong>엔드포인트 신호</strong>
+      <span>기기 온보딩, EDR 증거, 취약성 정보, 대응 조치</span>
     </a>
     <a href="/knowledge/security/defender-for-office365" className="kc-factory-card">
       <small>03</small>
-      <strong>Email protection</strong>
-      <span>Phishing, Safe Links, Safe Attachments, campaign view and post-delivery action.</span>
+      <strong>메일 보호</strong>
+      <span>피싱, Safe Links, Safe Attachments, 캠페인 보기, 배달 후 조치</span>
     </a>
     <a href="/knowledge/security/purview-information-protection" className="kc-factory-card">
       <small>04</small>
-      <strong>Data exposure</strong>
-      <span>Sensitive data, DLP signals, insider risk and Copilot data protection context.</span>
+      <strong>데이터 노출</strong>
+      <span>민감한 데이터, DLP 신호, 내부자 위험, Copilot 데이터 보호 정보</span>
     </a>
   </div>
 </div>
@@ -70,7 +70,7 @@ Defender XDR로 계정, 기기, 메일과 클라우드 앱의 보안 신호를 �
 
 SOC 담당자가 경고를 분류하고 원인을 조사한 뒤 격리·복구·보고할 수 있도록 권한과 절차를 정합니다.
 
-## Reference Architecture View
+## 참조 아키텍처 보기 {/* #reference-architecture-view */}
 
 <ArchitectureFigure
   id="signal-collection"
@@ -85,117 +85,117 @@ SOC 담당자가 경고를 분류하고 원인을 조사한 뒤 격리·복구·
   ]}
 />
 
-## Core Capability Map
+## 핵심 기능 구성 {/* #core-capability-map */}
 
 <div className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-  <small>Endpoint</small>
+  <small>엔드포인트</small>
   <strong>Defender for Endpoint</strong>
-  <span>EDR, device timeline, vulnerability context, isolation and investigation package.</span>
+  <span>EDR, 기기 타임라인, 취약성 정보, 격리, 조사 패키지</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Email</small>
+  <small>메일</small>
   <strong>Defender for Office 365</strong>
-  <span>Phishing, malicious links, attachments, campaigns and post-delivery remediation.</span>
+  <span>피싱, 악성 링크, 첨부 파일, 캠페인, 배달 후 조치</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Identity</small>
+  <small>ID</small>
   <strong>Defender for Identity</strong>
-  <span>On-premises Active Directory signals, lateral movement and credential theft patterns.</span>
+  <span>온-프레미스 Active Directory 신호, 측면 이동, 자격 증명 탈취 패턴</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Cloud Apps</small>
+  <small>클라우드 앱</small>
   <strong>Defender for Cloud Apps</strong>
-  <span>SaaS visibility, app governance, risky sessions and cloud application behavior.</span>
+  <span>SaaS 가시성, 앱 거버넌스, 위험한 세션, 클라우드 애플리케이션 동작</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Data</small>
-  <strong>Purview Signals</strong>
-  <span>DLP, insider risk and information protection context for data-centric incidents.</span>
+  <small>데이터</small>
+  <strong>Purview 신호</strong>
+  <span>데이터 중심 인시던트를 위한 DLP, 내부자 위험, 정보 보호 정보</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Hunting</small>
+  <small>헌팅</small>
   <strong>Advanced Hunting</strong>
-  <span>KQL-driven investigation across licensed Defender data and an onboarded Sentinel workspace, with the required table permissions.</span>
+  <span>필요한 테이블 권한이 있으면 라이선스가 있는 Defender 데이터와 온보딩된 Sentinel 작업 영역을 KQL로 조사합니다.</span>
 </div>
 </div>
 
-## SOC Operating Model
+## SOC 운영 모델 {/* #soc-operating-model */}
 
 <div className="kc-operating-model">
   <div className="kc-operating-stage">
     <small>L1 SOC</small>
-    <strong>Triage</strong>
-    <span>Review new incidents, validate severity, suppress known benign patterns and open escalation tickets.</span>
+    <strong>분류</strong>
+    <span>새 인시던트를 검토하고, 심각도를 확인하고, 알려진 정상 패턴을 억제하고, 에스컬레이션 티켓을 엽니다.</span>
   </div>
   <div className="kc-operating-stage">
     <small>L2 SOC</small>
-    <strong>Investigation</strong>
-    <span>Use incident timeline, evidence, affected entities, hunting queries and response history.</span>
+    <strong>조사</strong>
+    <span>인시던트 타임라인, 증거, 영향을 받은 엔터티, 헌팅 쿼리, 대응 이력을 활용합니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>L3 / Detection</small>
-    <strong>Threat hunting</strong>
-    <span>Create KQL hunts, custom detections, simulation tests and detection tuning backlog.</span>
+    <small>L3 / 탐지</small>
+    <strong>위협 헌팅</strong>
+    <span>KQL 헌팅 쿼리, 사용자 지정 탐지, 시뮬레이션 테스트, 탐지 조정 백로그를 만듭니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Security Architect</small>
-    <strong>Control design</strong>
-    <span>Align XDR findings to Conditional Access, Intune, Purview, mail protection and governance controls.</span>
+    <small>보안 아키텍트</small>
+    <strong>통제 설계</strong>
+    <span>XDR 발견 사항을 조건부 액세스, Intune, Purview, 메일 보호, 거버넌스 통제에 반영합니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Executive Owner</small>
-    <strong>Outcome review</strong>
-    <span>Track coverage, MTTA, MTTR, high-risk incidents, open risks and funding decisions.</span>
+    <small>경영진 책임자</small>
+    <strong>성과 검토</strong>
+    <span>적용 범위, MTTA, MTTR, 고위험 인시던트, 미해결 위험, 예산 결정을 추적합니다.</span>
   </div>
 </div>
 
-## Incident Response Pattern
+## 인시던트 대응 패턴 {/* #incident-response-pattern */}
 
 <div className="kc-context-panel">
   <div>
-    <h3>Phishing to identity compromise</h3>
-    <p>A realistic incident often starts with a user receiving a malicious message, then continues through endpoint execution, credential exposure, suspicious sign-in and data access attempts. Defender XDR should present this as one attack story instead of several disconnected alerts.</p>
+    <h3>피싱에서 ID 침해까지</h3>
+    <p>실제 인시던트는 사용자가 악성 메시지를 받는 데서 시작해 엔드포인트 실행, 자격 증명 노출, 의심스러운 로그인, 데이터 접근 시도로 이어지는 경우가 많습니다. Defender XDR에서는 이 경고들을 하나의 공격 흐름으로 묶어 보여 줘야 합니다.</p>
   </div>
   <div className="kc-context-panel__cards">
     <div>
       <small>01</small>
-      <strong>Email</strong>
-      <span>Malicious URL, attachment, campaign and post-delivery evidence.</span>
+      <strong>메일</strong>
+      <span>악성 URL, 첨부 파일, 캠페인, 배달 후 증거</span>
     </div>
     <div>
       <small>02</small>
-      <strong>Endpoint</strong>
-      <span>Process tree, file activity, device risk and isolation option.</span>
+      <strong>엔드포인트</strong>
+      <span>프로세스 트리, 파일 활동, 기기 위험, 격리 옵션</span>
     </div>
     <div>
       <small>03</small>
-      <strong>Identity</strong>
-      <span>Risky sign-in, impossible travel, credential theft or lateral movement signal.</span>
+      <strong>ID</strong>
+      <span>위험한 로그인, 불가능한 이동, 자격 증명 탈취, 측면 이동 신호</span>
     </div>
     <div>
       <small>04</small>
-      <strong>Response</strong>
-      <span>Disable account, reset password, purge mail, isolate device and document timeline.</span>
+      <strong>대응</strong>
+      <span>계정 사용 중지, 암호 재설정, 메일 삭제, 기기 격리, 타임라인 기록</span>
     </div>
   </div>
 </div>
 
-### Incident cases (preview)
+### 인시던트 케이스(미리 보기) {/* #incident-cases-preview */}
 
-The [incident overview](https://learn.microsoft.com/en-us/defender-xdr/incidents-overview) identifies incident cases as the recommended preview experience; the legacy experience remains available. Case management supports ownership, tasks, comments and investigation records. Closing a case does **not** automatically resolve its related alerts, so the SOC closure checklist must check those alerts separately. Agentic sessions require access to Project Perception; ordinary case access does not grant it. See [incident case management](https://learn.microsoft.com/en-us/defender-xdr/manage-incident-cases).
+[인시던트 개요](https://learn.microsoft.com/en-us/defender-xdr/incidents-overview)에서는 인시던트 케이스를 권장 미리 보기 환경으로 안내하며, 기존 환경도 계속 사용할 수 있습니다. 케이스 관리는 담당자, 작업, 댓글, 조사 기록을 지원합니다. 케이스를 닫아도 관련 경고가 자동으로 해결되지 **않으므로**, SOC 종료 체크리스트에서 해당 경고를 따로 확인해야 합니다. 에이전트형 세션을 사용하려면 Project Perception에 대한 액세스 권한이 필요하며, 일반 케이스 액세스 권한으로는 부여되지 않습니다. [인시던트 케이스 관리](https://learn.microsoft.com/en-us/defender-xdr/manage-incident-cases)를 참고하세요.
 
-## Automation and Guardrails
+## 자동화와 안전장치 {/* #automation-and-guardrails */}
 
-Automation is valuable only when the response boundary is clear. Defender XDR programs should define which actions can run automatically, which actions require analyst approval, and which actions require business owner confirmation.
+자동화는 대응 범위가 명확할 때 효과가 있습니다. Defender XDR 프로그램에서는 자동으로 실행할 조치, 분석가 승인이 필요한 조치, 현업 책임자 확인이 필요한 조치를 구분해 정해야 합니다.
 
-| Response area | Recommended guardrail |
+| 대응 영역 | 권장 안전장치 |
 |---|---|
-| Device isolation | Allow for confirmed high-severity endpoint compromise; require helpdesk notification path. |
-| Email purge | Use for confirmed malicious campaigns; keep evidence and communication template. |
-| User disablement | Require severity, business impact and emergency access path review. |
-| Attack disruption | Review prerequisites, blast radius, exception handling and post-action audit. |
-| Custom detection | Require owner, test result, false positive review and retirement date. |
+| 기기 격리 | 높은 심각도의 엔드포인트 침해가 확인된 경우 허용하고, 헬프데스크 알림 경로를 마련합니다. |
+| 메일 삭제 | 악성으로 확인된 캠페인에 사용하고, 증거와 사용자 안내 양식을 보관합니다. |
+| 사용자 사용 중지 | 심각도, 업무 영향, 비상 액세스 경로를 검토한 뒤 실행합니다. |
+| 공격 중단 | 사전 요구 사항, 영향 범위, 예외 처리, 조치 후 감사를 검토합니다. |
+| 사용자 지정 탐지 | 담당자, 테스트 결과, 오탐 검토, 폐기일을 요구합니다. |
 
 ## 2026년 11월 사용자 지정 탐지·Identity 변경 {/* #november-2026-detection-updates */}
 
@@ -207,117 +207,117 @@ Automation is valuable only when the response boundary is clear. Defender XDR pr
 - **ISOC 새 메뉴 경로(미리 보기):** Integrated Security Operations Center를 사용하는 조직은 메뉴 경로가 바뀝니다. 운영 매뉴얼의 화면 경로를 변경 목록의 표와 맞춰 고치세요.
 - **GitHub Copilot CLI 기기 코드 피싱 탐지(미리 보기):** GitHub Copilot CLI를 노린 기기 코드 피싱의 탐지와 공격 중단을 다룹니다. 조건부 액세스의 기기 코드 흐름 차단 정책과 함께 검토하세요.
 
-## Hunting Starter Pack
+## 헌팅 시작 패키지 {/* #hunting-starter-pack */}
 
-Advanced hunting normally provides **30 days of native Defender data**. Since November 15, 2026, eligible Microsoft Defender Suite, Microsoft 365 E5 and E7 customers can receive **up to 90 days for supported data through ISOC**. The benefit must be enabled for the tenant, and the actual query range depends on retained data; it does not create missing historical records. See [hunting retention and prerequisites](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview).
+Advanced hunting은 기본적으로 **Defender 기본 데이터 30일**을 제공합니다. 2026년 11월 15일부터 자격을 갖춘 Microsoft Defender Suite, Microsoft 365 E5, E7 고객은 **ISOC를 통해 지원되는 데이터를 최대 90일**까지 조회할 수 있습니다. 이 혜택은 테넌트에서 활성화해야 하며, 실제 조회 범위는 보존된 데이터에 따라 달라집니다. 없던 과거 기록이 새로 생기지는 않습니다. [헌팅 데이터 보존 기간과 사전 요구 사항](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview)을 참고하세요.
 
-The included workload tables are listed in [ISOC retention and billing](https://learn.microsoft.com/en-us/defender-xdr/integrated-security-operations-data-billing-retention). For Defender for Cloud data in the current rollout, Microsoft expects a full 90-day history by January 3, 2027. Supported Defender retention can be extended to 180 days with additional charges; this extension applies to new data after enablement and does not backfill earlier data.
+포함되는 워크로드 테이블은 [ISOC 보존 및 청구](https://learn.microsoft.com/en-us/defender-xdr/integrated-security-operations-data-billing-retention)에 나와 있습니다. 현재 배포 중인 Defender for Cloud 데이터는 Microsoft가 2027년 1월 3일까지 90일 전체 이력이 쌓일 것으로 예상합니다. 지원되는 Defender 데이터의 보존 기간은 추가 요금을 내고 180일까지 늘릴 수 있습니다. 이 연장은 활성화 이후의 새 데이터에만 적용되며 이전 데이터를 소급해 채우지 않습니다.
 
-Querying Sentinel data requires connecting its workspace to the Defender portal; analytics-tier retention follows the workspace configuration. Table access depends on assigned permissions. Portal access alone does not populate Sentinel tables. See [Sentinel data in advanced hunting](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-microsoft-defender).
+Sentinel 데이터를 쿼리하려면 해당 작업 영역을 Defender 포털에 연결해야 하며, 분석 계층 보존 기간은 작업 영역 구성을 따릅니다. 테이블 액세스는 할당된 권한에 따라 달라집니다. 포털에 접근할 수 있다고 해서 Sentinel 테이블에 데이터가 채워지지는 않습니다. [Advanced hunting의 Sentinel 데이터](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-microsoft-defender)를 참고하세요.
 
-Advanced hunting should not be treated as a random query library. It should be mapped to the enterprise’s current risk themes.
+Advanced hunting 쿼리를 아무렇게나 모아 두지 말고, 기업이 현재 관리하는 위험 주제에 맞춰 정리하세요.
 
 Teams 통화·회의를 이용한 사회공학 공격을 조사할 때는 `CallActivityEvents` 테이블을 쓸 수 있습니다. 통화를 시작하거나 예약한 사람, 통화 유형(1:1·회의)과 예약 방식, 활동을 한 계정의 유형(Entra·소비자 계정·전화망·인증되지 않은 참가자 등)과 소속 테넌트, 클라이언트 종류가 기록됩니다. 외부 테넌트에서 헬프데스크를 사칭해 건 통화처럼 "누가, 어느 조직에서, 어떤 경로로 시작했는지"를 확인하는 데 맞습니다. 이 테이블은 Defender for Office 365 데이터로 채워지므로, 해당 서비스를 배포하지 않은 조직에서는 쿼리 결과가 나오지 않습니다. [CallActivityEvents 테이블 설명](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-callactivityevents-table)
 
 <div className="kc-entry-hub">
   <a href="/knowledge/knowledge-center/exchange-online-message-recall-purge">
-    <small>Email threat</small>
-    <strong>Suspicious external message review</strong>
-    <span>Sender, URL, attachment, campaign and post-delivery activity.</span>
+    <small>메일 위협</small>
+    <strong>의심스러운 외부 메시지 검토</strong>
+    <span>발신자, URL, 첨부 파일, 캠페인, 배달 후 활동</span>
   </a>
   <a href="/knowledge/knowledge-center/mde-atomic-red-team">
-    <small>Detection test</small>
-    <strong>Atomic Red Team validation</strong>
-    <span>Validate endpoint alert creation, incident routing and SOC handover.</span>
+    <small>탐지 테스트</small>
+    <strong>Atomic Red Team 검증</strong>
+    <span>엔드포인트 경고 생성, 인시던트 전달, SOC 인수인계를 검증합니다.</span>
   </a>
   <a href="/knowledge/security/conditional-access">
-    <small>Identity</small>
-    <strong>Risky access correlation</strong>
-    <span>Review risky users, sign-in failures, MFA fatigue and exception patterns.</span>
+    <small>ID</small>
+    <strong>위험한 액세스 상관 분석</strong>
+    <span>위험한 사용자, 로그인 실패, MFA 피로 공격, 예외 패턴을 검토합니다.</span>
   </a>
   <a href="/knowledge/security/information-barriers">
-    <small>Data boundary</small>
-    <strong>Collaboration exposure review</strong>
-    <span>Connect security signals to information barriers and data access governance.</span>
+    <small>데이터 경계</small>
+    <strong>협업 노출 검토</strong>
+    <span>보안 신호를 정보 장벽과 데이터 액세스 거버넌스에 연결합니다.</span>
   </a>
 </div>
 
-## Deployment Journey
+## 배포 단계 {/* #deployment-journey */}
 
 <div className="kc-maturity-ladder">
   <div className="kc-maturity-step">
-    <small>Phase 1</small>
-    <strong>Coverage baseline</strong>
-    <span>Confirm licenses, workload activation, device onboarding, identity sensor health and email protection status.</span>
+    <small>1단계</small>
+    <strong>적용 범위 기준선</strong>
+    <span>라이선스, 워크로드 활성화, 기기 온보딩, ID 센서 상태, 메일 보호 상태를 확인합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Phase 2</small>
-    <strong>Incident workflow</strong>
-    <span>Define severity, owner, escalation, evidence requirements and analyst handover format.</span>
+    <small>2단계</small>
+    <strong>인시던트 처리 절차</strong>
+    <span>심각도, 담당자, 에스컬레이션, 증거 요구 사항, 분석가 인수인계 형식을 정의합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Phase 3</small>
-    <strong>Response enablement</strong>
-    <span>Enable approved automated investigation and response actions with rollback and audit controls.</span>
+    <small>3단계</small>
+    <strong>대응 활성화</strong>
+    <span>승인된 자동 조사·대응 조치를 롤백과 감사 통제를 갖춰 활성화합니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Phase 4</small>
-    <strong>Threat hunting</strong>
-    <span>Build query packs for phishing, ransomware, identity compromise, endpoint persistence and data exposure.</span>
+    <small>4단계</small>
+    <strong>위협 헌팅</strong>
+    <span>피싱, 랜섬웨어, ID 침해, 엔드포인트 지속성, 데이터 노출용 쿼리 묶음을 만듭니다.</span>
   </div>
   <div className="kc-maturity-step">
-    <small>Phase 5</small>
-    <strong>Executive reporting</strong>
-    <span>Publish monthly security outcome metrics and improvement backlog tied to business risk.</span>
+    <small>5단계</small>
+    <strong>경영진 보고</strong>
+    <span>월간 보안 성과 지표와 사업 위험에 연결된 개선 백로그를 공유합니다.</span>
   </div>
 </div>
 
-## Executive Metrics
+## 경영진 지표 {/* #executive-metrics */}
 
 <div className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-  <small>Coverage</small>
-  <strong>Signal completeness</strong>
-  <span>Endpoint, mailbox, identity, SaaS and privileged account coverage.</span>
+  <small>적용 범위</small>
+  <strong>신호 수집 완전성</strong>
+  <span>엔드포인트, 사서함, ID, SaaS, 권한 있는 계정의 적용 범위</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Speed</small>
+  <small>속도</small>
   <strong>MTTA / MTTR</strong>
-  <span>Mean time to acknowledge, investigate, contain and close incidents.</span>
+  <span>인시던트를 확인, 조사, 확산 차단, 종료하는 데 걸린 평균 시간</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Quality</small>
-  <strong>False positive trend</strong>
-  <span>Detection tuning progress, suppressed noise and analyst workload reduction.</span>
+  <small>품질</small>
+  <strong>오탐 추이</strong>
+  <span>탐지 조정 진행 상황, 억제한 불필요한 경고, 분석가 업무량 감소</span>
 </div>
   <div className="kc-platform-fit__card">
-  <small>Risk</small>
-  <strong>High-risk backlog</strong>
-  <span>Unresolved high severity incidents, risky users, exposed devices and remediation SLA.</span>
+  <small>위험</small>
+  <strong>고위험 미처리 항목</strong>
+  <span>해결되지 않은 높은 심각도 인시던트, 위험한 사용자, 노출된 기기, 조치 SLA</span>
 </div>
 </div>
 
-## Evidence Checklist
+## 증거 체크리스트 {/* #evidence-checklist */}
 
-| Evidence | Why it matters |
+| 증거 | 필요한 이유 |
 |---|---|
-| Workload coverage map | Records intended workload coverage; compare it with license assignments, provisioning and received telemetry. |
-| Incident workflow | Shows owner, severity, escalation, evidence standard and business communication path. |
-| Automation register | Documents automated response actions, approval boundaries and rollback requirements. |
-| Hunting query pack | Converts analyst knowledge into repeatable detection and investigation patterns. |
-| Executive dashboard | Connects SOC performance to business risk, funding and adoption decisions. |
-| Copilot risk review | Links identity, endpoint and data risk to AI access readiness. |
+| 워크로드 적용 범위 맵 | 의도한 워크로드 적용 범위를 기록합니다. 라이선스 할당, 프로비저닝 상태, 실제 수신된 원격 분석 데이터와 비교하세요. |
+| 인시던트 처리 절차 | 담당자, 심각도, 에스컬레이션, 증거 기준, 현업 커뮤니케이션 경로를 보여 줍니다. |
+| 자동화 등록부 | 자동 대응 조치, 승인 범위, 롤백 요구 사항을 기록합니다. |
+| 헌팅 쿼리 묶음 | 분석가의 지식을 반복 가능한 탐지·조사 패턴으로 바꿉니다. |
+| 경영진 대시보드 | SOC 성과를 사업 위험, 예산, 도입 결정과 연결합니다. |
+| Copilot 위험 검토 | ID, 엔드포인트, 데이터 위험을 AI 액세스 준비 상태와 연결합니다. |
 
-## Common Design Mistakes
+## 자주 하는 설계 실수 {/* #common-design-mistakes */}
 
-- Deploying Defender workloads without defining incident ownership.
-- Treating every alert as equal instead of using severity, asset criticality and business impact.
-- Enabling automation without rollback, evidence retention or communication templates.
-- Ignoring identity and email signals while focusing only on endpoint telemetry.
-- Reporting only alert count instead of coverage, response speed, risk reduction and repeatable improvements.
-- Starting Copilot or AI Agent rollout before identity, endpoint and data exposure signals are visible enough.
+- 인시던트 담당자를 정하지 않고 Defender 워크로드를 배포합니다.
+- 심각도, 자산 중요도, 업무 영향을 고려하지 않고 모든 경고를 똑같이 취급합니다.
+- 롤백, 증거 보존, 사용자 안내 양식 없이 자동화를 활성화합니다.
+- 엔드포인트 원격 분석에만 집중하고 ID와 메일 신호를 무시합니다.
+- 적용 범위, 대응 속도, 위험 감소, 반복 가능한 개선 대신 경고 건수만 보고합니다.
+- ID, 엔드포인트, 데이터 노출 신호를 충분히 확인하기 전에 Copilot이나 AI 에이전트 배포를 시작합니다.
 
-## Search Keywords
+## 검색 키워드 {/* #search-keywords */}
 
 - Microsoft Defender XDR architecture
 - Microsoft Defender XDR SOC operating model
@@ -329,12 +329,17 @@ Teams 통화·회의를 이용한 사회공학 공격을 조사할 때는 `CallA
 - Defender XDR 구축
 - SOC 운영 모델
 - Copilot security readiness
+- Defender XDR 아키텍처
+- 인시던트 상관 분석
+- 고급 헌팅
+- 자동 대응
+- Copilot 보안 준비
 
-## References
+## 참고 자료 {/* #references */}
 
-- [What is Microsoft Defender XDR?](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender)
-- [Incidents and alerts in the Microsoft Defender portal](https://learn.microsoft.com/en-us/defender-xdr/incidents-overview)
-- [Advanced hunting overview in Microsoft Defender XDR](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview)
+- [Microsoft Defender XDR란?](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender)
+- [Microsoft Defender 포털의 인시던트와 경고](https://learn.microsoft.com/en-us/defender-xdr/incidents-overview)
+- [Microsoft Defender XDR의 Advanced hunting 개요](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview)
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

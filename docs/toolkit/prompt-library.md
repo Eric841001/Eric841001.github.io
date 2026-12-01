@@ -1,129 +1,129 @@
 ---
 id: prompt-library
 title: "프롬프트 모음"
-description: "Enterprise Prompt Library - This library contains reusable enterprise prompts designed for Microsoft consulting, architecture design, proposal..."
+description: "Microsoft 컨설팅, 아키텍처 설계, 제안서 작성, 보안 평가와 Copilot 도입 업무에 쓸 수 있는 재사용 프롬프트와 작성 규칙, 검토 절차를 모았습니다."
 sidebar_label: "프롬프트 모음"
 toc_max_heading_level: 2
 ---
 
 # 프롬프트 모음
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-This library contains reusable enterprise prompts designed for Microsoft consulting, architecture design, proposal development, security assessment and Copilot transformation engagements.
+이 모음에는 Microsoft 컨설팅, 아키텍처 설계, 제안서 작성, 보안 평가와 Copilot 전환 프로젝트에서 다시 쓸 수 있는 업무용 프롬프트가 들어 있습니다.
 
-Prompts are intended to accelerate consulting delivery while maintaining consistent quality standards.
+품질 기준을 일정하게 유지하면서 컨설팅 작업 속도를 높이는 데 쓰세요.
 
-Use these prompts as structured starting points, not as final customer deliverables. A consultant should always add customer context, industry constraints, current-state findings, risk decisions and implementation assumptions before sharing the output externally. For Microsoft terminology, keep product names such as Microsoft 365, Entra ID, Intune, Defender, Purview and Copilot in English, while writing the surrounding explanation in natural Korean or concise business English depending on the audience.
+이 프롬프트는 구조를 잡는 출발점으로 쓰고, 결과를 그대로 고객 최종 산출물로 내지 마세요. 결과를 외부에 공유하기 전에 컨설턴트가 고객 맥락, 업종별 제약, 현재 상태 조사 결과, 위험 관련 결정과 구현 전제를 반드시 보완해야 합니다. Microsoft 365, Entra ID, Intune, Defender, Purview, Copilot 같은 제품명은 영어로 유지하고, 주변 설명은 대상 독자에 따라 자연스러운 한국어나 간결한 비즈니스 영어로 작성하세요.
 
-<section className="kc-topic-hero kc-topic-hero--agent" aria-label="Prompt Library hero">
+<section className="kc-topic-hero kc-topic-hero--agent" aria-label="프롬프트 모음 소개">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Enterprise Prompt Library</span>
-    <h2>Turn reusable prompts into reviewed consulting assets</h2>
-    <div className="kc-topic-hero__lede">The library is useful only when prompts are grounded in sanitized context, reviewed by a consultant and converted into customer-ready deliverables with confidentiality controls.</div>
-    <div className="kc-hero-signal-row" aria-label="Prompt library signals">
-      <span>Sanitize</span>
-      <span>Prompt</span>
-      <span>Review</span>
-      <span>Reuse</span>
+    <span className="kc-topic-hero__eyebrow">업무용 프롬프트 모음</span>
+    <h2>재사용 프롬프트를 검토를 거친 컨설팅 자산으로 만들기</h2>
+    <div className="kc-topic-hero__lede">민감 정보를 지운 맥락을 바탕으로 프롬프트를 실행하고, 컨설턴트가 검토한 뒤 기밀 유지 통제를 거쳐 고객용 산출물로 바꿀 때 이 모음이 쓸모가 있습니다.</div>
+    <div className="kc-hero-signal-row" aria-label="프롬프트 모음 사용 단계">
+      <span>민감 정보 제거</span>
+      <span>프롬프트</span>
+      <span>검토</span>
+      <span>재사용</span>
     </div>
   </div>
-  <div className="kc-factory-panel" aria-label="Prompt library operating model">
+  <div className="kc-factory-panel" aria-label="프롬프트 모음 운영 모델">
     <div className="kc-factory-panel__header">
-      <span>Prompt Delivery Loop</span>
-      <strong>Context to reusable customer-safe pattern</strong>
+      <span>프롬프트 활용 순환</span>
+      <strong>맥락에서 고객 정보가 없는 재사용 패턴까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#prompt-quality-rules" className="kc-factory-card">
         <small>01</small>
-        <strong>Quality</strong>
-        <span>Define role, audience, facts, assumptions, risks and output format.</span>
+        <strong>품질</strong>
+        <span>역할, 대상 독자, 사실, 가정, 위험과 결과 형식을 정합니다.</span>
       </a>
       <a href="#microsoft-365-assessment-prompt" className="kc-factory-card">
         <small>02</small>
-        <strong>Assess</strong>
-        <span>Use prompts for assessment, architecture, security and licensing analysis.</span>
+        <strong>평가</strong>
+        <span>현황 평가, 아키텍처, 보안과 라이선스 분석에 프롬프트를 씁니다.</span>
       </a>
       <a href="#executive-proposal-prompt" className="kc-factory-card">
         <small>03</small>
-        <strong>Propose</strong>
-        <span>Accelerate executive proposal, SOW, WBS and briefing development.</span>
+        <strong>제안</strong>
+        <span>경영진 제안서, SOW, WBS와 브리핑 자료를 더 빨리 만듭니다.</span>
       </a>
       <a href="#proposal-review-prompt" className="kc-factory-card">
         <small>04</small>
-        <strong>Review</strong>
-        <span>Check quality, risk, missing elements and customer-readiness before delivery.</span>
+        <strong>검토</strong>
+        <span>전달하기 전에 품질, 위험, 빠진 항목과 고객에게 낼 수 있는 상태인지 확인합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Prompt library rule</strong>
-      <span>Never reuse prompts with customer names, tenant IDs, pricing, confidential architecture or unverified assumptions.</span>
+      <strong>프롬프트 모음 운영 원칙</strong>
+      <span>고객명, 테넌트 ID, 가격, 기밀 아키텍처나 검증되지 않은 가정이 들어 있는 프롬프트는 절대 재사용하지 마세요.</span>
     </div>
   </div>
 </section>
 
-## Visual Prompt Delivery Loop
+## 프롬프트 활용 순환 그림 {/* #visual-prompt-delivery-loop */}
 
-<div className="kc-journey-map" aria-label="Visual prompt delivery loop">
+<div className="kc-journey-map" aria-label="프롬프트 활용 순환 그림">
   <div className="kc-journey-map__header">
-    <span>Visual Prompt Delivery Loop</span>
-    <strong>Sanitized context to reusable prompt pattern</strong>
+    <span>프롬프트 활용 순환</span>
+    <strong>민감 정보를 지운 맥락에서 재사용 프롬프트 패턴까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Context</strong>
-      <span>Sanitized industry, workload, scope, constraints and known facts.</span>
+      <strong>맥락</strong>
+      <span>민감 정보를 지운 업종, 워크로드, 범위, 제약 조건과 확인된 사실.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Prompt</strong>
-      <span>Structured role, audience, output format, quality bar and constraints.</span>
+      <strong>프롬프트</strong>
+      <span>구조화한 역할, 대상 독자, 결과 형식, 품질 기준과 제약 조건.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Draft</strong>
-      <span>AI-generated summary, options, risks, recommendations and next actions.</span>
+      <strong>초안</strong>
+      <span>AI가 만든 요약, 선택지, 위험, 권장 사항과 다음 조치.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Review</strong>
-      <span>Consultant checks accuracy, terminology, confidentiality and customer fit.</span>
+      <strong>검토</strong>
+      <span>컨설턴트가 정확성, 용어, 기밀 유지와 고객 상황에 맞는지 확인합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Reuse</strong>
-      <span>Customer-safe pattern returns to the library after sensitive details are removed.</span>
+      <strong>재사용</strong>
+      <span>민감한 세부 정보를 지운 뒤 고객 정보가 없는 패턴만 모음에 다시 저장합니다.</span>
     </div>
   </div>
 </div>
 
-## Prompt Quality Rules
+## 프롬프트 작성 규칙 {/* #prompt-quality-rules */}
 
-- define the role, audience and expected output format before asking for analysis
-- separate facts, assumptions, risks and recommendations
-- ask for tables only when comparison or decision tracking is needed
-- request executive summaries for leadership-facing outputs
-- remove customer names, tenant IDs, commercial pricing and confidential architecture details before reusing prompts
-- review generated content against Microsoft Learn and current customer requirements before publishing
+- 분석을 요청하기 전에 역할, 대상 독자와 기대하는 결과 형식을 정합니다
+- 사실, 가정, 위험과 권장 사항을 나누어 적게 합니다
+- 비교나 의사결정 추적이 필요할 때만 표를 요청합니다
+- 경영진에게 보낼 결과물에는 핵심 요약을 요청합니다
+- 프롬프트를 재사용하기 전에 고객명, 테넌트 ID, 상업 가격과 기밀 아키텍처 세부 정보를 지웁니다
+- 게시하기 전에 생성된 내용을 Microsoft Learn과 현재 고객 요구 사항에 비추어 검토합니다
 
-## Recommended Review Flow
+## 권장 검토 절차 {/* #recommended-review-flow */}
 
-1. Draft the prompt with role, scope, audience and output structure.
-2. Run the prompt with sanitized customer context.
-3. Review technical accuracy, terminology and confidentiality.
-4. Convert the response into a customer-ready deliverable.
-5. Store reusable prompt patterns in this library only after removing sensitive details.
+1. 역할, 범위, 대상 독자와 결과 구조를 담아 프롬프트 초안을 씁니다.
+2. 민감 정보를 지운 고객 맥락으로 프롬프트를 실행합니다.
+3. 기술 정확성, 용어와 기밀 유지를 검토합니다.
+4. 응답을 고객에게 낼 수 있는 산출물로 다듬습니다.
+5. 민감한 세부 정보를 지운 뒤에만 재사용 프롬프트 패턴을 이 모음에 저장합니다.
 
 ---
 
-## Microsoft 365 Assessment Prompt
+## Microsoft 365 현황 평가 프롬프트 {/* #microsoft-365-assessment-prompt */}
 
-**Purpose**
+**목적**
 
-Current-state assessment and gap analysis.
+현재 상태 평가와 격차 분석.
 
-**Prompt**
+**프롬프트**
 
 ```text
 Act as a Microsoft 365 Enterprise Architect.
@@ -145,13 +145,13 @@ Include Executive Summary, Findings, Risks, Recommendations and Next Actions.
 
 ---
 
-## Executive Proposal Prompt
+## 경영진 제안서 프롬프트 {/* #executive-proposal-prompt */}
 
-**Purpose**
+**목적**
 
-Executive proposal development.
+경영진 대상 제안서 작성.
 
-**Prompt**
+**프롬프트**
 
 ```text
 Review the material from a senior management consulting perspective. Do not imply affiliation with a consulting firm.
@@ -183,13 +183,13 @@ Use executive-level language and consulting methodology.
 
 ---
 
-## SOW Generation Prompt
+## SOW 작성 프롬프트 {/* #sow-generation-prompt */}
 
-**Purpose**
+**목적**
 
-Statement of Work creation.
+작업 기술서(Statement of Work) 작성.
 
-**Prompt**
+**프롬프트**
 
 ```text
 Act as a Microsoft Consulting Project Manager.
@@ -215,13 +215,13 @@ Produce a draft for consultant review. Identify missing facts, assumptions and c
 
 ---
 
-## WBS Generation Prompt
+## WBS 작성 프롬프트 {/* #wbs-generation-prompt */}
 
-**Purpose**
+**목적**
 
-Work Breakdown Structure creation.
+작업 분류 체계(Work Breakdown Structure) 작성.
 
-**Prompt**
+**프롬프트**
 
 ```text
 Act as a Senior PMO Consultant.
@@ -243,13 +243,13 @@ Structure the WBS for enterprise consulting engagements.
 
 ---
 
-## Microsoft 365 Copilot Strategy Prompt
+## Microsoft 365 Copilot 전략 프롬프트 {/* #microsoft-365-copilot-strategy-prompt */}
 
-**Purpose**
+**목적**
 
-Copilot readiness assessment.
+Copilot 도입 준비 상태 평가.
 
-**Prompt**
+**프롬프트**
 
 ```text
 Act as a Microsoft Copilot Transformation Consultant.
@@ -285,13 +285,13 @@ Business Stakeholders
 
 ---
 
-## Security Assessment Prompt
+## 보안 평가 프롬프트 {/* #security-assessment-prompt */}
 
-**Purpose**
+**목적**
 
-Security modernization assessment.
+보안 현대화 평가.
 
-**Prompt**
+**프롬프트**
 
 ```text
 Act as a Microsoft Security Architect.
@@ -322,13 +322,13 @@ Use Microsoft security best practices.
 
 ---
 
-## Architecture Design Prompt
+## 아키텍처 설계 프롬프트 {/* #architecture-design-prompt */}
 
-**Purpose**
+**목적**
 
-Target architecture design.
+목표 아키텍처 설계.
 
-**Prompt**
+**프롬프트**
 
 ```text
 Act as an Enterprise Architect.
@@ -350,13 +350,13 @@ Provide diagrams and implementation guidance where applicable.
 
 ---
 
-## Executive Briefing Prompt
+## 경영진 브리핑 프롬프트 {/* #executive-briefing-prompt */}
 
-**Purpose**
+**목적**
 
-Executive presentation preparation.
+경영진 발표 준비.
 
-**Prompt**
+**프롬프트**
 
 ```text
 Act as a Senior Executive Advisor.
@@ -385,13 +385,13 @@ Use concise executive language.
 
 ---
 
-## Change Management Prompt
+## 변화 관리 프롬프트 {/* #change-management-prompt */}
 
-**Purpose**
+**목적**
 
-Adoption and change management planning.
+사용 확산과 변화 관리 계획.
 
-**Prompt**
+**프롬프트**
 
 ```text
 Act as an Organizational Change Management Consultant.
@@ -413,13 +413,13 @@ Focus on user adoption and business value realization.
 
 ---
 
-## Proposal Review Prompt
+## 제안서 검토 프롬프트 {/* #proposal-review-prompt */}
 
-**Purpose**
+**목적**
 
-Quality assurance and proposal review.
+품질 보증과 제안서 검토.
 
-**Prompt**
+**프롬프트**
 
 ```text
 Act as a proposal review board.
@@ -444,7 +444,7 @@ Explain the review criteria and evidence gaps. If a score is requested, label it
 
 ---
 
-## References
+## 참고 자료 {/* #references */}
 
 - Microsoft Learn
 - Microsoft Cloud Adoption Framework
@@ -460,6 +460,9 @@ Explain the review criteria and evidence gaps. If a score is requested, label it
 - consulting asset
 - Microsoft 컨설팅
 - 엔터프라이즈 아키텍처
+- 프롬프트 모음
+- 컨설팅 자산
+- 기업 거버넌스
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

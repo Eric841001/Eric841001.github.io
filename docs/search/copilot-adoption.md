@@ -2,7 +2,7 @@
 id: copilot-adoption
 title: "Copilot 도입"
 sidebar_label: "Copilot 도입"
-description: Microsoft 365 Copilot adoption landing page for readiness, available reasoning models, governance, pilot planning, ROI, change management, Copilot Studio and rollout strategy.
+description: Microsoft 365 Copilot 도입 안내 페이지입니다. 준비 상태, 사용 가능한 추론 모델, 거버넌스, 파일럿 계획, ROI, 변화 관리, Copilot Studio, 배포 전략을 연결해 안내합니다.
 keywords:
   - Microsoft Copilot adoption
   - Copilot 도입
@@ -21,74 +21,74 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 
 
-<section aria-label="Copilot Adoption landing hero" className="kc-topic-hero kc-topic-hero--agent kc-topic-hero--compact-agent">
+<section aria-label="Copilot 도입 안내" className="kc-topic-hero kc-topic-hero--agent kc-topic-hero--compact-agent">
   <div className="kc-topic-hero__content">
-    <span className="kc-topic-hero__eyebrow">Copilot Adoption Operating Model</span>
-    <h2>Turn Copilot rollout into measurable behavior change</h2>
-    <p>Copilot adoption is not license assignment or feature training. It is a change program that connects readiness, data protection, role scenarios, champions, available reasoning models guidance, agent escalation paths and executive value signals.</p>
-    <div aria-label="Copilot adoption entry points" className="kc-topic-hero__actions">
-      <a href="../copilot/adoption-program" className="kc-topic-button kc-topic-button--primary">Adoption Program</a>
-      <a href="../copilot/readiness" className="kc-topic-button">Readiness</a>
-      <a href="../projects/case-study-manufacturing-copilot-adoption" className="kc-topic-button">Customer Pattern</a>
+    <span className="kc-topic-hero__eyebrow">Copilot 도입 운영 모델</span>
+    <h2>Copilot 배포를 측정 가능한 업무 방식 변화로 이어 갑니다</h2>
+    <p>Copilot 도입은 라이선스 할당과 기능 교육 다음 단계까지 계획해야 하는 변화 관리 프로그램입니다. 준비 상태, 데이터 보호, 직무별 시나리오, 챔피언, 사용 가능한 추론 모델 안내, 에이전트 전환 경로, 경영진용 가치 지표를 함께 연결합니다.</p>
+    <div aria-label="Copilot 도입 바로가기" className="kc-topic-hero__actions">
+      <a href="../copilot/adoption-program" className="kc-topic-button kc-topic-button--primary">도입 프로그램</a>
+      <a href="../copilot/readiness" className="kc-topic-button">준비 상태</a>
+      <a href="../projects/case-study-manufacturing-copilot-adoption" className="kc-topic-button">고객 사례 패턴</a>
     </div>
   </div>
-  <div aria-label="Copilot adoption operating visual" className="kc-factory-panel">
+  <div aria-label="Copilot 도입 운영 구성" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Adoption Loop</span>
-      <strong>Value tracked</strong>
+      <span>도입 순환</span>
+      <strong>가치 추적</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="../copilot/readiness" className="kc-factory-card">
         <small>01</small>
-        <strong>Ready</strong>
-        <span>Permissions, data, security and support baseline</span>
+        <strong>준비</strong>
+        <span>권한, 데이터, 보안, 지원 체계의 기준 상태</span>
       </a>
       <a href="../copilot/adoption-program" className="kc-factory-card">
         <small>02</small>
-        <strong>Enable</strong>
-        <span>Role scenarios, champions, training and office hours</span>
+        <strong>활성화</strong>
+        <span>직무별 시나리오, 챔피언, 교육, 상담 시간(office hours)</span>
       </a>
       <a href="../copilot/roi-framework" className="kc-factory-card">
         <small>03</small>
-        <strong>Measure</strong>
-        <span>Quality, time, confidence, rework and outcome signals</span>
+        <strong>측정</strong>
+        <span>품질, 시간, 사용자 신뢰도, 재작업, 성과 지표</span>
       </a>
       <a href="./ai-agent-factory" className="kc-factory-card">
         <small>04</small>
-        <strong>Scale</strong>
-        <span>Move repeatable work to governed agent and Cowork paths</span>
+        <strong>확대</strong>
+        <span>반복 업무를 거버넌스가 있는 에이전트와 Cowork 경로로 옮깁니다</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Adoption must explain the next step</strong>
-      <span>Users should know when to use Copilot, when available reasoning models help, when a process should become an agent and when Cowork needs governance.</span>
+      <strong>도입 과정에서 다음 단계를 설명해야 합니다</strong>
+      <span>사용자는 언제 Copilot을 쓰는지, 언제 사용 가능한 추론 모델이 도움이 되는지, 언제 업무 절차를 에이전트로 바꿔야 하는지, 언제 Cowork에 거버넌스가 필요한지 알아야 합니다.</span>
     </div>
   </div>
 </section>
 
-## 2026 Adoption Context
+## 2026년 도입 환경 {/* #2026-adoption-context */}
 
-<div aria-label="2026 Copilot adoption context" className="kc-context-panel">
+<div aria-label="2026년 Copilot 도입 환경" className="kc-context-panel">
   <div className="kc-context-panel__lead">
-    <small>2026 Adoption Context</small>
-    <strong>Copilot adoption now spans everyday work, reasoning models available in the tenant, Copilot Studio agents, Microsoft 365 Agents and Copilot Cowork.</strong>
-    <span>Evaluate the available models on representative writing and analysis tasks. Compare accuracy, review effort and cost under the same data-access conditions.</span>
+    <small>2026년 도입 환경</small>
+    <strong>Copilot 도입 범위는 일상 업무, 테넌트에서 사용할 수 있는 추론 모델, Copilot Studio 에이전트, Microsoft 365 Agents, Copilot Cowork까지 포함합니다.</strong>
+    <span>대표적인 작성·분석 업무로 사용 가능한 모델을 평가하세요. 같은 데이터 접근 조건에서 정확도, 검토에 드는 노력, 비용을 비교합니다.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="../copilot/overview">
-      <small>Start</small>
-      <strong>Copilot Overview</strong>
-      <span>Explain how Copilot changes everyday work before expanding to agents.</span>
+      <small>시작</small>
+      <strong>Copilot 개요</strong>
+      <span>에이전트로 확대하기 전에 Copilot이 일상 업무를 어떻게 바꾸는지 설명합니다.</span>
     </a>
     <a href="../copilot/copilot-studio-2026-platform-update">
-      <small>Build</small>
-      <strong>Copilot Studio Update</strong>
-      <span>Use the 2026 platform baseline for agent and workflow planning.</span>
+      <small>구축</small>
+      <strong>Copilot Studio 업데이트</strong>
+      <span>2026년 플랫폼 기준으로 에이전트와 워크플로를 계획합니다.</span>
     </a>
     <a href="../copilot/copilot-cowork-cost-governance">
-      <small>Operate</small>
-      <strong>Cowork Governance</strong>
-      <span>Plan long-running work with owner, approval, cost and monitoring controls.</span>
+      <small>운영</small>
+      <strong>Cowork 거버넌스</strong>
+      <span>장시간 실행되는 작업을 담당자, 승인, 비용, 모니터링 통제와 함께 계획합니다.</span>
     </a>
   </div>
 </div>
@@ -100,188 +100,188 @@ Copilot을 도입할 때 필요한 자료 준비, 접근 권한 점검, 사용�
 시범 업무와 대상을 정하고 업무 시간, 결과물 품질과 비용을 확인한 뒤 적용 범위를 넓히세요.
 
 
-## AI Adoption Storyline
+## AI 도입 흐름 {/* #ai-adoption-storyline */}
 
-<div aria-label="Copilot adoption storyline" className="kc-journey-map">
+<div aria-label="Copilot 도입 흐름" className="kc-journey-map">
   <div className="kc-journey-node kc-journey-node--demand">
     <small>01</small>
-    <strong>Real Work</strong>
-    <span>Draft, analyze, meet, decide and follow up</span>
+    <strong>실제 업무</strong>
+    <span>초안 작성, 분석, 회의, 의사결정, 후속 조치</span>
   </div>
   <div className="kc-journey-node">
     <small>02</small>
-    <strong>Model Choice</strong>
-    <span>Use available reasoning models guidance where available and useful</span>
+    <strong>모델 선택</strong>
+    <span>사용할 수 있고 도움이 되는 경우 추론 모델 안내를 활용합니다</span>
   </div>
   <div className="kc-journey-node">
     <small>03</small>
-    <strong>Enablement</strong>
-    <span>Training, champions, office hours and scenario library</span>
+    <strong>사용자 지원</strong>
+    <span>교육, 챔피언, 상담 시간, 시나리오 모음</span>
   </div>
   <div className="kc-journey-node kc-journey-node--control">
     <small>04</small>
-    <strong>Governance</strong>
-    <span>Data protection, acceptable use, support and escalation</span>
+    <strong>거버넌스</strong>
+    <span>데이터 보호, 허용 사용 기준, 지원, 에스컬레이션</span>
   </div>
   <div className="kc-journey-node">
     <small>05</small>
-    <strong>Agent Path</strong>
-    <span>Studio, M365 Agents and Cowork for repeatable work</span>
+    <strong>에이전트 경로</strong>
+    <span>반복 업무에는 Studio, M365 Agents, Cowork를 활용합니다</span>
   </div>
   <div className="kc-journey-node kc-journey-node--outcome">
     <small>06</small>
-    <strong>Value Signal</strong>
-    <span>Quality, time saved, confidence and business outcome</span>
+    <strong>가치 지표</strong>
+    <span>품질, 절감 시간, 사용자 신뢰도, 업무 성과</span>
   </div>
 </div>
 
-## Adoption Workstreams
+## 도입 워크스트림 {/* #adoption-workstreams */}
 
-<div aria-label="Copilot adoption workstreams" className="kc-platform-fit">
+<div aria-label="Copilot 도입 워크스트림" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
-    <small>Readiness</small>
-    <strong>Data and security baseline</strong>
-    <span>Review data exposure, permissions, security baseline and license scope.</span>
+    <small>준비 상태</small>
+    <strong>데이터와 보안 기준</strong>
+    <span>데이터 노출, 권한, 보안 기준, 라이선스 범위를 검토합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Guidance</small>
-    <strong>Copilot model selector</strong>
-    <span>Define reasoning scenarios, user communication and model choice rules.</span>
+    <small>안내</small>
+    <strong>Copilot 모델 선택기</strong>
+    <span>추론 시나리오, 사용자 안내, 모델 선택 규칙을 정합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Use Cases</small>
-    <strong>Role-based value design</strong>
-    <span>Build scenario backlog, value hypothesis and pilot priorities.</span>
+    <small>활용 사례</small>
+    <strong>직무별 가치 설계</strong>
+    <span>시나리오 백로그, 가치 가설, 파일럿 우선순위를 만듭니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Governance</small>
-    <strong>Owner and policy model</strong>
-    <span>Define acceptable use, DLP, audit, support and escalation.</span>
+    <small>거버넌스</small>
+    <strong>담당자와 정책 모델</strong>
+    <span>허용 사용 기준, DLP, 감사, 지원, 에스컬레이션을 정합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
-    <small>Enablement</small>
-    <strong>Champions and training</strong>
-    <span>Run prompt guidance, champions, office hours and feedback loop.</span>
+    <small>사용자 지원</small>
+    <strong>챔피언과 교육</strong>
+    <span>프롬프트 안내, 챔피언, 상담 시간, 피드백 순환을 운영합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>ROI</small>
-    <strong>Value measurement</strong>
-    <span>Track productivity, quality, satisfaction, rework and maturity.</span>
+    <strong>가치 측정</strong>
+    <span>생산성, 품질, 만족도, 재작업, 성숙도를 추적합니다.</span>
   </div>
 </div>
 
-## What Good Looks Like
+## 바람직한 도입 수준 {/* #what-good-looks-like */}
 
-<div aria-label="Copilot adoption maturity ladder" className="kc-maturity-ladder">
+<div aria-label="Copilot 도입 성숙도 단계" className="kc-maturity-ladder">
   <div className="kc-maturity-step">
     <small>Level 1</small>
-    <strong>License Enablement</strong>
-    <span>Copilot licenses are assigned, but role scenarios and value measures are weak.</span>
+    <strong>라이선스 활성화</strong>
+    <span>Copilot 라이선스는 할당했지만 직무별 시나리오와 가치 측정이 부족합니다.</span>
   </div>
   <div className="kc-maturity-step">
     <small>Level 2</small>
-    <strong>Guided Pilot</strong>
-    <span>Pilot users, use cases, training, support and feedback channels are defined.</span>
+    <strong>지원이 있는 파일럿</strong>
+    <span>파일럿 사용자, 활용 사례, 교육, 지원, 피드백 채널이 정해져 있습니다.</span>
   </div>
   <div className="kc-maturity-step">
     <small>Level 3</small>
-    <strong>Governed Adoption</strong>
-    <span>Data protection, acceptable use, champion network and support model are operating.</span>
+    <strong>거버넌스가 있는 도입</strong>
+    <span>데이터 보호, 허용 사용 기준, 챔피언 네트워크, 지원 모델이 운영되고 있습니다.</span>
   </div>
   <div className="kc-maturity-step">
     <small>Level 4</small>
-    <strong>Value Tracking</strong>
-    <span>Productivity, quality, satisfaction, rework reduction and outcomes are reviewed.</span>
+    <strong>가치 추적</strong>
+    <span>생산성, 품질, 만족도, 재작업 감소, 성과를 검토합니다.</span>
   </div>
   <div className="kc-maturity-step">
     <small>Level 5</small>
-    <strong>AI Operating Model</strong>
-    <span>Copilot, available reasoning models, Copilot Studio, M365 Agents and Cowork connect to a repeatable change model.</span>
+    <strong>AI 운영 모델</strong>
+    <span>Copilot, 사용 가능한 추론 모델, Copilot Studio, M365 Agents, Cowork가 반복 가능한 변화 관리 모델로 연결됩니다.</span>
   </div>
 </div>
 
-## Adoption Readiness Questions
+## 도입 준비 점검 질문 {/* #adoption-readiness-questions */}
 
-<div aria-label="Copilot adoption readiness questions" className="kc-operating-model">
+<div aria-label="Copilot 도입 준비 점검 질문" className="kc-operating-model">
   <div className="kc-operating-stage">
-    <small>Roles</small>
-    <strong>Where is measurable value first?</strong>
-    <span>Link license assignments to pilot scenarios and measurement criteria.</span>
+    <small>직무</small>
+    <strong>측정 가능한 가치가 가장 먼저 나오는 곳은 어디인가?</strong>
+    <span>라이선스 할당을 파일럿 시나리오와 측정 기준에 연결합니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Data</small>
-    <strong>Are permissions ready?</strong>
-    <span>Review oversharing and test answer quality with intended users.</span>
+    <small>데이터</small>
+    <strong>권한이 준비되어 있는가?</strong>
+    <span>과다 공유를 검토하고 실제 대상 사용자로 답변 품질을 테스트합니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Security</small>
-    <strong>Which controls are required?</strong>
-    <span>Aligns Copilot with Purview, DLP and security requirements.</span>
+    <small>보안</small>
+    <strong>어떤 통제가 필요한가?</strong>
+    <span>Copilot을 Purview, DLP, 보안 요구 사항에 맞춥니다.</span>
   </div>
   <div className="kc-operating-stage">
-    <small>Scale</small>
-    <strong>When does work become an agent?</strong>
-    <span>Separates quick assistance from governed long-running work.</span>
+    <small>확대</small>
+    <strong>어떤 시점에 업무를 에이전트로 바꾸는가?</strong>
+    <span>간단한 지원 요청과 거버넌스가 필요한 장시간 작업을 구분합니다.</span>
   </div>
 </div>
 
-## Frequently Asked Questions
+## 자주 묻는 질문 {/* #frequently-asked-questions */}
 
-### What is the first step for Copilot adoption?
+### Copilot 도입의 첫 단계는 무엇인가요? {/* #what-is-the-first-step-for-copilot-adoption */}
 
-Start with readiness and role-based scenarios. License assignment should follow a clear pilot scope, data protection review, support model and value measurement plan.
+준비 상태 점검과 직무별 시나리오부터 시작합니다. 라이선스 할당은 파일럿 범위, 데이터 보호 검토, 지원 모델, 가치 측정 계획이 정해진 뒤에 진행합니다.
 
-### How should available reasoning models be explained to users? {/* #how-should-gpt-56-be-explained-to-users */}
+### 사용 가능한 추론 모델은 사용자에게 어떻게 설명해야 하나요? {/* #how-should-gpt-56-be-explained-to-users */}
 
-Explain available reasoning models as task-dependent options for complex writing, analysis, presentation, comparison and decision-support scenarios where the model selector is available.
+사용 가능한 추론 모델은 업무에 따라 고르는 선택지로 설명합니다. 모델 선택기를 쓸 수 있는 환경에서 복잡한 문서 작성, 분석, 발표 자료, 비교, 의사결정 지원 시나리오에 활용할 수 있다고 안내하세요.
 
-### Why do many Copilot programs fail?
+### Copilot 프로그램이 실패하는 이유는 무엇인가요? {/* #why-do-many-copilot-programs-fail */}
 
-Check whether training covers real tasks, users have a feedback channel, and permitted uses are clear. Compare adoption and task outcomes before attributing a change to the program.
+교육이 실제 업무를 다루는지, 사용자에게 피드백 채널이 있는지, 허용되는 사용 범위가 명확한지 확인합니다. 변화가 프로그램 덕분이라고 판단하기 전에 도입 수준과 업무 결과를 비교하세요.
 
-### When should Copilot Studio be introduced?
+### Copilot Studio는 언제 도입해야 하나요? {/* #when-should-copilot-studio-be-introduced */}
 
-Introduce Copilot Studio when a repeatable business process needs structured knowledge, actions, approvals, ownership and monitoring beyond personal Copilot usage.
+반복되는 업무 절차에 개인 Copilot 사용만으로는 부족한 구조화된 지식, 작업 실행, 승인, 담당자, 모니터링이 필요해질 때 Copilot Studio를 도입합니다.
 
-### What should executives see?
+### 경영진에게는 무엇을 보여 줘야 하나요? {/* #what-should-executives-see */}
 
-Executives should see readiness status, business scenarios, risk controls, adoption metrics, user feedback, license value and the roadmap from Copilot to agents.
+준비 상태, 업무 시나리오, 위험 통제, 도입 지표, 사용자 피드백, 라이선스 투자 효과, Copilot에서 에이전트로 이어지는 로드맵을 보여 줍니다.
 
-## Recommended Entry Points
+## 추천 시작 페이지 {/* #recommended-entry-points */}
 
-<div aria-label="Copilot adoption recommended entry points" className="kc-entry-hub">
+<div aria-label="Copilot 도입 추천 시작 페이지" className="kc-entry-hub">
   <a href="../copilot/overview">
-    <small>Start</small>
-    <strong>Copilot Overview</strong>
+    <small>시작</small>
+    <strong>Copilot 개요</strong>
   </a>
   <a href="../copilot/readiness">
-    <small>Ready</small>
-    <strong>Copilot Readiness</strong>
+    <small>준비</small>
+    <strong>Copilot 준비 상태 점검</strong>
   </a>
   <a href="../copilot/adoption-program">
-    <small>Adopt</small>
-    <strong>Copilot Adoption Program</strong>
+    <small>도입</small>
+    <strong>Copilot 도입 프로그램</strong>
   </a>
   <a href="../copilot/roi-framework">
-    <small>Measure</small>
-    <strong>Copilot ROI Framework</strong>
+    <small>측정</small>
+    <strong>Copilot ROI 프레임워크</strong>
   </a>
   <a href="../copilot/copilot-studio-2026-platform-update">
-    <small>Build</small>
-    <strong>Copilot Studio 2026 Update</strong>
+    <small>구축</small>
+    <strong>Copilot Studio 2026 업데이트</strong>
   </a>
   <a href="../copilot/copilot-cowork-cost-governance">
-    <small>Operate</small>
-    <strong>Copilot Cowork Governance</strong>
+    <small>운영</small>
+    <strong>Copilot Cowork 거버넌스</strong>
   </a>
 </div>
 
-## Requestable Assets
+## 요청 가능한 자료 {/* #requestable-assets */}
 
 <div className="kc-request-panel">
-  <small>Asset Request</small>
-  <strong>Adoption assets should be shared after industry, users and confidentiality boundary are confirmed.</strong>
-  <span>Copilot readiness workbook, available reasoning models adoption message, model selector guide, adoption WBS, governance checklist, pilot scorecard, use case prioritization matrix and executive roadmap can be requested through <a href="../contact">Contact and Asset Request</a>.</span>
+  <small>자료 요청</small>
+  <strong>도입 자료는 업종, 사용자, 기밀 범위를 확인한 뒤 공유합니다.</strong>
+  <span>Copilot 준비 상태 워크북, 사용 가능한 추론 모델 도입 안내문, 모델 선택기 가이드, 도입 WBS, 거버넌스 체크리스트, 파일럿 평가표, 활용 사례 우선순위 매트릭스, 경영진 로드맵은 <a href="../contact">문의 및 자료 요청</a>으로 요청할 수 있습니다.</span>
 </div>
 
 ## 검색 키워드
@@ -299,3 +299,7 @@ Executives should see readiness status, business scenarios, risk controls, adopt
 - Copilot Studio Agent
 - Copilot Credit forecasting
 - Microsoft 365 Copilot ROI
+- Copilot 준비 상태
+- Copilot 거버넌스
+- Copilot 모델 선택기
+- 추론 모델

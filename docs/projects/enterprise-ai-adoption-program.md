@@ -51,7 +51,7 @@ toc_max_heading_level: 2
   </div>
 </section>
 
-기업 AI 도입 프로그램은 Copilot, Copilot Studio, AI 에이전트 과제를 도구 배포로 끝내지 않고, 거버넌스를 갖춘 업무 혁신 프로그램으로 운영하도록 돕습니다.
+기업 AI 도입 프로그램은 Copilot, Copilot Studio, AI 에이전트 과제를 도구 배포 일정으로만 관리하지 않도록, 거버넌스를 갖춘 업무 혁신 프로그램으로 운영하는 방법을 정리합니다.
 
 ## 프로그램 흐름 한눈에 보기 {/* #visual-program-story */}
 

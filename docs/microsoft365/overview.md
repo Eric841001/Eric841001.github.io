@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "Microsoft 365"
-description: Microsoft 365 architecture, tenant governance, security, migration and Copilot readiness guide for enterprise consulting.
+description: 기업 컨설팅에서 Microsoft 365 아키텍처, 테넌트 거버넌스, 보안, 마이그레이션, Copilot 준비 상태를 계획할 때 참고하는 허브 문서입니다.
 sidebar_label: "Microsoft 365 개요"
 hide_title: true
 ---
@@ -28,11 +28,11 @@ hide_title: true
   ]}
 />
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Microsoft 365 is the core productivity, collaboration, security and compliance platform for modern enterprises. This knowledge domain provides practical guidance for Microsoft 365 consulting, presales, architecture design, migration planning and operational governance.
+Microsoft 365는 기업의 생산성, 협업, 보안, 규정 준수를 담당하는 핵심 플랫폼입니다. 이 영역에서는 Microsoft 365 컨설팅, 사전 영업, 아키텍처 설계, 마이그레이션 계획, 운영 거버넌스에 필요한 실무 지침을 제공합니다.
 
-Enterprise Microsoft 365 work should be framed around business outcomes: secure collaboration, risk reduction, productivity, governance maturity, migration continuity and AI readiness.
+기업의 Microsoft 365 작업은 안전한 협업, 위험 감소, 생산성, 거버넌스 성숙도, 마이그레이션 중 업무 연속성, AI 준비 상태 같은 비즈니스 성과를 기준으로 계획해야 합니다.
 
 ## 한국어 요약
 
@@ -56,278 +56,278 @@ Microsoft는 2026년 11월 18일 To Do 앱 종료를 발표했습니다. **To Do
 
 출처: [To Do에서 Planner로 이동 안내](https://support.microsoft.com/en-us/planner/to-do-to-planner), [Planner 공식 발표(2026년 11월 18일)](https://techcommunity.microsoft.com/blog/plannerblog/introducing-unified-tasks-and-plans-for-copilot-and-microsoft-365/4573958).
 
-## Platform Architecture
+## 플랫폼 아키텍처 {/* #platform-architecture */}
 
-<div aria-label="Microsoft 365 platform architecture journey" className="kc-journey-map kc-ai-journey">
+<div aria-label="Microsoft 365 플랫폼 아키텍처 흐름" className="kc-journey-map kc-ai-journey">
   <div className="kc-journey-node kc-journey-node--demand">
     <small>01</small>
-    <strong>Business outcome</strong>
-    <span>Productivity, security, compliance, migration continuity and AI readiness.</span>
+    <strong>비즈니스 성과</strong>
+    <span>생산성, 보안, 규정 준수, 마이그레이션 중 업무 연속성, AI 준비 상태.</span>
   </div>
   <div className="kc-journey-node">
     <small>02</small>
-    <strong>Identity</strong>
-    <span>Entra ID, MFA, Conditional Access, role governance and guest access.</span>
+    <strong>ID</strong>
+    <span>Entra ID, MFA, Conditional Access, 역할 거버넌스, 게스트 액세스.</span>
   </div>
   <div className="kc-journey-node">
     <small>03</small>
-    <strong>Endpoint</strong>
-    <span>Intune, device compliance, app protection and platform controls.</span>
+    <strong>엔드포인트</strong>
+    <span>Intune, 장치 규정 준수, 앱 보호, 플랫폼 통제.</span>
   </div>
   <div className="kc-journey-node">
     <small>04</small>
-    <strong>Collaboration</strong>
-    <span>Exchange, Teams, SharePoint, OneDrive and lifecycle governance.</span>
+    <strong>협업</strong>
+    <span>Exchange, Teams, SharePoint, OneDrive와 수명 주기 거버넌스.</span>
   </div>
   <div className="kc-journey-node kc-journey-node--control">
     <small>05</small>
-    <strong>Data and security</strong>
-    <span>Purview, DLP, retention, Defender, audit and incident response.</span>
+    <strong>데이터와 보안</strong>
+    <span>Purview, DLP, 보존, Defender, 감사, 인시던트 대응.</span>
   </div>
   <div className="kc-journey-node kc-journey-node--outcome">
     <small>06</small>
-    <strong>Copilot readiness</strong>
-    <span>Permission hygiene, content quality, adoption scenario and operating model.</span>
+    <strong>Copilot 준비 상태</strong>
+    <span>권한 정리, 콘텐츠 품질, 도입 시나리오, 운영 모델.</span>
   </div>
 </div>
 
-## Business Scenarios
+## 비즈니스 시나리오 {/* #business-scenarios */}
 
-<div aria-label="Microsoft 365 business scenarios" className="kc-entry-hub">
+<div aria-label="Microsoft 365 비즈니스 시나리오" className="kc-entry-hub">
   <a href="/knowledge/microsoft365/teams">
     <small>Collaboration</small>
-    <strong>Modernize collaboration</strong>
-    <span>Teams, SharePoint and OneDrive governance for ownership, lifecycle and external sharing.</span>
+    <strong>협업 환경 현대화</strong>
+    <span>소유권, 수명 주기, 외부 공유를 위한 Teams, SharePoint, OneDrive 거버넌스.</span>
   </a>
   <a href="/knowledge/migration/overview">
     <small>Migration</small>
-    <strong>Move from legacy platforms</strong>
-    <span>Mail, file server, NAS, Google Workspace or tenant-to-tenant migration planning.</span>
+    <strong>레거시 플랫폼에서 이전</strong>
+    <span>메일, 파일 서버, NAS, Google Workspace 또는 테넌트 간 마이그레이션 계획.</span>
   </a>
   <a href="/knowledge/search/microsoft-365-security">
     <small>Security</small>
-    <strong>Improve security posture</strong>
-    <span>Conditional Access, Defender, endpoint compliance, Purview and audit controls.</span>
+    <strong>보안 상태 개선</strong>
+    <span>Conditional Access, Defender, 엔드포인트 규정 준수, Purview, 감사 통제.</span>
   </a>
   <a href="/knowledge/security/purview">
     <small>Compliance</small>
-    <strong>Establish information protection</strong>
-    <span>Sensitivity labels, DLP, retention, eDiscovery and compliance readiness.</span>
+    <strong>정보 보호 체계 수립</strong>
+    <span>민감도 레이블, DLP, 보존, eDiscovery, 규정 준수 준비.</span>
   </a>
   <a href="/knowledge/microsoft365/licensing">
     <small>Licensing</small>
-    <strong>Optimize license fit</strong>
+    <strong>라이선스 구성 최적화</strong>
     <span>E3·E5·E7, Business Premium·F3와 Copilot 구독을 사용자별 업무에 맞춰 비교합니다.</span>
   </a>
   <a href="/knowledge/copilot/readiness">
     <small>Copilot</small>
-    <strong>Prepare for Copilot</strong>
-    <span>Data permission, information architecture, user training, support and governance readiness.</span>
+    <strong>Copilot 도입 준비</strong>
+    <span>데이터 권한, 정보 아키텍처, 사용자 교육, 지원, 거버넌스 준비.</span>
   </a>
 </div>
 
-## Consulting Workstream Model
+## 컨설팅 작업 흐름 모델 {/* #consulting-workstream-model */}
 
-<div aria-label="Microsoft 365 consulting workstream model" className="kc-operating-model">
+<div aria-label="Microsoft 365 컨설팅 작업 흐름 모델" className="kc-operating-model">
   <div className="kc-operating-stage">
     <small>Discover</small>
-    <strong>Current-state discovery</strong>
-    <span>Tenant status, licenses, identity, mail, files, devices, security and compliance requirements.</span>
+    <strong>현재 상태 조사</strong>
+    <span>테넌트 상태, 라이선스, ID, 메일, 파일, 장치, 보안·규정 준수 요구사항.</span>
   </div>
   <div className="kc-operating-stage">
     <small>Assess</small>
-    <strong>Gap and risk review</strong>
-    <span>License fit-gap, security maturity, collaboration governance and migration readiness.</span>
+    <strong>격차와 위험 검토</strong>
+    <span>라이선스 적합성 격차, 보안 성숙도, 협업 거버넌스, 마이그레이션 준비 상태.</span>
   </div>
   <div className="kc-operating-stage">
     <small>Design</small>
-    <strong>Target architecture</strong>
-    <span>Governance model, security baseline, migration approach and operating model.</span>
+    <strong>목표 아키텍처</strong>
+    <span>거버넌스 모델, 기본 보안 기준, 마이그레이션 방식, 운영 모델.</span>
   </div>
   <div className="kc-operating-stage">
     <small>Deliver</small>
-    <strong>Implementation and handover</strong>
-    <span>Policy configuration, pilot, migration, adoption support, admin guide and roadmap.</span>
+    <strong>구현과 인계</strong>
+    <span>정책 구성, 파일럿, 마이그레이션, 도입 지원, 관리자 가이드, 로드맵.</span>
   </div>
 </div>
 
-## Architecture Layers
+## 아키텍처 계층 {/* #architecture-layers */}
 
-<div aria-label="Microsoft 365 architecture layers" className="kc-platform-fit">
+<div aria-label="Microsoft 365 아키텍처 계층" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
     <small>Identity</small>
-    <strong>Access control and identity governance</strong>
-    <span>Microsoft Entra ID, Hybrid Identity, MFA, Conditional Access and admin role control.</span>
+    <strong>액세스 제어와 ID 거버넌스</strong>
+    <span>Microsoft Entra ID, Hybrid Identity, MFA, Conditional Access, 관리자 역할 통제.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Endpoint</small>
-    <strong>Device compliance and endpoint management</strong>
-    <span>Intune, Windows, macOS, mobile devices, compliance policy and app protection.</span>
+    <strong>장치 규정 준수와 엔드포인트 관리</strong>
+    <span>Intune, Windows, macOS, 모바일 장치, 규정 준수 정책, 앱 보호.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Collaboration</small>
-    <strong>Productivity and communication</strong>
-    <span>Exchange Online, Teams, SharePoint, OneDrive, lifecycle, external sharing and guest access.</span>
+    <strong>생산성과 커뮤니케이션</strong>
+    <span>Exchange Online, Teams, SharePoint, OneDrive, 수명 주기, 외부 공유, 게스트 액세스.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Security</small>
-    <strong>Threat protection and operations</strong>
-    <span>Microsoft Defender, Secure Score, audit logs, incident response and security reporting.</span>
+    <strong>위협 방어와 보안 운영</strong>
+    <span>Microsoft Defender, Secure Score, 감사 로그, 인시던트 대응, 보안 보고.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Compliance</small>
-    <strong>Data governance and regulatory readiness</strong>
-    <span>Microsoft Purview, DLP, retention, eDiscovery, sensitivity labels and data lifecycle.</span>
+    <strong>데이터 거버넌스와 규제 대응 준비</strong>
+    <span>Microsoft Purview, DLP, 보존, eDiscovery, 민감도 레이블, 데이터 수명 주기.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Adoption</small>
-    <strong>Operational sustainability</strong>
-    <span>Training, champions, help desk, usage analytics, communication and support model.</span>
+    <strong>지속 가능한 운영</strong>
+    <span>교육, 챔피언, 헬프데스크, 사용 현황 분석, 공지, 지원 모델.</span>
   </div>
 </div>
 
-## Licensing Decision Model
+## 라이선스 결정 모델 {/* #licensing-decision-model */}
 
-Microsoft 365 licensing should be reviewed based on business requirements, not only feature comparison.
+Microsoft 365 라이선스는 기능 비교와 함께 비즈니스 요구사항을 기준으로 검토해야 합니다.
 
-<div aria-label="Microsoft 365 licensing decision model" className="kc-maturity-ladder">
+<div aria-label="Microsoft 365 라이선스 결정 모델" className="kc-maturity-ladder">
   <div className="kc-maturity-step">
     <small>Persona</small>
-    <strong>Map users to work patterns</strong>
-    <span>Knowledge workers, frontline workers, admins, executives and regulated users need different controls.</span>
+    <strong>사용자를 업무 패턴에 매핑</strong>
+    <span>지식 근로자, 현장 근로자, 관리자, 임원, 규제 대상 사용자에게는 서로 다른 통제가 필요합니다.</span>
   </div>
   <div className="kc-maturity-step">
     <small>Security</small>
-    <strong>Match security requirements</strong>
-    <span>Baseline security, advanced threat protection, device management and identity controls drive license fit.</span>
+    <strong>보안 요구사항에 맞추기</strong>
+    <span>기본 보안, 고급 위협 방어, 장치 관리, ID 통제 요구에 따라 적합한 라이선스가 달라집니다.</span>
   </div>
   <div className="kc-maturity-step">
     <small>Compliance</small>
-    <strong>Review compliance needs</strong>
-    <span>Purview, DLP, retention, eDiscovery, insider risk and audit requirements can change the target plan.</span>
+    <strong>규정 준수 요구 검토</strong>
+    <span>Purview, DLP, 보존, eDiscovery, 내부자 위험, 감사 요구사항에 따라 목표 플랜이 바뀔 수 있습니다.</span>
   </div>
   <div className="kc-maturity-step">
     <small>Copilot</small>
-    <strong>Check AI readiness</strong>
-    <span>Copilot licensing should follow data, security, adoption and support readiness, not precede it.</span>
+    <strong>AI 준비 상태 확인</strong>
+    <span>Copilot 라이선스는 데이터, 보안, 도입, 지원 준비를 마친 뒤에 배정합니다.</span>
   </div>
   <div className="kc-maturity-step">
     <small>Roadmap</small>
-    <strong>Align migration and operations</strong>
-    <span>Migration plan, operating maturity and future roadmap should influence license sequencing.</span>
+    <strong>마이그레이션과 운영에 맞추기</strong>
+    <span>마이그레이션 계획, 운영 성숙도, 향후 로드맵을 고려해 라이선스 도입 순서를 정합니다.</span>
   </div>
 </div>
 
-## Security Baseline
+## 기본 보안 기준 {/* #security-baseline */}
 
-<div aria-label="Microsoft 365 security baseline" className="kc-context-panel">
+<div aria-label="Microsoft 365 기본 보안 기준" className="kc-context-panel">
   <div className="kc-context-panel__lead">
     <small>Security Baseline</small>
-    <strong>Security should be phased, measurable and aligned to business risk.</strong>
-    <span>Overly restrictive controls without communication can create resistance. A strong baseline balances identity, endpoint, collaboration, data protection and operations.</span>
+    <strong>보안은 단계적으로 적용하고, 측정할 수 있어야 하며, 비즈니스 위험에 맞춰야 합니다.</strong>
+    <span>충분한 안내 없이 지나치게 제한적인 통제를 적용하면 사용자 반발이 생길 수 있습니다. 좋은 기본 기준은 ID, 엔드포인트, 협업, 데이터 보호, 운영 사이의 균형을 맞춥니다.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="/knowledge/security/conditional-access">
       <small>Identity</small>
-      <strong>MFA and Conditional Access</strong>
-      <span>Policy scope, exclusions, sign-in risk and admin access controls.</span>
+      <strong>MFA와 Conditional Access</strong>
+      <span>정책 범위, 제외 대상, 로그인 위험, 관리자 액세스 통제.</span>
     </a>
     <a href="/knowledge/security/defender-xdr">
       <small>Defender</small>
-      <strong>Threat protection</strong>
-      <span>Defender for Office 365, Endpoint, XDR, alerts and incident response.</span>
+      <strong>위협 방어</strong>
+      <span>Defender for Office 365, Endpoint, XDR, 경고, 인시던트 대응.</span>
     </a>
     <a href="/knowledge/security/purview-information-protection">
       <small>Purview</small>
-      <strong>Labels and DLP</strong>
-      <span>Sensitivity labels, DLP policy, retention and information protection.</span>
+      <strong>레이블과 DLP</strong>
+      <span>민감도 레이블, DLP 정책, 보존, 정보 보호.</span>
     </a>
     <a href="/knowledge/microsoft365/sharepoint">
       <small>Sharing</small>
-      <strong>External sharing governance</strong>
-      <span>SharePoint, OneDrive, Teams guest access and device-based access controls.</span>
+      <strong>외부 공유 거버넌스</strong>
+      <span>SharePoint, OneDrive, Teams 게스트 액세스와 장치 기반 액세스 제어.</span>
     </a>
     <a href="/knowledge/knowledge-center/intune-ios-compliance">
       <small>Endpoint</small>
-      <strong>Device compliance</strong>
-      <span>Enrollment, compliance policy, app protection and platform restrictions.</span>
+      <strong>장치 규정 준수</strong>
+      <span>등록, 규정 준수 정책, 앱 보호, 플랫폼 제한.</span>
     </a>
     <a href="/knowledge/copilot/readiness">
       <small>Copilot</small>
-      <strong>Data readiness</strong>
-      <span>Permission sprawl, content hygiene and sensitive data exposure before Copilot rollout.</span>
+      <strong>데이터 준비 상태</strong>
+      <span>Copilot 배포 전에 과도한 권한, 콘텐츠 정리 상태, 민감한 데이터 노출을 점검합니다.</span>
     </a>
   </div>
 </div>
 
-## Troubleshooting Patterns
+## 문제 해결 패턴 {/* #troubleshooting-patterns */}
 
-<div aria-label="Microsoft 365 troubleshooting patterns" className="kc-platform-fit">
+<div aria-label="Microsoft 365 문제 해결 패턴" className="kc-platform-fit">
   <div className="kc-platform-fit__card">
     <small>Conditional Access</small>
-    <strong>Users blocked unexpectedly</strong>
-    <span>Review policy assignments, exclusions, sign-in logs and device state.</span>
+    <strong>사용자가 예상치 않게 차단됨</strong>
+    <span>정책 할당, 제외 대상, 로그인 로그, 장치 상태를 검토합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>SharePoint</small>
-    <strong>Access inconsistency</strong>
-    <span>Validate site policy, tenant sharing policy, device access control and Conditional Access.</span>
+    <strong>액세스 결과가 일관되지 않음</strong>
+    <span>사이트 정책, 테넌트 공유 정책, 장치 액세스 제어, Conditional Access를 검증합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Teams</small>
-    <strong>Guest access mismatch</strong>
-    <span>Review Teams, Microsoft 365 Group, SharePoint and Entra guest access layers together.</span>
+    <strong>게스트 액세스 설정 불일치</strong>
+    <span>Teams, Microsoft 365 Group, SharePoint, Entra의 게스트 액세스 설정을 함께 검토합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>DLP</small>
-    <strong>False positives</strong>
-    <span>Pilot DLP policies in simulation mode, tune conditions and align rules with business data classification.</span>
+    <strong>오탐</strong>
+    <span>DLP 정책을 시뮬레이션 모드로 시험하고, 조건을 조정하고, 규칙을 업무 데이터 분류에 맞춥니다.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Intune</small>
-    <strong>Enrollment failure</strong>
-    <span>Check device platform restrictions, MDM user scope, license assignment and compliance policy.</span>
+    <strong>등록 실패</strong>
+    <span>장치 플랫폼 제한, MDM 사용자 범위, 라이선스 할당, 규정 준수 정책을 확인합니다.</span>
   </div>
   <div className="kc-platform-fit__card">
     <small>Copilot</small>
-    <strong>Response quality issue</strong>
-    <span>Review content hygiene, information architecture, permission sprawl and authoritative sources.</span>
+    <strong>응답 품질 문제</strong>
+    <span>콘텐츠 정리 상태, 정보 아키텍처, 과도한 권한, 신뢰할 수 있는 원본을 검토합니다.</span>
   </div>
 </div>
 
-## Lessons Learned
+## 운영 교훈 {/* #lessons-learned */}
 
-<div aria-label="Microsoft 365 lessons learned" className="kc-maturity-ladder">
+<div aria-label="Microsoft 365 운영 교훈" className="kc-maturity-ladder">
   <div className="kc-maturity-step">
     <small>Lesson 1</small>
-    <strong>License deployment is not transformation</strong>
-    <span>Include ownership, policy validation, user support and outcome measures in the rollout plan.</span>
+    <strong>라이선스 배포 계획에 운영 기준을 포함합니다</strong>
+    <span>배포 계획에 담당자, 정책 검증, 사용자 지원, 성과 측정 방법을 포함합니다.</span>
   </div>
   <div className="kc-maturity-step">
     <small>Lesson 2</small>
-    <strong>Identity and device readiness decide security success</strong>
-    <span>Security projects depend on accurate identity, device compliance and policy scoping.</span>
+    <strong>ID와 장치 준비 상태가 보안 성과를 좌우합니다</strong>
+    <span>보안 프로젝트는 정확한 ID 정보, 장치 규정 준수, 정책 범위 설정에 달려 있습니다.</span>
   </div>
   <div className="kc-maturity-step">
     <small>Lesson 3</small>
-    <strong>Data governance must precede Copilot</strong>
-    <span>Permission cleanup, content ownership and Purview controls should be reviewed before AI scale-out.</span>
+    <strong>Copilot보다 데이터 거버넌스를 먼저 정비합니다</strong>
+    <span>AI를 확대하기 전에 권한 정리, 콘텐츠 소유권, Purview 통제를 검토해야 합니다.</span>
   </div>
   <div className="kc-maturity-step">
     <small>Lesson 4</small>
-    <strong>Migration needs business ownership</strong>
-    <span>Business continuity, rollback, communication and hypercare require owners beyond IT execution.</span>
+    <strong>마이그레이션에는 현업 담당자가 필요합니다</strong>
+    <span>업무 연속성, 롤백, 공지, 집중 지원에는 IT 실행 담당자 외에 현업 책임자가 필요합니다.</span>
   </div>
   <div className="kc-maturity-step">
     <small>Lesson 5</small>
-    <strong>Executive reporting should focus on outcomes</strong>
-    <span>Risk reduction, productivity, adoption and operating maturity matter more than technical task counts.</span>
+    <strong>경영진 보고는 성과를 중심으로 합니다</strong>
+    <span>기술 작업 건수보다 위험 감소, 생산성, 도입 수준, 운영 성숙도를 보고합니다.</span>
   </div>
 </div>
 
-## Recommended Reading
+## 추천 문서 {/* #recommended-reading */}
 
-<div aria-label="Microsoft 365 recommended reading" className="kc-entry-hub">
+<div aria-label="Microsoft 365 추천 문서" className="kc-entry-hub">
   <a href="/knowledge/microsoft365/e3-vs-e5">
     <small>Decision</small>
     <strong>E3·E5·E7 비교</strong>
@@ -336,27 +336,27 @@ Microsoft 365 licensing should be reviewed based on business requirements, not o
   <a href="/knowledge/microsoft365/exchange-online">
     <small>Exchange</small>
     <strong>Exchange Online</strong>
-    <span>Mail architecture, governance, security and modernization guidance.</span>
+    <span>메일 아키텍처, 거버넌스, 보안, 현대화 지침.</span>
   </a>
   <a href="/knowledge/microsoft365/teams">
     <small>Teams</small>
-    <strong>Teams Governance</strong>
-    <span>Teams lifecycle, guest access, channels, meeting and collaboration governance.</span>
+    <strong>Teams 거버넌스</strong>
+    <span>Teams 수명 주기, 게스트 액세스, 채널, 회의, 협업 거버넌스.</span>
   </a>
   <a href="/knowledge/microsoft365/sharepoint">
     <small>SharePoint</small>
     <strong>SharePoint</strong>
-    <span>Information architecture, sharing, permissions and content governance.</span>
+    <span>정보 아키텍처, 공유, 권한, 콘텐츠 거버넌스.</span>
   </a>
   <a href="/knowledge/microsoft365/onedrive">
     <small>OneDrive</small>
     <strong>OneDrive</strong>
-    <span>Personal file collaboration, sync, sharing and governance guidance.</span>
+    <span>개인 파일 협업, 동기화, 공유, 거버넌스 지침.</span>
   </a>
   <a href="/knowledge/downloads/m365-assessment-workbook">
     <small>Asset</small>
-    <strong>M365 Assessment Workbook</strong>
-    <span>Requestable workbook for current-state review and improvement roadmap.</span>
+    <strong>M365 평가 워크북</strong>
+    <span>현재 상태 검토와 개선 로드맵에 쓰는 요청형 워크북.</span>
   </a>
 </div>
 
@@ -373,6 +373,11 @@ Microsoft 365 licensing should be reviewed based on business requirements, not o
 - Entra ID Conditional Access
 - Intune device management
 - Purview DLP data protection
+- Microsoft 365 아키텍처
+- Microsoft 365 컨설팅
+- Microsoft 365 테넌트 설계
+- Microsoft 365 보안 기준
+- Microsoft 365 마이그레이션
 
 ## 컨설팅 활용 사례
 
@@ -385,7 +390,7 @@ Microsoft 365 licensing should be reviewed based on business requirements, not o
 - Microsoft 365 E3·E5·E7·Business Premium 구독 구성 검토
 - 글로벌 조직 또는 계열사의 테넌트 운영 기준 정비
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Microsoft 365 service descriptions](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-service-descriptions-technet-library)
 - Microsoft 365 admin center

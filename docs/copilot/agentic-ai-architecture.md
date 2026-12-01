@@ -13,56 +13,56 @@ toc_max_heading_level: 2
 <ReadingSection open>
 <ReadingSummary>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
 </ReadingSummary>
 
-The layers below are a proposed architecture. Each platform needs its own configuration, permissions and supported integration path. [Microsoft 365 Agents SDK](https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/agents-sdk-overview) handles agent hosting and channel interactions; choose the model and orchestration separately. [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry), [Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview) and [Power Automate](https://learn.microsoft.com/en-us/power-automate/getting-started) serve different development and workflow needs.
+아래 계층은 이 문서에서 제안하는 아키텍처입니다. 플랫폼마다 구성, 권한, 지원되는 통합 경로를 따로 확인해야 합니다. [Microsoft 365 Agents SDK](https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/agents-sdk-overview)는 에이전트 호스팅과 채널 상호작용을 담당하며, 모델과 오케스트레이션은 별도로 선택합니다. [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry), [Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview), [Power Automate](https://learn.microsoft.com/en-us/power-automate/getting-started)는 각각 다른 개발·워크플로 요구에 맞는 도구입니다.
 
-Agentic AI represents the shift from prompt-based assistance to goal-oriented, context-aware and action-capable AI systems.
+에이전트형 AI는 프롬프트 기반 지원에서 목표를 이해하고, 맥락을 파악하고, 작업을 실행할 수 있는 AI 시스템으로 옮겨 가는 변화입니다.
 
-In the Microsoft ecosystem, Agentic AI is enabled through Microsoft 365 Copilot, Copilot Studio, Agent Builder, Microsoft Foundry, Microsoft 365 Agents SDK, Power Platform, Microsoft Graph, Work IQ, Microsoft Purview, Microsoft Defender and Agent365.
+Microsoft 생태계에서는 Microsoft 365 Copilot, Copilot Studio, Agent Builder, Microsoft Foundry, Microsoft 365 Agents SDK, Power Platform, Microsoft Graph, Work IQ, Microsoft Purview, Microsoft Defender, Agent365로 에이전트형 AI를 구현합니다.
 
-The objective is not simply to create many agents. The objective is to establish a governed enterprise agent platform that can safely automate work, support decision-making, orchestrate business processes and use feedback and analytics to guide changes reviewed by its owners.
+목표는 에이전트 수를 늘리는 데 있지 않습니다. 업무를 안전하게 자동화하고, 의사결정을 지원하고, 비즈니스 프로세스를 조율하고, 피드백과 분석 결과로 담당자가 검토한 변경을 이끄는 관리형 기업 에이전트 플랫폼을 갖추는 것이 목표입니다.
 
-> **Executive lens:** Agentic AI architecture is the bridge between AI experimentation and operational automation. The architecture must explain who the agent serves, what it can know, what it can do and how it is governed.
+> **경영진 관점:** 에이전트형 AI 아키텍처는 AI 실험을 운영 자동화로 연결합니다. 아키텍처는 에이전트가 누구를 위해 일하는지, 무엇을 알 수 있는지, 무엇을 할 수 있는지, 어떻게 관리되는지 설명해야 합니다.
 
-<div aria-label="Agentic AI executive architecture" className="kc-context-panel">
+<div aria-label="에이전트형 AI 경영진 아키텍처" className="kc-context-panel">
   <div className="kc-context-panel__lead">
     <small>Executive Architecture</small>
-    <strong>Experience, agent, data, control and outcome should be designed together.</strong>
-    <span>An agent is not just a chat surface. It is a governed operating object connected to users, data, tools, policy and measurable business value.</span>
+    <strong>경험, 에이전트, 데이터, 통제, 성과를 함께 설계합니다.</strong>
+    <span>에이전트는 채팅 화면에 그치지 않습니다. 사용자, 데이터, 도구, 정책, 측정 가능한 비즈니스 가치와 연결된 관리 대상 운영 객체로 다룹니다.</span>
   </div>
   <div className="kc-context-panel__grid">
     <a href="#core-architecture">
       <small>Experience</small>
-      <strong>Where work starts</strong>
-      <span>Microsoft 365 Copilot, Teams, business apps, workflow triggers and user requests.</span>
+      <strong>업무가 시작되는 곳</strong>
+      <span>Microsoft 365 Copilot, Teams, 업무 앱, 워크플로 트리거, 사용자 요청.</span>
     </a>
     <a href="#core-architecture">
       <small>Agent layer</small>
-      <strong>How work is reasoned</strong>
-      <span>Instructions, skills, memory, routing, orchestration and specialist agents.</span>
+      <strong>업무를 추론하는 방식</strong>
+      <span>지시, 스킬, 메모리, 라우팅, 오케스트레이션, 전문 에이전트.</span>
     </a>
     <a href="#knowledge-grounding">
       <small>Knowledge</small>
-      <strong>What the agent can know</strong>
-      <span>Microsoft Graph, SharePoint, Dataverse, Fabric and approved external data.</span>
+      <strong>에이전트가 알 수 있는 것</strong>
+      <span>Microsoft Graph, SharePoint, Dataverse, Fabric, 승인된 외부 데이터.</span>
     </a>
     <a href="#tool-use-and-action-execution">
       <small>Tools</small>
-      <strong>What the agent can do</strong>
-      <span>Connectors, APIs, Power Automate, Logic Apps, MCP and computer use patterns.</span>
+      <strong>에이전트가 할 수 있는 것</strong>
+      <span>커넥터, API, Power Automate, Logic Apps, MCP, 컴퓨터 사용 패턴.</span>
     </a>
     <a href="#security-control-plane">
       <small>Control</small>
-      <strong>How risk is governed</strong>
-      <span>Entra ID, Purview, Defender, DLP, audit, approval and telemetry.</span>
+      <strong>위험을 관리하는 방식</strong>
+      <span>Entra ID, Purview, Defender, DLP, 감사, 승인, 원격 분석.</span>
     </a>
     <a href="#kpi-framework">
       <small>Outcome</small>
-      <strong>Why it exists</strong>
-      <span>Automation, insight, decision support, quality improvement and business value.</span>
+      <strong>에이전트가 필요한 이유</strong>
+      <span>자동화, 인사이트, 의사결정 지원, 품질 개선, 비즈니스 가치.</span>
     </a>
   </div>
 </div>
@@ -78,53 +78,53 @@ The objective is not simply to create many agents. The objective is to establish
 
 </ReadingSummary>
 
-<section aria-label="Agentic AI architecture hero" className="kc-topic-hero kc-topic-hero--agent">
+<section aria-label="에이전트형 AI 아키텍처 소개" className="kc-topic-hero kc-topic-hero--agent">
   <div className="kc-topic-hero__content">
     <span className="kc-topic-hero__eyebrow">Agentic AI Reference Architecture</span>
-    <h2>Design agents as controlled business systems</h2>
-    <p>Agentic AI moves beyond prompt assistance into systems that can reason, use tools, maintain context, coordinate work and produce measurable business outcomes. The architecture must explain what the agent can know, what it can do, who owns it and how it is governed.</p>
-    <div aria-label="Agentic architecture signals" className="kc-hero-signal-row">
-      <span>Goal</span>
-      <span>Grounding</span>
-      <span>Action</span>
-      <span>Control</span>
+    <h2>에이전트를 통제되는 업무 시스템으로 설계합니다</h2>
+    <p>에이전트형 AI는 프롬프트 지원을 넘어 추론하고, 도구를 사용하고, 맥락을 유지하고, 업무를 조율하고, 측정 가능한 비즈니스 성과를 만드는 시스템입니다. 아키텍처는 에이전트가 무엇을 알 수 있는지, 무엇을 할 수 있는지, 누가 소유하는지, 어떻게 관리되는지 설명해야 합니다.</p>
+    <div aria-label="에이전트형 아키텍처 구성 요소" className="kc-hero-signal-row">
+      <span>목표</span>
+      <span>근거</span>
+      <span>실행</span>
+      <span>통제</span>
     </div>
-    <div aria-label="Agentic AI entry points" className="kc-topic-hero__actions">
+    <div aria-label="에이전트형 AI 시작점" className="kc-topic-hero__actions">
       <a href="/knowledge/search/ai-agent-factory" className="kc-topic-button kc-topic-button--primary">AI Agent Factory</a>
-      <a href="/knowledge/copilot/copilot-studio-2026-platform-update" className="kc-topic-button">Copilot Studio Update</a>
-      <a href="/knowledge/copilot/multi-agent-framework" className="kc-topic-button">Multi-Agent Framework</a>
+      <a href="/knowledge/copilot/copilot-studio-2026-platform-update" className="kc-topic-button">Copilot Studio 업데이트</a>
+      <a href="/knowledge/copilot/multi-agent-framework" className="kc-topic-button">멀티 에이전트 프레임워크</a>
     </div>
   </div>
-  <div aria-label="Agentic AI architecture visual" className="kc-factory-panel">
+  <div aria-label="에이전트형 AI 아키텍처 구성" className="kc-factory-panel">
     <div className="kc-factory-panel__header">
-      <span>Architecture Spine</span>
-      <strong>Human-guided autonomy</strong>
+      <span>아키텍처 골격</span>
+      <strong>사람이 이끄는 자율성</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#core-architecture" className="kc-factory-card">
         <small>01</small>
-        <strong>Experience</strong>
-        <span>Copilot, Teams, business apps and workflow triggers.</span>
+        <strong>경험</strong>
+        <span>Copilot, Teams, 업무 앱, 워크플로 트리거.</span>
       </a>
       <a href="#core-architecture" className="kc-factory-card">
         <small>02</small>
-        <strong>Agent</strong>
-        <span>Instructions, skills, memory, tools and orchestration.</span>
+        <strong>에이전트</strong>
+        <span>지시, 스킬, 메모리, 도구, 오케스트레이션.</span>
       </a>
       <a href="#security-control-plane" className="kc-factory-card">
         <small>03</small>
-        <strong>Control</strong>
-        <span>Identity, policy, approval, audit, telemetry and cost.</span>
+        <strong>통제</strong>
+        <span>ID, 정책, 승인, 감사, 원격 분석, 비용.</span>
       </a>
       <a href="#kpi-framework" className="kc-factory-card">
         <small>04</small>
-        <strong>Outcome</strong>
-        <span>Automation, insight, decision support and measured value.</span>
+        <strong>성과</strong>
+        <span>자동화, 인사이트, 의사결정 지원, 측정된 가치.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Design rule</strong>
-      <span>Autonomy should increase only when grounding, permission, approval, monitoring and rollback are already designed.</span>
+      <strong>설계 원칙</strong>
+      <span>근거 자료, 권한, 승인, 모니터링, 롤백 설계가 갖춰진 뒤에만 자율성을 높입니다.</span>
     </div>
   </div>
 </section>

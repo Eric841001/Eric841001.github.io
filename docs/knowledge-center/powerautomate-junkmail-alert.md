@@ -1,7 +1,7 @@
 ---
 id: powerautomate-junkmail-alert
 title: "Power Automate 정크 메일 알림"
-description: "Power Automate Junk Mail Alert - This guide describes how Power Automate can monitor Exchange Online Junk Email folders and generate automated..."
+description: "Power Automate로 Exchange Online 정크 메일 폴더를 감시하고 Teams나 메일로 알림을 보내는 구성 방법과 트리거 제한, 운영 점검 항목을 정리합니다."
 sidebar_label: "정크 메일 알림"
 ---
 
@@ -9,141 +9,141 @@ sidebar_label: "정크 메일 알림"
 
 <section className="kc-topic-hero kc-topic-hero--compact">
   <div>
-    <span className="kc-eyebrow">EXCHANGE ONLINE ALERT AUTOMATION</span>
-    <h2>Turn hidden Junk Email activity into visible security signals</h2>
-    <p>This pattern uses Power Automate to collect junk mail indicators and notify Teams or email channels before missed messages become operational risk.</p>
+    <span className="kc-eyebrow">EXCHANGE ONLINE 알림 자동화</span>
+    <h2>눈에 띄지 않던 정크 메일 활동을 보안 신호로 드러내기</h2>
+    <p>이 패턴은 Power Automate로 정크 메일 정보를 모아 Teams나 메일 채널로 알려, 놓친 메시지가 운영 위험으로 번지기 전에 확인할 수 있게 합니다.</p>
   </div>
-  <div aria-label="Junk mail alert focus" className="kc-hero-metrics">
+  <div aria-label="정크 메일 알림 중점 영역" className="kc-hero-metrics">
     <div>
       <strong>EXO</strong>
-      <span>Mailbox</span>
+      <span>메일함</span>
     </div>
     <div>
-      <strong>Flow</strong>
-      <span>Trigger</span>
+      <strong>흐름</strong>
+      <span>트리거</span>
     </div>
     <div>
       <strong>Teams</strong>
-      <span>Alert</span>
+      <span>알림</span>
     </div>
     <div>
-      <strong>Ops</strong>
-      <span>Review</span>
+      <strong>운영</strong>
+      <span>검토</span>
     </div>
   </div>
 </section>
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-This guide describes how Power Automate can monitor Exchange Online Junk Email folders and generate automated notifications.
+이 가이드는 Power Automate로 Exchange Online 정크 메일 폴더를 감시하고 자동 알림을 보내는 방법을 설명합니다.
 
-The objective is to improve visibility of potentially malicious email activity and reduce missed security events.
-
----
-
-## Business Scenario
-
-Use this pattern when users need a reminder to review selected Junk Email folders.
-
-Important emails may be incorrectly classified.
-
-Organizations require:
-
-- Junk email visibility
-- Alert notification
-- Security monitoring
-- User awareness
-- Reporting
+목표는 악성일 수 있는 메일 활동을 더 잘 보이게 하고, 놓치는 보안 이벤트를 줄이는 것입니다.
 
 ---
 
-## Solution Architecture
+## 비즈니스 시나리오 {/* #business-scenario */}
+
+사용자에게 특정 정크 메일 폴더를 확인하라고 알려 줘야 할 때 이 패턴을 사용하세요.
+
+중요한 메일이 잘못 분류될 수 있습니다.
+
+조직에는 다음이 필요합니다.
+
+- 정크 메일 가시성
+- 알림 발송
+- 보안 모니터링
+- 사용자 인식 제고
+- 보고
+
+---
+
+## 솔루션 아키텍처 {/* #solution-architecture */}
 
 <div className="kc-factory-panel">
   <div className="kc-panel-header">
-    <span>Junk mail alert architecture</span>
-    <strong>Exchange signal to team notification</strong>
+    <span>정크 메일 알림 아키텍처</span>
+    <strong>Exchange 신호에서 팀 알림까지</strong>
   </div>
-  <div className="kc-journey-map" aria-label="Junk mail alert architecture">
+  <div className="kc-journey-map" aria-label="정크 메일 알림 아키텍처">
     <div className="kc-journey-node is-source">
   <small>01</small>
   <strong>Exchange Online</strong>
-  <span>Monitor selected Junk Email folders or mailbox signals for messages requiring visibility.</span>
+  <span>확인이 필요한 메시지를 찾기 위해 선택한 정크 메일 폴더나 메일함 신호를 감시합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>02</small>
   <strong>Power Automate</strong>
-  <span>Trigger workflow, collect message metadata and apply filtering logic.</span>
+  <span>워크플로를 실행하고 메시지 메타데이터를 수집한 뒤 필터링 로직을 적용합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>03</small>
-  <strong>Teams notification</strong>
-  <span>Notify a security, help desk or operations channel with actionable context.</span>
+  <strong>Teams 알림</strong>
+  <span>보안, 헬프데스크 또는 운영 채널에 조치에 필요한 맥락과 함께 알립니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Email summary</strong>
-  <span>Send summary or evidence record for follow-up, tuning and reporting.</span>
+  <strong>메일 요약</strong>
+  <span>후속 조치, 조정, 보고를 위해 요약이나 증적 기록을 보냅니다.</span>
 </div>
   </div>
 </div>
 
 ---
 
-## Workflow Overview
+## 워크플로 개요 {/* #workflow-overview */}
 
 <div className="kc-factory-panel">
   <div className="kc-panel-header">
-    <span>Alert workflow</span>
-    <strong>Detect, enrich, notify</strong>
+    <span>알림 워크플로</span>
+    <strong>감지, 정보 보강, 알림</strong>
   </div>
-  <div className="kc-journey-map" aria-label="Junk mail alert workflow">
+  <div className="kc-journey-map" aria-label="정크 메일 알림 워크플로">
     <div className="kc-journey-node is-source">
   <small>01</small>
-  <strong>New junk email</strong>
-  <span>A message lands in scope for monitoring based on mailbox or folder criteria.</span>
+  <strong>새 정크 메일</strong>
+  <span>메일함이나 폴더 기준에 따라 감시 대상 범위에 메시지가 들어옵니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>02</small>
-  <strong>Collect metadata</strong>
-  <span>Capture sender, subject, received time and recipient; add security classification only through a separate data source.</span>
+  <strong>메타데이터 수집</strong>
+  <span>발신자, 제목, 수신 시각, 수신자를 수집합니다. 보안 분류 정보는 별도 데이터 원본이 있을 때만 추가합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node">
   <small>03</small>
-  <strong>Generate alert</strong>
-  <span>Format relevant context for review without exposing unnecessary sensitive content.</span>
+  <strong>알림 생성</strong>
+  <span>불필요한 민감 정보는 노출하지 않고 검토에 필요한 맥락만 정리합니다.</span>
 </div>
     <div className="kc-journey-arrow" aria-hidden="true"/>
     <div className="kc-journey-node is-target">
   <small>04</small>
-  <strong>Notify and report</strong>
-  <span>Post to Teams, send email summary and maintain visibility for tuning.</span>
+  <strong>알림과 보고</strong>
+  <span>Teams에 게시하고 메일 요약을 보내며, 조정에 필요한 가시성을 유지합니다.</span>
 </div>
   </div>
 </div>
 
 ---
 
-## Trigger Design
+## 트리거 설계 {/* #trigger-design */}
 
-### Exchange Online Trigger
+### Exchange Online 트리거 {/* #exchange-online-trigger */}
 
-Use the **Office 365 Outlook** connector's **When a new email arrives (V3)** trigger, selecting the intended mailbox's **Junk Email** folder. Validate the connection account and use the appropriate shared-mailbox trigger when relevant. The [connector reference](https://learn.microsoft.com/en-us/connectors/office365/) documents permissions, limits and trigger behavior.
+**Office 365 Outlook** 커넥터의 **When a new email arrives (V3)** 트리거를 사용하고, 대상 메일함의 **Junk Email** 폴더를 선택하세요. 연결 계정을 검증하고, 필요하면 공유 메일함용 트리거를 사용하세요. 권한, 제한, 트리거 동작은 [커넥터 참조 문서](https://learn.microsoft.com/en-us/connectors/office365/)에 나와 있습니다.
 
-This is a notification pattern, not a guaranteed security-event pipeline. The V3 trigger skips messages above the smaller of the Exchange administrator's size limit and 50 MB; protected messages or invalid message content may also be skipped. Trigger delivery can occasionally be delayed by up to one hour. A message moved between folders may not trigger as expected; test direct arrival, later moves, duplicates, protected messages and throttling. Quarantined mail is separate from a mailbox's Junk Email folder. Correlation with Defender/Sentinel/Purview is an additional design requiring its own data access and implementation. Do not copy message bodies or sensitive attachments into broad notification channels.
+이 구성은 알림용 패턴이며, 보안 이벤트를 빠짐없이 전달하는 파이프라인이 아닙니다. V3 트리거는 Exchange 관리자가 정한 크기 제한과 50MB 중 작은 값을 넘는 메시지를 건너뜁니다. 보호된 메시지나 내용이 올바르지 않은 메시지도 건너뛸 수 있습니다. 트리거 전달이 가끔 최대 1시간까지 지연될 수 있습니다. 폴더 사이에서 옮겨진 메시지는 예상대로 트리거되지 않을 수 있으므로, 직접 도착, 나중에 이동, 중복, 보호된 메시지, 제한(throttling) 상황을 테스트하세요. 격리(quarantine)된 메일은 메일함의 정크 메일 폴더와 별개입니다. Defender/Sentinel/Purview와 연계하는 것은 별도의 데이터 접근 권한과 구현이 필요한 추가 설계입니다. 메시지 본문이나 민감한 첨부파일을 여러 사람이 보는 알림 채널에 복사하지 마세요.
 
 ---
 
-### Connection and attachment settings
+### 연결과 첨부파일 설정 {/* #connection-and-attachment-settings */}
 
-For a shared mailbox, use **When a new email arrives in a shared mailbox (V2)** and verify the connection account's mailbox access. For user-to-user mailbox sharing, the connector requires full mailbox access; permission to send mail alone is insufficient.
+공유 메일함에는 **When a new email arrives in a shared mailbox (V2)**를 사용하고, 연결 계정의 메일함 접근 권한을 확인하세요. 사용자 간 메일함 공유의 경우 커넥터에는 전체 메일함 접근 권한이 필요하며, 메일 보내기 권한만으로는 부족합니다.
 
-For a metadata-only alert, set **Include Attachments** to **No**. Downloading every attachment in the trigger can cause a timeout when many messages arrive together. If a separate approved process needs an attachment, retrieve it with **Get Attachment (V2)** after filtering the message. The connector also limits each connection to **300 API calls per 60 seconds**; mailbox-side Exchange limits apply separately. These are connector limits, not a guarantee that every message will produce an alert. See [Outlook connector limits and attachment handling](https://learn.microsoft.com/en-us/connectors/office365/#known-issues-and-limitations-with-triggers).
+메타데이터만 알리는 경우 **Include Attachments**를 **No**로 설정하세요. 트리거에서 모든 첨부파일을 내려받으면 메시지가 한꺼번에 많이 도착할 때 시간 초과가 발생할 수 있습니다. 별도로 승인된 절차에서 첨부파일이 필요하면, 메시지를 필터링한 뒤 **Get Attachment (V2)**로 가져오세요. 커넥터는 연결당 **60초에 API 호출 300회**로 제한되며, 메일함 측 Exchange 제한은 별도로 적용됩니다. 이 값은 커넥터 제한일 뿐, 모든 메시지가 알림을 만든다는 보장이 아닙니다. [Outlook 커넥터 제한과 첨부파일 처리](https://learn.microsoft.com/en-us/connectors/office365/#known-issues-and-limitations-with-triggers)를 참고하세요.
 
 ### 시험 메일은 도착했는데 알림이 없을 때
 
@@ -153,21 +153,21 @@ For a metadata-only alert, set **Include Attachments** to **No**. Downloading ev
 
 알림에 첨부파일 내용이 필요 없다면 **Include Attachments**를 **No**로 둡니다. 이 설정에서도 첨부파일 이름과 ID 같은 정보는 트리거 결과에 남습니다. 알림에 표시할 필드는 따로 선택하세요. [흐름 실행 오류 확인](https://learn.microsoft.com/en-us/power-automate/troubleshoot-flow-errors) · [Outlook 커넥터의 첨부파일 처리](https://learn.microsoft.com/en-us/connectors/office365/#working-with-attachments)
 
-## Notification Content
+## 알림 내용 {/* #notification-content */}
 
-Recommended fields:
+권장 필드:
 
-| Field | Description |
+| 필드 | 설명 |
 |----------|----------|
-| Sender | Email sender |
-| Subject | Mail subject |
-| Time | Received time |
-| Recipient | Target user |
-| Classification (optional enrichment) | Add only when a separate authorized security data source supplies a verdict; the Outlook trigger does not provide a spam-classification verdict |
+| 발신자 | 메일 발신자 |
+| 제목 | 메일 제목 |
+| 시각 | 수신 시각 |
+| 수신자 | 대상 사용자 |
+| 분류(선택적 보강 정보) | 별도로 승인된 보안 데이터 원본이 판정 결과를 제공할 때만 추가합니다. Outlook 트리거는 스팸 분류 판정을 제공하지 않습니다 |
 
 ---
 
-## Teams Alert Example
+## Teams 알림 예시 {/* #teams-alert-example */}
 
 ```text
 New Junk Mail Detected
@@ -187,11 +187,11 @@ user@company.com
 
 ---
 
-## Advanced Enhancements
+## 고급 확장 {/* #advanced-enhancements */}
 
-## Security Correlation
+## 보안 연계 {/* #security-correlation */}
 
-Integrate with:
+연동 대상:
 
 - Microsoft Defender
 - Sentinel
@@ -199,43 +199,43 @@ Integrate with:
 
 ---
 
-## Escalation Workflow
+## 에스컬레이션 워크플로 {/* #escalation-workflow */}
 
-High-risk senders can trigger:
+고위험 발신자가 확인되면 다음 작업을 실행할 수 있습니다.
 
-- SOC notification
-- Security incident
-- Ticket creation
-
----
-
-## Operational Benefits
-
-- Faster awareness
-- Reduced missed messages
-- Security visibility
-- User productivity
+- SOC 알림
+- 보안 인시던트 생성
+- 티켓 생성
 
 ---
 
-## Governance Considerations
+## 운영상 이점 {/* #operational-benefits */}
 
-| Area | Recommendation |
+- 더 빠른 인지
+- 놓치는 메시지 감소
+- 보안 가시성
+- 사용자 생산성
+
+---
+
+## 거버넌스 고려 사항 {/* #governance-considerations */}
+
+| 영역 | 권장 사항 |
 |---------|---------|
-| Alert Frequency | Daily summary |
-| Noise Reduction | Filtering rules |
-| Security Review | Monthly |
-| Ownership | Service Desk |
+| 알림 빈도 | 일별 요약 |
+| 불필요한 알림 줄이기 | 필터링 규칙 |
+| 보안 검토 | 월 1회 |
+| 소유 | 서비스데스크 |
 
 ---
 
-## Deliverables
+## 산출물 {/* #deliverables */}
 
 - Power Automate 흐름
-- Teams Notification Template
-- Email Template
-- Operational Guide
-- Monitoring Dashboard
+- Teams 알림 템플릿
+- 메일 템플릿
+- 운영 가이드
+- 모니터링 대시보드
 
 ---
 
@@ -245,24 +245,24 @@ Exchange Online의 정크 메일 폴더를 확인하고 Teams나 메일로 알�
 
 보안팀과 서비스데스크가 확인할 조건을 정해 불필요한 알림을 줄입니다. 발신자, 수신자, 제목과 수신 시각 등 필요한 항목만 알림에 담으세요.
 
-## Operational Checklist
+## 운영 점검 목록 {/* #operational-checklist */}
 
-| Checkpoint | Validation Question |
+| 점검 항목 | 확인 질문 |
 |---|---|
 | 감시 범위 | 어떤 사용자 또는 공유 사서함의 정크 메일 폴더를 감시할 것인가? |
 | 알림 조건 | 모든 메일을 알릴 것인가, 특정 조건만 알릴 것인가? |
-| Recipient | Teams 채널, 서비스데스크 사서함과 SOC 작업 목록 중 어디로 보낼 것인가? |
+| 수신 대상 | Teams 채널, 서비스데스크 사서함과 SOC 작업 목록 중 어디로 보낼 것인가? |
 | 불필요한 알림 줄이기 | 일별 요약, 고위험 메일만 알림, 지정 사용자만 알림 같은 제한 조건이 필요한가? |
-| Evidence | 발신자, 제목, 수신 시각, 수신자, URL, 첨부파일 정보를 남기는가? |
-| Ownership | 흐름 담당자, 대체 담당자와 실패 알림 수신자가 정의되어 있는가? |
+| 증적 | 발신자, 제목, 수신 시각, 수신자, URL, 첨부파일 정보를 남기는가? |
+| 소유 | 흐름 담당자, 대체 담당자와 실패 알림 수신자가 정의되어 있는가? |
 
-## Related Documents
+## 관련 문서 {/* #related-documents */}
 
-- [Exchange Online Message Search and Purge](./exchange-online-message-recall-purge)
+- [Exchange Online 메시지 검색과 삭제](./exchange-online-message-recall-purge)
 - [Defender for Office 365](../security/defender-for-office365)
-- [Contact and Asset Request](../contact)
+- [문의·자료 요청](../contact)
 
-## Search Keywords
+## 검색 키워드 {/* #search-keywords */}
 
 관련 검색어입니다.
 
@@ -274,6 +274,8 @@ Exchange Online의 정크 메일 폴더를 확인하고 Teams나 메일로 알�
 - Power Automate 보안 알림
 - Exchange Online 정크 메일 모니터링
 - Microsoft 365 보안 자동화
+- Defender for Office 365 알림 워크플로
+- 의심 메일 Teams 알림
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 

@@ -1,183 +1,183 @@
 ---
 id: teams
 title: "Microsoft Teams 거버넌스"
-description: "Microsoft Teams Governance Framework - Microsoft Teams is the primary collaboration platform within Microsoft 365."
+description: "Microsoft Teams 생성, 소유자, 구성원, 게스트 접근, 정보 보호, 수명 주기, Copilot 준비를 함께 관리하는 거버넌스 프레임워크와 운영 기준을 정리했습니다."
 sidebar_label: "Teams 거버넌스"
 toc_max_heading_level: 2
 ---
 
 # Microsoft Teams 거버넌스
 
-## Executive Summary
+## 핵심 요약 {/* #executive-summary */}
 
-Microsoft Teams is the primary collaboration platform within Microsoft 365.
+Microsoft Teams는 Microsoft 365의 주요 협업 플랫폼입니다.
 
-However, many organizations experience rapid Teams sprawl, inconsistent ownership, excessive guest access and poor lifecycle management.
+하지만 많은 조직에서 팀이 빠르게 난립하고, 소유자 지정이 일관되지 않으며, 게스트 접근이 과도하고, 수명 주기 관리가 부실해지는 문제가 생깁니다.
 
-A successful Teams deployment requires governance across:
+Teams를 성공적으로 배포하려면 다음 영역 전반에 거버넌스가 필요합니다.
 
-- Team Provisioning
-- Ownership
-- Membership
-- Guest Access
-- External Collaboration
-- Information Protection
+- 팀 생성(Team Provisioning)
+- 소유자
+- 구성원
+- 게스트 접근
+- 외부 협업
+- 정보 보호(Information Protection)
 - Information Barriers
-- Lifecycle Management
+- 수명 주기 관리
 - Microsoft 365 Copilot
 
-The objective is to balance collaboration agility with security and operational control.
+목표는 협업의 민첩성과 보안·운영 통제 사이에서 균형을 잡는 것입니다.
 
-<section className="kc-topic-hero" aria-label="Teams governance hero">
+<section className="kc-topic-hero" aria-label="Teams 거버넌스 소개">
   <div className="kc-topic-hero__content">
     <span className="kc-topic-hero__eyebrow">Microsoft Teams Governance</span>
-    <h2>Keep collaboration fast without losing control</h2>
-    <div className="kc-topic-hero__lede">Teams governance should connect provisioning, ownership, guest access, Information Protection, Information Barriers, lifecycle and Copilot readiness.</div>
-    <div className="kc-hero-signal-row" aria-label="Teams governance signals">
-      <span>Provision</span>
-      <span>Access</span>
-      <span>Protect</span>
-      <span>Lifecycle</span>
+    <h2>통제를 유지하면서 빠른 협업을 지원합니다</h2>
+    <div className="kc-topic-hero__lede">Teams 거버넌스는 팀 생성, 소유자, 게스트 접근, Information Protection, Information Barriers, 수명 주기, Copilot 준비를 하나로 연결해야 합니다.</div>
+    <div className="kc-hero-signal-row" aria-label="Teams 거버넌스 핵심 요소">
+      <span>생성</span>
+      <span>접근</span>
+      <span>보호</span>
+      <span>수명 주기</span>
     </div>
   </div>
-  <div className="kc-factory-panel" aria-label="Teams governance operating model">
+  <div className="kc-factory-panel" aria-label="Teams 거버넌스 운영 모델">
     <div className="kc-factory-panel__header">
-      <span>Collaboration Operating Model</span>
-      <strong>Team request to Copilot-ready workspace</strong>
+      <span>협업 운영 모델</span>
+      <strong>팀 요청부터 Copilot 사용 준비가 된 작업 공간까지</strong>
     </div>
     <div className="kc-factory-grid">
       <a href="#provisioning-governance" className="kc-factory-card">
         <small>01</small>
-        <strong>Provision</strong>
-        <span>Use naming, templates, approval, owner requirement and purpose clarity.</span>
+        <strong>생성</strong>
+        <span>명명 규칙, 템플릿, 승인, 소유자 지정 요건, 명확한 목적을 적용합니다.</span>
       </a>
       <a href="#membership-governance" className="kc-factory-card">
         <small>02</small>
-        <strong>Access</strong>
-        <span>Govern members, guests, external collaboration and access review cadence.</span>
+        <strong>접근</strong>
+        <span>구성원, 게스트, 외부 협업, 접근 검토 주기를 관리합니다.</span>
       </a>
       <a href="#information-protection-integration" className="kc-factory-card">
         <small>03</small>
-        <strong>Protect</strong>
-        <span>Apply sensitivity labels, DLP, retention and Information Barriers where required.</span>
+        <strong>보호</strong>
+        <span>필요한 곳에 민감도 레이블, DLP, 보존, Information Barriers를 적용합니다.</span>
       </a>
       <a href="#teams-lifecycle-management" className="kc-factory-card">
         <small>04</small>
-        <strong>Operate</strong>
-        <span>Review, archive, renew, delete and prepare content for Copilot readiness.</span>
+        <strong>운영</strong>
+        <span>검토, 보관, 갱신, 삭제를 진행하고 콘텐츠를 Copilot 사용에 맞게 준비합니다.</span>
       </a>
     </div>
     <div className="kc-guardrail-panel">
-      <strong>Teams rule</strong>
-      <span>Every Team should have owners, purpose, access boundary, lifecycle state and content governance before Copilot rollout.</span>
+      <strong>Teams 원칙</strong>
+      <span>Copilot을 배포하기 전에 모든 팀에 소유자, 목적, 접근 경계, 수명 주기 상태, 콘텐츠 관리 기준이 있어야 합니다.</span>
     </div>
   </div>
 </section>
 
-<div className="kc-journey-map" aria-label="Teams governance control flow">
+<div className="kc-journey-map" aria-label="Teams 거버넌스 통제 흐름">
   <div className="kc-journey-map__header">
-    <span>Governance Control Flow</span>
-    <strong>Collaboration request to governed workspace lifecycle</strong>
+    <span>거버넌스 통제 흐름</span>
+    <strong>협업 요청부터 관리되는 작업 공간의 수명 주기까지</strong>
   </div>
   <div className="kc-journey-track">
     <div className="kc-journey-node kc-journey-node--demand">
       <small>01</small>
-      <strong>Request</strong>
-      <span>Team, channel, guest access or shared workspace request enters intake.</span>
+      <strong>요청</strong>
+      <span>팀, 채널, 게스트 접근, 공유 작업 공간 요청을 접수합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>02</small>
-      <strong>Provision</strong>
-      <span>Naming, template, owner requirement and business purpose are applied.</span>
+      <strong>생성</strong>
+      <span>명명 규칙, 템플릿, 소유자 지정 요건, 업무 목적을 적용합니다.</span>
     </div>
     <div className="kc-journey-node">
       <small>03</small>
-      <strong>Access</strong>
-      <span>Membership, guest access, external collaboration and review policy are enforced.</span>
+      <strong>접근</strong>
+      <span>구성원, 게스트 접근, 외부 협업, 검토 정책을 적용합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--control">
       <small>04</small>
-      <strong>Protect</strong>
-      <span>Configure supported label, DLP, retention and Information Barriers controls; test messages and stored files separately.</span>
+      <strong>보호</strong>
+      <span>지원되는 레이블, DLP, 보존, Information Barriers 통제를 구성하고 메시지와 저장된 파일을 각각 시험합니다.</span>
     </div>
     <div className="kc-journey-node kc-journey-node--outcome">
       <small>05</small>
-      <strong>Operate</strong>
-      <span>Lifecycle review, archive, deletion and Copilot readiness checks keep the workspace healthy.</span>
+      <strong>운영</strong>
+      <span>수명 주기 검토, 보관, 삭제, Copilot 준비 점검으로 작업 공간을 건강하게 유지합니다.</span>
     </div>
   </div>
 </div>
 
 ---
 
-## Business Scenario
+## 업무 시나리오 {/* #business-scenario */}
 
-Common customer challenges:
+고객사에서 자주 겪는 문제는 다음과 같습니다.
 
-### Scenario 1
+### 시나리오 1 {/* #scenario-1 */}
 
-Uncontrolled Team Creation
+통제되지 않는 팀 생성
 
-Examples:
+예시:
 
-- Hundreds of inactive Teams
-- Duplicate workspaces
-- No ownership
-
----
-
-### Scenario 2
-
-Guest Access Risk
-
-Examples:
-
-- Vendor access
-- Consultant access
-- Partner collaboration
+- 활동이 없는 팀 수백 개
+- 중복된 작업 공간
+- 소유자 없음
 
 ---
 
-### Scenario 3
+### 시나리오 2 {/* #scenario-2 */}
 
-Information Governance
+게스트 접근 위험
 
-Examples:
+예시:
 
-- Sensitive documents shared in Teams
-- Unclassified content
-- Unmanaged file storage
-
----
-
-### Scenario 3A
-
-Segment-based communication restriction
-
-Examples:
-
-- regulated departments that must not start 1:1 chat with each other
-- group chat invitations blocked by Information Barriers
-- Team member additions limited by Segment policy
-- validation evidence required for allowed and blocked communication paths
+- 협력업체 접근
+- 외부 컨설턴트 접근
+- 파트너 협업
 
 ---
 
-### Scenario 4
+### 시나리오 3 {/* #scenario-3 */}
 
-Copilot Readiness
+정보 거버넌스
 
-Examples:
+예시:
 
-- Excessive permissions
-- Inactive Teams
-- Poor content quality
+- Teams에서 공유된 민감한 문서
+- 분류되지 않은 콘텐츠
+- 관리되지 않는 파일 저장소
 
 ---
 
-## Teams Architecture
+### 시나리오 3A {/* #scenario-3a */}
 
-### Logical Architecture
+Segment 기반 커뮤니케이션 제한
+
+예시:
+
+- 서로 1:1 채팅을 시작하면 안 되는 규제 대상 부서
+- Information Barriers로 차단되는 그룹 채팅 초대
+- Segment 정책으로 제한되는 팀 구성원 추가
+- 허용·차단된 커뮤니케이션 경로에 대한 검증 근거 필요
+
+---
+
+### 시나리오 4 {/* #scenario-4 */}
+
+Copilot 준비
+
+예시:
+
+- 과도한 권한
+- 활동이 없는 팀
+- 품질이 낮은 콘텐츠
+
+---
+
+## Teams 아키텍처 {/* #teams-architecture */}
+
+### 논리 아키텍처 {/* #logical-architecture */}
 
 ```text
 Microsoft 365 Group
@@ -187,61 +187,61 @@ Microsoft 365 Group
   +-- Shared OneNote notebook
 ```
 
-A team can create a new Microsoft 365 group or use an existing group owned by its creator. These are related services, not a serial processing pipeline. Standard-channel files use the parent team's SharePoint site; private and shared channels each have a separate SharePoint site with their own membership boundary. See [Microsoft 365 Groups and Teams](https://learn.microsoft.com/en-us/microsoftteams/office-365-groups) and [Teams/SharePoint integration](https://learn.microsoft.com/en-us/sharepoint/teams-connected-sites).
+팀을 만들 때 새 Microsoft 365 그룹을 만들거나, 만드는 사람이 소유한 기존 그룹을 사용할 수 있습니다. 위 항목은 서로 연결된 서비스이며, 차례로 처리되는 파이프라인이 아닙니다. 표준 채널의 파일은 상위 팀의 SharePoint 사이트를 사용합니다. 비공개 채널과 공유 채널은 각각 별도의 SharePoint 사이트와 자체 구성원 경계를 갖습니다. [Microsoft 365 Groups and Teams](https://learn.microsoft.com/en-us/microsoftteams/office-365-groups)와 [Teams/SharePoint 연동](https://learn.microsoft.com/en-us/sharepoint/teams-connected-sites)을 참고하세요.
 
 ---
 
-## Team Types
+## 팀 유형 {/* #team-types */}
 
-### Department Team
+### 부서 팀 {/* #department-team */}
 
-Examples:
+예시:
 
-- HR
-- Finance
-- Procurement
+- 인사(HR)
+- 재무
+- 구매
 - IT
 
-Purpose:
+목적:
 
-Long-term operational collaboration.
-
----
-
-### Project Team
-
-Examples:
-
-- ERP Project
-- M365 Migration
-- Copilot Rollout
-
-Purpose:
-
-Temporary collaboration.
+장기적인 운영 협업
 
 ---
 
-### Community Team
+### 프로젝트 팀 {/* #project-team */}
 
-Examples:
+예시:
 
-- Innovation Community
-- Security Champions
+- ERP 프로젝트
+- M365 마이그레이션
+- Copilot 배포
 
-Purpose:
+목적:
 
-Knowledge sharing.
+한시적인 협업
 
 ---
 
-## Provisioning Governance
+### 커뮤니티 팀 {/* #community-team */}
 
-### Recommended Model
+예시:
 
-Team creation should follow approval workflow.
+- 혁신 커뮤니티
+- 보안 챔피언
 
-Example:
+목적:
+
+지식 공유
+
+---
+
+## 팀 생성 거버넌스 {/* #provisioning-governance */}
+
+### 권장 모델 {/* #recommended-model */}
+
+팀 생성은 승인 워크플로를 거치게 합니다.
+
+예시:
 
 ```text
 User Request
@@ -253,9 +253,9 @@ Team Creation
 
 ---
 
-## Naming Convention
+## 명명 규칙 {/* #naming-convention */}
 
-Recommended:
+권장 예시:
 
 ```text
 HR-KR
@@ -264,24 +264,24 @@ FIN-APAC
 PRJ-Copilot
 ```
 
-Benefits:
+장점:
 
-- Easier administration
-- Better searchability
-- Reduced duplication
+- 관리가 쉬워집니다
+- 검색이 쉬워집니다
+- 중복이 줄어듭니다
 
 ---
 
-## Ownership Model
+## 소유자 모델 {/* #ownership-model */}
 
-### Minimum Requirement
+### 최소 요건 {/* #minimum-requirement */}
 
-Each Team should have:
+모든 팀에는 다음이 있어야 합니다.
 
-- Primary Owner
-- Secondary Owner
+- 주 소유자
+- 보조 소유자
 
-Avoid:
+피해야 할 상태:
 
 ```text
 Ownerless Teams
@@ -289,47 +289,47 @@ Ownerless Teams
 
 ---
 
-## Membership Governance
+## 구성원 거버넌스 {/* #membership-governance */}
 
-### Internal Users
+### 내부 사용자 {/* #internal-users */}
 
-Allowed based on business need.
+업무상 필요에 따라 허용합니다.
 
 ---
 
-### External Users
+### 외부 사용자 {/* #external-users */}
 
-Controlled through:
+다음으로 통제합니다.
 
-- Guest Access Policy
+- 게스트 접근 정책
 - Access Reviews
 - Conditional Access
 
 ---
 
-## Guest Access Framework
+## 게스트 접근 프레임워크 {/* #guest-access-framework */}
 
-### Recommended Controls
+### 권장 통제 {/* #recommended-controls */}
 
-Guest Users:
+게스트 사용자:
 
-- MFA Required
-- Access Review
-- Time-bound guest access through an approved lifecycle process
+- MFA 필수
+- 접근 검토(Access Review)
+- 승인된 수명 주기 절차를 통한 기간 제한 게스트 접근
 
-Microsoft 365 group expiration renews or deletes the group; it is not an expiry date for each guest. For access granted through an access package, configure assignment expiration and review other access paths separately. See [group expiration](https://learn.microsoft.com/en-us/entra/identity/users/groups-lifecycle) and [external-user entitlement management](https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-external-users).
+Microsoft 365 그룹 만료는 그룹을 갱신하거나 삭제하는 기능이며, 게스트별 만료일이 아닙니다. 액세스 패키지로 부여한 접근은 할당 만료를 구성하고, 다른 접근 경로는 따로 검토하세요. [그룹 만료](https://learn.microsoft.com/en-us/entra/identity/users/groups-lifecycle)와 [외부 사용자 권한 관리(entitlement management)](https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-external-users)를 참고하세요.
 
 ---
 
-### High-Sensitivity Teams
+### 민감도가 높은 팀 {/* #high-sensitivity-teams */}
 
-Examples:
+예시:
 
-- Finance
-- Executive Board
-- Legal
+- 재무
+- 이사회
+- 법무
 
-Recommendation:
+권장 사항:
 
 ```text
 Guest Access Disabled
@@ -337,246 +337,246 @@ Guest Access Disabled
 
 ---
 
-## Teams Lifecycle Management
+## Teams 수명 주기 관리 {/* #teams-lifecycle-management */}
 
-### Active Team
+### 활성 팀 {/* #active-team */}
 
-Used regularly.
+정기적으로 사용합니다.
 
-Retention:
+보존:
 
-Keep active.
-
----
-
-### Inactive Team
-
-No activity.
-
-Action:
-
-Review ownership.
+활성 상태로 유지합니다.
 
 ---
 
-### Archived Team
+### 비활성 팀 {/* #inactive-team */}
 
-Project completed.
+활동이 없습니다.
 
-Action:
+조치:
 
-Archive.
-
----
-
-### Deleted Team
-
-Business no longer required.
-
-Action:
-
-Delete according to policy.
+소유자를 검토합니다.
 
 ---
 
-## Channel Strategy
+### 보관된 팀 {/* #archived-team */}
 
-### Standard Channels
+프로젝트가 끝났습니다.
 
-Visible to all team members.
+조치:
 
-Recommended for most use cases.
-
----
-
-### Private Channels
-
-Restricted membership.
-
-Recommended for:
-
-- HR
-- Finance
-- Executive Content
+보관합니다.
 
 ---
 
-### Shared Channels
+### 삭제 대상 팀 {/* #deleted-team */}
 
-Cross-team collaboration. External participation uses **Microsoft Entra B2B direct connect**, not a guest object in the host tenant. Both organizations must configure the required cross-tenant access and Teams settings. Teams guest access must also be enabled to invite external participants, even though the channel does not use guest accounts. Existing guests cannot simply be added to a shared channel. See [shared channel prerequisites and limitations](https://learn.microsoft.com/en-us/microsoftteams/shared-channels).
+더 이상 업무에 필요하지 않습니다.
 
-Recommended for:
+조치:
 
-- Partner collaboration
-- Program management
+정책에 따라 삭제합니다.
 
 ---
 
-## Information Protection Integration
+## 채널 전략 {/* #channel-strategy */}
 
-### Sensitivity Labels
+### 표준 채널 {/* #standard-channels */}
 
-Examples:
+모든 팀 구성원에게 보입니다.
 
-- Public
-- Internal
-- Confidential
-- Highly Confidential
+대부분의 사용 사례에 권장합니다.
 
-Applied to:
+---
+
+### 비공개 채널 {/* #private-channels */}
+
+구성원이 제한됩니다.
+
+다음 용도에 권장합니다.
+
+- 인사(HR)
+- 재무
+- 경영진 콘텐츠
+
+---
+
+### 공유 채널 {/* #shared-channels */}
+
+팀 간 협업에 사용합니다. 외부 참여에는 호스트 테넌트의 게스트 개체가 아니라 **Microsoft Entra B2B direct connect**를 사용합니다. 두 조직 모두 필요한 테넌트 간 액세스 설정과 Teams 설정을 구성해야 합니다. 채널이 게스트 계정을 쓰지 않더라도, 외부 참여자를 초대하려면 Teams 게스트 접근도 사용하도록 설정되어 있어야 합니다. 기존 게스트를 공유 채널에 그대로 추가할 수는 없습니다. [공유 채널 사전 요구 사항과 제한 사항](https://learn.microsoft.com/en-us/microsoftteams/shared-channels)을 참고하세요.
+
+다음 용도에 권장합니다.
+
+- 파트너 협업
+- 프로그램 관리
+
+---
+
+## 정보 보호 연동 {/* #information-protection-integration */}
+
+### 민감도 레이블 {/* #sensitivity-labels */}
+
+예시:
+
+- 공개(Public)
+- 내부(Internal)
+- 기밀(Confidential)
+- 극비(Highly Confidential)
+
+적용 대상:
 
 - Teams
 - SharePoint
-- Files
+- 파일
 
 ---
 
-### DLP
+### DLP {/* #dlp */}
 
-Protect:
+보호 대상:
 
-- Credit Card Data
-- Personal Information
-- Financial Data
+- 신용카드 데이터
+- 개인정보
+- 재무 데이터
 
 ---
 
-## Conditional Access Integration
+## Conditional Access 연동 {/* #conditional-access-integration */}
 
-Recommended Controls:
+권장 통제:
 
-### Standard Users
+### 일반 사용자 {/* #standard-users */}
 
 - MFA
 
 ---
 
-### Sensitive Teams
+### 민감한 팀 {/* #sensitive-teams */}
 
-- Require Compliant Device
+- 규정 준수 장치 요구
 
 ---
 
-### Executive Teams
+### 경영진 팀 {/* #executive-teams */}
 
 - MFA
-- Device Compliance
-- Session Controls
+- 장치 규정 준수
+- 세션 제어
 
 ---
 
-## Copilot Readiness Assessment
+## Copilot 준비 진단 {/* #copilot-readiness-assessment */}
 
-Before enabling Copilot:
+Copilot을 사용하도록 설정하기 전에 다음을 확인합니다.
 
-### Review Team Ownership
+### 팀 소유자 검토 {/* #review-team-ownership */}
 
-Questions:
+확인할 질문:
 
-- Does every Team have owners?
-
----
-
-### Review Team Activity
-
-Questions:
-
-- Are inactive Teams archived?
+- 모든 팀에 소유자가 있습니까?
 
 ---
 
-### Review Permissions
+### 팀 활동 검토 {/* #review-team-activity */}
 
-Questions:
+확인할 질문:
 
-- Are guests properly governed?
-
----
-
-### Review Content Quality
-
-Questions:
-
-- Is content structured and searchable?
+- 활동이 없는 팀을 보관했습니까?
 
 ---
 
-## Governance Operating Model
+### 권한 검토 {/* #review-permissions */}
 
-### Business Owner
+확인할 질문:
 
-Responsibilities:
-
-- Team ownership
-- Membership approval
+- 게스트를 제대로 관리하고 있습니까?
 
 ---
 
-### IT Administrator
+### 콘텐츠 품질 검토 {/* #review-content-quality */}
 
-Responsibilities:
+확인할 질문:
 
-- Policy enforcement
-- Lifecycle management
-
----
-
-### Security Team
-
-Responsibilities:
-
-- Compliance
-- Monitoring
-- Risk management
+- 콘텐츠가 체계적으로 정리되어 있고 검색할 수 있습니까?
 
 ---
 
-## KPI Framework
+## 거버넌스 운영 모델 {/* #governance-operating-model */}
 
-The following targets are planning examples to agree with the organization, not Microsoft requirements.
+### 현업 소유자 {/* #business-owner */}
 
-| KPI | Example planning target |
+책임:
+
+- 팀 소유
+- 구성원 승인
+
+---
+
+### IT 관리자 {/* #it-administrator */}
+
+책임:
+
+- 정책 적용
+- 수명 주기 관리
+
+---
+
+### 보안 팀 {/* #security-team */}
+
+책임:
+
+- 규정 준수
+- 모니터링
+- 위험 관리
+
+---
+
+## KPI 프레임워크 {/* #kpi-framework */}
+
+아래 목표값은 조직과 합의할 계획 수립용 예시이며, Microsoft의 요구 사항이 아닙니다.
+
+| KPI | 계획 목표 예시 |
 |------|------|
-| Teams with Owners | 100% |
-| Guest Review Completion | > 95% |
-| Inactive Teams Reviewed | Monthly |
-| Archived Teams Managed | 100% |
-| Copilot Ready Teams | > 80% |
+| 소유자가 있는 팀 | 100% |
+| 게스트 검토 완료율 | > 95% |
+| 비활성 팀 검토 | 매월 |
+| 보관된 팀 관리 | 100% |
+| Copilot 준비가 끝난 팀 | > 80% |
 
 ---
 
-## Best Practice
+## 모범 사례 {/* #best-practice */}
 
-- Require two owners per Team
-- Govern Team creation
-- Review guest access regularly
-- Archive inactive Teams
-- Align Teams governance with SharePoint governance
-- Review Teams before Copilot deployment
-- Use sensitivity labels consistently
+- 팀마다 소유자를 두 명 지정합니다
+- 팀 생성을 통제합니다
+- 게스트 접근을 정기적으로 검토합니다
+- 활동이 없는 팀을 보관합니다
+- Teams 거버넌스를 SharePoint 거버넌스와 맞춥니다
+- Copilot 배포 전에 Teams를 검토합니다
+- 민감도 레이블을 일관되게 사용합니다
 
 ---
 
-## Troubleshooting
+## 문제 해결 {/* #troubleshooting */}
 
-| Issue | Possible Cause to Investigate | Check or Remediation |
+| 문제 | 조사할 원인 | 확인 또는 해결 방법 |
 |---------|---------|---------|
-| Too many Teams | No creation governance | Implement approval workflow |
-| Ownerless Teams | Ownership not enforced | Assign secondary owners |
-| Guest sprawl | No guest review process | Implement access reviews |
-| Copilot poor responses | Poor content structure | Improve information architecture |
-| Security concerns | Weak governance | Apply sensitivity labels and DLP |
+| 팀이 너무 많음 | 생성 통제 없음 | 승인 워크플로를 도입합니다 |
+| 소유자 없는 팀 | 소유자 지정을 강제하지 않음 | 보조 소유자를 지정합니다 |
+| 게스트 난립 | 게스트 검토 절차 없음 | 접근 검토를 도입합니다 |
+| Copilot 응답 품질 저하 | 콘텐츠 구조 부실 | 정보 아키텍처를 개선합니다 |
+| 보안 우려 | 거버넌스 미흡 | 민감도 레이블과 DLP를 적용합니다 |
 
 ---
 
-## Lessons Learned
+## 교훈 {/* #lessons-learned */}
 
-- Define ownership and lifecycle tasks alongside Teams deployment
-- Ownerless Teams become operational risk
-- Guest access must be reviewed continuously
-- SharePoint governance and Teams governance must align
-- Copilot success depends on content quality
-- Track inactive workspaces, owner changes and unresolved access reviews over time
+- Teams 배포와 함께 소유자와 수명 주기 관리 업무를 정합니다
+- 소유자 없는 팀은 운영 위험이 됩니다
+- 게스트 접근은 계속 검토해야 합니다
+- SharePoint 거버넌스와 Teams 거버넌스를 맞춰야 합니다
+- Copilot의 성과는 콘텐츠 품질에 달려 있습니다
+- 비활성 작업 공간, 소유자 변경, 처리되지 않은 접근 검토를 계속 추적합니다
 
 ---
 
@@ -588,14 +588,15 @@ The following targets are planning examples to agree with the organization, not 
 
 [Microsoft의 제품별 시간대 변경 안내](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes)와 [Outlook·Exchange Online 일정 점검](./exchange-online#canada-time-zone-2026)을 참고하세요.
 
-## References
+## 참고 자료 {/* #references */}
 
 - [Microsoft Teams administration](https://learn.microsoft.com/en-us/microsoftteams/teams-overview)
-- Microsoft Teams Governance Guidance
-- Microsoft Purview Documentation
-- Microsoft Entra Documentation
-- Microsoft Copilot Readiness Guidance
+- Microsoft Teams 거버넌스 가이드
+- Microsoft Purview 문서
+- Microsoft Entra 문서
+- Microsoft Copilot 준비 가이드
 - Microsoft Cloud Adoption Framework
+
 ## 검색 키워드
 
 - Microsoft 365 architecture
@@ -605,6 +606,11 @@ The following targets are planning examples to agree with the organization, not 
 - Microsoft 365 security
 - Microsoft 365 컨설팅
 - Microsoft 365 운영 모델
+- Microsoft Teams governance
+- Teams 거버넌스
+- Teams 게스트 접근
+- Teams 수명 주기 관리
+- Teams 공유 채널
 
 ## 문의·브리핑 요청 {/* #contact--asset-request */}
 
