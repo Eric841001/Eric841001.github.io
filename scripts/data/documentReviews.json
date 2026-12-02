@@ -2727,11 +2727,16 @@
   },
   "/knowledge/licensing/july-2026-microsoft-licensing-update": {
     "file": "docs/licensing/july-2026-microsoft-licensing-update.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-03",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-01 오후): Partner Center 12월 1일 공지(교육용 Copilot 재출시·가격 목록 오류, A1 레거시 가격 목록, MPA 갱신) 추가. 이번 대조·정리(2026-12-01): 한국어 요약 절을 핵심 요약에 합치고(Office 365 E3·Microsoft 365 E3 구분, Defender for Office 365 Plan 1 포함, 서비스 플랜 식별자 확인) 기존 #한국어-요약 앵커를 span으로 유지했습니다. 첫 언급을 'Microsoft Copilot(이전 이름 Microsoft 365 Copilot)'으로 바꾸고 Partner Center 상품명은 아직 Microsoft 365 Copilot을 쓴다는 점을 덧붙였습니다. 오늘 이미 확인된 12월 1일 구매 변경·11월 25일 CSP 항목 외에 E7 Buy 5 Get 5 프로모션(2026-12-31 종료, 300석·Azure 사용량 과금·용량 팩 5개 조건)과 AI Builder 크레딧 종료(2026-11-01, 자동 갱신 해제, 자동 변환 없음)를 재대조했고 변경은 없었습니다. 참고 자료 앞 빈 줄 누락을 고쳤습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): 12월 1일 구매 조건 시행 공지와 add-on CSP 판매 종료, E3 프로모션의 Cloud Ascent 통합, 11월 25일 Copilot in 30 연장·새 체험 SKU·E7 AI Activation Offer·파트너 혜택과 Business Central 묶음 상품 제공일. 이전 검토: 이번 대조·수정: Copilot 기본 구독 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)의 서로 다른 일정. Office 365 E3를 생산성 전용으로 보는 표현은 2026년 메일 보안 포함 조건에 맞춰 수정했습니다. 추가로 상용 패키지의 메일·기기 관리 기능, Copilot Chat 제한, AI Builder 크레딧 계약 조건과 Defender for Office 365 Plan 1·2 기능을 대조했습니다.",
+    "scope": "2026-12-03 추가 대조: 12월 1일 Microsoft Copilot 블로그의 Microsoft 365 구독 없는 Copilot 출시와 포함·제외 기능 설명. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Expanding the availability of Copilot",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
+        "checkedFor": "2026-12-01 게시: Microsoft 365 구독 없이 Copilot 구매 가능, Chat·Excel/PowerPoint/Word·Cowork·Code·Autopilot·Google Workspace 플러그인 포함, Work IQ·Outlook/Teams 등 전체 앱·고급 보안은 Microsoft 365 라이선스와 함께 제공."
+      },
       {
         "title": "e357",
         "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/compare-copilot-e3-e5-e7",
