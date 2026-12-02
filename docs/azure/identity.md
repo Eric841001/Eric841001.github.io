@@ -123,6 +123,18 @@ PIM for app roles는 애플리케이션이 정의한 역할에도 활성화 절�
 
 공식 문서에는 E7 요건이 관리자 개인에게만 적용되는지, 대상별로 필요한지에 대한 설명이 없습니다. Governance만 보유한 조직은 구매 전에 대상이 사용자인지 에이전트인지 밝히고, 해당 계약으로 앱 역할의 할당과 활성화를 모두 사용할 수 있는지 Microsoft에 확인하세요.
 
+## Entra 백업·복구와 Premium 미리 보기 {/* #entra-backup-recovery */}
+
+Microsoft Entra Backup and Recovery는 실수로 바꾸거나 침해로 변경된 디렉터리 개체를 이전 상태로 되돌리는 기본 제공 기능입니다. 대상은 사용자, 그룹, 앱, 서비스 주체, 조건부 액세스 정책, 이름 있는 위치, 인증 방법 정책, 인증 강도 정책, 권한 부여 정책(일부 속성)과 에이전트 ID입니다.
+
+- **Standard:** Entra ID P1·P2에 포함됩니다. 하루 한 번 자동으로 백업하고 최대 7일 이력을 보관합니다. 최고 권한 관리자도 이 백업을 끄거나 삭제·수정할 수 없습니다.
+- **Premium(미리 보기):** 최대 30일 이력을 보관하는 종량제 플랜입니다. Microsoft 365 관리 센터에서 Microsoft 365 Backup 청구를 구성해 켜며, 보호 대상 개체 1개당 월 **0.025달러**입니다. 예를 들어 10만 개를 한 달 내내 보호하면 약 2,500달러입니다. 복원은 무료이고, 테넌트에 SharePoint 라이선스(또는 SharePoint를 포함한 라이선스)가 하나 이상 있어야 하며 P1·P2는 필요하지 않습니다.
+- **영구 삭제 보호(미리 보기):** 일시 삭제 후 처음 7일 동안 지원 개체가 영구 삭제되지 않도록 보호합니다. 이 기능은 이미 영구 삭제된 개체를 복구하거나 다시 만들지 않습니다.
+
+복구 전에는 반드시 **차이 보고서**로 현재 상태와 백업을 비교하고, 되돌릴 개체 유형이나 ID를 골라 복구하세요. 조회만 하는 담당자에게는 Microsoft Entra Backup Reader를, 차이 보고서·복구·Premium 설정 담당자에게는 Backup Administrator를 부여합니다. 워크포스 테넌트만 지원하며 External ID·Azure AD B2C 테넌트는 대상이 아닙니다. AD DS에서 동기화한 개체는 차이 보고서로 변경을 확인할 수 있지만, 복구 범위는 [지원 개체와 복구 가능 속성](https://learn.microsoft.com/en-us/entra/backup/scope-supported-objects-limitations)을 먼저 확인하세요.
+
+출처: [Entra Backup and Recovery 개요](https://learn.microsoft.com/en-us/entra/backup/overview), [Premium 요금(미리 보기)](https://learn.microsoft.com/en-us/entra/backup/backup-recovery-premium-pricing), [Microsoft 365 Backup 새 기능](https://learn.microsoft.com/en-us/microsoft-365/backup/backup-whats-new#protect-microsoft-entra-directory-objects-with-premium-backup-preview).
+
 ## 보안 {/* #security */}
 
 - 최소 권한 역할을 사용합니다.

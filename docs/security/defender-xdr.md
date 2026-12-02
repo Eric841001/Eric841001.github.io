@@ -203,6 +203,20 @@ Microsoft Defender XDR는 침해 전 방어와 침해 후 대응을 통합한 Mi
 - **ISOC 새 메뉴 경로(미리 보기):** Integrated Security Operations Center를 사용하는 조직은 메뉴 경로가 바뀝니다. 운영 매뉴얼의 화면 경로를 변경 목록의 표와 맞춰 고치세요.
 - **GitHub Copilot CLI 기기 코드 피싱 탐지(미리 보기):** GitHub Copilot CLI를 노린 기기 코드 피싱의 탐지와 공격 중단을 다룹니다. 조건부 액세스의 기기 코드 흐름 차단 정책과 함께 검토하세요.
 
+## Azure 포털의 Sentinel 지원 종료 {/* #sentinel-azure-portal-retirement */}
+
+**2027년 3월 31일 이후** Microsoft Sentinel은 Azure 포털에서 지원되지 않고 Microsoft Defender 포털에서만 제공됩니다. Defender 포털의 Sentinel은 Defender XDR이나 E5 라이선스가 없어도 정식 제공되며, 전환에 따른 추가 비용은 없고 기존 Sentinel 사용량 청구가 그대로 유지됩니다.
+
+전환 계획에는 다음을 포함하세요.
+
+- **데이터 정책:** Defender 포털에서 작업하면 Sentinel 데이터라도 저장·처리·보존·공유에 Defender XDR 정책이 적용됩니다. 규정 준수 검토 범위에 넣으세요.
+- **프라이빗 링크(AMPLS):** Log Analytics 쿼리 접근을 프라이빗 엔드포인트로만 제한한 작업 영역은 고급 헌팅 등 Defender 포털 기능에서 Sentinel 데이터를 쿼리할 수 없습니다. 공용 쿼리 접근 정책을 먼저 검토하세요.
+- **역할:** 온보딩 후 구독의 Microsoft Threat Protection·WindowsDefenderATP 앱에 Microsoft Sentinel Contributor 역할이 할당됩니다.
+- **다중 작업 영역:** Workspace Manager는 Defender 포털에 없습니다. 리포지토리 기반 콘텐츠 배포(공개 미리 보기)나 Defender 다중 테넌트 포털로 대체합니다.
+- **커넥터:** Microsoft 보안 제품의 경고 수집 방식이 바뀌므로 Defender for Cloud 등 커넥터별 중복 이벤트 방지 조치를 확인합니다.
+
+출처: [Microsoft Sentinel 개요 — Azure 포털 종료 일정](https://learn.microsoft.com/en-us/azure/sentinel/overview#microsoft-sentinel-in-the-azure-portal-retirement-timeline), [Defender 포털로 전환](https://learn.microsoft.com/en-us/azure/sentinel/move-to-defender).
+
 ## 헌팅 시작 패키지 {/* #hunting-starter-pack */}
 
 Advanced hunting은 기본적으로 **Defender 기본 데이터 30일**을 제공합니다. 2026년 11월 15일부터 자격을 갖춘 Microsoft Defender Suite, Microsoft 365 E5, E7 고객은 **ISOC를 통해 지원되는 데이터를 최대 90일**까지 조회할 수 있습니다. 이 혜택은 테넌트에서 활성화해야 하며, 실제 조회 범위는 보존된 데이터에 따라 달라집니다. 없던 과거 기록이 새로 생기지는 않습니다. [헌팅 데이터 보존 기간과 사전 요구 사항](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview)을 참고하세요.
