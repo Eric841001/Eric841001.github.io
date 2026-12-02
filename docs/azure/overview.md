@@ -120,6 +120,11 @@ hide_title: true
 
 출처: [Microsoft의 제품별 시간대 변경 안내](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes). 현재 안내는 Azure Products를 "No significant impact anticipated"로 표시합니다.
 
+같은 안내의 **확인된 영향** 표에는 아직 해결되지 않은 두 항목이 있습니다(11월 24일 기준).
+
+- **SQL Server와 .NET Framework 앱:** British Columbia·Alberta·Manitoba 시간대에서 **2027년 1월 1일 첫 한 시간** 동안 이전 표준시 오프셋으로 변환될 수 있습니다. SQL Server의 `AT TIME ZONE`도 같은 결과를 낼 수 있어 연말 보고와 예약 작업에 영향을 줍니다. Windows 11 25H2·26H1·26H2는 11월 19일 .NET Framework 업데이트로 해결되며, 다른 Windows·Windows Server 버전은 수정이 예정돼 있습니다. 연말 일괄 작업은 해당 시간을 피하거나 UTC 기준으로 검증하세요.
+- **Power Pages:** 서버에서 형식을 지정한 날짜(Liquid 출력, 상대 날짜 필터, Excel 내보내기)가 한 시간 어긋날 수 있습니다. 서비스 수정은 12월 12일을 목표로 진행 중입니다.
+
 ## 참고 자료 {/* #references */}
 
 - [Azure Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/)
