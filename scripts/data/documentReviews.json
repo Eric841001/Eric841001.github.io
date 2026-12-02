@@ -3292,9 +3292,19 @@
     "file": "docs/microsoft365/teams.md",
     "checkedOn": "2026-12-02",
     "kind": "기술·운영 가이드",
-    "scope": "2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents, 로드맵의 회의 사칭 보호(573157)·Facilitator 보호 스킬(573450). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Microsoft 365 Roadmap 573157",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=573157",
+        "checkedFor": "Impersonation Protection for Teams meetings: Rolling out, GA November CY2026(로드맵 RSS, 2026-11-13 갱신)."
+      },
+      {
+        "title": "Microsoft 365 Roadmap 573450",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=573450",
+        "checkedFor": "Facilitator enhanced protection skill: Rolling out, 회의 기록 기반 사회공학 경고와 종료·공유 제한 선택지(로드맵 RSS, 2026-11-06 갱신)."
+      },
       {
         "title": "Change the meeting organizer",
         "url": "https://support.microsoft.com/en-us/outlook/calendar/change-the-meeting-organizer",

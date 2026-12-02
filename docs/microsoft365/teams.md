@@ -590,6 +590,8 @@ Copilot을 사용하도록 설정하기 전에 다음을 확인합니다.
 
 Defender for Office 365 또는 Defender XDR를 사용하는 조직에서는 사용자가 예약 회의나 Meet now 회의, 또는 개별 참가자를 회의 중이나 회의 후에 **보안 문제로 신고**할 수 있습니다. Teams가 의심스럽다고 표시한 참가자가 문제없다고 판단되면 피드백을 보낼 수도 있습니다. 관리자는 Teams 관리 센터의 `Allow users to report meetings` 정책으로 신고 기능을 켜고 끄며, 신고를 Microsoft에 공유할지는 Defender 포털에서 따로 정합니다.
 
+[Microsoft 365 로드맵](https://www.microsoft.com/microsoft-365/roadmap?id=573157)에는 **Teams 회의 사칭 보호(Impersonation Protection)** 가 배포 중(Rolling out, 정식 제공 2026년 11월)으로 올라 있습니다. Teams가 사칭이 의심되는 참가자나 회의 주최자를 감지하면 경고와 위험 표시를 보여 주어, 사용자가 참가 여부를 판단하도록 돕습니다. 같은 로드맵의 [Facilitator 보호 스킬](https://www.microsoft.com/microsoft-365/roadmap?id=573450)은 회의 기록을 AI로 검사해 외부 사용자가 민감한 정보를 받아 내려는 사회공학 시도를 경고하고, 회의를 끝내거나 정보 공유를 잠시 제한하는 선택지를 줍니다. 두 기능 모두 관리 설정과 라이선스 조건은 공식 문서가 나오면 확인하세요.
+
 조사 단계에서는 Defender XDR 고급 헌팅의 `CallActivityEvents`와, 2026년 11월 추가된 Teams 합성 미디어(딥페이크) 탐지 테이블 `SyntheticMediaDetectionEvents`를 함께 사용하세요. 출처: [Teams 회의 보안 신고](https://learn.microsoft.com/en-us/microsoftteams/end-user-reporting-teams-meeting), [Defender for Office 365 새 기능](https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new).
 
 ## 캐나다 시간대 변경과 Teams Rooms {/* #canada-time-zone-2026 */}
