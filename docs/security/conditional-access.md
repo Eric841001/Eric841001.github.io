@@ -71,6 +71,16 @@ description: "Microsoft Entra 조건부 액세스 설계 가이드. Zero Trust, 
 
 에이전트 정책은 라이선스와 ID 대상 지정 규칙이 따로 있습니다. 현재 [에이전트 정책 문서](https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id)는 라이선스 선택지로 **Microsoft 365 E7**, 또는 **Microsoft Agent 365와 최소 Entra P1 또는 Microsoft 365 E3의 조합**을 안내합니다. 일반 개요 문서는 에이전트 대상 지정을 아직 미리 보기로 표시합니다. 에이전트 제어 전체를 한꺼번에 GA나 미리 보기로 단정하지 말고, 연결된 시나리오 문서와 테넌트에서 정책별 제공 상태를 확인하세요. 에이전트 ID를 대상으로 하는 정책은 위임된 사용자 접근이나 에이전트 사용자 계정까지 자동으로 포함하지 않습니다. 적용하기 전에 토큰 주체, 정책 대상, 보고 전용 결과를 확인하세요.
 
+## 에이전트 위험 기반 정책(미리 보기) {/* #agent-risk-policy */}
+
+Microsoft Entra ID Protection은 Agent ID를 가진 에이전트의 이상 활동을 탐지해 **에이전트 위험(Agent risk)** 을 매깁니다. 조건부 액세스에서 `Conditions > Agent risk (Preview)`로 고위험 에이전트를 차단할 수 있으며, 승인된 에이전트를 제외하고 보고 전용 모드로 영향을 확인한 뒤 켭니다.
+
+- **라이선스:** Microsoft 365 E7, 또는 Agent 365와 함께 **Entra ID P2 또는 Microsoft 365 E5**가 필요합니다. 위험을 쓰지 않는 일반 에이전트 정책은 Agent 365와 P1 또는 E3로 충분합니다. ID Protection for agents에는 곧 Agent 365 라이선스가 필요해질 예정입니다.
+- **역할:** 위험 에이전트 보고서는 보안 관리자·운영자·읽기 권한자가 보고, 정책은 조건부 액세스 관리자가 구성합니다.
+- **동작 특성:** 현재 에이전트 위험 탐지는 모두 오프라인으로 계산됩니다. 에이전트가 사용자의 위임 권한으로 동작하는(OBO) 흐름의 위험은 에이전트가 아닌 사용자에게 귀속됩니다.
+
+Ignite 2026에서 발표된 Dynamic Agent Risk(Agent 365 미리 보기)와 사용자를 돕는 에이전트용 조건부 액세스도 미리 보기입니다. 출처: [ID Protection for agents](https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents), [고위험 에이전트 차단 정책](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-autonomous-agents), [Microsoft Entra 블로그](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/ai-is-changing-access-see-how-microsoft-entra-helps-you-stay-ahead-/4556456).
+
 ## Microsoft 관리형 정책과 위험 해결 {/* #managed-risk-remediation */}
 
 Microsoft가 만든 정책도 직접 만든 정책과 함께 점검해야 합니다. 관리 센터의 `Entra ID > Conditional Access > Policies`에서 `Created by`가 `Microsoft`인 항목을 찾고 대상·예외·현재 상태를 확인하세요.

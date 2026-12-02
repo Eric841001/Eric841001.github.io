@@ -2960,11 +2960,26 @@
   },
   "/knowledge/microsoft365/exchange-online": {
     "file": "docs/microsoft365/exchange-online.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-02",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·정리(2026-12-01): SMTP AUTH 기본 인증 일정(2026년 12월 말 기존 테넌트 기본 비활성화, 관리자 재활성화 가능, 최종 제거일은 2027년 하반기 발표)과 11월 19일 댓글의 opt-out 계획 없음 답변을 반영했습니다. EWS 종료(2026년 10월 단계적 비활성화, 2027년 4월 1일 완전 종료, EWSEnabled·허용 목록 동작), Reject Direct Send GA 세부 사항, 캐나다 시간대 안내 상태(11월 24일), 일괄 전환 2,000/150, Staged 온보딩 2025년 5월 8일 종료, Exchange 2016·2019 지원 종료일, Migration Orchestrator 범위를 대조하고 보존이 걸린 사서함은 이전되지 않는다는 조건을 추가했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): SMTP AUTH 기본 인증의 2026년 12월 말 기존 테넌트 기본 비활성화, EWS 단계적 비활성화와 2027년 4월 완전 종료·AppID 허용 목록·EWSEnabled 임시 재활성화·온-프레미스 비대상·테넌트 간 공유·하이브리드 요구, Reject Direct Send GA와 적용 절차. 이전 검토: 2026-11-30 추가 대조: 캐나다 시간대 변경 안내의 11월 24일 개정(Outlook·Exchange Online 업데이트 배포 완료, cmdlet으로 회의 보정). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "2026-12-02 추가 대조: Exchange Online Admin API GA와 권한 교체, 2026-11-05 온-프레미스 서버 보안 이니셔티브 계획. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Exchange Online Admin API authentication",
+        "url": "https://learn.microsoft.com/en-us/exchange/reference/admin-api-authentication",
+        "checkedFor": "GA, Exchange.ManageV2·ManageAsAppV2 폐기 예정과 Exchange.AdminAPI.Manage·ManageAsApp 전환, 엔드포인트 유지, RBAC 없으면 403(2026-11-25)."
+      },
+      {
+        "title": "Exchange Online Admin API overview",
+        "url": "https://learn.microsoft.com/en-us/exchange/reference/admin-api-overview",
+        "checkedFor": "모든 조직에 GA, 범위는 조직 설정·그룹 구성원·사서함 폴더 권한·사서함 위임(2026-11-25)."
+      },
+      {
+        "title": "New investments to reduce on-premises security risk",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/new-investments-to-reduce-on-premises-security-risk/4570381",
+        "checkedFor": "2026-11-05 발표: Baseline Security Mode, 2026-12 EMS 2.0(Exchange·SfB), 2027-01 SharePoint 확대, 2027 Q1 자동 업데이트·강화 기본 구성 목표, 2026-09부터 Important 업데이트 비정기 배포."
+      },
       {
         "title": "exchange-overview",
         "url": "https://learn.microsoft.com/en-us/exchange/exchange-online",
@@ -3275,11 +3290,31 @@
   },
   "/knowledge/microsoft365/teams": {
     "file": "docs/microsoft365/teams.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-02",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·정리(2026-12-01): 공유 채널 설명(B2B direct connect, 양쪽 테넌트 간 액세스 설정, 게스트 접근 사용 설정 필요, 기존 게스트 추가 불가, 채널별 SharePoint 사이트)을 현재 공식 문서와 대조해 일치함을 확인했습니다. 캐나다 시간대 섹션의 Teams Rooms·Auto Attendant·Events 'Workarounds available' 분류와 Edge·WebView2 업데이트 안내를 11-24 최종 수정본과 대조했습니다. 핵심 요약의 Copilot 이름을 바꾸고, 이름만 있던 참고 자료를 Teams 거버넌스·보관/삭제·민감도 레이블·접근 검토·Copilot 보안 기반 공식 링크로 바꾸고 관련 없는 CAF 항목은 뺐습니다. 검색 키워드를 일반 Microsoft 365 용어에서 Teams 거버넌스 관련 키워드로 교체했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 2026-11-30 추가 대조: 캐나다 시간대 변경 안내의 11월 24일 개정(Teams Rooms·Auto Attendant·Events 해결 방법 제공, Events 임시 값·Shifts 항목 삭제). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Change the meeting organizer",
+        "url": "https://support.microsoft.com/en-us/outlook/calendar/change-the-meeting-organizer",
+        "checkedFor": "새 Outlook·웹용 Outlook·Teams 일정 지원, 클래식 Outlook·온라인 회의·그룹/공유 사서함·암호화 회의 미지원, 수락 필요, 이전 주최자 참석자 미추가(2026-09-18 기준)."
+      },
+      {
+        "title": "Invoke-ChangeMeetingOrganizer",
+        "url": "https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/invoke-changemeetingorganizer",
+        "checkedFor": "Teams 회의가 연결된 경우 Teams 온라인 회의 주최자는 바뀌지 않습니다."
+      },
+      {
+        "title": "Report a security concern in Teams meetings",
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/end-user-reporting-teams-meeting",
+        "checkedFor": "미리 보기, MDO 또는 Defender XDR 조직 대상, Allow users to report meetings 정책과 Defender 포털 공유 설정 분리."
+      },
+      {
+        "title": "What's new in Defender for Office 365",
+        "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
+        "checkedFor": "2026년 11월 SyntheticMediaDetectionEvents 테이블, 10월 회의 신고 확대·CallActivityEvents."
+      },
       {
         "title": "teams-groups",
         "url": "https://learn.microsoft.com/en-us/microsoftteams/office-365-groups",
@@ -4627,11 +4662,26 @@
   },
   "/knowledge/security/conditional-access": {
     "file": "docs/security/conditional-access.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-02",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·정리(2026-12-01): 중복된 '한국어 요약'을 핵심 요약에 합치고 기존 앵커(#한국어-요약)를 span으로 유지했습니다. 조건부 액세스 P1·위험 정책 P2·Business Premium 포함, 에이전트용 조건부 액세스 라이선스(E7 또는 Agent 365+P1/E3)와 에이전트 대상 지정 미리 보기 표시, Require approved client app의 2026-06-30 읽기 전용 전환, Microsoft 관리형 정책의 30일 자동 활성화·고위험 사용자 위험 해결 정책 조건, 보고 전용 모드 제한, 긴급 접근 계정 지침, memberOf 미리 보기 종료(2026-11-03)와 MemberOf Next 요건을 확인했습니다. MemberOf Next가 미리 보기임과 미전환 그룹이 마지막 상태로 남는다는 점을 출처와 함께 보강했습니다. 긴급 접근 계정의 도메인, 인증 방법과 정책 제외 조건을 Microsoft 지침과 대조했습니다.",
+    "scope": "2026-12-02 추가 대조: 에이전트 위험 기반 조건부 액세스(미리 보기)의 라이선스·역할·탐지 특성과 Dynamic Agent Risk. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "ID Protection for agents",
+        "url": "https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents",
+        "checkedFor": "에이전트 위험 탐지는 현재 오프라인, OBO 위험은 사용자에 귀속, 정책 구성은 조건부 액세스 관리자, 곧 Agent 365 라이선스 필요(2026-11-19)."
+      },
+      {
+        "title": "Block high-risk agent identities",
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-autonomous-agents",
+        "checkedFor": "E7 또는 Agent 365+P1/E3, 위험 기반은 P2/E5, Agent risk (Preview) 조건과 보고 전용 시작."
+      },
+      {
+        "title": "Microsoft Entra blog — AI is changing access",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/ai-is-changing-access-see-how-microsoft-entra-helps-you-stay-ahead-/4556456",
+        "checkedFor": "Dynamic Agent Risk(Agent 365 미리 보기)와 assistive agent용 조건부 액세스(미리 보기)."
+      },
       {
         "title": "MemberOf Next preview and migration",
         "url": "https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-advanced",

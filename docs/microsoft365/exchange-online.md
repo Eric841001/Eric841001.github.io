@@ -574,6 +574,10 @@ Exchange Online의 EWS(Exchange Web Services)는 **2026년 10월부터 모든 �
 
 출처: [Deprecation of EWS in Exchange Online](https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-ews-exchange-online), [Exchange Online EWS, Your Time is Almost Up(2026-10-27 개정)](https://techcommunity.microsoft.com/blog/exchange/exchange-online-ews-your-time-is-almost-up/4492361), [Coffee Corner: November 2026 — EWS countdown(2026-11-18)](https://techcommunity.microsoft.com/blog/microsoftmissioncriticalblog/coffee-corner-november-2026-%E2%80%93-ews-countdown-teams-versions-and-guest-invitation-/4574377).
 
+### Exchange Online Admin API 권한 교체 {/* #exchange-admin-api-permissions */}
+
+EWS 대체 경로 중 하나인 Exchange Online Admin API(조직 설정, 그룹 구성원, 사서함 폴더 권한, 사서함 위임 등 제한된 범위)는 2026년 11월 25일 기준 정식 제공 상태입니다. Microsoft는 기존 `Exchange.ManageV2`(위임)·`Exchange.ManageAsAppV2`(앱 전용) 권한을 폐기하고, 전용 권한인 `Exchange.AdminAPI.Manage`·`Exchange.AdminAPI.ManageAsApp`을 사용하도록 안내합니다. 엔드포인트는 그대로이고 권한만 바뀌므로, Admin API를 호출하는 사내·외부 업체 앱에 새 권한을 추가하고 관리자 동의를 다시 받으세요. OAuth 권한과 별개로 Exchange RBAC 역할 할당이 계속 필요하며, 없으면 유효한 토큰이어도 `403 Forbidden`이 반환됩니다. 기존 권한의 정확한 중단일은 메시지 센터 공지로 확인하세요. [Admin API 인증과 권한](https://learn.microsoft.com/en-us/exchange/reference/admin-api-authentication)
+
 ## Reject Direct Send 정식 제공 {/* #reject-direct-send */}
 
 Microsoft는 2026년 11월 16일 Exchange Online 전 세계 테넌트에 **Reject Direct Send를 정식 제공**한다고 발표했습니다. GCC High·DoD 환경에서는 아직 사용할 수 없습니다. 이 설정을 켜면 조직의 허용 도메인을 봉투 발신자(P1 MAIL FROM)로 쓰면서 어떤 메일 흐름 커넥터에도 귀속되지 않은(익명) 메일을 거부합니다. 헤더의 보낸 사람(P2 From)은 검사하지 않습니다. 하위 도메인은 `MatchSubDomains`가 True일 때 함께 적용됩니다.
@@ -586,6 +590,16 @@ Microsoft는 2026년 11월 16일 Exchange Online 전 세계 테넌트에 **Rejec
 - **알려진 문제:** 조직 도메인에서 보낸 메일을 외부 서비스가 다시 조직으로 전달하는데 그 서비스가 SRS(Sender Rewriting Scheme)를 지원하지 않으면, 파트너 커넥터가 없는 한 거부됩니다.
 
 출처: [Reject Direct Send now generally available in Exchange Online(2026-11-16)](https://techcommunity.microsoft.com/blog/exchange/reject-direct-send-now-generally-available-in-exchange-online/4573787).
+
+## 온-프레미스 서버 보안 강화 계획 — 2026년 11월 5일 발표 {/* #on-prem-baseline-security-2026 */}
+
+Microsoft는 2026년 11월 5일 Exchange Server, SharePoint Server, Skype for Business Server를 먼저 대상으로 하는 [온-프레미스 보안 이니셔티브](https://techcommunity.microsoft.com/blog/microsoft-security-blog/new-investments-to-reduce-on-premises-security-risk/4570381)와 **On-Premises Baseline Security Mode**를 발표했습니다. 발표 시점의 계획은 다음과 같습니다.
+
+- **2026년 12월:** Exchange Server·Skype for Business Server용 Emergency Mitigation Service 2.0을 기본 사용으로 제공하고 적용할 수 있는 완화 조치를 늘립니다. 2027년 1월에는 SharePoint Server로 확대할 계획입니다.
+- **2027년 1분기:** 연결된 서버에서 보안 업데이트를 출시 후 일정 기간이 지나면 자동 적용하는 것을 목표로 합니다. 강화된 기본 구성과 구성 드리프트 식별도 도입할 계획입니다.
+- **이미 바뀐 점:** 2026년 9월부터 긴급(Critical)뿐 아니라 중요(Important) 보안 업데이트도 정기 패치 화요일 외에 배포될 수 있습니다.
+
+모두 계획이므로 일정은 바뀔 수 있습니다. 지금은 지원되는 버전으로 올리고, 최신 보안 업데이트와 사용 가능한 보호 기능을 켜 두세요. 자동 업데이트가 변경 관리 절차와 충돌하지 않는지도 미리 검토하세요.
 
 ## 캐나다 시간대 변경 후 일정 점검 {/* #canada-time-zone-2026 */}
 

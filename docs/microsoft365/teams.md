@@ -580,6 +580,18 @@ Copilot을 사용하도록 설정하기 전에 다음을 확인합니다.
 
 ---
 
+## 회의 주최자 변경 {/* #change-meeting-organizer */}
+
+담당자가 바뀌거나 퇴사한 사용자의 회의는 새 Outlook, 웹용 Outlook, Teams 일정에서 **Change organizer**로 같은 조직의 다른 사용자 한 명에게 넘길 수 있습니다. 새 주최자가 요청을 수락해야 변경되고, 반복 회의는 앞으로의 회의만 넘어갑니다. 넘긴 뒤 이전 주최자는 참석자로 자동 추가되지 않으며, 외부·온-프레미스 참석자는 기존 회의 취소와 새 초대를 받습니다.
+
+[Microsoft 지원 문서](https://support.microsoft.com/en-us/outlook/calendar/change-the-meeting-organizer)(2026-09-18 기준)는 클래식 Windows용 Outlook, 온라인(Teams) 회의, 그룹·공유 사서함의 회의, 암호화된 회의를 아직 지원하지 않는다고 설명합니다. 관리자는 [Invoke-ChangeMeetingOrganizer](https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/invoke-changemeetingorganizer)로 주최자를 바꿀 수 있지만, Teams 회의가 연결된 경우 Teams 온라인 회의의 주최자는 바뀌지 않으므로 새 주최자가 회의 링크를 다시 넣어야 합니다. Teams 회의 지원 일정은 메시지 센터 공지로 확인하세요.
+
+## 의심스러운 회의·참가자 신고(미리 보기) {/* #report-suspicious-meetings */}
+
+Defender for Office 365 또는 Defender XDR를 사용하는 조직에서는 사용자가 예약 회의나 Meet now 회의, 또는 개별 참가자를 회의 중이나 회의 후에 **보안 문제로 신고**할 수 있습니다. Teams가 의심스럽다고 표시한 참가자가 문제없다고 판단되면 피드백을 보낼 수도 있습니다. 관리자는 Teams 관리 센터의 `Allow users to report meetings` 정책으로 신고 기능을 켜고 끄며, 신고를 Microsoft에 공유할지는 Defender 포털에서 따로 정합니다.
+
+조사 단계에서는 Defender XDR 고급 헌팅의 `CallActivityEvents`와, 2026년 11월 추가된 Teams 합성 미디어(딥페이크) 탐지 테이블 `SyntheticMediaDetectionEvents`를 함께 사용하세요. 출처: [Teams 회의 보안 신고](https://learn.microsoft.com/en-us/microsoftteams/end-user-reporting-teams-meeting), [Defender for Office 365 새 기능](https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new).
+
 ## 캐나다 시간대 변경과 Teams Rooms {/* #canada-time-zone-2026 */}
 
 캐나다 일부 지역과 회의를 운영한다면 2026년 11월 1일 이후 일정을 점검하세요. Microsoft는 Windows용 Teams Rooms에서 Windows보다 시간이 한 시간 늦게 표시되는 문제에 대해 **Edge·WebView2 업데이트 후 회의실 화면의 시간 확인**을 안내합니다. 일반 Teams 클라이언트의 일정·알림과 다른 Teams 기기의 영향은 별도로 시험해야 합니다.
