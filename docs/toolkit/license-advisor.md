@@ -112,7 +112,7 @@ Microsoft 라이선스는 업무 요구, 보안 목표, 규정 준수 의무와 
 | Microsoft 365 E7 | E5 + Microsoft Copilot + Entra Suite + Agent 365 |
 | Microsoft 365 F3 | 현장 근무자 |
 
-E7에는 E5의 기능과 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. E3·E5에서 Copilot은 추가 구독으로 구매합니다. [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요. Teams는 포함·미포함 상품이 있으므로 상품명과 계약을 확인합니다.
+E7에는 E5의 기능과 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. E3·E5에서는 Copilot을 별도로 구매합니다. 2026년 12월 1일부터 신규 구매는 기본 구독이 필요 없는 새 Copilot 상품으로 바뀌었고, 기존 add-on 상품은 갱신만 가능합니다([구매 조건 변경](../licensing/july-2026-microsoft-licensing-update#copilot-december-2026-purchase-changes)). [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요. Teams는 포함·미포함 상품이 있으므로 상품명과 계약을 확인합니다.
 
 ---
 
@@ -327,8 +327,8 @@ Microsoft 365 E5
 
 | 업무·보호 요구 | 비교할 구성 |
 |---|---|
-| 중소기업의 기기·계정 보호와 업무용 Copilot | Business Premium + 적격 Copilot 추가 구독 |
-| 기업 협업과 업무용 Copilot | E3 + 적격 Copilot 추가 구독 |
+| 중소기업의 기기·계정 보호와 업무용 Copilot | Business Premium + Copilot 구독 |
+| 기업 협업과 업무용 Copilot | E3 + Copilot 구독 |
 | 고급 보안·규정 준수와 업무용 Copilot | E5 + Copilot |
 | 위 기능과 Entra Suite·Agent 365를 함께 사용 | E7 또는 필요한 개별 구독 조합 |
 

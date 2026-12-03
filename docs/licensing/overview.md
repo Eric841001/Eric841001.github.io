@@ -59,7 +59,7 @@ sidebar_label: "라이선스 개요"
 [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)에 따르면 Microsoft 365 E7은 E5 기능에 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)·Microsoft Entra Suite·Microsoft Agent 365를 더한 단일 라이선스입니다. E3·E5에서 Microsoft Copilot은 추가 구독으로 구매하고, Agent 365는 E7에만 포함됩니다. [E3·E5·E7 비교](./e3-vs-e5)에서 포함 기능, E5+Copilot과의 차이, Teams 구성과 비용을 함께 확인하세요.
 
 - E3·E5·E7 모두 Teams 포함·미포함 상품과 이용 지역, 구매 경로와 계약 조건을 확인합니다.
-- 웹 기반 Copilot Chat과 회사 자료를 참조하는 Microsoft Copilot을 구분합니다. E3·E5에서는 업무용 Copilot 추가 구독을, E7에서는 포함된 구독과 별도 사용량 요금을 확인합니다.
+- 웹 기반 Copilot Chat과 회사 자료를 참조하는 Microsoft Copilot을 구분합니다. E3·E5에서는 별도로 구매하는 Copilot 구독(2026년 12월 1일부터 기본 구독 없이 구매 가능)을, E7에서는 포함된 구독과 별도 사용량 요금을 확인합니다.
 - 조건부 액세스에는 일반적으로 Entra ID P1이 필요하고, 사용자·로그인 위험 정책에는 P2가 필요합니다. 에이전트 정책은 라이선스와 미리 보기 조건이 따로 있습니다. [조건부 액세스 안내](../security/conditional-access)를 참고하세요.
 - 미국 가격 페이지는 국내 견적이 아닙니다. 실제 제안의 통화, 세금, 약정, 지역, 갱신 조건을 확인하세요.
 ### 해외 지사의 데이터를 별도 지역에 보관하려면

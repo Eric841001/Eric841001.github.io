@@ -2651,9 +2651,9 @@
   },
   "/knowledge/licensing/e3-vs-e5": {
     "file": "docs/licensing/e3-vs-e5.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-03",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-01): 12월 1일 Copilot 구매 조건 시행 공지에 맞춘 요약 문장(정본 동기화). 이전 검토: 이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
+    "scope": "이번 대조·수정(2026-12-03): 정본 동기화: Copilot 구매 행을 12월 1일 시행된 기본 구독 없는 구매 조건으로 수정. 이번 대조·수정(2026-12-01): 12월 1일 Copilot 구매 조건 시행 공지에 맞춘 요약 문장(정본 동기화). 이전 검토: 이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2720,6 +2720,11 @@
         "title": "copilot-license-options",
         "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
         "checkedFor": "12월 1일 기준 이 문서가 여전히 add-on과 적격 기본 구독 기준으로 설명해 시행 공지와 갱신 시점이 다름을 확인했다."
+      },
+      {
+        "title": "copilot-availability",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
+        "checkedFor": "Microsoft 365 없이 포함되는 것은 Copilot 안의 Excel·PowerPoint·Word 기능이고, Office 앱 안의 Copilot은 Microsoft 365 라이선스가 필요함을 대조했다."
       }
     ],
     "reviewLevel": "설정·적용 조건 확인",
@@ -2729,13 +2734,13 @@
     "file": "docs/licensing/july-2026-microsoft-licensing-update.md",
     "checkedOn": "2026-12-03",
     "kind": "기술·운영 가이드",
-    "scope": "2026-12-03 추가 대조: 12월 1일 Microsoft Copilot 블로그의 Microsoft 365 구독 없는 Copilot 출시와 포함·제외 기능 설명. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-03): Microsoft 365 없는 Copilot 상품의 포함 범위(Copilot 안의 Office 기능 vs Office 앱 안의 Copilot)를 원문대로 정정하고, 지난 날짜 표현과 레거시 가격 파일 문장을 원문에 맞춤. 2026-12-03 추가 대조: 12월 1일 Microsoft Copilot 블로그의 Microsoft 365 구독 없는 Copilot 출시와 포함·제외 기능 설명. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
         "title": "Expanding the availability of Copilot",
         "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
-        "checkedFor": "2026-12-01 게시: Microsoft 365 구독 없이 Copilot 구매 가능, Chat·Excel/PowerPoint/Word·Cowork·Code·Autopilot·Google Workspace 플러그인 포함, Work IQ·Outlook/Teams 등 전체 앱·고급 보안은 Microsoft 365 라이선스와 함께 제공."
+        "checkedFor": "Microsoft 365 없이 포함되는 것은 Copilot 안의 Excel·PowerPoint·Word 기능이고, Office 앱 안의 Copilot은 Microsoft 365 라이선스가 필요함을 대조했다."
       },
       {
         "title": "e357",
@@ -2858,9 +2863,9 @@
   },
   "/knowledge/licensing/overview": {
     "file": "docs/licensing/overview.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-03",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·정리(2026-12-01): '한국어 요약' 제목을 '구매 전 확인 순서'로 바꾸고 기존 ID(#한국어-요약)를 명시했으며 중복된 소개 문장을 삭제했습니다. E7 구성(E5 기능+Microsoft Copilot+Entra Suite+Agent 365)과 E3·E5의 Copilot 추가 구독, Agent 365의 E7 전용 포함을 공식 비교표와 대조하고 제품명을 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)·Microsoft Agent 365로 고쳤습니다. Multi-Geo 최소 5% 구매·사용자별 라이선스·공유 리소스 무라이선스를 확인하고 EU Data Boundary 제외 조건을 더했습니다. 영어 aria-label 두 개를 한국어로 바꿨습니다. 목록·혼합 구성·구매 조건·검색어에 E7을 반영하고 오래된 날짜형 공개 검증 제목을 일반 구성 안내로 바꿨습니다. Multi-Geo 최소 구매량과 위성 지역 사용자별 구매, 공유 리소스 처리 기준을 확인했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
+    "scope": "이번 대조·수정(2026-12-03): E3·E5 Copilot 구매 설명을 12월 1일 이후 구매 조건으로 수정. 이번 대조·정리(2026-12-01): '한국어 요약' 제목을 '구매 전 확인 순서'로 바꾸고 기존 ID(#한국어-요약)를 명시했으며 중복된 소개 문장을 삭제했습니다. E7 구성(E5 기능+Microsoft Copilot+Entra Suite+Agent 365)과 E3·E5의 Copilot 추가 구독, Agent 365의 E7 전용 포함을 공식 비교표와 대조하고 제품명을 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)·Microsoft Agent 365로 고쳤습니다. Multi-Geo 최소 5% 구매·사용자별 라이선스·공유 리소스 무라이선스를 확인하고 EU Data Boundary 제외 조건을 더했습니다. 영어 aria-label 두 개를 한국어로 바꿨습니다. 목록·혼합 구성·구매 조건·검색어에 E7을 반영하고 오래된 날짜형 공개 검증 제목을 일반 구성 안내로 바꿨습니다. Multi-Geo 최소 구매량과 위성 지역 사용자별 구매, 공유 리소스 처리 기준을 확인했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2887,6 +2892,11 @@
         "title": "learn-compare-e3-e5-e7",
         "url": "https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7",
         "checkedFor": "E7이 E5 기능에 Microsoft Copilot·Entra Suite·Agent 365를 더한 단일 라이선스이고, E3·E5에서 Copilot은 추가 구독, Agent 365는 미포함임을 확인했습니다."
+      },
+      {
+        "title": "copilot-availability",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
+        "checkedFor": "Microsoft 365 없이 포함되는 것은 Copilot 안의 Excel·PowerPoint·Word 기능이고, Office 앱 안의 Copilot은 Microsoft 365 라이선스가 필요함을 대조했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
@@ -2894,9 +2904,9 @@
   },
   "/knowledge/microsoft365/e3-vs-e5": {
     "file": "docs/microsoft365/e3-vs-e5.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-03",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-01): 12월 1일 Copilot 구매 조건 시행 공지에 맞춘 요약 문장. 이전 검토: 이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
+    "scope": "이번 대조·수정(2026-12-03): Copilot 구매 행을 12월 1일 시행된 기본 구독 없는 구매와 기존 add-on 갱신 조건으로 수정. 이번 대조·수정(2026-12-01): 12월 1일 Copilot 구매 조건 시행 공지에 맞춘 요약 문장. 이전 검토: 이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -2958,6 +2968,11 @@
         "title": "copilot-license-options",
         "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
         "checkedFor": "12월 1일 기준 이 문서가 여전히 add-on과 적격 기본 구독 기준으로 설명해 시행 공지와 갱신 시점이 다름을 확인했다."
+      },
+      {
+        "title": "copilot-availability",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
+        "checkedFor": "Microsoft 365 없이 포함되는 것은 Copilot 안의 Excel·PowerPoint·Word 기능이고, Office 앱 안의 Copilot은 Microsoft 365 라이선스가 필요함을 대조했다."
       }
     ],
     "reviewLevel": "설정·적용 조건 확인",
@@ -3295,9 +3310,9 @@
   },
   "/knowledge/microsoft365/teams": {
     "file": "docs/microsoft365/teams.md",
-    "checkedOn": "2026-12-02",
+    "checkedOn": "2026-12-03",
     "kind": "기술·운영 가이드",
-    "scope": "2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents, 로드맵의 회의 사칭 보호(573157)·Facilitator 보호 스킬(573450). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-03): 회의 주최자 변경은 현재 주최자나 편집 권한이 있는 대리인이 요청하고, 퇴사자 회의는 관리자가 Invoke-ChangeMeetingOrganizer를 쓰도록 수정. 출처 날짜 표기를 삭제. 2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents, 로드맵의 회의 사칭 보호(573157)·Facilitator 보호 스킬(573450). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -3313,7 +3328,7 @@
       {
         "title": "Change the meeting organizer",
         "url": "https://support.microsoft.com/en-us/outlook/calendar/change-the-meeting-organizer",
-        "checkedFor": "새 Outlook·웹용 Outlook·Teams 일정 지원, 클래식 Outlook·온라인 회의·그룹/공유 사서함·암호화 회의 미지원, 수락 필요, 이전 주최자 참석자 미추가(2026-09-18 기준)."
+        "checkedFor": "현재 주최자 또는 주최자의 회의를 편집할 수 있는 대리인만 변경을 요청할 수 있다는 조건을 확인했다. 페이지에는 게시 날짜가 표시되지 않는다."
       },
       {
         "title": "Invoke-ChangeMeetingOrganizer",
@@ -3704,9 +3719,9 @@
   },
   "/knowledge/playbooks/intune-deployment-playbook": {
     "file": "docs/playbooks/intune-deployment-playbook.md",
-    "checkedOn": "2026-12-02",
+    "checkedOn": "2026-12-03",
     "kind": "설계·실행 프레임워크",
-    "scope": "2026-12-02 추가 대조: Intune 11월 30일 주간 변경: 회사 포털의 DDM 사용 가능 VPP·LOB 앱 설치와 회사 포털 DDM 구성 요건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조·수정(2026-12-01 오후): Intune 11월 30일 주간 DDM 회사 포털 항목, 유지 관리 기간 Intune 구성, Autopatch .NET 보고서 추가. 이번 대조·정리(2026-12-01): 오늘 추가된 Exchange·Windows·iOS 부분은 이미 확인됐다는 지시에 따라 제외하고, 2026년 10월 변경(26H2 보안 기준, VPP 무제한 라이선스 앱, Remote Help 5.2.1210.0)과 Android eSIM 일괄 활성화·초기화(Android 15 이상, 최대 100대, COBO·COSU·COPE, 하루 500회 Wipe 한도, MAA)를 Intune 변경 기록과 Wipe 문서로 다시 대조했습니다. Apple Business Manager를 'Apple Business(이전 이름 Apple Business Manager)'로 고쳤습니다. 'Windows Update for Business' 제목 문구를 'Windows 업데이트 정책'으로 바꾸고(ID 유지) 업데이트 링·Autopatch 관계를 설명하는 문장과 출처를 넣었습니다. 링크가 없던 참고 자료 5개 중 4개를 공식 문서에 연결하고, 막연한 'Microsoft Learn' 항목을 업데이트 링 문서로 바꿨습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Windows 11 23H2 Enterprise·Education 업데이트 종료, Windows 10 Enterprise LTSC 2021·IoT Enterprise LTSC 2021·Windows Server 2016의 2027년 1월 종료 일정과 날짜 표기 차이. 이전 검토: 이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
+    "scope": "이번 대조·수정(2026-12-03): 유지 관리 기간 항목에서 날짜가 엇갈리는 메시지 센터 표기를 빼고 '그룹 정책에 이어 Intune에서도' 제공된다는 원문 표현으로 수정. 2026-12-02 추가 대조: Intune 11월 30일 주간 변경: 회사 포털의 DDM 사용 가능 VPP·LOB 앱 설치와 회사 포털 DDM 구성 요건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조·수정(2026-12-01 오후): Intune 11월 30일 주간 DDM 회사 포털 항목, 유지 관리 기간 Intune 구성, Autopatch .NET 보고서 추가. 이번 대조·정리(2026-12-01): 오늘 추가된 Exchange·Windows·iOS 부분은 이미 확인됐다는 지시에 따라 제외하고, 2026년 10월 변경(26H2 보안 기준, VPP 무제한 라이선스 앱, Remote Help 5.2.1210.0)과 Android eSIM 일괄 활성화·초기화(Android 15 이상, 최대 100대, COBO·COSU·COPE, 하루 500회 Wipe 한도, MAA)를 Intune 변경 기록과 Wipe 문서로 다시 대조했습니다. Apple Business Manager를 'Apple Business(이전 이름 Apple Business Manager)'로 고쳤습니다. 'Windows Update for Business' 제목 문구를 'Windows 업데이트 정책'으로 바꾸고(ID 유지) 업데이트 링·Autopatch 관계를 설명하는 문장과 출처를 넣었습니다. 링크가 없던 참고 자료 5개 중 4개를 공식 문서에 연결하고, 막연한 'Microsoft Learn' 항목을 업데이트 링 문서로 바꿨습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Windows 11 23H2 Enterprise·Education 업데이트 종료, Windows 10 Enterprise LTSC 2021·IoT Enterprise LTSC 2021·Windows Server 2016의 2027년 1월 종료 일정과 날짜 표기 차이. 이전 검토: 이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -3782,7 +3797,7 @@
       {
         "title": "win-message-center",
         "url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
-        "checkedFor": "11월 10일 23H2 Enterprise·Education 업데이트 종료와 11월 13일 LTSC 2021·Server 2016 60일 알림의 1월 13일 표기를 대조했다."
+        "checkedFor": "유지 관리 기간 항목이 그룹 정책에 이어 Intune에서도 개선된 구성을 제공한다는 문구를 확인했다. 항목 날짜 표기는 표 구조상 해석이 엇갈려 쓰지 않았다."
       },
       {
         "title": "intune-update-rings",
@@ -5588,9 +5603,9 @@
   },
   "/knowledge/toolkit/license-advisor": {
     "file": "docs/toolkit/license-advisor.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-03",
     "kind": "설계·실행 프레임워크",
-    "scope": "이번 대조·정리(2026-12-01): 라이선스 산정 방법 표와 중복되던 한국어 요약과 하위 절을 삭제하고, 고유 문장(기존 구독·서비스 플랜·예상 사용량 확인, E3·E5 추가 구성과 E7을 같은 사용자 수·사용량 조건으로 비교)을 핵심 요약과 E7 절로 옮겼습니다. 옛 ID 한국어-요약과 라이선스-산정-방법은 span으로 유지했습니다. 링크 없는 참고 자료를 보안·규정 준수 라이선스 안내, Product Terms, E3·E5·E7 비교, 서비스 설명 링크로 바꾸고 'Microsoft Learn' 항목은 삭제했습니다. E7 구성(E5+Copilot+Entra Suite+Agent 365)과 Copilot 추가 구독 조건, Copilot Business 300명 한도를 확인하고 Microsoft Copilot 명칭을 적용했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): 12월 1일 Copilot 구매 조건 시행 공지에 맞춘 안내 문장. 이전 검토: 이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다.",
+    "scope": "이번 대조·수정(2026-12-03): E3·E5 Copilot 구매 설명과 추천 표의 '추가 구독' 표현을 12월 1일 이후 구매 조건으로 수정. 이번 대조·정리(2026-12-01): 라이선스 산정 방법 표와 중복되던 한국어 요약과 하위 절을 삭제하고, 고유 문장(기존 구독·서비스 플랜·예상 사용량 확인, E3·E5 추가 구성과 E7을 같은 사용자 수·사용량 조건으로 비교)을 핵심 요약과 E7 절로 옮겼습니다. 옛 ID 한국어-요약과 라이선스-산정-방법은 span으로 유지했습니다. 링크 없는 참고 자료를 보안·규정 준수 라이선스 안내, Product Terms, E3·E5·E7 비교, 서비스 설명 링크로 바꾸고 'Microsoft Learn' 항목은 삭제했습니다. E7 구성(E5+Copilot+Entra Suite+Agent 365)과 Copilot 추가 구독 조건, Copilot Business 300명 한도를 확인하고 Microsoft Copilot 명칭을 적용했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): 12월 1일 Copilot 구매 조건 시행 공지에 맞춘 안내 문장. 이전 검토: 이번 대조·수정: 연결 안내의 Copilot 구매 조건 변경(2026-12-01)과 CSP 신규 Copilot Business 사용량 과금 기본 활성화(2027년 1~3월)를 분리했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -5637,6 +5652,11 @@
         "title": "partner-center-nov-2026",
         "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november",
         "checkedFor": "CSP 신규 Copilot Business의 사용량 과금 기본 활성화가 12월 1일에서 FY27 Q3(2027년 1~3월)로 변경됐음을 확인했습니다."
+      },
+      {
+        "title": "copilot-availability",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
+        "checkedFor": "Microsoft 365 없이 포함되는 것은 Copilot 안의 Excel·PowerPoint·Word 기능이고, Office 앱 안의 Copilot은 Microsoft 365 라이선스가 필요함을 대조했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",

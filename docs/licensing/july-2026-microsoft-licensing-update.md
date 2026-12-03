@@ -119,7 +119,7 @@ Microsoft는 Microsoft 365 Copilot 라이선스가 없는 상용 테넌트 사�
 - **구매 조건(12월 1일 시행 공지):** Partner Center 10월 공지에 따라 2026년 12월 1일부터 적격 기본 구독을 먼저 구매하지 않아도 주문할 수 있는 새 Copilot·Copilot Business 상품이 제공되고, 신규 구매는 이 새 상품으로 바뀝니다. 새 상품은 별도의 제품·SKU ID를 가집니다. 이것이 모든 Office 앱·서비스의 사용 권한을 포함한다는 뜻은 아닙니다. 12월 1일 기준 [Copilot 라이선스 옵션 문서](https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options)는 아직 기존 add-on 기준으로 설명하므로, 견적 전에 가격 목록에서 실제 상품명과 SKU를 확인하세요.
 - **기존 구독:** 적격 기본 구독을 요구하는 기존 상품에는 `(add-on)`이 붙었고, CSP에서는 12월 1일 판매가 종료됩니다. 판매 종료는 지원 종료가 아니므로 기존 구독은 계속 갱신·수량 조정할 수 있으며 새 상품이 나온다는 이유로 사용자 라이선스를 재할당할 필요는 없습니다. 자동화는 상품명보다 제품·SKU ID를 기준으로 확인하세요.
 - **CSP 과금:** 신규 Copilot Business 상품의 사용량 과금 기본 활성화는 12월 1일이 아니라 <strong>Microsoft FY27 Q3(2027년 1~3월)</strong>에 시작될 예정입니다. 신규 구매가 있는 테넌트의 기존 Copilot Business 구독에도 기본 활성화되며, 한국을 포함한 모든 시장이 대상입니다. 사용자당 월 4,000 Copilot Credits는 무료 제공량이 아닌 조정 가능한 기본 지출 한도이며, 실제 사용량이 청구됩니다.
-- **출시 확인(12월 1일):** Microsoft는 [Copilot 블로그 공지](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077)로 12월 1일부터 Microsoft 365 구독 없이 Copilot을 살 수 있다고 알렸습니다. 이 상품에는 Copilot Chat, Excel·PowerPoint·Word의 Copilot, Copilot Cowork·Code·Autopilot과 Google Workspace 플러그인이 포함된다고 설명합니다. Work IQ와 Outlook·Teams 등 전체 앱의 Copilot, 고급 보안 기능은 Microsoft 365 라이선스가 있을 때 더해진다고 밝히므로, 기존 Microsoft 365 사용자의 대체 상품으로 보지 말고 필요한 기능을 기준으로 비교하세요.
+- **출시 확인(12월 1일):** Microsoft는 [Copilot 블로그 공지](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077)로 12월 1일부터 Microsoft 365 구독 없이 Copilot을 살 수 있다고 알렸습니다. 이 상품에는 Copilot Chat, Copilot 안에서 쓰는 Excel·PowerPoint·Word 기능, Copilot Cowork·Code·Autopilot과 Google Workspace 플러그인이 포함된다고 설명합니다. Work IQ와 Outlook·Teams·Office 앱 등 전체 앱 안의 Copilot, 고급 보안 기능은 Microsoft 365 라이선스가 있을 때 더해진다고 밝히므로, 기존 Microsoft 365 사용자의 대체 상품으로 보지 말고 필요한 기능을 기준으로 비교하세요.
 - **샌드박스:** Partner Center 샌드박스의 기존 11월 2일 제공 일정은 연기됐습니다. 새 날짜는 아직 발표되지 않았으므로 후속 준비 안내를 확인하세요.
 
 출처: [Partner Center 10월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-october#copilot-offers-and-name-updates), [Partner Center 11월 정정](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#availability-update-updates-to-usage-based-billing-for-new-microsoft-365-copilot-business-licenses-and-partner-center-sandbox-environments). 구매 전 현재 가격 목록·SKU·지역 조건을 다시 확인하세요.
@@ -131,7 +131,7 @@ Partner Center의 2026년 11월 25일 공지(Ignite recap: AI Business Solutions
 - **Copilot in 30 체험 연장:** 같은 페이지의 11월 6일 항목에 있던 2026년 12월 31일 종료일이 11월 25일 공지로 **2027년 3월 31일**까지 연장됐습니다. 2026년 12월 1일부터는 새 체험 제품·SKU ID `CFQ7TTBZWGG1:0008`로 주문해야 하므로, 주문 자동화나 견적 도구에 기존 ID가 남아 있지 않은지 확인하세요.
 - **Microsoft 365 E7 AI Activation Offer:** 2027년 3월 31일까지 새 CSP 구독으로 E7 라이선스 300개 이상을 구매한 적격 고객은 6개월 동안 사용할 수 있는 7,500달러 상당의 Copilot Credits를 추가 비용 없이 받습니다. 아래 E7 크레딧 프로모션(Copilot Studio 용량 팩 조건)과는 다른 행사이므로 두 조건을 따로 확인하세요.
 - **파트너 혜택:** Partner Launch Benefits와 Partner Success Core Benefits에 Microsoft 365 Copilot Business가 추가 비용 없이 포함됩니다.
-- **Business Central + Copilot Business 묶음 상품:** 2027년 1월 1일부터 제공됩니다. 11월 5일 공지에 따르면 300석 이하 고객 대상이고, Microsoft 365 기본 구독 없이 구매할 수 있습니다. 다만 Copilot 기능은 고객이 라이선스를 가진 Microsoft 365 앱·서비스에 따라 달라집니다. 미국 달러 정가는 Essentials 묶음 사용자당 월 95달러, Premium 묶음 월 125달러입니다. 정가는 바뀔 수 있으므로 12월 1일부터 공개되는 CSP 가격 목록 미리 보기에서 확인하세요.
+- **Business Central + Copilot Business 묶음 상품:** 2027년 1월 1일부터 제공됩니다. 11월 5일 공지에 따르면 300석 이하 고객 대상이고, Microsoft 365 기본 구독 없이 구매할 수 있습니다. 다만 Copilot 기능은 고객이 라이선스를 가진 Microsoft 365 앱·서비스에 따라 달라집니다. 미국 달러 정가는 Essentials 묶음 사용자당 월 95달러, Premium 묶음 월 125달러입니다. 정가는 바뀔 수 있으므로 12월 1일 공개된 CSP 가격 목록 미리 보기에서 확인하세요.
 
 출처: [Partner Center 2026년 11월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november).
 
@@ -140,7 +140,7 @@ Partner Center의 2026년 11월 25일 공지(Ignite recap: AI Business Solutions
 Partner Center의 2026년 12월 1일 공지 중 라이선스 견적과 주문에 영향을 주는 항목입니다.
 
 - **교육용 Copilot 재출시:** Microsoft 365 Copilot EDU SKU(교직원용 AAW-94115, 학생용 AAW-94116)가 12월 1일부터 기본 구독 요구 조건 없이 다시 출시됐습니다. 다만 12월 가격 목록에 순가격이 18달러로 잘못 표시되는 오류가 있습니다. 12월 1일부터 31일 사이에 주문하는 신규 볼륨 라이선스 고객은 안내(empowerment guide 564)에 따라 11월 가격 목록과 SKU를 사용하고, 기존 볼륨 라이선스 고객은 기존 SKU를, CSP 고객은 12월 가격 목록과 SKU를 사용합니다. Microsoft는 1월 1일까지 오류를 고칠 예정입니다.
-- **Microsoft 365 A1 CSP 레거시 상품:** A1 레거시 상품 5개가 2027년 1월부터 월간 레거시 가격 목록에 나오지 않습니다. 가격 변경은 없고 레거시 CSP에서 계속 구매·갱신·수량 추가가 가능합니다. 견적 근거로 쓸 마지막 레거시 가격 파일은 12월 게시분이 마지막이므로 내려받아 보관하세요.
+- **Microsoft 365 A1 CSP 레거시 상품:** A1 레거시 상품 5개가 2027년 1월부터 월간 레거시 가격 목록에 나오지 않습니다. 가격 변경은 없고 레거시 CSP에서 계속 구매·갱신·수량 추가가 가능합니다. 월간 게시가 2026년 12월로 끝나므로 마지막으로 게시된 레거시 가격 파일을 내려받아 보관하세요.
 - **Microsoft 파트너 계약(MPA)과 CSP 프로그램 가이드:** 갱신된 계약과 가이드가 12월 1일 자동으로 적용되며 대부분의 파트너는 별도 조치가 필요 없습니다. 프랑스의 직접 청구·총판 파트너는 2026년 12월 1일부터 2027년 2월 28일 사이에 갱신 조건에 명시적으로 동의해야 합니다.
 
 출처: [Partner Center 2026년 12월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december).
