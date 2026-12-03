@@ -18,6 +18,7 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 
 </ReadingSummary>
 
+- [12월 1일 릴리스 노트](#release-notes-december-1-2026) · Planner Agent 채팅, 페더레이션 커넥터 쓰기 작업, Teams의 새 Copilot 화면
 - [11월 24일 Microsoft Copilot 11월 월간 업데이트](#november-2026-monthly-update) · Workspaces 메모리, Cowork GCC, Teams 순차 통역 과금, 관리자 주도 온보딩 일정
 - [11월 20일 GPT-6.2 Sol·Astra 배포](#gpt-6-2-sol-astra) · 앱별 eligible users와 Frontier 범위, OpenAI 하위처리자·지역 조건 구분
 - [11월 18일 Work IQ 메모리 확대](#work-iq-memory-personalization) · 메모리 인용 GA와 앱·이메일·MCP 순차 배포, 현재 관리 문서의 Preview·보존 제한 구분
@@ -42,6 +43,29 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 - [10월 22일 Insights Agent V2](#insights-agent-v2) · Frontier preview
 - [고객 대화형 Harness](#customer-conversation-harness) · 10월 Preview → 11월 18일 GA
 - [10월 21일 Cowork 플러그인](#cowork-role-skills) · 기능별 순차 배포
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 12월 1일 릴리스 노트 {/* #release-notes-december-1-2026 */}
+
+</ReadingSummary>
+
+Microsoft Copilot 릴리스 노트의 12월 1일 항목은 11월 17일부터 12월 1일 사이에 배포된 변경입니다. 릴리스 노트는 정식 제공(Microsoft 365 앱은 Current Channel) 기준이지만 플랫폼별로 순차 배포되므로, 대상 사용자 화면에서 먼저 확인하세요.
+
+| 항목 | 플랫폼 | 적용 전 확인 |
+|---|---|---|
+| Planner 기본 플랜의 Planner Agent 채팅 | Windows·웹 | 자연어로 묻고 작업을 찾고 관리합니다. 플랜 권한과 작업 담당자 기준을 정리해 둡니다. |
+| 페더레이션 Copilot 커넥터의 쓰기·수정·삭제 | Windows·웹 | 생성·수정·삭제마다 사용자의 명시적 확인을 받습니다. 연결된 외부 시스템의 권한 범위를 먼저 검토합니다. |
+| Copilot Cowork의 서비스 업무 조율 | 웹 | 관리자가 Cowork 설정에서 Customer Service 플러그인을 켜야 상담원이 사용할 수 있습니다. |
+| Sales 에이전트의 영업 기회 인사이트 채팅 | 웹 | 영업 기회 조사 결과를 짧은 인사이트부터 묻고 필요하면 더 깊은 분석을 요청합니다. |
+| Dynamics 365 Contact Center 대화 분배 플레이북 | 웹 | 관리자·제작자가 자연어 플레이북으로 대화 분배를 설정합니다. 기존 라우팅 규칙과 겹치지 않는지 확인합니다. |
+| Copilot Studio 워크플로의 agent node | 웹 | 워크플로 단계에서 에이전트를 호출해 판단을 넣습니다. 단계별 실패 처리와 비용을 함께 설계합니다. |
+| Teams의 새 Copilot 화면 | Windows·웹·Android·iOS·Mac | 채팅 중심으로 화면과 탐색이 바뀝니다. 사용자 안내 자료의 화면 경로를 고치세요. |
+
+출처: [Microsoft Copilot 릴리스 노트](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)의 December 01, 2026 항목.
 
 </ReadingSection>
 

@@ -582,7 +582,7 @@ Copilot을 사용하도록 설정하기 전에 다음을 확인합니다.
 
 ## 회의 주최자 변경 {/* #change-meeting-organizer */}
 
-담당자가 바뀌는 회의는 현재 주최자나 주최자의 회의를 편집할 수 있는 대리인이 새 Outlook, 웹용 Outlook, Teams 일정에서 <strong>Change organizer</strong>로 같은 조직의 다른 사용자 한 명에게 넘길 수 있습니다. 주최자가 퇴사해 직접 요청할 수 없으면 관리자가 아래의 `Invoke-ChangeMeetingOrganizer`를 사용합니다. 새 주최자가 요청을 수락해야 변경되고, 반복 회의는 앞으로의 회의만 넘어갑니다. 넘긴 뒤 이전 주최자는 참석자로 자동 추가되지 않으며, 외부·온-프레미스 참석자는 기존 회의 취소와 새 초대를 받습니다.
+담당자가 바뀌는 회의는 현재 주최자나 주최자의 회의를 편집할 수 있는 대리인이 새 Outlook, 웹용 Outlook, Teams 일정에서 <strong>Change organizer</strong>로 같은 조직의 다른 사용자 한 명에게 넘길 수 있습니다. 이 화면에서 요청하면 새 주최자가 요청을 수락해야 변경되고, 반복 회의는 앞으로의 회의만 넘어갑니다. 넘긴 뒤 이전 주최자는 참석자로 자동 추가되지 않으며, 외부·온-프레미스 참석자는 기존 회의 취소와 새 초대를 받습니다. 현재 주최자가 직접 요청할 수 없으면(예: 퇴사 예정자) 원래 주최자의 사서함이 남아 있는 동안 관리자가 아래의 `Invoke-ChangeMeetingOrganizer`로 넘길 수 있습니다.
 
 [Microsoft 지원 문서](https://support.microsoft.com/en-us/outlook/calendar/change-the-meeting-organizer)는 클래식 Windows용 Outlook, 온라인(Teams) 회의, 그룹·공유 사서함의 회의, 암호화된 회의를 아직 지원하지 않는다고 설명합니다. 관리자는 [Invoke-ChangeMeetingOrganizer](https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/invoke-changemeetingorganizer)로 주최자를 바꿀 수 있지만, Teams 회의가 연결된 경우 Teams 온라인 회의의 주최자는 바뀌지 않으므로 새 주최자가 회의 링크를 다시 넣어야 합니다. Teams 회의 지원 일정은 메시지 센터 공지로 확인하세요.
 

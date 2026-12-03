@@ -112,7 +112,7 @@ Microsoft 라이선스는 업무 요구, 보안 목표, 규정 준수 의무와 
 | Microsoft 365 E7 | E5 + Microsoft Copilot + Entra Suite + Agent 365 |
 | Microsoft 365 F3 | 현장 근무자 |
 
-E7에는 E5의 기능과 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. E3·E5에서는 Copilot을 별도로 구매합니다. 2026년 12월 1일부터 신규 구매는 기본 구독이 필요 없는 새 Copilot 상품으로 바뀌었고, 기존 add-on 상품은 갱신만 가능합니다([구매 조건 변경](../licensing/july-2026-microsoft-licensing-update#copilot-december-2026-purchase-changes)). [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요. Teams는 포함·미포함 상품이 있으므로 상품명과 계약을 확인합니다.
+E7에는 E5의 기능과 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)·Microsoft Entra Suite·Microsoft Agent 365가 포함됩니다. E3·E5에서는 Copilot을 별도로 구매합니다. Partner Center 공지에 따르면 2026년 12월 1일부터 기본 구독이 필요 없는 새 Copilot 상품이 모든 채널에 제공되고 신규 구매는 이 상품으로 바뀝니다. CSP에서는 기존 add-on 상품의 신규 판매가 끝났지만 갱신과 수량 조정은 계속할 수 있습니다. EA·MCA 주문 조건은 담당 파트너나 Microsoft 계정 팀에 확인하세요([구매 조건 변경](../licensing/july-2026-microsoft-licensing-update#copilot-december-2026-purchase-changes)). [Microsoft 공식 비교](https://learn.microsoft.com/en-us/copilot/plan/compare-copilot-e3-e5-e7)와 [E3·E5·E7 비교](../microsoft365/e3-vs-e5)에서 포함 기능과 비용 조건을 확인하세요. Teams는 포함·미포함 상품이 있으므로 상품명과 계약을 확인합니다.
 
 ---
 
