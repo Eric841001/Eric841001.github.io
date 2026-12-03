@@ -116,7 +116,7 @@ toc_max_heading_level: 2
 | 엔드포인트 | Intune, 기기 등록, 규정 준수 정책, 플랫폼별 적용 범위 |
 | 보안 | Defender, Secure Score, 위협 방지, 경보 처리 절차 |
 | 규정 준수 | Purview, DLP, 민감도 레이블, 보존, 감사 준비 상태 |
-| 라이선스 | 현재 할당·사용 기능, E3·E5·E7·Business Premium과 Copilot 추가 구독 비교 |
+| 라이선스 | 현재 할당·사용 기능, E3·E5·E7·Business Premium과 Copilot 구독 비교 |
 | 마이그레이션 | 원본 시스템, 데이터 양, 권한 모델, 전환 준비 상태 |
 | 운영 | 관리자 역할, 지원 모델, 변경 관리, 거버넌스 절차 |
 
