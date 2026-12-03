@@ -18,6 +18,7 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 
 </ReadingSummary>
 
+- [12월 초 로드맵 Copilot 항목](#roadmap-copilot-december-2026) · 응답 내보내기 형식 확대, Workspaces 섹션, 프롬프트 분류 세분화(개발 중)
 - [12월 1일 릴리스 노트](#release-notes-december-1-2026) · Planner Agent 채팅, 페더레이션 커넥터 쓰기 작업, Teams의 새 Copilot 화면
 - [11월 24일 Microsoft Copilot 11월 월간 업데이트](#november-2026-monthly-update) · Workspaces 메모리, Cowork GCC, Teams 순차 통역 과금, 관리자 주도 온보딩 일정
 - [11월 20일 GPT-6.2 Sol·Astra 배포](#gpt-6-2-sol-astra) · 앱별 eligible users와 Frontier 범위, OpenAI 하위처리자·지역 조건 구분
@@ -43,6 +44,27 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 - [10월 22일 Insights Agent V2](#insights-agent-v2) · Frontier preview
 - [고객 대화형 Harness](#customer-conversation-harness) · 10월 Preview → 11월 18일 GA
 - [10월 21일 Cowork 플러그인](#cowork-role-skills) · 기능별 순차 배포
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 12월 초 로드맵에 추가된 Copilot 항목 {/* #roadmap-copilot-december-2026 */}
+
+</ReadingSummary>
+
+2026년 11월 30일~12월 1일 Microsoft 365 로드맵에 새로 등록된 Copilot 항목입니다. 모두 **개발 중(In development)** 상태이고 표의 시기는 로드맵의 예정 시기이므로, 실제 배포는 Message center와 테넌트 화면에서 확인하세요.
+
+| 항목 | 예정 시기 | 내용 |
+|---|---|---|
+| [응답 내보내기 형식 확대(582253)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582253) | 2026년 12월 | 채팅 응답을 Word 외에 PowerPoint·Excel·PDF로 내보낼 수 있고, 내보내기 결과를 모델이 형식에 맞게 다시 구성합니다. |
+| [복사 시 출처 포함 설정(581795)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581795) | 2026년 12월 | `Copy with sources`를 켜 두면 응답을 복사할 때 인용 출처가 함께 복사되고, 끄면 본문만 복사됩니다. |
+| [Copilot Workspaces 섹션 구성(582069)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582069) | 2027년 1월 | 파일·페이지 등을 계획·조사·산출물 같은 이름 있는 섹션으로 묶고, 모든 구성원이 같은 구성을 봅니다. |
+| [Workspaces에 기존 Project 연결(582068)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582068) | 2027년 1월 | 기존 Copilot Project를 참조로 추가하면 파일을 복사하지 않고 Project의 지원 파일과 결과물을 응답에 활용합니다. |
+| [프롬프트 분류 세분화(581736)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581736) | 2026년 12월 | Copilot 라이선스 사용자의 Copilot Chat 프롬프트를 13개 범주·41개 하위 범주로 분류해 기존 4개 범주를 대체합니다. 사용 보고서 기준을 바꾸기 전에 기존 지표와의 연결을 정리하세요. |
+
+출처: Microsoft 365 로드맵(각 항목 링크, 2026-11-30~12-01 등록).
 
 </ReadingSection>
 

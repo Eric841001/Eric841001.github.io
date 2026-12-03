@@ -106,6 +106,10 @@ Safe Links는 지원되는 메일 클라이언트, Teams, Office 앱에서 클�
 
 메일에서는 Dynamic Delivery가 검사가 진행되는 동안 첨부 파일 자리 표시자와 함께 메시지 본문을 먼저 전달합니다. 이 기능은 Exchange Online 사서함에서만 동작하며, S/MIME 암호화 메시지와 일부 메시지 이동 시나리오 같은 예외가 있습니다. [Dynamic Delivery 제한 사항](https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-about#dynamic-delivery-in-safe-attachments-policies)을 참고하세요.
 
+### 조사 맥락을 고급 헌팅으로 넘기기(2026년 12월) {/* #continue-in-advanced-hunting */}
+
+Defender for Office 365 변경 목록의 2026년 12월 항목에 따라, Threat Explorer나 Campaigns에서 조사하다가 **Continue in Advanced Hunting**을 선택하면 조사 맥락이 들어간 쿼리로 고급 헌팅이 열립니다. 조건을 처음부터 다시 만들지 않아도 되므로, 조사 절차서에 이 경로를 추가하세요. 순차 배포 중일 수 있으므로 테넌트 화면에서 표시 여부를 확인하세요. [Defender for Office 365 변경 사항](https://learn.microsoft.com/en-us/defender-office-365/defender-for-office365-whats-new)
+
 ## 인시던트 대응 흐름 {/* #incident-response-flow */}
 
 <div className="kc-journey-map">

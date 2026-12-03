@@ -741,6 +741,17 @@ SharePoint 관리자는 선택한 사이트를 권위 있는 사이트(authorita
 <ReadingSection>
 <ReadingSummary>
 
+## 조직 전체 페이지 템플릿(로드맵) {/* #org-page-templates-roadmap */}
+
+</ReadingSummary>
+
+Microsoft 365 로드맵([581865](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581865), 2026-11-25 등록, 개발 중, 2026년 12월 예정)에 따르면 SharePoint에 조직 전체 페이지 템플릿이 추가됩니다. 조직 브랜드 센터와 연결된 SharePoint 사이트에서 템플릿을 중앙 관리하고, 테넌트의 여러 사이트에서 승인된 페이지 시작점으로 쓸 수 있습니다. 배포되면 템플릿 승인 담당자와 브랜드 센터 사이트 권한을 먼저 정하세요.
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
 ## SharePoint·OneDrive 에이전트 전환 {/* #agent-upgrade-2026 */}
 
 </ReadingSummary>

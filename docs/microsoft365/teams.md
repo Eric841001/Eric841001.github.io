@@ -590,11 +590,18 @@ Copilot을 사용하도록 설정하기 전에 다음을 확인합니다.
 
 Microsoft 365 Insider 블로그(2026-12-02 게시, 12-03 갱신)에 따르면 Teams 회의 채팅에서 회의 창을 벗어나지 않고 특정 참가자 한 명 이상과 새 채팅을 시작하거나 기존 채팅을 이어 갈 수 있고, 회의 채팅과 이 채팅 사이를 오갈 수 있습니다. Microsoft 365 Insider 블로그는 미리 보기 채널 사용자를 대상으로 이 기능을 데스크톱·웹·모바일에 넓게 배포하고 있다고 밝혔습니다(데스크톱 빌드 26102311900부터). 게시물에는 일반 제공(GA) 일정, 대상 채널 이름, 관리자 설정이나 제한 사항이 없으므로, 일반 사용자에게 안내하기 전에 회의 채팅 정책과 외부 참가자가 있는 회의에서 실제 동작을 확인하세요. [Insider 블로그 원문](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/chat-with-specific-people-during-a-microsoft-teams-meeting/4570284)
 
+## 로드맵에 추가된 회의 보안 항목 {/* #roadmap-meeting-security-2026-12 */}
+
+2026년 11월 말 Microsoft 365 로드맵에 등록된 개발 중 항목입니다. 예정 시기는 바뀔 수 있습니다.
+
+- **회의 녹화·메모의 민감도 레이블 상속([582254](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582254), 2027년 1월 예정):** 레이블 정책에서 상속을 켜면 레이블이 붙은 회의의 MP4 녹화와 Loop 메모에 같은 레이블이 적용됩니다. 로드맵상 대상은 GCC·GCC High·DoD 정부 클라우드입니다.
+- **외부 봇 탐지·활동 보고서([582050](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582050), 2027년 2월 예정):** 관리자가 테넌트 회의·이벤트에서 외부 봇이 탐지되고 회의에 접근한 기록을 Teams 관리 센터에서 추적할 수 있게 됩니다. 대상은 상용 클라우드와 GCC입니다.
+
 ## 의심스러운 회의·참가자 신고(미리 보기) {/* #report-suspicious-meetings */}
 
 Defender for Office 365 또는 Defender XDR를 사용하는 조직에서는 사용자가 예약 회의나 Meet now 회의, 또는 개별 참가자를 회의 중이나 회의 후에 **보안 문제로 신고**할 수 있습니다. Teams가 의심스럽다고 표시한 참가자가 문제없다고 판단되면 피드백을 보낼 수도 있습니다. 관리자는 Teams 관리 센터의 `Allow users to report meetings` 정책으로 신고 기능을 켜고 끄며, 신고를 Microsoft에 공유할지는 Defender 포털에서 따로 정합니다.
 
-[Microsoft 365 로드맵](https://www.microsoft.com/microsoft-365/roadmap?id=573157)에는 **Teams 회의 사칭 보호(Impersonation Protection)** 가 배포 중(Rolling out, 정식 제공 2026년 11월)으로 올라 있습니다. Teams가 사칭이 의심되는 참가자나 회의 주최자를 감지하면 경고와 위험 표시를 보여 주어, 사용자가 참가 여부를 판단하도록 돕습니다. 같은 로드맵의 [Facilitator 보호 스킬](https://www.microsoft.com/microsoft-365/roadmap?id=573450)은 회의 기록을 AI로 검사해 외부 사용자가 민감한 정보를 받아 내려는 사회공학 시도를 경고하고, 회의를 끝내거나 정보 공유를 잠시 제한하는 선택지를 줍니다. 두 기능 모두 관리 설정과 라이선스 조건은 공식 문서가 나오면 확인하세요.
+[Microsoft 365 로드맵](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573157)에는 **Teams 회의 사칭 보호(Impersonation Protection)** 가 배포 중(Rolling out, 정식 제공 2026년 11월)으로 올라 있습니다. Teams가 사칭이 의심되는 참가자나 회의 주최자를 감지하면 경고와 위험 표시를 보여 주어, 사용자가 참가 여부를 판단하도록 돕습니다. 같은 로드맵의 [Facilitator 보호 스킬](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573450)은 회의 기록을 AI로 검사해 외부 사용자가 민감한 정보를 받아 내려는 사회공학 시도를 경고하고, 회의를 끝내거나 정보 공유를 잠시 제한하는 선택지를 줍니다. 두 기능 모두 관리 설정과 라이선스 조건은 공식 문서가 나오면 확인하세요.
 
 조사 단계에서는 Defender XDR 고급 헌팅의 `CallActivityEvents`와, 2026년 11월 추가된 Teams 합성 미디어(딥페이크) 탐지 테이블 `SyntheticMediaDetectionEvents`를 함께 사용하세요. 출처: [Teams 회의 보안 신고](https://learn.microsoft.com/en-us/microsoftteams/end-user-reporting-teams-meeting), [Defender for Office 365 새 기능](https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new).
 
