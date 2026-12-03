@@ -62,6 +62,15 @@ Standard 그룹은 **하루 두 번** 갱신됩니다. 즉시 접근을 허용�
 
 출처: [기존 memberOf 종료](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-member-of), [MemberOf Next 요구 사항과 전환 절차](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-advanced#move-existing-memberof-groups-to-memberof-next).
 
+## 2026년 11월 Entra 변경 요약 {/* #entra-november-2026 */}
+
+[Microsoft Entra 새 기능](https://learn.microsoft.com/en-us/entra/fundamentals/whats-new)의 2026년 11월 항목(12월 3일 게시) 가운데 설계에 영향을 주는 변경입니다.
+
+- **정식 제공(GA):** 게스트 수명 주기 정책(증명·비활성·후원자 상태를 확인해 게스트를 자동 비활성화·제거)과 My Account의 게스트 후원 관리, AD 그룹 보호(지정한 AD 그룹 구성원 변경을 Entra 프로비저닝으로만 허용), 액세스 패키지 드리프트 보고서, PIM 사용자 지정 확장(역할 활성화 전후에 자체 REST API로 티켓·규정 확인), Lifecycle Workflows 상대 시간 트리거, 에이전트 ID 수명 주기 정책(60일 비활성 에이전트 비활성화 기본 정책), IT 관리자용 Microsoft MCP Server가 정식 제공됐습니다. 드리프트 보고서와 PIM 사용자 지정 확장에는 Entra ID Governance 또는 Entra Suite가 필요합니다.
+- **미리 보기:** Azure RBAC의 PIM 전용 모드, 에이전트·에이전트 ID의 Azure 리소스 JIT 접근, 조건부 액세스 정책 계획(plan), Verified ID와 Face Check로 본인 확인을 요구하는 조건부 액세스 권한 부여 제어, 위에서 설명한 영구 삭제 보호와 백업 Premium이 추가됐습니다.
+
+미리 보기 기능은 운영 정책의 유일한 통제로 쓰지 말고, 정식 제공 기능부터 시범 테넌트에서 라이선스와 대상 범위를 확인하세요.
+
 ## SMS·음성 인증 발송 방식 변경 {/* #sms-voice-provider-2027 */}
 
 Microsoft Entra의 2026년 11월 업데이트(2026-11-06)에 따르면, 조직이 SMS·음성 인증 발송에 쓸 통신 공급자를 직접 선택하는 기능이 정식 제공됐습니다. 지원 공급자는 Soprano, Telesign, Infobip이며, 인증 처리 자체는 계속 Entra가 맡습니다. **Microsoft가 제공하던 발송 방식은 2027년 2월 1일 종료**되므로 그 전에 공급자를 설정해야 합니다.

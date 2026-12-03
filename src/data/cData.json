@@ -82,7 +82,7 @@
   "/knowledge/security/data-lifecycle#decision-checklist": "",
   "/knowledge/security/defender-for-endpoint#deployment-journey": "감사 동작은 통제 기능마다 다릅니다. 예를 들어 웹 콘텐츠 필터링은 차단할 범주를 하나도 선택하지 않은 상태로 범주별 활동을 수집할 수 있으며, 이때도 Network Protection 선행 조건은 그대로 적용됩니다. 이는 모든 웹 보호 구성 요소를 감사 모드로 바꾸는 것과 다릅니다.",
   "/knowledge/security/defender-for-endpoint#microsoft-store-vulnerability-assessment": "2026년 10월부터 Microsoft Store로 설치한 앱의 취약점 평가가 정식 제공됩니다. 현재 지원 대상은 일부 자주 사용되는 앱으로 제한됩니다. 목록에 표시되거나 취약점이 발견되지 않았다는 이유만으로 모든 앱의 안전성을 판단해서는 안 됩니다.",
-  "/knowledge/security/defender-for-endpoint#october-2026-platform-updates": "Amazon Linux 2 ARM64의 Defender 지원은 2026년 10월 31일 종료됐습니다. Linux 데스크톱 지원은 Public Preview이며, 데스크톱용 P2 권한과 서버용 라이선스를 구분해야 합니다. Linux 온보딩 가이드에서 종료 대상과 10월 빌드의 순차 적용 조건을 확인하세요.",
+  "/knowledge/security/defender-for-endpoint#october-2026-platform-updates": "Amazon Linux 2 ARM64의 Defender 지원은 2026년 10월 31일 종료됐습니다. Linux 데스크톱 지원은 2026년 12월 정식 제공(Defender 101.26102.0001 이상)됐으며, 데스크톱용 P2 권한과 서버용 라이선스를 구분해야 합니다. Linux 온보딩 가이드에서 종료 대상과 10월 빌드의 순차 적용 조건을 확인하세요.",
   "/knowledge/security/dlp#ftp-sftp-전송과-네트워크-보호": "Microsoft는 메시지 센터 공지(MC1404319)에서 Endpoint DLP의 FTP·SFTP 전송 보호를 2026년 10월에 일반 공급한다고 안내했습니다. 이 보호는 기본으로 꺼져 있습니다. Purview에 온보딩한 관리 대상 Windows 기기에서 Devices 위치의 정책에 FTP and SFTP transfers 활동을 추가합니다. 동작은 Audit only, Block, Block with override, Allow 중에서 고를 수 있고, Activity explorer에서는 File transfer by FTP/SFTP 활동으로 기록을 확인합니다. 소수 사용자를 Audit only로 먼저 운영하고 Activity explorer의 전송 기록을 확인한 뒤 차단 여부를 정하세요. 설정 절차와 권한을 확인합니다.",
   "/knowledge/security/dlp#외부-조직과의-teams-대화": "Teams의 공유 채널과 외부 액세스 채팅은 DLP 적용 방식이 다릅니다. 공유 채널에서는 각 발신자의 소속 테넌트 정책으로 메시지를 평가합니다. 외부 액세스 채팅에서는 대화를 시작한 테넌트가 호스트이며, 그 호스트에 소속된 사용자의 메시지에 호스트 정책을 적용합니다. 다른 테넌트 사용자의 메시지까지 호스트 정책으로 검사하거나, 사용자 소속 테넌트의 정책이 외부 호스트 대화에도 자동으로 따라간다고 가정하지 마세요.",
   "/knowledge/security/dlp#macos-27-permissions": "macOS 27에서는 Endpoint DLP가 브라우저와 웹 사이트 정보를 가져올 때 쓰던 권한이 손쉬운 사용(Accessibility)에서 Device Control and Data Access로 바뀝니다. 클라이언트는 101.26072 이상이어야 하며, 설정 > 개인정보 보호 및 보안 > Device Control and Data Access 권한을 확인하세요. MDM으로 배포한 뒤에도 사용자가 이 권한을 끌 수 있습니다. 이때 Safari·Chrome·Firefox의 URL과 브라우저 정보를 가져오지 못하므로 권한 상태와 복구 알림을 함께 관리해야 합니다.",
@@ -521,7 +521,7 @@
    "to": "/knowledge/security/defender-for-endpoint#october-2026-platform-updates",
    "from": "/knowledge/security/defender-for-endpoint",
    "fromTitle": "Defender for Endpoint",
-   "text": "Amazon Linux 2 ARM64의 Defender 지원은 2026년 10월 31일 종료됐습니다. Linux 데스크톱 지원은 Public Preview이며, 데스크톱용 P2 권한과 서버용 라이선스를 구분해야 합니다. Linux 온보딩 가이드에서 종료 대상과 10월 빌드의 순차 적용 조건을 확인하세요."
+   "text": "Amazon Linux 2 ARM64의 Defender 지원은 2026년 10월 31일 종료됐습니다. Linux 데스크톱 지원은 2026년 12월 정식 제공(Defender 101.26102.0001 이상)됐으며, 데스크톱용 P2 권한과 서버용 라이선스를 구분해야 합니다. Linux 온보딩 가이드에서 종료 대상과 10월 빌드의 순차 적용 조건을 확인하세요."
   },
   {
    "q": "FTP·SFTP 전송을 관리할 때",

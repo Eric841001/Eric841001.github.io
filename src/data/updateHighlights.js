@@ -7,6 +7,8 @@ export const modelUpdate = {
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Defender for Endpoint', title: 'Linux 데스크톱 지원 정식 제공', description: 'Defender 101.26102.0001 이상에서 Linux 데스크톱 지원이 GA가 됐고, 변조 방지 감사 모드가 12월 초부터 기본 사용으로 순차 적용됩니다. 데스크톱은 MDE P2(E5·E7) 권한이 필요합니다.', date: '2026-12-03', status: 'GA · 감사 모드 기본 사용', path: '/knowledge/knowledge-center/mde-linux-onboarding'},
+  {category: 'Microsoft Entra', title: '11월 Entra 변경 요약', description: '게스트 수명 주기 정책, AD 그룹 보호, PIM 사용자 지정 확장, 에이전트 ID 수명 주기 정책 등의 정식 제공과 PIM 전용 모드·본인 확인 조건부 액세스 미리 보기를 정리했습니다.', date: '2026-12-03', status: 'GA 7건 · Preview 다수', path: '/knowledge/azure/identity#entra-november-2026'},
   {category: 'Microsoft Copilot', title: '12월 초 로드맵의 Copilot 항목', description: '응답을 PowerPoint·Excel·PDF로 내보내기, 복사 시 출처 포함 설정, Workspaces 섹션·Project 연결, 프롬프트 13개 범주 분류 등 개발 중 항목을 정리했습니다.', date: '2026-12-01', status: '로드맵 · 개발 중', path: `${updateGuide}#roadmap-copilot-december-2026`},
   {category: 'Defender for Office 365', title: 'Continue in Advanced Hunting', description: 'Threat Explorer·Campaigns 조사 맥락을 그대로 고급 헌팅 쿼리로 넘길 수 있습니다. 조사 절차서에 경로를 추가하세요.', date: '2026-11-30', status: '2026년 12월 변경 목록', path: '/knowledge/security/defender-for-office365#continue-in-advanced-hunting'},
   {category: 'Microsoft Teams', title: '회의 중 사이드 채팅(Insider)', description: '회의 창을 벗어나지 않고 특정 참가자와 채팅을 시작하거나 이어 갈 수 있습니다. Insider 기준 안내이므로 회의 채팅 정책과 외부 참가자 회의에서 동작을 확인하세요.', date: '2026-12-02', status: 'Insider 블로그 · 데스크톱·웹·모바일 배포 중', path: '/knowledge/microsoft365/teams#meeting-side-chat-insider'},
