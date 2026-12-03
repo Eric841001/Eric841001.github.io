@@ -108,7 +108,7 @@ Safe Links는 지원되는 메일 클라이언트, Teams, Office 앱에서 클�
 
 ### 조사 맥락을 고급 헌팅으로 넘기기(2026년 12월) {/* #continue-in-advanced-hunting */}
 
-Defender for Office 365 변경 목록의 2026년 12월 항목에 따라, Threat Explorer나 Campaigns에서 조사하다가 **Continue in Advanced Hunting**을 선택하면 조사 맥락이 들어간 쿼리로 고급 헌팅이 열립니다. 조건을 처음부터 다시 만들지 않아도 되므로, 조사 절차서에 이 경로를 추가하세요. 순차 배포 중일 수 있으므로 테넌트 화면에서 표시 여부를 확인하세요. [Defender for Office 365 변경 사항](https://learn.microsoft.com/en-us/defender-office-365/defender-for-office365-whats-new)
+Defender for Office 365 변경 목록의 2026년 12월 항목에 따라, Threat Explorer나 Campaigns에서 조사하다가 **Continue in Advanced Hunting**을 선택하면 조사 맥락이 들어간 쿼리로 고급 헌팅이 열립니다. 조건을 처음부터 다시 만들지 않아도 되므로, 조사 절차서에 이 경로를 추가하세요. 순차 배포 중일 수 있으므로 테넌트 화면에서 표시 여부를 확인하세요. [Defender for Office 365 변경 사항](https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new)
 
 ## 인시던트 대응 흐름 {/* #incident-response-flow */}
 

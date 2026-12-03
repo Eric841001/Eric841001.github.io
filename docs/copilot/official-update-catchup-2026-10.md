@@ -59,10 +59,12 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 | 항목 | 예정 시기 | 내용 |
 |---|---|---|
 | [응답 내보내기 형식 확대(582253)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582253) | 2026년 12월 | 채팅 응답을 Word 외에 PowerPoint·Excel·PDF로 내보낼 수 있고, 내보내기 결과를 모델이 형식에 맞게 다시 구성합니다. |
-| [복사 시 출처 포함 설정(581795)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581795) | 2026년 12월 | `Copy with sources`를 켜 두면 응답을 복사할 때 인용 출처가 함께 복사되고, 끄면 본문만 복사됩니다. |
+| [복사 시 출처 포함 설정(581795)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581795) | 2026년 12월 | 기본으로 켜져 있는 `Copy with sources`를 유지하면 응답을 복사할 때 인용 출처가 함께 복사되고, 끄면 본문만 복사됩니다. |
 | [Copilot Workspaces 섹션 구성(582069)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582069) | 2027년 1월 | 파일·페이지 등을 계획·조사·산출물 같은 이름 있는 섹션으로 묶고, 모든 구성원이 같은 구성을 봅니다. |
 | [Workspaces에 기존 Project 연결(582068)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582068) | 2027년 1월 | 기존 Copilot Project를 참조로 추가하면 파일을 복사하지 않고 Project의 지원 파일과 결과물을 응답에 활용합니다. |
-| [프롬프트 분류 세분화(581736)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581736) | 2026년 12월 | Copilot 라이선스 사용자의 Copilot Chat 프롬프트를 13개 범주·41개 하위 범주로 분류해 기존 4개 범주를 대체합니다. 사용 보고서 기준을 바꾸기 전에 기존 지표와의 연결을 정리하세요. |
+| [프롬프트 분류 세분화(581736)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581736) | 2026년 12월 | Copilot 라이선스 사용자의 Copilot Chat 프롬프트를 13개 범주·41개 하위 범주로 분류해 Microsoft Copilot 대시보드의 기존 4개 범주를 대체합니다. |
+
+프롬프트 분류가 바뀌면 사용 보고서의 범주 기준도 달라지므로, 대시보드 지표를 쓰는 보고서는 바뀌기 전에 기존 범주와의 대응표를 만들어 두세요.
 
 출처: Microsoft 365 로드맵(각 항목 링크, 2026-11-30~12-01 등록).
 
