@@ -586,6 +586,10 @@ Copilot을 사용하도록 설정하기 전에 다음을 확인합니다.
 
 [Microsoft 지원 문서](https://support.microsoft.com/en-us/outlook/calendar/change-the-meeting-organizer)는 클래식 Windows용 Outlook, 온라인(Teams) 회의, 그룹·공유 사서함의 회의, 암호화된 회의를 아직 지원하지 않는다고 설명합니다. 관리자는 [Invoke-ChangeMeetingOrganizer](https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/invoke-changemeetingorganizer)로 주최자를 바꿀 수 있지만, Teams 회의가 연결된 경우 Teams 온라인 회의의 주최자는 바뀌지 않으므로 새 주최자가 회의 링크를 다시 넣어야 합니다. Teams 회의 지원 일정은 메시지 센터 공지로 확인하세요.
 
+## 회의 중 사이드 채팅(Insider) {/* #meeting-side-chat-insider */}
+
+Microsoft 365 Insider 블로그(2026-12-02 게시, 12-03 갱신)에 따르면 Teams 회의 채팅에서 회의 창을 벗어나지 않고 특정 참가자 한 명 이상과 새 채팅을 시작하거나 기존 채팅을 이어 갈 수 있고, 회의 채팅과 이 채팅 사이를 오갈 수 있습니다. Microsoft는 이 기능을 데스크톱·웹·모바일에 넓게 배포하고 있다고 밝혔으며, 데스크톱 빌드 26102311900을 안내했습니다. Insider 채널 기준 안내이고 관리자 설정이나 제한 사항은 게시물에 없으므로, 일반 사용자에게 안내하기 전에 회의 채팅 정책과 외부 참가자가 있는 회의에서 실제 동작을 확인하세요. [Insider 블로그 원문](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/chat-with-specific-people-during-a-microsoft-teams-meeting/4570284)
+
 ## 의심스러운 회의·참가자 신고(미리 보기) {/* #report-suspicious-meetings */}
 
 Defender for Office 365 또는 Defender XDR를 사용하는 조직에서는 사용자가 예약 회의나 Meet now 회의, 또는 개별 참가자를 회의 중이나 회의 후에 **보안 문제로 신고**할 수 있습니다. Teams가 의심스럽다고 표시한 참가자가 문제없다고 판단되면 피드백을 보낼 수도 있습니다. 관리자는 Teams 관리 센터의 `Allow users to report meetings` 정책으로 신고 기능을 켜고 끄며, 신고를 Microsoft에 공유할지는 Defender 포털에서 따로 정합니다.

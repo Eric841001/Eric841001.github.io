@@ -53,7 +53,7 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 
 </ReadingSummary>
 
-Microsoft Copilot 릴리스 노트의 12월 1일 항목은 11월 17일부터 12월 1일 사이에 배포된 변경입니다. 릴리스 노트는 정식 제공(Microsoft 365 앱은 Current Channel) 기준이지만 플랫폼별로 순차 배포되므로, 대상 사용자 화면에서 먼저 확인하세요.
+Microsoft 365 Copilot 릴리스 노트의 12월 1일 항목은 11월 17일부터 12월 1일 사이에 배포된 변경입니다. 릴리스 노트는 정식 제공(Microsoft 365 앱은 Current Channel) 변경을 플랫폼별로 정리하며, 기능은 테넌트 안의 일부 사용자부터 단계적으로 배포되므로 대상 사용자 화면에서 먼저 확인하세요.
 
 | 항목 | 플랫폼 | 적용 전 확인 |
 |---|---|---|
@@ -65,7 +65,7 @@ Microsoft Copilot 릴리스 노트의 12월 1일 항목은 11월 17일부터 12�
 | Copilot Studio 워크플로의 agent node | 웹 | 워크플로 단계에서 에이전트를 호출해 판단을 넣습니다. 단계별 실패 처리와 비용을 함께 설계합니다. |
 | Teams의 새 Copilot 화면 | Windows·웹·Android·iOS·Mac | 채팅 중심으로 화면과 탐색이 바뀝니다. 사용자 안내 자료의 화면 경로를 고치세요. |
 
-출처: [Microsoft Copilot 릴리스 노트](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)의 December 01, 2026 항목.
+출처: [Microsoft 365 Copilot 릴리스 노트](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)의 December 01, 2026 항목.
 
 </ReadingSection>
 

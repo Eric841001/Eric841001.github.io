@@ -1264,7 +1264,7 @@
     "file": "docs/copilot/official-update-catchup-2026-10.md",
     "checkedOn": "2026-12-03",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-03): Copilot 릴리스 노트 12월 1일 항목 7개(Planner Agent, 페더레이션 커넥터 쓰기, Cowork 고객 서비스, Sales 에이전트, Contact Center, agent node, Teams 새 화면) 추가. 이번 대조·수정(2026-12-01): 11월 월간 업데이트(Workspaces 메모리 Frontier·12월 전 세계, Workspaces 추천, Cowork GCC·GCC-High, Teams 순차 통역 과금, Insights Agent, 관리자 주도 온보딩, OneNote, PowerPoint 근거 자료, HR 플러그인)와 12월 1일 구매 조건 시행 공지. 이전 검토: 이번 대조: GPT-6.2 Sol·Astra의 앱별 eligible users·Frontier 범위, 전 세계 순차 배포, OpenAI 하위처리자·지역 조건과 모델 평가 기준을 확인했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조: 11월 18일 Microsoft 공식 발표의 Customer Conversation Harness 일반 공급 안내와 10월 Preview 기록을 구분했습니다. 기존 채널별 제약은 유지하며 GA를 모든 개별 기능의 제공으로 확대하지 않았습니다.",
+    "scope": "이번 대조·수정(2026-12-03): 릴리스 노트의 단계적 배포를 테넌트 내 사용자 단위로 정정하고 페이지 이름을 Microsoft 365 Copilot 릴리스 노트로 수정. 이번 대조·수정(2026-12-03): Copilot 릴리스 노트 12월 1일 항목 7개(Planner Agent, 페더레이션 커넥터 쓰기, Cowork 고객 서비스, Sales 에이전트, Contact Center, agent node, Teams 새 화면) 추가. 이번 대조·수정(2026-12-01): 11월 월간 업데이트(Workspaces 메모리 Frontier·12월 전 세계, Workspaces 추천, Cowork GCC·GCC-High, Teams 순차 통역 과금, Insights Agent, 관리자 주도 온보딩, OneNote, PowerPoint 근거 자료, HR 플러그인)와 12월 1일 구매 조건 시행 공지. 이전 검토: 이번 대조: GPT-6.2 Sol·Astra의 앱별 eligible users·Frontier 범위, 전 세계 순차 배포, OpenAI 하위처리자·지역 조건과 모델 평가 기준을 확인했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조: 11월 18일 Microsoft 공식 발표의 Customer Conversation Harness 일반 공급 안내와 10월 Preview 기록을 구분했습니다. 기존 채널별 제약은 유지하며 GA를 모든 개별 기능의 제공으로 확대하지 않았습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -3317,7 +3317,7 @@
     "file": "docs/microsoft365/teams.md",
     "checkedOn": "2026-12-03",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-03): 화면 요청과 Invoke-ChangeMeetingOrganizer를 구분하고 cmdlet은 원래 주최자 사서함이 있을 때 쓰도록 정정. 이번 대조·수정(2026-12-03): 회의 주최자 변경은 현재 주최자나 편집 권한이 있는 대리인이 요청하고, 퇴사자 회의는 관리자가 Invoke-ChangeMeetingOrganizer를 쓰도록 수정. 출처 날짜 표기를 삭제. 2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents, 로드맵의 회의 사칭 보호(573157)·Facilitator 보호 스킬(573450). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-03): 회의 중 사이드 채팅(Insider) 추가. 이번 대조·수정(2026-12-03): 화면 요청과 Invoke-ChangeMeetingOrganizer를 구분하고 cmdlet은 원래 주최자 사서함이 있을 때 쓰도록 정정. 이번 대조·수정(2026-12-03): 회의 주최자 변경은 현재 주최자나 편집 권한이 있는 대리인이 요청하고, 퇴사자 회의는 관리자가 Invoke-ChangeMeetingOrganizer를 쓰도록 수정. 출처 날짜 표기를 삭제. 2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents, 로드맵의 회의 사칭 보호(573157)·Facilitator 보호 스킬(573450). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -3394,6 +3394,11 @@
         "title": "purview-labels-teams",
         "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites",
         "checkedFor": "Teams·그룹·사이트용 민감도 레이블 공식 페이지가 현재 열리는지 확인해 이름만 있던 Purview 문서 항목을 대체했습니다."
+      },
+      {
+        "title": "insider-side-chat",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/chat-with-specific-people-during-a-microsoft-teams-meeting/4570284",
+        "checkedFor": "2026-12-02 게시·12-03 갱신, 회의 채팅에서 특정 참가자와 채팅, 데스크톱·웹·모바일 배포 중, 데스크톱 빌드 26102311900을 확인했다. 관리자 설정과 제한 사항은 게시물에 없다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
@@ -3726,7 +3731,7 @@
     "file": "docs/playbooks/intune-deployment-playbook.md",
     "checkedOn": "2026-12-03",
     "kind": "설계·실행 프레임워크",
-    "scope": "이번 대조·수정(2026-12-03): 유지 관리 기간 항목 날짜(2026-11-30) 복원, Autopatch Client Broker 사용 중지(KB5138362) 추가. 이번 대조·수정(2026-12-03): 유지 관리 기간 항목에서 날짜가 엇갈리는 메시지 센터 표기를 빼고 '그룹 정책에 이어 Intune에서도' 제공된다는 원문 표현으로 수정. 2026-12-02 추가 대조: Intune 11월 30일 주간 변경: 회사 포털의 DDM 사용 가능 VPP·LOB 앱 설치와 회사 포털 DDM 구성 요건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조·수정(2026-12-01 오후): Intune 11월 30일 주간 DDM 회사 포털 항목, 유지 관리 기간 Intune 구성, Autopatch .NET 보고서 추가. 이번 대조·정리(2026-12-01): 오늘 추가된 Exchange·Windows·iOS 부분은 이미 확인됐다는 지시에 따라 제외하고, 2026년 10월 변경(26H2 보안 기준, VPP 무제한 라이선스 앱, Remote Help 5.2.1210.0)과 Android eSIM 일괄 활성화·초기화(Android 15 이상, 최대 100대, COBO·COSU·COPE, 하루 500회 Wipe 한도, MAA)를 Intune 변경 기록과 Wipe 문서로 다시 대조했습니다. Apple Business Manager를 'Apple Business(이전 이름 Apple Business Manager)'로 고쳤습니다. 'Windows Update for Business' 제목 문구를 'Windows 업데이트 정책'으로 바꾸고(ID 유지) 업데이트 링·Autopatch 관계를 설명하는 문장과 출처를 넣었습니다. 링크가 없던 참고 자료 5개 중 4개를 공식 문서에 연결하고, 막연한 'Microsoft Learn' 항목을 업데이트 링 문서로 바꿨습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Windows 11 23H2 Enterprise·Education 업데이트 종료, Windows 10 Enterprise LTSC 2021·IoT Enterprise LTSC 2021·Windows Server 2016의 2027년 1월 종료 일정과 날짜 표기 차이. 이전 검토: 이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
+    "scope": "이번 대조·수정(2026-12-03): Client Broker 앱 삭제 조건을 기기·사용자 설치 상태 기준으로 정정. 이번 대조·수정(2026-12-03): 유지 관리 기간 항목 날짜(2026-11-30) 복원, Autopatch Client Broker 사용 중지(KB5138362) 추가. 이번 대조·수정(2026-12-03): 유지 관리 기간 항목에서 날짜가 엇갈리는 메시지 센터 표기를 빼고 '그룹 정책에 이어 Intune에서도' 제공된다는 원문 표현으로 수정. 2026-12-02 추가 대조: Intune 11월 30일 주간 변경: 회사 포털의 DDM 사용 가능 VPP·LOB 앱 설치와 회사 포털 DDM 구성 요건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조·수정(2026-12-01 오후): Intune 11월 30일 주간 DDM 회사 포털 항목, 유지 관리 기간 Intune 구성, Autopatch .NET 보고서 추가. 이번 대조·정리(2026-12-01): 오늘 추가된 Exchange·Windows·iOS 부분은 이미 확인됐다는 지시에 따라 제외하고, 2026년 10월 변경(26H2 보안 기준, VPP 무제한 라이선스 앱, Remote Help 5.2.1210.0)과 Android eSIM 일괄 활성화·초기화(Android 15 이상, 최대 100대, COBO·COSU·COPE, 하루 500회 Wipe 한도, MAA)를 Intune 변경 기록과 Wipe 문서로 다시 대조했습니다. Apple Business Manager를 'Apple Business(이전 이름 Apple Business Manager)'로 고쳤습니다. 'Windows Update for Business' 제목 문구를 'Windows 업데이트 정책'으로 바꾸고(ID 유지) 업데이트 링·Autopatch 관계를 설명하는 문장과 출처를 넣었습니다. 링크가 없던 참고 자료 5개 중 4개를 공식 문서에 연결하고, 막연한 'Microsoft Learn' 항목을 업데이트 링 문서로 바꿨습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Windows 11 23H2 Enterprise·Education 업데이트 종료, Windows 10 Enterprise LTSC 2021·IoT Enterprise LTSC 2021·Windows Server 2016의 2027년 1월 종료 일정과 날짜 표기 차이. 이전 검토: 이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
