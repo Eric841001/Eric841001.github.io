@@ -97,7 +97,7 @@ Amazon Linux 2 **ARM64**의 Defender 지원은 2026년 10월 31일 종료됐습�
 
 12월 macOS GA 빌드 `101.26102.0009`(릴리스 버전 20.126102.9.0)는 Defender 설정을 여러 MDM 프로필로 나눠 배포할 수 있도록 점(.)으로 구분한 관리 기본 설정 키를 지원하고, AI 에이전트 런타임 보호와 동작 모니터링을 개선하며, 취약점 관리의 소프트웨어 인벤토리에 Node.js 설치를 추가했습니다. Linux는 12월에 메모리 검사가 정식 제공됐습니다(`101.26071.0005` 이상). [12월 변경 사항](https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint#december-2026)
 
-macOS의 10월 추가 GA 빌드 `101.26092.0009`에는 Device Control v1 종료, 보호·시스템 확장 상태 보고와 EDR 개선이 포함됩니다. [USB 제어 전환 안내](../knowledge-center/intune-macos-usb-control#device-control-v1-retirement)에서 v2 구성과 권한·실제 적용 결과를 확인하세요. [macOS 온보딩 가이드](../knowledge-center/mde-macos-onboarding#october-2026-agent-update)에서 설치 버전과 권한 점검 방법을 확인하세요. 2026년 11월에는 macOS GA 빌드 `101.26092.0012`가 추가로 나왔으므로 배포 기준 버전을 정할 때 최신 릴리스 노트를 다시 확인하세요. 근거는 [Microsoft 릴리스](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases)와 [Linux 지원·라이선스 조건](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites)입니다.
+macOS의 10월 추가 GA 빌드 `101.26092.0009`에는 Device Control v1 종료, 보호·시스템 확장 상태 보고와 EDR 개선이 포함됩니다. [USB 제어 전환 안내](../knowledge-center/intune-macos-usb-control#device-control-v1-retirement)에서 v2 구성과 권한·실제 적용 결과를 확인하세요. [macOS 온보딩 가이드](../knowledge-center/mde-macos-onboarding#october-2026-agent-update)에서 설치 버전과 권한 점검 방법을 확인하세요. 2026년 11월에는 `101.26092.0012`, 12월에는 `101.26102.0009` macOS GA 빌드가 나왔으므로 배포 기준 버전을 정할 때 최신 릴리스 노트를 다시 확인하세요. 근거는 [Microsoft 릴리스](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases)와 [Linux 지원·라이선스 조건](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites)입니다.
 
 ## Microsoft Store 앱의 취약점 확인 {/* #microsoft-store-vulnerability-assessment */}
 

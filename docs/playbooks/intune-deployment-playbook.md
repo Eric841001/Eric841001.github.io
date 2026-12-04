@@ -99,7 +99,7 @@ Windows 메시지 센터(2026-12-04)에 따르면 Windows 11 빌드 리비전 �
 - Intune 준수 정책, 할당 필터, 스크립트에서 빌드 리비전 비교값으로 9999를 쓰는 곳을 찾아, 관리 솔루션이 지원하는 가장 큰 값으로 바꿉니다.
 - 관리·보안·보고 솔루션 공급업체에 다섯 자리 빌드 리비전을 지원하는지 확인합니다. Windows 업데이트 정책은 바꿀 필요가 없습니다.
 
-출처: [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center), [Intune의 Windows 준수 설정](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings).
+출처: [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center), [Intune의 Windows 준수 설정](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings#device-properties).
 
 ### iOS·iPadOS 개인 기기 등록의 기본 방식 변경 {/* #ios-web-based-enrollment-default */}
 

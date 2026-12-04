@@ -52,7 +52,7 @@ Linux를 온보딩하면 Linux 서버와 워크로드에서 엔드포인트 가�
 ## 10~12월 지원 변경과 업데이트 {/* #october-2026-support */}
 
 - **Amazon Linux 2 ARM64:** Defender 지원은 **2026년 10월 31일**에 종료됐습니다. 해당 서버가 남아 있다면 지원되는 배포판으로 전환하세요. 이 종료는 ARM64에만 해당하며 Amazon Linux 2 x64(AMD64)는 계속 지원 목록에 있습니다.
-- **Linux 데스크톱:** 2026년 12월 **정식 제공(GA)** 됐습니다(Defender `101.26102.0001` 이상). 12월 Linux 빌드 `101.26102.0001`은 Fedora 45(x64·ARM64)를 지원하고, 고급 헌팅 `DeviceNetworkEvents`의 `RemoteUrl` 열에 대상 도메인 이름을 기록하며, Linux의 Magento Open Source 설치를 취약점 관리에서 탐지합니다. Debian에서 패키지 업그레이드가 중단되면 Defender가 제거되던 문제도 고쳐졌습니다. 배포 전에 저장소의 제공 버전을 확인하세요. 배포 패키지·방법과 보안 기능은 서버와 같습니다. 서버 지원 배포판을 기준으로 배포판·커널·아키텍처 조건을 확인하세요. 데스크톱에는 Defender for Endpoint P2 권한이 필요하고, 서버에는 Defender for Servers Plan 1·2, Defender for Endpoint for servers 같은 서버용 라이선스가 필요합니다. Defender는 기기가 워크스테이션임을 확실히 판단할 신호가 없으면 서버로 분류하므로, 데스크톱 파일럿 기기가 포털에서 어떻게 분류되는지 확인하세요. Microsoft 365 E5·E7의 사용자 권한만으로 서버 라이선스를 충족한다고 판단하지 마세요.
+- **Linux 데스크톱:** 2026년 12월 **정식 제공(GA)** 됐습니다(Defender `101.26102.0001` 이상). 12월 Linux 빌드 `101.26102.0001`은 Fedora 45(x64·ARM64)를 지원하고, 고급 헌팅 `DeviceNetworkEvents`의 `RemoteUrl` 열에 대상 도메인 이름을 기록하며, Linux의 Magento Open Source 설치를 취약점 관리에서 탐지합니다. Debian에서 패키지 업그레이드가 중단되면 Defender가 제거될 수 있던 문제도 고쳐졌습니다. 배포 전에 저장소의 제공 버전을 확인하세요. 배포 패키지·방법과 보안 기능은 서버와 같습니다. 서버 지원 배포판을 기준으로 배포판·커널·아키텍처 조건을 확인하세요. 데스크톱에는 Defender for Endpoint P2 권한이 필요하고, 서버에는 Defender for Servers Plan 1·2, Defender for Endpoint for servers 같은 서버용 라이선스가 필요합니다. Defender는 기기가 워크스테이션임을 확실히 판단할 신호가 없으면 서버로 분류하므로, 데스크톱 파일럿 기기가 포털에서 어떻게 분류되는지 확인하세요. Microsoft 365 E5·E7의 사용자 권한만으로 서버 라이선스를 충족한다고 판단하지 마세요.
 - **Linux 메모리 검사(GA):** 프로세스 메모리를 검사해 알려진 악성 동작과 메모리 상주 위협을 탐지합니다. Defender `101.26071.0005` 이상에서 사용할 수 있습니다. 메모리 상주 악성코드나 코드 주입 대응을 운영 절차에 넣을 때는 대상 서버의 버전을 먼저 확인하세요.
 - **Linux 변조 방지 감사 모드(GA):** `101.26102.0001` 이상에서 루트 사용자를 포함한 Defender 구성·파일·프로세스·서비스 변경 시도를 경고, 기기 타임라인, 고급 헌팅으로 보여 줍니다. 차단은 하지 않으며, 2026년 12월 초부터 기본 사용으로 순차 적용됩니다. 기존 관리 스크립트가 Defender 설정을 바꾼다면 경고가 늘 수 있으니 미리 확인하세요. [Defender for Endpoint 새 기능](https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint)
 - **11월 Linux 빌드:** `101.26101.0000`은 OpenSSL을 3.6.4로 올리고, Defender 포털에 CentOS의 세부 버전이 빠지던 문제와 패키지 검사 중 메모리 사용을 개선했습니다. [최신 릴리스 기록](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases)과 배포 저장소의 버전을 대조하세요.
@@ -61,7 +61,7 @@ Linux를 온보딩하면 Linux 서버와 워크로드에서 엔드포인트 가�
 
 - **10월 Linux 빌드:** `101.26091.0004`는 Azure Linux 4 지원과 TCP 소켓 바인딩 이벤트를 추가합니다. 이벤트 수집은 한 달에 걸쳐 순차 적용되며, 활성화된 기기에서는 Advanced Hunting의 `DeviceNetworkEvents`에서 `ActionType`이 `ListeningConnectionCreated`인 기록을 확인할 수 있습니다. 업데이트 직후 모든 기기에 기록이 나타난다고 가정하지 마세요.
 
-출처: [Linux 지원 배포판·라이선스·지원 종료 공지](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites), [10월 Linux 릴리스](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#linux--october-2026--101260910004). 배포 전 저장소의 제공 버전과 실제 기기의 `mdatp health` 결과를 대조하세요.
+출처: [Linux 지원 배포판·라이선스·지원 종료 공지](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites), [10월 Linux 릴리스](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#linux--october-2026--101260910004), [12월 Linux 릴리스](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#linux--december-2026--101261020001). 배포 전 저장소의 제공 버전과 실제 기기의 `mdatp health` 결과를 대조하세요.
 
 ## Linux 백신 감사 모드 {/* #linux-antivirus-audit-mode */}
 
