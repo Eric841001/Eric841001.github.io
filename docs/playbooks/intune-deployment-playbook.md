@@ -92,6 +92,15 @@ toc_max_heading_level: 2
 
 출처: [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center).
 
+### Windows 11 빌드 리비전 다섯 자리 대비 {/* #windows-build-revision-five-digits */}
+
+Windows 메시지 센터(2026-12-04)에 따르면 Windows 11 빌드 리비전 번호가 9999를 넘어 일부 버전에서 다섯 자리가 됐습니다(예: 26300.10075). 11월 비보안 미리 보기 업데이트(KB5132057)가 26H2·25H2에 처음 다섯 자리 번호를 적용했고, 2026년 12월 보안 업데이트가 26H2·25H2·24H2에서 다섯 자리 번호를 쓰는 첫 보안 업데이트입니다. 업데이트 동작은 바뀌지 않지만, 빌드 리비전이 네 자리를 넘지 않는다고 가정한 준수 정책·필터·스크립트·보고서는 예상대로 동작하지 않을 수 있습니다. 예를 들어 최대 OS 버전을 `10.0.26200.9999`처럼 지정한 준수 정책은 기기를 비준수로 판정할 수 있습니다.
+
+- Intune 준수 정책, 할당 필터, 스크립트에서 빌드 리비전 비교값으로 9999를 쓰는 곳을 찾아, 관리 솔루션이 지원하는 가장 큰 값으로 바꿉니다.
+- 관리·보안·보고 솔루션 공급업체에 다섯 자리 빌드 리비전을 지원하는지 확인합니다. Windows 업데이트 정책은 바꿀 필요가 없습니다.
+
+출처: [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center), [Intune의 Windows 준수 설정](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings).
+
 ### iOS·iPadOS 개인 기기 등록의 기본 방식 변경 {/* #ios-web-based-enrollment-default */}
 
 Intune Customer Success 블로그(2026-11-23)에 따르면, **2027년 초**부터 관리자가 iOS·iPadOS 등록 프로필을 새로 만들거나 등록 프로필이 없을 때 **웹 기반 기기 등록**이 기본 등록 방식이 됩니다. 기존 등록 프로필에는 영향이 없고, iOS·iPadOS용 회사 포털 앱이 사라지는 것도 아닙니다. 세부 일정은 Message center `MC1476216`을 확인하세요.
