@@ -88,7 +88,7 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 | [프롬프트 분류 세분화(581736)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581736) | 2026년 12월 | Copilot 라이선스 사용자의 Copilot Chat 프롬프트를 13개 범주·41개 하위 범주로 분류해 Microsoft Copilot 대시보드의 기존 4개 범주를 대체합니다. |
 | [Cowork DLP: 민감 정보 유형으로 근거 제한(582559)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582559) | 2027년 1월(미리 보기·정식 제공) | Copilot·Cowork DLP 정책에 `Content contains sensitive information types` 조건과 `Restrict Copilot from processing content` 작업을 지정하면, 해당 민감 정보 유형으로 이미 분류된 파일·메일은 레이블이 없어도 Cowork 응답 근거에서 빠집니다. 사용자의 접근 권한과 검색 노출은 바뀌지 않습니다. |
 | [Outlook 모바일·Mac의 회의 준비(582703)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582703) | 2027년 1월 | 회의 초대 메일 상단의 Copilot 카드에서 사용자가 접근할 수 있는 관련 메일·문서·채팅을 바탕으로 3~4개 요점의 회의 요약을 받습니다(Android·iOS·Mac). |
-| [시스템에서 비즈니스 스킬 학습(579976)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579976) | 2027년 2월(미리 보기 2026년 11월) | 기존 업무 흐름과 비즈니스 로직에서 에이전트용 비즈니스 스킬 제안을 만들고, 관리자가 검토·수정한 뒤 직접 활성화해야만 적용됩니다. |
+| [시스템에서 비즈니스 스킬 학습(579976)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579976) | 2027년 2월(미리 보기 2026년 11월) | 기존 업무 흐름과 비즈니스 로직에서 에이전트용 비즈니스 스킬 제안을 만들고, 제안을 검토·수정한 뒤 승인해 활성화해야만 적용됩니다. |
 
 프롬프트 분류가 바뀌면 사용 보고서의 범주 기준도 달라지므로, 대시보드 지표를 쓰는 보고서는 바뀌기 전에 기존 범주와의 대응표를 만들어 두세요.
 
