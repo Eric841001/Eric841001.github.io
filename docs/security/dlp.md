@@ -127,6 +127,10 @@ Microsoft Defender for Cloud Apps의 **파일 정책은 2027년 1월 6일 종료
 
 Microsoft 365 로드맵([582559](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582559), 2026-12-04 등록, 개발 중, 2027년 1월 미리 보기·정식 제공 예정)에 따르면 Copilot·Cowork DLP 정책에서 민감 정보 유형(SIT)으로 Cowork의 응답 근거를 제한할 수 있게 됩니다. 정책에 `Content contains sensitive information types` 조건과 `Restrict Copilot from processing content` 작업을 지정하면, 해당 유형으로 이미 분류된 파일·메일은 레이블이 없어도 Cowork 근거에서 빠집니다. 사용자의 접근 권한과 검색 노출은 바뀌지 않으므로, 접근 자체를 막아야 하는 자료는 권한과 레이블로 따로 통제하세요.
 
+## Copilot Studio 에이전트 DLP(로드맵) {/* #copilot-studio-agents-dlp-roadmap */}
+
+Microsoft 365 로드맵([582697](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582697), 2026-12-04 등록, 개발 중, 2027년 1월 미리 보기·6월 정식 제공 예정)에 따르면 Copilot Studio로 만든 에이전트와의 상호작용을 Purview DLP로 보호할 수 있게 됩니다. `Agents` 위치에 DLP 정책을 만들고 특정 에이전트로 범위를 정하면, 사용자 프롬프트·에이전트 응답과 지원되는 도구 호출·도구 결과에 들어 있는 민감 정보를 차단합니다. 정책 일치와 작업은 DLP 경고와 Activity explorer에서 조사할 수 있습니다. 로드맵상 대상은 상용(Worldwide) 클라우드입니다. 미리 보기 전까지는 에이전트별 범위 지정, 차단 대상이 될 도구 호출 종류, 라이선스 조건이 공개되지 않았으므로 정책 설계는 미리 보기 문서가 나온 뒤 확정하세요.
+
 ## Endpoint DLP 적용 범위
 
 `Devices` 위치의 정책은 **사용자와 기기가 모두 대상에 포함되어야** 적용됩니다. 기기 온보딩만 완료하고 사용자 범위를 빠뜨리지 않았는지 확인하세요. 로컬 기기에 한 번도 저장하지 않은 데이터는 Endpoint DLP가 파일로 검사·분류할 수 없습니다. 예를 들어 Word에서 만든 문서를 로컬 저장 없이 USB에 바로 저장하는 동작은 이 방식으로 검사하거나 차단하지 못합니다. [사용자·기기 범위와 저장하지 않은 파일의 제한](https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about)을 참고하세요.

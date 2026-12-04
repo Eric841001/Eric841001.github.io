@@ -597,6 +597,7 @@ Microsoft 365 Insider 블로그(2026-12-02 게시, 12-03 갱신)에 따르면 Te
 - **회의 녹화·메모의 민감도 레이블 상속([582254](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582254), 2027년 1월 예정):** 레이블 정책에서 상속을 켜면 레이블이 붙은 회의의 MP4 녹화와 Loop 메모에 같은 레이블이 적용됩니다. 로드맵상 대상은 GCC·GCC High·DoD 정부 클라우드입니다.
 - **외부 봇 탐지·활동 보고서([582050](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582050), 2027년 2월 예정):** 관리자가 테넌트 회의·이벤트에서 외부 봇이 탐지되고 회의에 접근한 기록을 Teams 관리 센터에서 추적할 수 있게 됩니다. 대상은 상용 클라우드와 GCC입니다.
 - **화면 공유 일시 중지([582049](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582049), 2027년 1월 예정):** 발표자가 화면 공유를 멈춘 상태에서 내용을 비공개로 고친 뒤 다시 공유할 수 있습니다. 일시 중지 동안 참석자는 마지막 화면을 봅니다. 대상은 상용 클라우드의 데스크톱·Mac 앱입니다.
+- **전화 참가자의 명시적 동의에 Copilot 포함([582700](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582700), 2027년 1월 예정):** 회의와 1:1 통화에 전화(PSTN)로 참여한 사람에게 적용되는 명시적 동의(Explicit Consent)가 녹음·전사뿐 아니라 Copilot에도 적용됩니다. 정책을 적용하면 한 번의 결정이 세 가지 모두에 적용되므로, 같은 회의·통화에서 나중에 다른 기능이 시작돼도 다시 묻지 않습니다. 전화 참가자는 1을 눌러 동의하고 말하거나, 2를 눌러 거부하고 음소거 상태로 남습니다. 현재 [녹음·전사 동의 문서](https://learn.microsoft.com/en-us/microsoftteams/conferencing-recording-consent)는 다이얼 패드 동의를 녹음·전사 기준으로만 설명하므로, 녹음 동의 정책을 이미 쓰는 조직은 Copilot까지 같은 동의로 묶일 때의 안내 문구를 미리 점검하세요. 대상은 상용·GCC High·DoD 클라우드입니다.
 
 ## 의심스러운 회의·참가자 신고(미리 보기) {/* #report-suspicious-meetings */}
 

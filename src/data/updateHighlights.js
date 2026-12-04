@@ -1,12 +1,14 @@
 // Shared by home highlights and document update notices.
 export const updateGuide = '/knowledge/copilot/official-update-catchup-2026-10';
-export const verifiedOn = '2026-12-04';
+export const verifiedOn = '2026-12-05';
 export const modelUpdate = {
   title: 'GPT-6.2 Sol·Astra · 순차 배포',
   date: '2026-11-20',
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Microsoft Purview', title: 'Copilot Studio 에이전트 DLP', description: 'Agents 위치의 DLP 정책으로 특정 에이전트의 프롬프트·응답·도구 호출에서 민감 정보를 차단하는 기능이 로드맵에 추가됐습니다. 결과는 DLP 경고와 Activity explorer에서 봅니다.', date: '2026-12-04', status: '로드맵 · 2027년 1월 미리 보기 · 6월 GA 예정', path: '/knowledge/security/dlp#copilot-studio-agents-dlp-roadmap'},
+  {category: 'Microsoft Teams', title: '전화 참가자 동의에 Copilot 포함', description: '전화(PSTN) 참가자의 명시적 동의가 녹음·전사와 함께 Copilot에도 적용되고, 한 번 결정하면 같은 회의에서 다시 묻지 않습니다.', date: '2026-12-04', status: '로드맵 · 2027년 1월 예정', path: '/knowledge/microsoft365/teams#roadmap-meeting-security-2026-12'},
   {category: 'Windows', title: 'Windows 11 빌드 리비전 다섯 자리 대비', description: '11월 미리 보기 업데이트(26H2·25H2)에 이어 12월 보안 업데이트가 26H2·25H2·24H2에 다섯 자리 빌드 리비전을 적용하는 첫 보안 업데이트입니다. 최대 OS 버전의 빌드 리비전을 9999로 지정한 준수 정책·필터·스크립트를 점검하세요.', date: '2026-12-04', status: '조치 권장 · 업데이트 정책 변경 불필요', path: '/knowledge/playbooks/intune-deployment-playbook#windows-build-revision-five-digits'},
   {category: 'Defender for Endpoint', title: 'Linux 메모리 검사·12월 macOS·Linux 빌드', description: 'Linux 메모리 검사 정식 제공(101.26071.0005 이상), macOS 101.26102.0009의 설정을 여러 MDM 프로필로 나눠 배포하는 점 구분 키 지원, Linux 101.26102.0001의 Fedora 45 지원과 RemoteUrl 도메인 기록을 정리했습니다.', date: '2026-12-04', status: 'GA · 빌드별 확인', path: '/knowledge/security/defender-for-endpoint#october-2026-platform-updates'},
   {category: 'Copilot Studio', title: 'Copilot Studio 11월 변경 목록', description: '메모리·자연어 앱 만들기·Teams Phone Agent 연결의 정식 제공, 작업 에이전트, 제작자 자격 증명 에이전트의 공유 통제를 정리했습니다.', date: '2026-12-04', status: '변경 목록 갱신 · 메모리는 일부 지역 순차 배포', path: `${updateGuide}#copilot-studio-whats-new-november-2026`},

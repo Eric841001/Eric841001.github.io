@@ -3340,9 +3340,9 @@
   },
   "/knowledge/microsoft365/teams": {
     "file": "docs/microsoft365/teams.md",
-    "checkedOn": "2026-12-03",
+    "checkedOn": "2026-12-05",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-03): 사이드 채팅 문장을 원문 표현(배포 중, 채널 미명시)으로 정정, 로드맵 582049 화면 공유 일시 중지 추가. 이번 대조·수정(2026-12-03): 로드맵 회의 보안 항목 2개(582254 정부 클라우드 레이블 상속, 582050 외부 봇 보고서) 추가. 이번 대조·수정(2026-12-03): 사이드 채팅이 미리 보기 채널 대상 배포임을 명확히 하고 GA 일정·채널 이름이 게시물에 없음을 명시. 이번 대조·수정(2026-12-03): 회의 중 사이드 채팅(Insider) 추가. 이번 대조·수정(2026-12-03): 화면 요청과 Invoke-ChangeMeetingOrganizer를 구분하고 cmdlet은 원래 주최자 사서함이 있을 때 쓰도록 정정. 이번 대조·수정(2026-12-03): 회의 주최자 변경은 현재 주최자나 편집 권한이 있는 대리인이 요청하고, 퇴사자 회의는 관리자가 Invoke-ChangeMeetingOrganizer를 쓰도록 수정. 출처 날짜 표기를 삭제. 2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents, 로드맵의 회의 사칭 보호(573157)·Facilitator 보호 스킬(573450). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-05): 로드맵 582700(전화 참가자 명시적 동의에 Copilot 포함) 추가. 이번 대조·수정(2026-12-03): 사이드 채팅 문장을 원문 표현(배포 중, 채널 미명시)으로 정정, 로드맵 582049 화면 공유 일시 중지 추가. 이번 대조·수정(2026-12-03): 로드맵 회의 보안 항목 2개(582254 정부 클라우드 레이블 상속, 582050 외부 봇 보고서) 추가. 이번 대조·수정(2026-12-03): 사이드 채팅이 미리 보기 채널 대상 배포임을 명확히 하고 GA 일정·채널 이름이 게시물에 없음을 명시. 이번 대조·수정(2026-12-03): 회의 중 사이드 채팅(Insider) 추가. 이번 대조·수정(2026-12-03): 화면 요청과 Invoke-ChangeMeetingOrganizer를 구분하고 cmdlet은 원래 주최자 사서함이 있을 때 쓰도록 정정. 이번 대조·수정(2026-12-03): 회의 주최자 변경은 현재 주최자나 편집 권한이 있는 대리인이 요청하고, 퇴사자 회의는 관리자가 Invoke-ChangeMeetingOrganizer를 쓰도록 수정. 출처 날짜 표기를 삭제. 2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents, 로드맵의 회의 사칭 보호(573157)·Facilitator 보호 스킬(573450). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -3434,6 +3434,16 @@
         "title": "roadmap-582049",
         "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582049",
         "checkedFor": "로드맵 API로 582049의 개발 중 상태, 2027년 1월 예정, 상용 클라우드 대상, 일시 중지 중 참석자에게 마지막 화면이 보인다는 설명을 확인했다."
+      },
+      {
+        "title": "roadmap-582700",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582700",
+        "checkedFor": "로드맵 RSS로 582700의 PSTN 참가자 명시적 동의가 Copilot·녹음·전사에 한 번의 결정으로 적용, 1/2 다이얼 패드, 개발 중, 2027년 1월 GA, Worldwide·GCC High·DoD 대상을 확인했다."
+      },
+      {
+        "title": "Teams 녹음·전사 동의(2026-10-29 갱신)",
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/conferencing-recording-consent",
+        "checkedFor": "현재 문서의 다이얼 패드 동의(1 동의·음소거 해제, 2 거부·음소거 유지)가 녹음·전사 기준으로만 설명됨을 확인했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
@@ -5113,9 +5123,9 @@
   },
   "/knowledge/security/dlp": {
     "file": "docs/security/dlp.md",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-04): Cowork DLP의 민감 정보 유형 근거 제한 로드맵(582559) 추가. 이번 대조·정리(2026-12-01): MDCA 섹션을 제외하고 FTP·SFTP 전송 보호(MC1404319의 2026년 10월 GA 일정, 기본 꺼짐, 지원 동작, Activity explorer 활동명), 네트워크 데이터 보안 라이선스·한도·지연, macOS 27 권한(미리 보기 표기 삭제, Accessibility→Device Control and Data Access, Not updated 상태), Teams DLP 적용 방식과 라이선스를 대조했습니다. Teams 채팅 DLP는 E5 계열 라이선스가 필요하다는 내용을 라이선스 섹션에 추가했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Defender for Cloud Apps 파일 정책의 2027-01-06 종료와 Purview DLP·자동 레이블 지정 이전. 이전 검토: 2026-11-30 추가 대조: 네트워크 데이터 보안의 Azure Firewall 연동(미리 보기) 라이선스와 종량제 불필요 조건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-05): Copilot Studio 에이전트 DLP 로드맵(582697) 추가. 이번 대조·수정(2026-12-04): Cowork DLP의 민감 정보 유형 근거 제한 로드맵(582559) 추가. 이번 대조·정리(2026-12-01): MDCA 섹션을 제외하고 FTP·SFTP 전송 보호(MC1404319의 2026년 10월 GA 일정, 기본 꺼짐, 지원 동작, Activity explorer 활동명), 네트워크 데이터 보안 라이선스·한도·지연, macOS 27 권한(미리 보기 표기 삭제, Accessibility→Device Control and Data Access, Not updated 상태), Teams DLP 적용 방식과 라이선스를 대조했습니다. Teams 채팅 DLP는 E5 계열 라이선스가 필요하다는 내용을 라이선스 섹션에 추가했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Defender for Cloud Apps 파일 정책의 2027-01-06 종료와 Purview DLP·자동 레이블 지정 이전. 이전 검토: 2026-11-30 추가 대조: 네트워크 데이터 보안의 Azure Firewall 연동(미리 보기) 라이선스와 종량제 불필요 조건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -5177,6 +5187,11 @@
         "title": "roadmap-582559",
         "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582559",
         "checkedFor": "로드맵 API로 582559의 SIT 조건, Restrict Copilot from processing content 작업, 미분류 레이블과 무관한 제외, 접근·검색 불변, 2027년 1월 예정을 확인했다."
+      },
+      {
+        "title": "roadmap-582697",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582697",
+        "checkedFor": "로드맵 RSS로 582697의 Agents 위치 정책, 에이전트 범위 지정, 프롬프트·응답·도구 호출·결과 차단, DLP 경고·Activity Explorer 표시, 개발 중, 2027년 1월 미리 보기·6월 GA, Worldwide 대상을 확인했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
