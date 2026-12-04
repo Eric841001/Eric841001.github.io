@@ -120,6 +120,10 @@ Unified Catalog나 Data Map으로 데이터 자산 목록·계보를 관리하�
 
 출처: [Purview 데이터 거버넌스 개요의 종료 안내](https://learn.microsoft.com/en-us/purview/data-governance-overview), [Microsoft 공식 발표(2026년 11월 12일)](https://techcommunity.microsoft.com/blog/microsoft-security-blog/a-next-step-in-the-evolution-of-the-microsoft-data-governance-strategy/4572227), [Partner Center 11월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#update-on-the-microsoft-data-governance-strategy).
 
+## 반복 분류의 동의 화면(로드맵) {/* #recurring-classification-consent-roadmap */}
+
+Microsoft 365 로드맵([582702](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582702), 2026-12-04 등록, 개발 중, 2026년 12월 미리 보기·2027년 1월 정식 제공 예정)에 따르면, 데이터와 맥락이 바뀌어도 기존 콘텐츠의 분류를 최신으로 유지하는 반복 분류를 실행하려면 고객이 동의해야 하며, 이를 위한 동의 화면이 Purview에 추가됩니다. 동의할 담당자와 승인 절차를 미리 정해 두세요.
+
 ## 업무 시나리오 {/* #business-scenario */}
 
 조직은 보통 다음 상황에서 Purview를 도입합니다.

@@ -601,6 +601,10 @@ Microsoft는 2026년 11월 5일 Exchange Server, SharePoint Server, Skype for Bu
 
 모두 계획이므로 일정은 바뀔 수 있습니다. 지금은 지원되는 버전으로 올리고, 최신 보안 업데이트와 사용 가능한 보호 기능을 켜 두세요. 자동 업데이트가 변경 관리 절차와 충돌하지 않는지도 미리 검토하세요.
 
+## Outlook 모바일의 사용자 지정 MailTips(로드맵) {/* #custom-mailtips-mobile-roadmap */}
+
+Microsoft 365 로드맵([582585](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582585), 2026-12-04 등록, 개발 중, 2027년 1월 예정)에 따르면 iOS·Android용 Outlook이 Exchange Online에서 조직이 설정한 사용자 지정 MailTips를 표시합니다. 메일 작성 중 받는 사람에 대한 안내가 모바일에서도 보이므로, 외부 수신자 경고 같은 기존 MailTips 문구가 모바일 화면에 맞는지 미리 확인하세요. 대상은 상용·GCC·GCC High·DoD 클라우드입니다.
+
 ## 캐나다 시간대 변경 후 일정 점검 {/* #canada-time-zone-2026 */}
 
 2026년 11월 1일 캐나다의 대상 지역은 시계를 한 시간 뒤로 돌리지 않았습니다. British Columbia는 UTC−07:00, Alberta는 UTC−06:00, Manitoba는 UTC−05:00을 유지하며, 일부 인접 지역도 영향을 받습니다.

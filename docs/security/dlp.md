@@ -123,6 +123,10 @@ Microsoft Defender for Cloud Apps의 **파일 정책은 2027년 1월 6일 종료
 
 출처: [Defender for Cloud Apps 데이터 보호 정책](https://learn.microsoft.com/en-us/defender-cloud-apps/data-protection-policies), [파일 정책을 Purview로 이전](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview)
 
+## Cowork 근거 제한에 민감 정보 유형 사용(로드맵) {/* #cowork-dlp-sit-roadmap */}
+
+Microsoft 365 로드맵([582559](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582559), 2026-12-04 등록, 개발 중, 2027년 1월 미리 보기·정식 제공 예정)에 따르면 Copilot·Cowork DLP 정책에서 민감 정보 유형(SIT)으로 Cowork의 응답 근거를 제한할 수 있게 됩니다. 정책에 `Content contains sensitive information types` 조건과 `Restrict Copilot from processing content` 작업을 지정하면, 해당 유형으로 이미 분류된 파일·메일은 레이블이 없어도 Cowork 근거에서 빠집니다. 사용자의 접근 권한과 검색 노출은 바뀌지 않으므로, 접근 자체를 막아야 하는 자료는 권한과 레이블로 따로 통제하세요.
+
 ## Endpoint DLP 적용 범위
 
 `Devices` 위치의 정책은 **사용자와 기기가 모두 대상에 포함되어야** 적용됩니다. 기기 온보딩만 완료하고 사용자 범위를 빠뜨리지 않았는지 확인하세요. 로컬 기기에 한 번도 저장하지 않은 데이터는 Endpoint DLP가 파일로 검사·분류할 수 없습니다. 예를 들어 Word에서 만든 문서를 로컬 저장 없이 USB에 바로 저장하는 동작은 이 방식으로 검사하거나 차단하지 못합니다. [사용자·기기 범위와 저장하지 않은 파일의 제한](https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about)을 참고하세요.

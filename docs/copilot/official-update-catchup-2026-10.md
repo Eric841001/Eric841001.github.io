@@ -18,7 +18,8 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 
 </ReadingSummary>
 
-- [12월 초 로드맵 Copilot 항목](#roadmap-copilot-december-2026) · 응답 내보내기 형식 확대, Workspaces 섹션, 프롬프트 분류 세분화(개발 중)
+- [Copilot Studio 11월 변경 목록](#copilot-studio-whats-new-november-2026) · 메모리·자연어 앱 정식 제공, 작업 에이전트, 공유 통제
+- [12월 초 로드맵 Copilot·Cowork 항목](#roadmap-copilot-december-2026) · 응답 내보내기 형식 확대, Workspaces 섹션, Cowork DLP 근거 제한(개발 중)
 - [12월 1일 릴리스 노트](#release-notes-december-1-2026) · Planner Agent 채팅, 페더레이션 커넥터 쓰기 작업, Teams의 새 Copilot 화면
 - [11월 24일 Microsoft Copilot 11월 월간 업데이트](#november-2026-monthly-update) · Workspaces 메모리, Cowork GCC, Teams 순차 통역 과금, 관리자 주도 온보딩 일정
 - [11월 20일 GPT-6.2 Sol·Astra 배포](#gpt-6-2-sol-astra) · 앱별 eligible users와 Frontier 범위, OpenAI 하위처리자·지역 조건 구분
@@ -50,11 +51,33 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 <ReadingSection>
 <ReadingSummary>
 
-## 12월 초 로드맵에 추가된 Copilot 항목 {/* #roadmap-copilot-december-2026 */}
+## Copilot Studio 11월 변경 목록 {/* #copilot-studio-whats-new-november-2026 */}
 
 </ReadingSummary>
 
-2026년 11월 30일~12월 1일 Microsoft 365 로드맵에 새로 등록된 Copilot 항목입니다. 모두 **개발 중(In development)** 상태이고 표의 시기는 로드맵의 예정 시기이므로, 실제 배포는 Message center와 테넌트 화면에서 확인하세요.
+[Copilot Studio 새 기능 문서](https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new)에 2026년 11월 항목이 추가됐습니다(2026-12-04 갱신 기준). 상태 표시는 문서에 적힌 그대로이며, 표시가 없는 항목은 문서에도 상태가 적혀 있지 않습니다.
+
+| 항목 | 문서의 상태 | 내용 |
+|---|---|---|
+| 작업(Task) 에이전트 | 표시 없음 | 연결 에이전트를 따로 만들지 않고 조사·분석·검토 같은 작업을 맡깁니다. Microsoft Copilot harness 기반 에이전트에서 사용합니다. |
+| 워크플로 인라인 에이전트의 성공 기준 | 미리 보기 | 워크플로 안의 인라인 에이전트가 목표를 충족했는지 확인하는 기준을 정합니다. |
+| 제작자 자격 증명이 포함된 에이전트의 공유 통제 | 표시 없음 | 환경 단위로 적용되며, 이미 공유된 에이전트의 공유를 소급해 해제하지는 않습니다. 기존 공유 현황은 따로 점검하세요. |
+| 음성 에이전트의 Teams Phone Agent 연결 | 정식 제공 | Customer Conversation harness 또는 standard harness 에이전트가 대상이며, standard harness에서는 일본이 지원 지역에 추가됐습니다. |
+| 메모리 | 정식 제공 | Microsoft Copilot harness 기반 에이전트가 대상입니다. 정식 제공이 순차 배포 중이라 일부 지역에서는 아직 미리 보기일 수 있습니다. |
+| 자연어로 앱 만들기 | 정식 제공 | 업무 요구를 자연어로 설명해 앱을 만들고 대화로 다듬은 뒤 게시·공유합니다. |
+
+같은 문서의 10월 항목은 Customer Conversation harness를 여전히 미리 보기로 표시합니다. 11월 18일 정식 제공 발표와 표기가 다르므로 [고객 대화형 Harness](#customer-conversation-harness) 항목과 함께 확인하세요.
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 12월 초 로드맵에 추가된 Copilot·Cowork 항목 {/* #roadmap-copilot-december-2026 */}
+
+</ReadingSummary>
+
+2026년 11월 30일~12월 4일 Microsoft 365 로드맵에 새로 등록된 Copilot·Cowork 관련 항목입니다. 모두 **개발 중(In development)** 상태이고 표의 시기는 로드맵의 예정 시기이므로, 실제 배포는 Message center와 테넌트 화면에서 확인하세요.
 
 | 항목 | 예정 시기 | 내용 |
 |---|---|---|
@@ -63,10 +86,13 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 | [Copilot Workspaces 섹션 구성(582069)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582069) | 2027년 1월 | 파일·페이지 등을 계획·조사·산출물 같은 이름 있는 섹션으로 묶고, 모든 구성원이 같은 구성을 봅니다. |
 | [Workspaces에 기존 Project 연결(582068)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582068) | 2027년 1월 | 기존 Copilot Project를 참조로 추가하면 파일을 복사하지 않고 Project의 지원 파일과 결과물을 응답에 활용합니다. |
 | [프롬프트 분류 세분화(581736)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581736) | 2026년 12월 | Copilot 라이선스 사용자의 Copilot Chat 프롬프트를 13개 범주·41개 하위 범주로 분류해 Microsoft Copilot 대시보드의 기존 4개 범주를 대체합니다. |
+| [Cowork DLP: 민감 정보 유형으로 근거 제한(582559)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582559) | 2027년 1월(미리 보기·정식 제공) | Copilot·Cowork DLP 정책에 `Content contains sensitive information types` 조건과 `Restrict Copilot from processing content` 작업을 지정하면, 해당 민감 정보 유형으로 이미 분류된 파일·메일은 레이블이 없어도 Cowork 응답 근거에서 빠집니다. 사용자의 접근 권한과 검색 노출은 바뀌지 않습니다. |
+| [Outlook 모바일·Mac의 회의 준비(582703)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582703) | 2027년 1월 | 회의 초대 메일 상단의 Copilot 카드에서 사용자가 접근할 수 있는 관련 메일·문서·채팅을 바탕으로 3~4개 요점의 회의 요약을 받습니다(Android·iOS·Mac). |
+| [시스템에서 비즈니스 스킬 학습(579976)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579976) | 2027년 2월(미리 보기 2026년 11월) | 기존 업무 흐름과 비즈니스 로직에서 에이전트용 비즈니스 스킬 제안을 만들고, 관리자가 검토·수정한 뒤 직접 활성화해야만 적용됩니다. |
 
 프롬프트 분류가 바뀌면 사용 보고서의 범주 기준도 달라지므로, 대시보드 지표를 쓰는 보고서는 바뀌기 전에 기존 범주와의 대응표를 만들어 두세요.
 
-출처: Microsoft 365 로드맵(각 항목 링크, 2026-11-30~12-01 등록).
+출처: Microsoft 365 로드맵(각 항목 링크, 2026-11-30~12-04 등록).
 
 </ReadingSection>
 

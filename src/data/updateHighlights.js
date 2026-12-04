@@ -7,6 +7,8 @@ export const modelUpdate = {
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Copilot Studio', title: 'Copilot Studio 11월 변경 목록', description: '메모리·자연어 앱 만들기·Teams Phone Agent 연결의 정식 제공, 작업 에이전트, 제작자 자격 증명 에이전트의 공유 통제를 정리했습니다.', date: '2026-12-04', status: '변경 목록 갱신 · 일부 지역 순차 배포', path: `${updateGuide}#copilot-studio-whats-new-november-2026`},
+  {category: 'Microsoft Purview', title: 'Cowork 근거 제한에 민감 정보 유형 사용', description: '레이블이 없어도 민감 정보 유형으로 분류된 파일·메일을 Cowork 근거에서 제외하는 DLP 조건이 로드맵에 추가됐습니다. 접근 권한은 바뀌지 않습니다.', date: '2026-12-04', status: '로드맵 · 2027년 1월 예정', path: '/knowledge/security/dlp#cowork-dlp-sit-roadmap'},
   {category: 'Defender for Endpoint', title: 'Linux 데스크톱 지원 정식 제공', description: 'Defender 101.26102.0001 이상에서 Linux 데스크톱 지원이 GA가 됐고, 변조 방지 감사 모드가 12월 초부터 기본 사용으로 순차 적용됩니다. 데스크톱은 MDE P2(E5·E7) 권한이 필요합니다.', date: '2026-12-03', status: 'GA · 감사 모드 기본 사용', path: '/knowledge/knowledge-center/mde-linux-onboarding'},
   {category: 'Microsoft Entra', title: '11월 Entra 변경 요약', description: '게스트 수명 주기 정책, AD 그룹 보호, PIM 사용자 지정 확장, 에이전트 ID 수명 주기 정책 등의 정식 제공과 PIM 전용 모드·본인 확인 조건부 액세스 미리 보기를 정리했습니다.', date: '2026-12-03', status: 'GA 9건 · 미리 보기 다수', path: '/knowledge/azure/identity#entra-november-2026'},
   {category: 'Microsoft Copilot', title: '12월 초 로드맵의 Copilot 항목', description: '응답을 PowerPoint·Excel·PDF로 내보내기, 복사 시 출처 포함 설정, Workspaces 섹션·Project 연결, 프롬프트 13개 범주 분류 등 개발 중 항목을 정리했습니다.', date: '2026-12-01', status: '로드맵 · 개발 중', path: `${updateGuide}#roadmap-copilot-december-2026`},
