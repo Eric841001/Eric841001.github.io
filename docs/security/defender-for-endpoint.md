@@ -91,7 +91,7 @@ Microsoft는 2026년 11월 17일 Ignite 엔드포인트 보안 발표에서 아�
 
 출처: [Ignite 2026 엔드포인트 보안 발표(2026-11-17)](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-what%E2%80%99s-new-in-endpoint-security/4573835).
 
-## Linux·macOS의 10월 운영 변경 {/* #october-2026-platform-updates */}
+## Linux·macOS의 10~12월 운영 변경 {/* #october-2026-platform-updates */}
 
 Amazon Linux 2 **ARM64**의 Defender 지원은 2026년 10월 31일 종료됐습니다. Linux 데스크톱 지원은 2026년 12월 정식 제공(Defender `101.26102.0001` 이상)됐으며, 데스크톱용 P2 권한과 서버용 라이선스를 구분해야 합니다. [Linux 온보딩 가이드](../knowledge-center/mde-linux-onboarding#october-2026-support)에서 종료 대상과 10월 빌드의 순차 적용 조건을 확인하세요.
 
