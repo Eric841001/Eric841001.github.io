@@ -7,6 +7,7 @@ export const modelUpdate = {
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Microsoft 365 라이선스', title: '제품 약관의 Copilot 변경 2건', description: 'Product Terms 변경 요약 12월 1일 항목에서 Microsoft 365 Copilot과 Copilot for Business가 라이선스 사전 요구 표에서 빠졌고, 12월 2일 항목에서 Copilot Business의 300 사용자 구독 라이선스 한도가 명확해졌습니다.', date: '2026-12-02', status: '제품 약관 변경 요약 반영', path: '/knowledge/microsoft365/licensing'},
   {category: 'Microsoft Graph', title: 'Graph PowerShell v3, PowerShell 7 전용', description: '2026년 4분기 v3.0.0부터 PowerShell 7.x만 지원합니다. Windows PowerShell 5.x는 9월부터 약 12개월 사용 중지 기간이며 5.x 전용 문제는 더 이상 고치지 않습니다.', date: '2026-09-16', status: 'v3 2026년 4분기 예정 · 12월 5일 기준 미출시', path: '/knowledge/azure/identity#graph-powershell-v3'},
   {category: 'Microsoft Graph', title: 'Graph PowerShell·Exchange 모듈 같은 세션 충돌', description: 'MSAL/WAM 충돌로 두 모듈을 한 세션에서 쓰면 인증이 실패하는 알려진 문제(이슈 3576)가 열려 있고, 2.42.0에서 PowerShell 5.1 재발 보고가 있습니다. 자동화는 프로세스를 나눠 실행하세요.', date: '2026-12-04', status: '알려진 문제 · 해결 일정 없음', path: '/knowledge/azure/identity#graph-powershell-exo-conflict'},
   {category: 'Microsoft Graph', title: 'Graph PowerShell 대화형 로그인 변경', description: '2027년 2월 23일부터 기본 앱의 브라우저 대화형 로그인에 더 안전한 응답이 요구됩니다. 2.36.0 이하 버전은 2.37.0 이상으로 올리세요. WAM·디바이스 코드·앱 전용 인증은 직접 영향이 없습니다.', date: '2026-12-02', status: '2027-02-23 시행 예정 · 업그레이드 필요', path: '/knowledge/azure/identity#graph-powershell-signin-2027'},
