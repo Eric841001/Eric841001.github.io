@@ -89,6 +89,16 @@ Microsoft Graph PowerShell SDK [공식 저장소 README](https://github.com/micr
 - **직접 영향 없음:** Windows 브로커(WAM) 로그인, 디바이스 코드 인증, 앱 전용 인증, 조직이 등록한 자체 애플리케이션, 호출자가 넘기는 액세스 토큰은 직접 영향을 받지 않습니다.
 - **현재 버전:** PowerShell Gallery 기준 최신 버전은 2026년 12월 2일 게시된 2.42.0입니다. README는 모든 플랫폼에서 PowerShell 7 이상을 권장합니다. 자동화 서버나 관리자 PC에 고정해 둔 구버전 모듈이 있는지 `Get-Module Microsoft.Graph* -ListAvailable`로 먼저 확인하세요.
 
+### Windows PowerShell 5.1 지원 축소와 v3 일정 {/* #graph-powershell-v3 */}
+
+Microsoft 365 개발자 블로그([2026년 9월 16일 게시, 10월 21일 수정](https://devblogs.microsoft.com/microsoft365dev/investing-in-a-more-reliable-microsoft-graph-powershell-experience/))에 따르면 Microsoft Graph PowerShell 모듈에서 Windows PowerShell 5.x는 발표일부터 12개월의 사용 중지(retirement) 기간에 들어갔습니다.
+
+- **사용 중지 기간의 의미:** 호환성이 아니라 유지 관리가 줄어듭니다. 이 기간에도 v2.x 모듈은 Windows PowerShell 5.1 호환을 계속 선언하고 대부분의 경우 기존처럼 동작하며, 필요하면 보안 수정을 받습니다. 다만 새 기능, 버그 수정, 검증은 PowerShell 7.x를 대상으로 하며, Windows PowerShell 5.x에서만 생기는 문제는 더 이상 적극적으로 조사하거나 고치지 않습니다.
+- **v3 일정:** 2026년 4분기(달력 기준)에 새 주 버전 v3.0.0을 낼 예정입니다. v3.0.0이 나오면 보안 수정이 필요한 경우를 빼고 v2의 새 버전은 나오지 않습니다. v3.x는 PowerShell 7.x에서만 지원하고 Windows PowerShell 5.x를 명시적으로 지원하지 않습니다.
+- **Microsoft 권고:** Windows PowerShell 5.1을 쓰고 있다면 지금부터 PowerShell 7.x 전환을 계획하라고 안내합니다.
+
+12월 5일 기준 v3.0.0은 아직 PowerShell Gallery에 나오지 않았고(최신 2.42.0), SDK 저장소에는 `powershell-v3` 브랜치가 있습니다. 운영 권고(이 블로그의 의견): Windows PowerShell 5.1에서 Graph 모듈을 쓰는 예약 작업과 자동화 계정의 목록을 먼저 만들고, v3 출시 전에 PowerShell 7에서 같은 스크립트를 시험하세요.
+
 ### Exchange Online 모듈과 같은 세션에서 쓸 때 {/* #graph-powershell-exo-conflict */}
 
 SDK 저장소의 [이슈 3576](https://github.com/microsoftgraph/msgraph-sdk-powershell/issues/3576)(2026년 4월 3일 등록, 12월 5일 확인 시 열림, `type:bug`)은 ExchangeOnlineManagement와 Microsoft.Graph 모듈이 한 PowerShell 세션에서 MSAL/WAM 충돌로 서로 호환되지 않는다고 보고합니다. 보고자의 추가 시험에서는 실패 여부가 모듈을 가져온 순서가 아니라 연결한 순서에 따라 달라졌습니다. SDK 저장소 기여자는 2026년 4월 13일 이 문제를 Exchange Online 모듈 팀의 의존성 로딩 방식 때문에 생기는 알려진 문제로 인정하고, 해결 시점은 정해지지 않았다고 답했습니다. 같은 기여자가 9월 23일 완전한 격리를 위한 구조 개편(PR #3789)을 2.41.0에 넣을 예정이라고 했지만, 이후에도 실패 보고가 이어졌습니다.
