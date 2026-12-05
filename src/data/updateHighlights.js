@@ -1,12 +1,14 @@
 // Shared by home highlights and document update notices.
 export const updateGuide = '/knowledge/copilot/official-update-catchup-2026-10';
-export const verifiedOn = '2026-12-05';
+export const verifiedOn = '2026-12-06';
 export const modelUpdate = {
   title: 'GPT-6.2 Sol·Astra · 순차 배포',
   date: '2026-11-20',
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Microsoft Teams', title: '1:1 전화 통화 녹음 동의 출시 중', description: '명시적 동의가 필요한 1:1 PSTN 통화에서 녹음·전사가 시작되면 전화 참가자가 키패드로 동의하거나 거부합니다. 회의 노트테이커 봇 허용 목록(2027년 3월 예정)도 로드맵에 올라왔습니다.', date: '2026-12-04', status: '로드맵 · 출시 중 · 12월 GA 예정', path: '/knowledge/microsoft365/teams#roadmap-meeting-security-2026-12'},
+  {category: 'Microsoft Copilot', title: '생성형 UI 응답', description: '정보 탐색과 판단, 작업 실행을 돕는 더 시각적이고 대화형인 응답을 생성형 UI로 제공하는 항목이 로드맵에 추가됐습니다.', date: '2026-12-04', status: '로드맵 · 개발 중 · 2026년 12월 예정', path: `${updateGuide}#roadmap-copilot-december-2026`},
   {category: 'Microsoft 365 라이선스', title: '제품 약관의 Copilot 변경 2건', description: 'Product Terms 변경 요약 12월 1일 항목에서 Microsoft 365 Copilot과 Copilot for Business가 라이선스 사전 요구 표에서 빠졌고, 12월 2일 항목에서 Copilot Business의 300 사용자 구독 라이선스 한도가 명확해졌습니다.', date: '2026-12-02', status: '제품 약관 변경 요약 반영', path: '/knowledge/microsoft365/licensing'},
   {category: 'Microsoft Graph', title: 'Graph PowerShell v3, PowerShell 7 전용', description: '2026년 4분기 v3.0.0부터 PowerShell 7.x만 지원합니다. Windows PowerShell 5.x는 9월부터 약 12개월 사용 중지 기간이며 5.x 전용 문제는 더 이상 고치지 않습니다.', date: '2026-09-16', status: 'v3 2026년 4분기 예정 · 12월 5일 기준 미출시', path: '/knowledge/azure/identity#graph-powershell-v3'},
   {category: 'Microsoft Graph', title: 'Graph PowerShell·Exchange 모듈 같은 세션 충돌', description: 'MSAL/WAM 충돌로 두 모듈을 한 세션에서 쓰면 인증이 실패하는 알려진 문제(이슈 3576)가 열려 있고, 2.42.0에서 PowerShell 5.1 재발 보고가 있습니다. 자동화는 프로세스를 나눠 실행하세요.', date: '2026-12-04', status: '알려진 문제 · 해결 일정 없음', path: '/knowledge/azure/identity#graph-powershell-exo-conflict'},

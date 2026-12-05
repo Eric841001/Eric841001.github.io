@@ -90,6 +90,7 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 | [Outlook 모바일·Mac의 회의 준비(582703)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582703) | 2027년 1월 | 회의 초대 메일 상단의 Copilot 카드에서 사용자가 접근할 수 있는 관련 메일·문서·채팅을 바탕으로 3~4개 요점의 회의 요약을 받습니다(Android·iOS·Mac). |
 | [시스템에서 비즈니스 스킬 학습(579976)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579976) | 2027년 2월(미리 보기 2026년 11월) | 기존 업무 흐름과 비즈니스 로직에서 에이전트용 비즈니스 스킬 제안을 만들고, 제안을 검토·수정한 뒤 승인해 활성화해야만 적용됩니다. |
 | [Edge 사이드바·새 탭의 Copilot 정부 클라우드 지원(582706)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582706) | 2027년 1월 | Edge 오른쪽 사이드 창과 새 탭 페이지의 Copilot이 GCC·GCC High·DoD 정부 클라우드를 지원합니다. |
+| [생성형 UI로 더 시각적인 응답(581864)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581864) | 2026년 12월 | 생성형 UI로 정보를 탐색하고 판단하고 작업을 실행하도록 돕는, 더 풍부하고 시각적이며 대화형인 응답을 제공합니다(데스크톱·웹, Worldwide). |
 
 프롬프트 분류가 바뀌면 사용 보고서의 범주 기준도 달라지므로, 대시보드 지표를 쓰는 보고서는 바뀌기 전에 기존 범주와의 대응표를 만들어 두세요.
 
