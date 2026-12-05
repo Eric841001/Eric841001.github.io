@@ -81,6 +81,14 @@ Microsoft Entra의 2026년 11월 업데이트(2026-11-06)에 따르면, 조직�
 
 출처: [What's new in Microsoft Entra — November 2026](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/what%E2%80%99s-new-in-microsoft-entra-november-2026/4556457).
 
+## Microsoft Graph PowerShell 대화형 로그인 변경 — 2027년 2월 23일 {/* #graph-powershell-signin-2027 */}
+
+Microsoft Graph PowerShell SDK [공식 저장소 README](https://github.com/microsoftgraph/msgraph-sdk-powershell#upcoming-browser-based-interactive-sign-in-security-change)(2026-12-02 기준)에 따르면 Microsoft는 2027년 2월 23일 오전 11시(태평양 표준시, 한국 시간 2월 24일 오전 4시)부터 기본 Microsoft Graph PowerShell 애플리케이션의 대화형 로그인에 더 안전한 브라우저 응답을 요구할 계획입니다.
+
+- **영향 조건:** 2.36.0 이하 버전을 쓰고, 브라우저 기반 대화형 로그인을 하며, 기본 Microsoft Graph PowerShell 애플리케이션을 쓰는 경우가 모두 해당하면 로그인·재인증이 실패하고 액세스 토큰을 받지 못합니다. 시행 전에 2.37.0 이상으로 올리세요.
+- **직접 영향 없음:** Windows 브로커(WAM) 로그인, 디바이스 코드 인증, 앱 전용 인증, 조직이 등록한 자체 애플리케이션, 호출자가 넘기는 액세스 토큰은 직접 영향을 받지 않습니다.
+- **현재 버전:** PowerShell Gallery 기준 최신 버전은 2026년 12월 2일 게시된 2.42.0입니다. README는 모든 플랫폼에서 PowerShell 7 이상을 권장합니다. 자동화 서버나 관리자 PC에 고정해 둔 구버전 모듈이 있는지 `Get-Module Microsoft.Graph* -ListAvailable`로 먼저 확인하세요.
+
 ## 비즈니스 시나리오 {/* #business-scenario */}
 
 - Azure 관리자 액세스 보호

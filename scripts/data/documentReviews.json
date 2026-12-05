@@ -340,9 +340,9 @@
   },
   "/knowledge/azure/identity": {
     "file": "docs/azure/identity.md",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-04): 11월 Entra GA 목록에 Private Access 커넥터 개선을 추가(GA 9건), 백업·복구 참조 방향과 날짜 표기 정정. 2026-12-04 추가 대조: 2026년 11월 Entra 새 기능(12-03 게시)의 GA·미리 보기 항목 요약. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-05): Microsoft Graph PowerShell 대화형 로그인 변경(2027-02-23, 2.37.0 이상 필요) 추가. 이번 대조·수정(2026-12-04): 11월 Entra GA 목록에 Private Access 커넥터 개선을 추가(GA 9건), 백업·복구 참조 방향과 날짜 표기 정정. 2026-12-04 추가 대조: 2026년 11월 Entra 새 기능(12-03 게시)의 GA·미리 보기 항목 요약. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -419,6 +419,16 @@
         "title": "entra-telephony",
         "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-telephony-providers",
         "checkedFor": "Microsoft가 계속 메시지를 보내는 평가 단계에서 연동을 검증하라는 권고를 확인했습니다."
+      },
+      {
+        "title": "msgraph-sdk-powershell README(2026-12-02 커밋 4af5ac8 기준)",
+        "url": "https://github.com/microsoftgraph/msgraph-sdk-powershell#upcoming-browser-based-interactive-sign-in-security-change",
+        "checkedFor": "2027-02-23 11:00 PST(19:00 UTC) 시행 계획, 2.36.0 이하·브라우저 대화형·기본 앱 세 조건, 2.37.0 이상 업그레이드, WAM·디바이스 코드·앱 전용·자체 앱·호출자 토큰 직접 영향 없음, PowerShell 7 이상 권장을 확인했다."
+      },
+      {
+        "title": "PowerShell Gallery Microsoft.Graph 2.42.0",
+        "url": "https://www.powershellgallery.com/packages/Microsoft.Graph/2.42.0",
+        "checkedFor": "2.42.0이 2026-12-02에 게시된 것을 확인했다."
       }
     ],
     "reviewLevel": "설계 참고사항 확인",

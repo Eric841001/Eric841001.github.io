@@ -7,6 +7,7 @@ export const modelUpdate = {
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Microsoft Graph', title: 'Graph PowerShell 대화형 로그인 변경', description: '2027년 2월 23일부터 기본 앱의 브라우저 대화형 로그인에 더 안전한 응답이 요구됩니다. 2.36.0 이하 버전은 2.37.0 이상으로 올리세요. WAM·디바이스 코드·앱 전용 인증은 직접 영향이 없습니다.', date: '2026-12-02', status: '2027-02-23 시행 예정 · 업그레이드 필요', path: '/knowledge/azure/identity#graph-powershell-signin-2027'},
   {category: 'Microsoft 365 Apps', title: '컴패니언 앱 12월 16일 종료', description: 'Windows 11용 Calendar·People·Files 컴패니언 앱이 종료됩니다. 자동 정리가 없으므로 Apps 관리 센터 자동 설치 설정 해제, Intune 할당 삭제, 제거 스크립트 배포를 진행하세요.', date: '2026-11-05', status: '2026-12-16 종료 · 관리자 제거 필요', path: '/knowledge/playbooks/intune-deployment-playbook#companion-apps-retirement'},
   {category: 'Microsoft Purview', title: 'Copilot Studio 에이전트 DLP', description: 'Agents 위치의 DLP 정책으로 특정 에이전트의 프롬프트·응답·도구 호출에서 민감 정보를 차단하는 기능이 로드맵에 추가됐습니다. 결과는 DLP 경고와 Activity explorer에서 봅니다.', date: '2026-12-04', status: '로드맵 · 2027년 1월 미리 보기 · 6월 GA 예정', path: '/knowledge/security/dlp#copilot-studio-agents-dlp-roadmap'},
   {category: 'Microsoft Teams', title: '전화 참가자 동의에 Copilot 포함', description: '전화(PSTN) 참가자의 명시적 동의가 녹음·전사와 함께 Copilot에도 적용되고, 한 번 결정하면 같은 회의에서 다시 묻지 않습니다.', date: '2026-12-04', status: '로드맵 · 2027년 1월 예정', path: '/knowledge/microsoft365/teams#roadmap-meeting-security-2026-12'},
