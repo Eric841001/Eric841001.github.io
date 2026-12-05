@@ -191,6 +191,17 @@ Scoped permissions의 정식 제공 항목은 11월 2일 개정된 2610 변경 �
 <ReadingSection>
 <ReadingSummary>
 
+## Microsoft 365 컴패니언 앱 종료 — 2026년 12월 16일 {/* #companion-apps-retirement */}
+
+[Microsoft 365 컴패니언 앱 종료 문서](https://learn.microsoft.com/en-us/microsoft-365-apps/companions/companion-app-retirement)(2026-11-05 갱신)에 따르면 Windows 11용 Calendar·People·Files 컴패니언 앱이 2026년 12월 16일 종료되며, 그 전에 완전히 작동하지 않게 됩니다. 앱이 없어져도 일정·연락처·파일은 Microsoft 365 서비스에 그대로 남습니다. 종료 기간에는 보안 수정을 포함한 업데이트가 더 이상 제공되지 않으므로, 문제가 생기면 제거가 해결 방법입니다.
+
+자동 정리는 없으므로 관리자가 직접 제거해야 합니다. 앱은 Microsoft 365 Apps 업데이트를 통한 자동 설치, Intune 등 배포 도구, 사용자 직접 설치의 세 경로로 들어올 수 있습니다.
+
+- **자동 설치 설정 해제:** Microsoft는 Microsoft 365 Apps 업데이트를 통한 자동 설치를 이미 중단했지만, Microsoft 365 Apps 관리 센터의 설정은 자동으로 바뀌지 않습니다. `Device Configuration > Modern App settings > Microsoft 365 companion apps`에서 `Enable automatic installation of Microsoft 365 companion apps`를 해제하세요.
+- **Intune 할당 삭제:** `Apps > Windows`의 `Microsoft 365 companion apps` Win32 앱에 Required 또는 Available for enrolled devices 할당이 있으면 삭제합니다. Required 할당이 남아 있으면 제거한 뒤에도 Intune이 다시 설치합니다.
+- **제거 스크립트 배포:** 문서에 있는 PowerShell 제거 스크립트를 `Devices > Scripts and remediations > Platform scripts`에 Windows 10 이상용으로 추가해 Entra 그룹에 할당합니다. 앱이 없으면 변경 없이 끝나고, 실패하면 Intune이 세 번까지 다시 시도합니다.
+- **사용자 안내:** 관리하지 않는 기기의 사용자에게는 `설정 > 앱 > 설치된 앱`에서 `Microsoft 365 companions`를 제거하도록 안내합니다. 앱 하나를 제거하면 세 앱이 모두 제거됩니다. 대신 Outlook·Teams·Windows 검색·파일 탐색기·OneDrive 등을 쓰도록 알려 주세요.
+
 ## Windows 지원 종료 일정 — 2027년 1월 {/* #windows-lifecycle-2027 */}
 
 </ReadingSummary>
