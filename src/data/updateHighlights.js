@@ -7,6 +7,7 @@ export const modelUpdate = {
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Microsoft Graph', title: 'Graph PowerShell·Exchange 모듈 같은 세션 충돌', description: 'MSAL/WAM 충돌로 두 모듈을 한 세션에서 쓰면 인증이 실패하는 알려진 문제(이슈 3576)가 열려 있고, 2.42.0에서 PowerShell 5.1 재발 보고가 있습니다. 자동화는 프로세스를 나눠 실행하세요.', date: '2026-12-04', status: '알려진 문제 · 해결 일정 없음', path: '/knowledge/azure/identity#graph-powershell-exo-conflict'},
   {category: 'Microsoft Graph', title: 'Graph PowerShell 대화형 로그인 변경', description: '2027년 2월 23일부터 기본 앱의 브라우저 대화형 로그인에 더 안전한 응답이 요구됩니다. 2.36.0 이하 버전은 2.37.0 이상으로 올리세요. WAM·디바이스 코드·앱 전용 인증은 직접 영향이 없습니다.', date: '2026-12-02', status: '2027-02-23 시행 예정 · 업그레이드 필요', path: '/knowledge/azure/identity#graph-powershell-signin-2027'},
   {category: 'Microsoft 365 Apps', title: '컴패니언 앱 12월 16일 종료', description: 'Windows 11용 Calendar·People·Files 컴패니언 앱이 종료됩니다. 자동 정리가 없으므로 Apps 관리 센터 자동 설치 설정 해제, Intune 할당 삭제, 제거 스크립트 배포를 진행하세요.', date: '2026-11-05', status: '2026-12-16 종료 · 관리자 제거 필요', path: '/knowledge/playbooks/intune-deployment-playbook#companion-apps-retirement'},
   {category: 'Microsoft Purview', title: 'Copilot Studio 에이전트 DLP', description: 'Agents 위치의 DLP 정책으로 특정 에이전트의 프롬프트·응답·도구 호출에서 민감 정보를 차단하는 기능이 로드맵에 추가됐습니다. 결과는 DLP 경고와 Activity explorer에서 봅니다.', date: '2026-12-04', status: '로드맵 · 2027년 1월 미리 보기 · 6월 GA 예정', path: '/knowledge/security/dlp#copilot-studio-agents-dlp-roadmap'},

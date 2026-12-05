@@ -89,6 +89,14 @@ Microsoft Graph PowerShell SDK [공식 저장소 README](https://github.com/micr
 - **직접 영향 없음:** Windows 브로커(WAM) 로그인, 디바이스 코드 인증, 앱 전용 인증, 조직이 등록한 자체 애플리케이션, 호출자가 넘기는 액세스 토큰은 직접 영향을 받지 않습니다.
 - **현재 버전:** PowerShell Gallery 기준 최신 버전은 2026년 12월 2일 게시된 2.42.0입니다. README는 모든 플랫폼에서 PowerShell 7 이상을 권장합니다. 자동화 서버나 관리자 PC에 고정해 둔 구버전 모듈이 있는지 `Get-Module Microsoft.Graph* -ListAvailable`로 먼저 확인하세요.
 
+### Exchange Online 모듈과 같은 세션에서 쓸 때 {/* #graph-powershell-exo-conflict */}
+
+SDK 저장소의 [이슈 3576](https://github.com/microsoftgraph/msgraph-sdk-powershell/issues/3576)(2026년 4월 3일 등록, 12월 5일 확인 시 열림, `type:bug`)은 ExchangeOnlineManagement와 Microsoft.Graph 모듈이 한 PowerShell 세션에서 MSAL/WAM 충돌로 서로 호환되지 않는다고 보고합니다. 보고자의 추가 시험에서는 실패 여부가 모듈을 가져온 순서가 아니라 연결한 순서에 따라 달라졌습니다. SDK 저장소 기여자는 2026년 4월 13일 이 문제를 Exchange Online 모듈 팀의 의존성 로딩 방식 때문에 생기는 알려진 문제로 인정하고, 해결 시점은 정해지지 않았다고 답했습니다. 같은 기여자가 9월 23일 완전한 격리를 위한 구조 개편(PR #3789)을 2.41.0에 넣을 예정이라고 했지만, 이후에도 실패 보고가 이어졌습니다.
+
+저장소 이력을 보면 2.42.0 버전 상향(11월 18일) 전에 인증 모듈의 MSAL(Microsoft.Identity.Client)을 4.90.0에서 4.92.0으로 올린 커밋(11월 5일, PR #3893)이 들어갔습니다. Microsoft 365 for IT Pros(2026년 12월 4일)는 2.42.0을 Windows PowerShell 5.1에서 Exchange Online 모듈과 함께 쓸 때 이 충돌이 다시 나타났다고 보고했습니다. 12월 5일 기준 이슈 3576에는 이에 대한 SDK 관리자의 답변이나 수정 일정이 없고, PowerShell 7.7.0에서는 정상 동작한다는 커뮤니티 보고가 있습니다.
+
+운영 권고(이 블로그의 의견): 두 모듈을 쓰는 자동화 스크립트는 PowerShell 프로세스를 나눠 실행하고, 새 SDK 버전은 Exchange Online 모듈과 함께 시험한 뒤 관리자 PC와 자동화 서버에 배포하세요.
+
 ## 비즈니스 시나리오 {/* #business-scenario */}
 
 - Azure 관리자 액세스 보호
