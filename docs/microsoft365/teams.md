@@ -599,6 +599,9 @@ Microsoft 365 Insider 블로그(2026-12-02 게시, 12-03 갱신)에 따르면 Te
 - **화면 공유 일시 중지([582049](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582049), 2027년 1월 예정):** 발표자가 화면 공유를 멈춘 상태에서 내용을 비공개로 고친 뒤 다시 공유할 수 있습니다. 일시 중지 동안 참석자는 마지막 화면을 봅니다. 대상은 상용 클라우드의 데스크톱·Mac 앱입니다.
 - **전화 참가자의 명시적 동의에 Copilot 포함([582700](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582700), 2027년 1월 예정):** 회의와 1:1 통화에 전화(PSTN)로 참여한 사람에게 적용되는 명시적 동의(Explicit Consent)가 녹음·전사뿐 아니라 Copilot에도 적용됩니다. 정책을 적용하면 한 번의 결정이 세 가지 모두에 적용되므로, 같은 회의·통화에서 나중에 다른 기능이 시작돼도 다시 묻지 않습니다. 전화 참가자는 1을 눌러 동의하고 말하거나, 2를 눌러 거부하고 음소거 상태로 남습니다. 현재 [녹음·전사 동의 문서](https://learn.microsoft.com/en-us/microsoftteams/conferencing-recording-consent)는 다이얼 패드 동의를 녹음·전사 기준으로만 설명하므로, 녹음 동의 정책을 이미 쓰는 조직은 Copilot까지 같은 동의로 묶일 때의 안내 문구를 미리 점검하세요. 대상은 상용·GCC High·DoD 클라우드입니다.
 
+- **Teams 워크플로에 Copilot 추가([582104](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582104), 2027년 1월 예정):** 미리 만든 템플릿이나 사용자 지정 워크플로에서 Copilot으로 정보 요약, 콘텐츠 생성, 데이터 변환을 수행하고, 필요하면 사람의 검토 단계를 넣을 수 있습니다. 대상은 상용 클라우드의 데스크톱·Mac·Android·iOS입니다.
+- **워크플로 필드 값의 AI 생성([582564](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582564), 2027년 1월 예정):** Teams에서 워크플로를 만들 때 지원되는 필드에 원하는 값을 자연어로 설명하면, 실행 시 앞 단계의 정보를 바탕으로 AI가 값을 생성합니다. 대상은 상용 클라우드의 데스크톱·Mac입니다.
+
 ## 의심스러운 회의·참가자 신고(미리 보기) {/* #report-suspicious-meetings */}
 
 Defender for Office 365 또는 Defender XDR를 사용하는 조직에서는 사용자가 예약 회의나 Meet now 회의, 또는 개별 참가자를 회의 중이나 회의 후에 **보안 문제로 신고**할 수 있습니다. Teams가 의심스럽다고 표시한 참가자가 문제없다고 판단되면 피드백을 보낼 수도 있습니다. 관리자는 Teams 관리 센터의 `Allow users to report meetings` 정책으로 신고 기능을 켜고 끄며, 신고를 Microsoft에 공유할지는 Defender 포털에서 따로 정합니다.

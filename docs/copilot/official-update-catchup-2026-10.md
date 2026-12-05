@@ -77,7 +77,7 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 
 </ReadingSummary>
 
-2026년 11월 30일~12월 4일 Microsoft 365 로드맵에 새로 등록된 Copilot·Cowork 관련 항목입니다. 모두 **개발 중(In development)** 상태이고 표의 시기는 로드맵의 예정 시기이므로, 실제 배포는 Message center와 테넌트 화면에서 확인하세요.
+2026년 11월 30일~12월 5일 Microsoft 365 로드맵에 새로 등록된 Copilot·Cowork 관련 항목입니다. 모두 **개발 중(In development)** 상태이고 표의 시기는 로드맵의 예정 시기이므로, 실제 배포는 Message center와 테넌트 화면에서 확인하세요.
 
 | 항목 | 예정 시기 | 내용 |
 |---|---|---|
@@ -89,10 +89,11 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 | [Cowork DLP: 민감 정보 유형으로 근거 제한(582559)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582559) | 2027년 1월(미리 보기·정식 제공) | Copilot·Cowork DLP 정책에 `Content contains sensitive information types` 조건과 `Restrict Copilot from processing content` 작업을 지정하면, 해당 민감 정보 유형으로 이미 분류된 파일·메일은 레이블이 없어도 Cowork 응답 근거에서 빠집니다. 사용자의 접근 권한과 검색 노출은 바뀌지 않습니다. |
 | [Outlook 모바일·Mac의 회의 준비(582703)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582703) | 2027년 1월 | 회의 초대 메일 상단의 Copilot 카드에서 사용자가 접근할 수 있는 관련 메일·문서·채팅을 바탕으로 3~4개 요점의 회의 요약을 받습니다(Android·iOS·Mac). |
 | [시스템에서 비즈니스 스킬 학습(579976)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579976) | 2027년 2월(미리 보기 2026년 11월) | 기존 업무 흐름과 비즈니스 로직에서 에이전트용 비즈니스 스킬 제안을 만들고, 제안을 검토·수정한 뒤 승인해 활성화해야만 적용됩니다. |
+| [Edge 사이드바·새 탭의 Copilot 정부 클라우드 지원(582706)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582706) | 2027년 1월 | Edge 오른쪽 사이드 창과 새 탭 페이지의 Copilot이 GCC·GCC High·DoD 정부 클라우드를 지원합니다. |
 
 프롬프트 분류가 바뀌면 사용 보고서의 범주 기준도 달라지므로, 대시보드 지표를 쓰는 보고서는 바뀌기 전에 기존 범주와의 대응표를 만들어 두세요.
 
-출처: Microsoft 365 로드맵(각 항목 링크, 2026-11-30~12-04 등록).
+출처: Microsoft 365 로드맵(각 항목 링크, 2026-11-30~12-05 등록).
 
 </ReadingSection>
 
