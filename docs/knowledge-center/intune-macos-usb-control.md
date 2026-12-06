@@ -46,6 +46,8 @@ Android 기기는 **PTP 모드에서만** Device Control의 제한을 받습니�
 
 macOS Defender 빌드 `101.26092.0009`의 [릴리스 안내](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#macos--october-2026--101260920009)는 기존 **Device Control v1 종료**를 명시합니다. 이전 구성 프로필의 사용 여부를 확인하고, 현재 JSON 정책으로 전환할 계획을 세우세요.
 
+12월 GA 빌드 `101.26102.0009`부터는 점(.)으로 구분한 관리 기본 설정 키를 지원하므로, Defender 설정을 여러 MDM 프로필로 나눠 배포할 수 있습니다([12월 릴리스 기록](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#macos--december-2026--101261020009)). 이 빌드의 릴리스 기록에는 Device Control 변경 항목이 없습니다.
+
 먼저 대상 Mac에서 다음 읽기 전용 명령으로 적용 상태를 확인합니다.
 
 ```bash

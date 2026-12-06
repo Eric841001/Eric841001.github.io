@@ -12,7 +12,7 @@ toc_max_heading_level: 2
 
 Microsoft는 2026년 6월 25일 [Copilot in Excel: Built for the era of Frontier Finance](https://www.microsoft.com/en-us/copilot/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/) 발표에서 Excel Copilot의 스킬(Skills)을 소개했습니다. 스킬은 반복 작업에 쓰는 지시를 저장해 두고 다시 불러 쓰는 기능입니다. 현재 Excel에서는 Microsoft가 제공하는 기본 스킬(`@brandkit`, `@chart-design`, `@clean-data`, `@skill-builder`, `@theme-design`), OneDrive에 저장하는 사용자 지정 스킬, 플러그인이 제공하는 스킬을 사용할 수 있습니다.
 
-스킬은 분석과 보고에 반복해서 쓰는 지시와 출력 형식을 저장합니다. 스킬을 썼다고 계산이 정확하거나 감사 기록이 남는 것은 아니므로, 중요한 재무 파일은 담당자가 원본 자료, 계산 가정, 권한, 변경 내용을 따로 검토해야 합니다.
+스킬은 분석과 보고에 반복해서 쓰는 지시와 출력 형식을 저장합니다. 스킬을 썼다고 계산이 정확하거나 감사 기록이 남는 것은 아니므로, 중요한 재무 파일은 담당자가 원본 자료, 계산 가정, 권한, 변경 내용을 따로 검토해야 합니다. [Excel Copilot FAQ](https://support.microsoft.com/en-us/excel/copilot/frequently-asked-questions-about-copilot-in-excel)도 재무·법률·의료 같은 민감한 영역의 의사결정에는 Copilot 사용을 피하라고 안내하며, Copilot 편집은 계산 옵션(Calculation Options)이 **자동**일 때만 지원됩니다.
 
 <span id="한국어-요약" />
 
@@ -306,9 +306,9 @@ Excel Copilot 스킬은 AI가 보조하는 스프레드시트에서 AI를 활용
 
 ## 작업 기록으로 스킬 만들기 {/* #record-skill */}
 
-`Record a skill`은 순차 배포 중입니다. Excel의 Copilot 입력란에서 `Add > Record a skill`을 선택하고 준비가 끝나면 통합 문서에서 작업을 수행합니다. `Stop` 후 지침을 검토하고 **Save skill**을 눌러야 OneDrive에 저장됩니다.
+`Record a skill`은 순차 배포 중입니다. Excel의 Copilot 입력란에서 `Add > Record a skill`을 선택하고 준비가 끝나면 통합 문서에서 작업을 수행합니다. `Stop` 후 지침을 검토하고 **Save skill**을 눌러야 OneDrive에 저장됩니다. 기록 내용 중 분명하지 않은 부분이 있으면 Copilot이 질문합니다. 선택지를 고르고 **Next**를 누르거나, **Start creating**을 눌러 남은 질문의 답을 Copilot에 맡길 수 있습니다. 스킬을 만들지 않고 기록을 끝내려면 `Stop` 옆 화살표에서 **Stop and discard**를 선택합니다.
 
-기록은 작업의 목적과 방법을 지침으로 만들며, 모든 동작을 기록하거나 같은 셀에 코드를 반복 실행하는 매크로와는 다릅니다. 중단·취소해도 통합 문서 변경은 되돌려지지 않습니다. 현재 통합 문서에만 적용하려면 `.Rules` 시트로 저장하도록 요청하세요. 모델이나 데이터가 바뀌면 결과도 달라질 수 있으므로 사용할 때마다 확인합니다.
+기록은 작업의 목적과 방법을 지침으로 만들며, 모든 동작을 기록하거나 같은 셀에 코드를 반복 실행하는 매크로와는 다릅니다. 중단·취소해도 통합 문서 변경은 되돌려지지 않습니다. 셀 값·수식·서식 같은 지원되는 변경은 기록되지만 일부 Excel 동작은 기록되지 않으므로, 빠진 단계는 Copilot이 질문할 때 설명하세요. 현재 통합 문서에만 적용하려면 `.Rules` 시트로 저장하도록 요청하세요. 모델이나 데이터가 바뀌면 결과도 달라질 수 있으므로 사용할 때마다 확인합니다.
 
 출처: [Microsoft 공식 안내](https://support.microsoft.com/en-gb/excel/copilot/copilot-in-excel-record-a-skill).
 

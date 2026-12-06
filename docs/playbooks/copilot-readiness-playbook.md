@@ -116,13 +116,17 @@ Copilot 라이선스를 할당했다고 배포 준비가 끝난 것은 아닙니
 
 | 사전 요구 사항 | 배포 검증 |
 | --- | --- |
-| 선택한 기능에 필요한 라이선스 | 필요한 제품과 서비스 플랜을 확인합니다. 자격을 갖춘 사용자의 Copilot Chat에는 Copilot 라이선스가 항상 필요한 것은 아닙니다. Copilot 라이선스는 적격 Microsoft 365 구독 없이도 살 수 있지만, Copilot을 쓸 앱·서비스의 라이선스는 따로 필요하고, Microsoft 365 Apps for enterprise 기기 기반 라이선스에서는 Copilot을 쓸 수 없습니다. |
+| 선택한 기능에 필요한 라이선스 | 필요한 제품과 서비스 플랜을 확인합니다. 자격을 갖춘 사용자의 Copilot Chat에는 Copilot 라이선스가 항상 필요한 것은 아닙니다. Copilot 라이선스는 적격 Microsoft 365 구독 없이도 살 수 있지만, Copilot을 쓸 앱·서비스의 라이선스는 따로 필요하고, Microsoft 365 Apps for enterprise 기기 기반 라이선스에서는 Copilot을 쓸 수 없습니다. 사용자 계정이 라이선스 요건을 충족하는지는 Copilot License Details 진단으로 확인할 수 있습니다. |
+| 관리자 역할 | AI 관리자(AI Administrator) 역할은 전역 관리자 권한 없이 Copilot·AI 관리 기능에 접근할 수 있으므로 우선 검토하고(운영 권고), 관리자가 수행할 작업에 맞춰 역할을 할당합니다. |
 | Microsoft Entra ID 계정 | 사용자가 의도한 테넌트 ID와 정책 조합으로 인증할 수 있는지 확인합니다. |
 | 사서함 데이터를 사용하는 기능의 Exchange Online 사서함 | 사서함 데이터를 사용할 때 필요합니다. 지원되는 기능은 허용된 보관(archive), 공유, 위임 콘텐츠를 사용할 수 있으며 그룹 사서함은 지원되지 않습니다. |
-| Microsoft 365 Apps | 지원되는 앱을 배포하고, 연결된 환경(connected experiences)의 개인정보 보호 설정을 검토하고, Office Feature Updates 작업이 실행되도록 허용합니다. |
+| Microsoft 365 Apps | 지원되는 앱을 배포하고, 연결된 환경(connected experiences)의 개인정보 보호 설정을 검토하고, Office Feature Updates 작업이 실행되도록 허용합니다. Outlook은 지원되는 클래식 Outlook과 Windows·Mac용 새 Outlook에서 사용할 수 있습니다. |
+| Teams·Teams Phone | 회의가 끝난 뒤 Copilot이 회의 내용을 참조하게 하려면 전사 또는 녹음을 구성합니다. Teams Phone에서 VoIP 통화의 Copilot에는 Copilot 라이선스가, PSTN 통화에는 Teams Phone 라이선스·통화 요금제(calling plan)·Copilot 라이선스가 필요합니다. 통화 내용을 쓰려면 전사나 녹음을 켜야 하며, 참가자에게는 해당 전사·녹음 알림이 표시됩니다. |
+| Loop·Whiteboard | Loop나 Whiteboard에서 Copilot을 쓰려면 테넌트에서 해당 앱을 사용하도록 설정합니다. |
+| 운영 체제(Copilot 앱) | Windows 11 22H2 이상(EdgeUpdate 1.3.253.25 이상, x64·ARM64 설치 파일), macOS 13(Ventura) 이상, iOS·iPadOS 16.0 이상, Android 10 이상인지 확인합니다. |
 | OneDrive | 선택한 Copilot 시나리오가 OneDrive 기반 기능에 의존하면 OneDrive를 프로비저닝합니다. |
 | 브라우저 | 웹용 Word, Excel, PowerPoint의 Copilot에 필요한 쿠키를 허용합니다. 응답에 포함된 링크를 쓰려면 `[*.]safelinks.protection.outlook.com`의 타사 쿠키를 허용하세요. 차단하면 **Unable to verify link** 오류가 발생할 수 있습니다. |
-| 네트워크 | Microsoft 365 엔드포인트와 `*.cloud.microsoft` 도메인 전체를 허용하고, `*.office.com`, `*.cloud.microsoft`, `copilot.cloud.microsoft`에 대한 WebSocket(WSS) 연결을 허용합니다. Copilot 앱의 기본 주소가 `copilot.cloud.microsoft`로 바뀌고 있으므로 URL 필터와 프록시에서 이 주소가 막히지 않는지 확인합니다. TLS 검사, 프록시 시간 제한, 경계 보안 통제를 검토합니다. |
+| 네트워크 | Microsoft 365 엔드포인트와 `*.cloud.microsoft` 도메인 전체를 허용하고, `*.office.com`, `*.cloud.microsoft`, `copilot.cloud.microsoft`에 대한 WebSocket(WSS) 연결을 허용합니다. Copilot 앱의 기본 주소가 `copilot.cloud.microsoft`로 바뀌고 있으므로 URL 필터와 프록시에서 이 주소가 막히지 않는지 확인합니다. TLS 검사, 프록시 시간 제한, 경계 보안 통제를 검토합니다. 개인 Microsoft 계정 로그인을 막으려고 `copilot.cloud.microsoft`를 차단하고 있다면, 대신 테넌트 제한(tenant restrictions)을 대상 통제로 검토하세요. |
 
 클라이언트의 자격 표시나 라이선스 취득 상태만 보고 Exchange Online 사서함, OneDrive, 네트워크, 애플리케이션 의존 관계의 프로비저닝이 끝났다고 판단하지 마세요. 파일럿 검수 전에 라이선스 권한과 워크로드 프로비저닝 근거를 모두 기록합니다.
 

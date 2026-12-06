@@ -87,6 +87,7 @@ Windows Server 2016의 모든 버전은 **2027년 1월 12일** 연장 지원이 
 - Azure와 온-프레미스의 Windows Server 2016 VM 목록을 만들고, 업그레이드·재구축·ESU 중 하나를 VM별로 정합니다.
 - Azure VM의 ESU 제공 방식과 비용은 수명 주기 페이지에 연결된 ESU 안내에서 확인하세요.
 - 업그레이드 전에 애플리케이션 지원 여부와 백업·복구 절차를 시험합니다.
+- Windows Update 연결용 인증서가 2027년 5월 17일과 6월 19일에 만료됩니다. Windows Server 2016은 **2027년 5월 17일 전에** 2026년 7월 보안 업데이트 이상을 설치해야 하며, 교체 인증서가 없는 장치는 만료 후 Windows Update에 접근할 수 없습니다. WSUS로 업데이트를 받는 장치에는 해당하지 않습니다([2026-10-08 Windows 메시지 센터 알림](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center)). ESU로 계속 운영할 VM은 특히 이 기한을 확인하세요(운영 권고).
 
 출처: [Windows Server 2016 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016), [2027년 지원 종료 제품](https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2027), [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center).
 
