@@ -7,6 +7,7 @@ export const modelUpdate = {
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Agent 365', title: 'Business Analytics는 아직 Frontier', description: '로드맵은 현재 Launched로 표시되지만 Learn 문서는 Frontier 미리 보기로 안내합니다. Copilot 라이선스 50개 이상 할당과 지출 정책 설정 등이 전제이고(청구 켜기·접근 권한 설정도 필요), 타사 에이전트 데이터는 Agent 365 라이선스가 필요합니다.', date: '2026-12-04', status: 'Frontier 미리 보기 · 로드맵 Launched', path: '/knowledge/copilot/copilot-cowork-cost-governance#ignite-2026-cowork-status'},
   {category: 'Microsoft Teams', title: '1:1 전화 통화 녹음 동의 출시 중', description: '명시적 동의가 필요한 1:1 PSTN 통화에서 녹음·전사가 시작되면 전화 참가자가 키패드로 동의하거나 거부합니다. 회의 노트테이커 봇 허용 목록(2027년 3월 예정)도 로드맵에 올라왔습니다.', date: '2026-12-04', status: '로드맵 · 출시 중 · 12월 GA 예정', path: '/knowledge/microsoft365/teams#roadmap-meeting-security-2026-12'},
   {category: 'Microsoft Copilot', title: '생성형 UI 응답', description: '정보 탐색과 판단, 작업 실행을 돕는 더 시각적이고 대화형인 응답을 생성형 UI로 제공하는 항목이 로드맵에 추가됐습니다.', date: '2026-12-04', status: '로드맵 · 개발 중 · 2026년 12월 예정', path: `${updateGuide}#roadmap-copilot-december-2026`},
   {category: 'Microsoft 365 라이선스', title: '제품 약관의 Copilot 변경 2건', description: 'Product Terms 변경 요약 12월 1일 항목에서 Microsoft 365 Copilot과 Copilot for Business가 라이선스 사전 요구 표에서 빠졌고, 12월 2일 항목에서 Copilot Business의 300 사용자 구독 라이선스 한도가 명확해졌습니다.', date: '2026-12-02', status: '제품 약관 변경 요약 반영', path: '/knowledge/microsoft365/licensing'},
