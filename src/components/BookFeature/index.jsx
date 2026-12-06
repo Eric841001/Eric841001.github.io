@@ -45,7 +45,7 @@ function Stores({compact, where}) {
     <div className={styles.stores}>
       {open.map((s, i) => (
         <a key={s.name} className={i === 0 ? styles.buy : styles.buy2} href={s.url} target="_blank" rel="noopener noreferrer" onClick={() => track('book_purchase_click', {store: s.name, placement: where})}>
-          {s.name}에서 구매하기 {ARR}
+          {s.name}<span className={styles.buyTail}>에서 구매하기</span> {ARR}
         </a>
       ))}
       {!compact && soon.length > 0 && (

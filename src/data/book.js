@@ -25,8 +25,9 @@ const book = {
   ],
   stores: [
     {name: '교보문고', url: 'https://product.kyobobook.co.kr/detail/S000222076291'},
+    {name: '영풍문고', url: 'https://www.ypbooks.co.kr/books/202611278856701018'},
     {name: '예스24', url: 'https://www.yes24.com/product/goods/202593415'},
-    {name: '영풍문고', url: ''},
+    {name: '알라딘', url: 'https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408029656'},
   ],
 };
 

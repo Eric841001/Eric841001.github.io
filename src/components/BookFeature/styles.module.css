@@ -121,3 +121,16 @@
 .tocStores .tocBuy:only-child{grid-column:1 / -1}
 .inline .buy2{min-height:44px;padding:0 18px;font-size:14.5px;border:1px solid var(--c-line);color:var(--c-ink)!important}
 .inline .buy2:hover{border-color:var(--c-ink)}
+/* 판매처 세 곳: 홀수 마지막 버튼은 한 줄 전체 */
+.tocStores .tocBuy:last-child:nth-child(odd){grid-column:1 / -1}
+/* 휴대폰 문서 끝: 판매처 버튼을 같은 너비 두 칸으로 */
+@media (max-width:640px){
+  .inlineActs{flex-direction:column;align-items:stretch}
+  .inline .stores{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+  .inline .buy,.inline .buy2{justify-content:center;padding:0 8px;font-size:13.5px;gap:6px}
+  .inline .more{align-self:flex-start}
+}
+@media (max-width:640px){
+  .inline .buyTail{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .inline .buy,.inline .buy2{font-size:14.5px;white-space:nowrap}
+}
