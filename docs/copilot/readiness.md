@@ -67,7 +67,7 @@ import UpdateBrief from '@site/src/components/UpdateBrief';
 
 Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 도입을 라이선스 할당부터 시작하지 마세요.
 
-이 평가는 ID, 보안, 데이터 거버넌스, SharePoint 권한, 정보 아키텍처, 사용자 정착, 운영 지원 전반의 준비를 권장합니다. 이 권장 사항은 [제품 사전 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)과 별개입니다. 2026-12-01 기준 제품 사전 요구 사항은 적격 Microsoft 365 기본 구독과 Microsoft Copilot 라이선스, Entra ID 회사·학교 계정, 지원되는 앱과 운영 체제·브라우저, `*.cloud.microsoft`를 포함한 네트워크 접근입니다. 메일·일정·회의 데이터를 근거로 쓰는 기능에는 Exchange Online 사서함이, 일부 기능에는 OneDrive 계정이 필요합니다. Microsoft Copilot Chat(이전 이름 Microsoft 365 Copilot Chat)은 적격 구독 사용자에게 별도 Copilot 라이선스 없이 제공됩니다. Microsoft는 SharePoint Advanced Management와 Purview로 과다 공유를 정리하는 [보안·거버넌스 기반 구성](https://learn.microsoft.com/en-us/copilot/plan/secure-govern-copilot-foundational-deployment-guidance)을 필수는 아니지만 강하게 권장합니다.
+이 평가는 ID, 보안, 데이터 거버넌스, SharePoint 권한, 정보 아키텍처, 사용자 정착, 운영 지원 전반의 준비를 권장합니다. 이 권장 사항은 [제품 사전 요구 사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)과 별개입니다. 2026년 11월 5일 갱신된 요구 사항 문서(2026-12-06 확인)에 따르면 주요 제품 사전 요구 사항은 Microsoft Copilot 라이선스(적격 Microsoft 365 구독 없이도 구매 가능), Copilot을 사용할 Microsoft 365 앱·서비스의 라이선스, Entra ID 회사·학교 계정, 지원되는 Copilot 앱 운영 체제와 웹 환경의 브라우저·쿠키 설정, `*.cloud.microsoft`를 포함한 네트워크 접근입니다. 메일·일정·회의 데이터를 근거로 쓰는 기능에는 Exchange Online 사서함이, 일부 기능에는 OneDrive 계정이 필요합니다. Microsoft 365 Apps for enterprise의 기기 기반 라이선스로는 Copilot을 사용할 수 없습니다. Microsoft Copilot Chat(이전 이름 Microsoft 365 Copilot Chat)은 적격 구독 사용자에게 별도 Copilot 라이선스 없이 제공됩니다. Microsoft는 SharePoint Advanced Management와 Purview로 과다 공유를 정리하는 [보안·거버넌스 기반 구성](https://learn.microsoft.com/en-us/copilot/plan/secure-govern-copilot-foundational-deployment-guidance)을 필수는 아니지만 강하게 권장합니다.
 
 이 프레임워크는 Copilot 파일럿이나 전사 배포 전에 조직의 준비 상태를 평가하는 표준 평가 모델을 제공합니다.
 
@@ -77,7 +77,7 @@ Microsoft Copilot(이전 이름 Microsoft 365 Copilot) 도입을 라이선스 �
 
 ## 링크가 열리지 않을 때 확인할 설정
 
-Copilot Chat이나 Copilot Studio 에이전트의 응답 링크를 눌렀을 때 **Unable to verify link**가 나타나면 브라우저의 타사 쿠키 정책을 확인하세요. Safe Links 검사에 필요한 `[*.]safelinks.protection.outlook.com`의 쿠키가 차단되면 링크가 열리지 않을 수 있습니다. Edge·Chrome에서는 `CookiesAllowedForUrls` 정책의 해당 사이트 예외를 검토합니다. [Copilot 브라우저 요구사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements#operating-system-requirements)을 참고하세요.
+Copilot Chat이나 Copilot Studio 에이전트의 응답 링크를 눌렀을 때 **Unable to verify link**가 나타나면 브라우저의 타사 쿠키 정책을 확인하세요. Safe Links 검사에 필요한 `[*.]safelinks.protection.outlook.com`의 쿠키가 차단되면 링크가 열리지 않을 수 있습니다. Edge·Chrome에서는 `CookiesAllowedForUrls` 정책의 해당 사이트 예외를 검토합니다. [Copilot 브라우저 요구사항](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements#browser-and-cookie-requirements)을 참고하세요.
 
 ## 현재 모델 준비도 추가 점검 {/* #gpt-56-readiness-addendum */}
 

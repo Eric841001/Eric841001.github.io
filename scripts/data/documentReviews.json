@@ -951,11 +951,16 @@
   },
   "/knowledge/copilot/copilot-studio": {
     "file": "docs/copilot/copilot-studio.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-06",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·정리(2026-12-01): IT 헬프데스크 아래 중복된 '한국어 요약'을 삭제하고 #한국어-요약 앵커를 IT 헬프데스크 에이전트 제목 앞 span으로 유지했습니다. 2026년 플랫폼 변화 절에 Microsoft Copilot·Customer Conversation·Standard 세 하네스의 용도와 과금 표를 추가했습니다. Microsoft 365 Copilot 표기를 Microsoft Copilot으로 바꾸고, 링크 없던 참고 자료 8개를 Learn 공식 페이지로 연결했습니다. PPAC 크레딧 할당·에이전트 월 한도·흐름 별도 용량 검사, 인증 옵션, 지식 원본 표 링크, Agent Builder 명칭을 공식 문서와 대조했습니다. 이번 대조·수정(2026-12-01): Agent365를 Microsoft Agent 365로 수정, 감사 로그 링크를 Purview Copilot 감사 문서로 교체. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 개별 대조·수정: 지식 원본과 인증의 지원표, 별도 Fabric·외부 시스템 연결, 데모 사이트의 시험 용도를 구분했습니다. SharePoint 지식 원본의 사용자 읽기 권한과 문서 안 링크의 검색 범위를 확인했습니다. 환경 용량과 에이전트 월 한도, 흐름 예외, 리소스 지출 정책의 적용 범위를 대조했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
+    "scope": "이번 대조·수정(2026-12-06): 지식 원본 표와 SharePoint 지식 설정 문서가 standard harness 기준임을 반영해 '선택한 하네스' 문장을 고쳤습니다. 이번 대조·정리(2026-12-01): IT 헬프데스크 아래 중복된 '한국어 요약'을 삭제하고 #한국어-요약 앵커를 IT 헬프데스크 에이전트 제목 앞 span으로 유지했습니다. 2026년 플랫폼 변화 절에 Microsoft Copilot·Customer Conversation·Standard 세 하네스의 용도와 과금 표를 추가했습니다. Microsoft 365 Copilot 표기를 Microsoft Copilot으로 바꾸고, 링크 없던 참고 자료 8개를 Learn 공식 페이지로 연결했습니다. PPAC 크레딧 할당·에이전트 월 한도·흐름 별도 용량 검사, 인증 옵션, 지식 원본 표 링크, Agent Builder 명칭을 공식 문서와 대조했습니다. 이번 대조·수정(2026-12-01): Agent365를 Microsoft Agent 365로 수정, 감사 로그 링크를 Purview Copilot 감사 문서로 교체. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 개별 대조·수정: 지식 원본과 인증의 지원표, 별도 Fabric·외부 시스템 연결, 데모 사이트의 시험 용도를 구분했습니다. SharePoint 지식 원본의 사용자 읽기 권한과 문서 안 링크의 검색 범위를 확인했습니다. 환경 용량과 에이전트 월 한도, 흐름 예외, 리소스 지출 정책의 적용 범위를 대조했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Knowledge sources summary (standard harness)",
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-copilot-studio",
+        "checkedFor": "문서 첫머리 \"features used in agents or agent flows powered by the standard harness\" (2026-12-03) · harness 개요: Microsoft Copilot·Customer Conversation·standard 세 가지"
+      },
       {
         "title": "studio-overview",
         "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
@@ -1540,11 +1545,16 @@
   },
   "/knowledge/copilot/readiness": {
     "file": "docs/copilot/readiness.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-06",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·정리(2026-12-01): 핵심 요약의 제품 사전 요구 사항을 2026-12-01 기준 Microsoft Copilot requirements 문서와 대조해 기본 구독+Copilot 라이선스, Entra ID 계정, 앱·OS·브라우저, *.cloud.microsoft 네트워크, Exchange Online 사서함(사서함 기반 기능), 일부 기능의 OneDrive, Copilot Chat의 라이선스 조건, 보안·거버넌스 기반 권장을 반영했습니다. Safe Links 쿠키(Unable to verify link, CookiesAllowedForUrls) 안내가 현재 문서와 일치함을 확인했습니다. 긴급 액세스 계정 안내에 FIDO2/인증서 기반 인증과 최소 90일 주기 검증을 추가했습니다. 이름 없는 참고 자료 4개를 공식 링크로 바꾸고 이름을 Microsoft Copilot으로 맞췄습니다. 점수 가중치·등급은 이 문서의 제안값이라 출처 대조 대상이 아닙니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 개별 대조: 응답 링크 Safe Links 검사에 필요한 타사 쿠키와 Edge·Chrome 사이트 예외.",
+    "scope": "이번 대조·수정(2026-12-06): 제품 사전 요구 사항(본문 11-05 갱신, 12-06 확인)에 맞춰 적격 기본 구독 요건을 'Copilot 라이선스(구독 없이도 구매 가능)+사용할 앱·서비스 라이선스'로 고치고 기기 기반 라이선스 제외를 추가했으며, 브라우저 쿠키 링크 앵커를 #browser-and-cookie-requirements로 바로잡았습니다. 이번 대조·정리(2026-12-01): 핵심 요약의 제품 사전 요구 사항을 2026-12-01 기준 Microsoft Copilot requirements 문서와 대조해 기본 구독+Copilot 라이선스, Entra ID 계정, 앱·OS·브라우저, *.cloud.microsoft 네트워크, Exchange Online 사서함(사서함 기반 기능), 일부 기능의 OneDrive, Copilot Chat의 라이선스 조건, 보안·거버넌스 기반 권장을 반영했습니다. Safe Links 쿠키(Unable to verify link, CookiesAllowedForUrls) 안내가 현재 문서와 일치함을 확인했습니다. 긴급 액세스 계정 안내에 FIDO2/인증서 기반 인증과 최소 90일 주기 검증을 추가했습니다. 이름 없는 참고 자료 4개를 공식 링크로 바꾸고 이름을 Microsoft Copilot으로 맞췄습니다. 점수 가중치·등급은 이 문서의 제안값이라 출처 대조 대상이 아닙니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 개별 대조: 응답 링크 Safe Links 검사에 필요한 타사 쿠키와 Edge·Chrome 사이트 예외.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Microsoft Copilot requirements",
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements",
+        "checkedFor": "Copilot 라이선스(적격 Microsoft 365 구독 없이 구매 가능), 앱·서비스 라이선스 필요, Entra 계정, Copilot 앱 OS·웹 브라우저·쿠키, *.cloud.microsoft, Apps for enterprise 기기 기반 라이선스 불가, Browser and cookie requirements의 Safe Links 쿠키 (본문 갱신 2026-11-05, 2026-12-06 확인)"
+      },
       {
         "title": "copilot-models",
         "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-1-sol-and-claude-sonnet-5-5-in-microsoft-copilot/4560801",
@@ -2419,11 +2429,16 @@
   },
   "/knowledge/knowledge-center/mde-macos-onboarding": {
     "file": "docs/knowledge-center/mde-macos-onboarding.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-06",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·정리(2026-12-01): '한국어 요약'의 고유 내용(시스템 확장·전체 디스크 접근 권한·온보딩 상태 시험, 설치만으로 완료 판단 금지)을 핵심 요약에 합치고 섹션을 삭제해 span 앵커를 남겼습니다. Defender 지원 macOS(27·26·15), 릴리스 기록의 14 이상 문구, 11월 101.26092.0012·10월 101.26092.0009·101.26082.0012 항목을 대조하고 0009의 Bluetooth 권한·TVM 인벤토리·성능 프로필 항목을 추가했습니다. Intune 지원 버전(macOS 15 이상)과 등록 허용 버전(13 이상) 구분을 추가했습니다. macOS 준수 설정의 무사용자 기기·암호 만료 주의, Defender 조건부 액세스 문서의 Windows 대상 범위를 확인했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 지원 OS·아키텍처, 배포 요구 사항과 10·11월 빌드, P1/P2 기능 및 macOS 준수 설정을 대조했습니다. 사용자 없는 기기의 준수 평가 미지원과 암호 요구 시 기존 계정에 미치는 영향을 보강했습니다.",
+    "scope": "이번 대조·수정(2026-12-06): 에이전트 변경 절을 10~12월로 넓히고 12월 GA 빌드 101.26102.0009(20.126102.9.0)의 변경을 추가했습니다. 이번 대조·정리(2026-12-01): '한국어 요약'의 고유 내용(시스템 확장·전체 디스크 접근 권한·온보딩 상태 시험, 설치만으로 완료 판단 금지)을 핵심 요약에 합치고 섹션을 삭제해 span 앵커를 남겼습니다. Defender 지원 macOS(27·26·15), 릴리스 기록의 14 이상 문구, 11월 101.26092.0012·10월 101.26092.0009·101.26082.0012 항목을 대조하고 0009의 Bluetooth 권한·TVM 인벤토리·성능 프로필 항목을 추가했습니다. Intune 지원 버전(macOS 15 이상)과 등록 허용 버전(13 이상) 구분을 추가했습니다. macOS 준수 설정의 무사용자 기기·암호 만료 주의, Defender 조건부 액세스 문서의 Windows 대상 범위를 확인했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 지원 OS·아키텍처, 배포 요구 사항과 10·11월 빌드, P1/P2 기능 및 macOS 준수 설정을 대조했습니다. 사용자 없는 기기의 준수 평가 미지원과 암호 요구 시 기존 계정에 미치는 영향을 보강했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Microsoft Defender for Endpoint releases — macOS December 2026",
+        "url": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#macos--december-2026--101261020009",
+        "checkedFor": "101.26102.0009, 20.126102.9.0, 점 구분 관리 기본 설정 키로 여러 MDM 프로필 배포, AI 에이전트 런타임 보호·EDR 상태 보고 개선, 동작 모니터링 확장, GA(새 기능 문서), Node.js 인벤토리 (2026-12-04)"
+      },
       {
         "title": "mac-prereq",
         "url": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-mac-prerequisites",
@@ -2812,11 +2827,16 @@
   },
   "/knowledge/licensing/july-2026-microsoft-licensing-update": {
     "file": "docs/licensing/july-2026-microsoft-licensing-update.md",
-    "checkedOn": "2026-12-03",
+    "checkedOn": "2026-12-06",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-03): Microsoft 365 없는 Copilot 상품의 포함 범위(Copilot 안의 Office 기능 vs Office 앱 안의 Copilot)를 원문대로 정정하고, 지난 날짜 표현과 레거시 가격 파일 문장을 원문에 맞춤. 2026-12-03 추가 대조: 12월 1일 Microsoft Copilot 블로그의 Microsoft 365 구독 없는 Copilot 출시와 포함·제외 기능 설명. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-06): Copilot 라이선스 옵션 문서(12-04 갱신)가 적격 구독 없는 구매를 안내하도록 바뀐 점을 반영해 '아직 기존 add-on 기준' 문장을 고쳤습니다. 이번 대조·수정(2026-12-03): Microsoft 365 없는 Copilot 상품의 포함 범위(Copilot 안의 Office 기능 vs Office 앱 안의 Copilot)를 원문대로 정정하고, 지난 날짜 표현과 레거시 가격 파일 문장을 원문에 맞춤. 2026-12-03 추가 대조: 12월 1일 Microsoft Copilot 블로그의 Microsoft 365 구독 없는 Copilot 출시와 포함·제외 기능 설명. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "What you need to use Microsoft Copilot (Copilot license options)",
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
+        "checkedFor": "E7 포함, 상용·미국 정부·교육 적격 구독 add-on, 적격 Microsoft 365 구독 없이 구매 가능, 사용 가능한 기능은 앱·서비스 라이선스에 따라 다름 (2026-12-04 갱신) · 구매 전 Product Terms·가격·플랜에서 자격 확인 안내"
+      },
       {
         "title": "Expanding the availability of Copilot",
         "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
@@ -3828,11 +3848,16 @@
   },
   "/knowledge/playbooks/copilot-readiness-playbook": {
     "file": "docs/playbooks/copilot-readiness-playbook.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-06",
     "kind": "설계·실행 프레임워크",
-    "scope": "이번 대조·정리(2026-12-01): '한국어 운영 요약' 내용을 핵심 요약에 합치고 기존 앵커를 span으로 유지했습니다. 제품명을 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)으로 바꾸고 Copilot Chat 명칭 변경을 반영했습니다. 요구 사항 문서와 대조해 copilot.cloud.microsoft WSS 허용과 cloud.microsoft 도메인 전체 허용을 추가했습니다. Copilot·AI 앱 보존 위치가 Teams chats and Copilot interactions에서 Microsoft Copilot experiences 등으로 분리된 점과 SubstrateHolds 삭제 지연을 추가했습니다. 중복된 요구 사항 참고 링크 2건을 1건으로 합쳤습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 개별 대조: 브라우저 사전 점검의 Safe Links 쿠키 요구사항.",
+    "scope": "이번 대조·수정(2026-12-06): 전제 조건 표의 라이선스 행에 적격 구독 없는 Copilot 구매, 앱·서비스 라이선스 필요, 기기 기반 라이선스 제외를 추가했습니다. 이번 대조·정리(2026-12-01): '한국어 운영 요약' 내용을 핵심 요약에 합치고 기존 앵커를 span으로 유지했습니다. 제품명을 Microsoft Copilot(이전 이름 Microsoft 365 Copilot)으로 바꾸고 Copilot Chat 명칭 변경을 반영했습니다. 요구 사항 문서와 대조해 copilot.cloud.microsoft WSS 허용과 cloud.microsoft 도메인 전체 허용을 추가했습니다. Copilot·AI 앱 보존 위치가 Teams chats and Copilot interactions에서 Microsoft Copilot experiences 등으로 분리된 점과 SubstrateHolds 삭제 지연을 추가했습니다. 중복된 요구 사항 참고 링크 2건을 1건으로 합쳤습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 개별 대조: 브라우저 사전 점검의 Safe Links 쿠키 요구사항.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Microsoft Copilot requirements",
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements",
+        "checkedFor": "Licensing requirements: 적격 구독 없이 구매 가능, 앱·서비스 라이선스 필요, Apps for enterprise 기기 기반 라이선스 불가, Copilot Chat은 라이선스 불필요 (본문 갱신 2026-11-05, 2026-12-06 확인)"
+      },
       {
         "title": "copilot-requirements",
         "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements",

@@ -84,7 +84,9 @@ sidebar_label: "macOS 온보딩"
 
 ---
 
-## 10~11월 에이전트 변경 {/* #october-2026-agent-update */}
+## 10~12월 에이전트 변경 {/* #october-2026-agent-update */}
+
+macOS용 12월 GA 빌드 `101.26102.0009`(릴리스 버전 `20.126102.9.0`)는 점(.)으로 구분한 관리 기본 설정 키를 지원해 Defender 설정을 여러 MDM 프로필로 나눠 배포할 수 있고, AI 에이전트 런타임 보호와 EDR 상태 보고를 개선하고 동작 모니터링을 확장했으며, 취약점 관리 소프트웨어 인벤토리 범위를 Node.js 설치로 확장했습니다([12월 릴리스 기록](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#macos--december-2026--101261020009)).
 
 11월 GA 빌드 `101.26092.0012`는 오류와 성능을 개선한 버전입니다. 릴리스 버전은 `20.126092.12.0`이며, [최신 릴리스 기록](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases)에서 배포 버전을 확인하세요.
 

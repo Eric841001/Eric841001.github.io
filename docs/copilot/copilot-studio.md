@@ -450,7 +450,7 @@ Copilot Studio는 에이전트와 에이전트 흐름(agent flow)을 만드는 �
 
 선택한 지식 원본이 대상 사용자에게 정확하고 관련성 있는 답변을 내는지 시험하세요.
 
-아래 원본은 설계 후보이며, 서로 바꿔 쓸 수 있는 기본 제공 연결이 아닙니다. 선택한 하네스(harness)에 대해서는 [지원되는 지식 원본과 인증 방식 표](https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-copilot-studio)를 확인하세요. Fabric과 외부 시스템은 지원되는 에이전트, 커넥터 또는 API 통합이 필요합니다. [데모 웹사이트는 시험용](https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-fundamentals-publish-channels)이며 운영 환경의 고객 채널로 쓰면 안 됩니다.
+아래 원본은 설계 후보이며, 서로 바꿔 쓸 수 있는 기본 제공 연결이 아닙니다. standard harness 에이전트는 [지원되는 지식 원본과 인증 방식 표](https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-copilot-studio)를 확인하세요. 이 표와 SharePoint 지식 설정 문서는 standard harness 기준입니다. Microsoft Copilot harness나 Customer Conversation harness 에이전트는 각 harness 문서에서 지원 원본을 따로 확인하는 것이 좋습니다(운영 권고). Fabric과 외부 시스템은 지원되는 에이전트, 커넥터 또는 API 통합이 필요합니다. [데모 웹사이트는 시험용](https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-fundamentals-publish-channels)이며 운영 환경의 고객 채널로 쓰면 안 됩니다.
 
 권장 지식 원본:
 

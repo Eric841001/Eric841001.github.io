@@ -116,7 +116,7 @@ Copilot 라이선스를 할당했다고 배포 준비가 끝난 것은 아닙니
 
 | 사전 요구 사항 | 배포 검증 |
 | --- | --- |
-| 선택한 기능에 필요한 라이선스 | 필요한 제품과 서비스 플랜을 확인합니다. 자격을 갖춘 사용자의 Copilot Chat에는 Copilot 라이선스가 항상 필요한 것은 아닙니다. |
+| 선택한 기능에 필요한 라이선스 | 필요한 제품과 서비스 플랜을 확인합니다. 자격을 갖춘 사용자의 Copilot Chat에는 Copilot 라이선스가 항상 필요한 것은 아닙니다. Copilot 라이선스는 적격 Microsoft 365 구독 없이도 살 수 있지만, Copilot을 쓸 앱·서비스의 라이선스는 따로 필요하고, Microsoft 365 Apps for enterprise 기기 기반 라이선스에서는 Copilot을 쓸 수 없습니다. |
 | Microsoft Entra ID 계정 | 사용자가 의도한 테넌트 ID와 정책 조합으로 인증할 수 있는지 확인합니다. |
 | 사서함 데이터를 사용하는 기능의 Exchange Online 사서함 | 사서함 데이터를 사용할 때 필요합니다. 지원되는 기능은 허용된 보관(archive), 공유, 위임 콘텐츠를 사용할 수 있으며 그룹 사서함은 지원되지 않습니다. |
 | Microsoft 365 Apps | 지원되는 앱을 배포하고, 연결된 환경(connected experiences)의 개인정보 보호 설정을 검토하고, Office Feature Updates 작업이 실행되도록 허용합니다. |
