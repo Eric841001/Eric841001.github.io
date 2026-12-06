@@ -66,8 +66,10 @@ Standard 그룹은 **하루 두 번** 갱신됩니다. 즉시 접근을 허용�
 
 [Microsoft Entra 새 기능](https://learn.microsoft.com/en-us/entra/fundamentals/whats-new)의 2026년 11월 항목(2026-12-03 업데이트 기준) 가운데 설계에 영향을 주는 변경입니다.
 
-- **정식 제공(GA):** 게스트 수명 주기 정책(증명·비활성·후원자 상태를 확인해 게스트를 자동 비활성화·제거)과 My Account의 게스트 후원 관리, AD 그룹 보호(지정한 AD 그룹 구성원 변경을 Entra 프로비저닝으로만 허용), 액세스 패키지 드리프트 보고서, PIM 사용자 지정 확장(역할 활성화 전후에 자체 REST API로 티켓·규정 확인), Lifecycle Workflows 상대 시간 트리거, 에이전트 ID 수명 주기 정책(60일 비활성 에이전트 비활성화 기본 정책), IT 관리자용 Microsoft MCP Server, Private Access 커넥터의 부하 분산·상태 보고·진단 개선이 정식 제공됐습니다. 드리프트 보고서와 PIM 사용자 지정 확장에는 Entra ID Governance 또는 Entra Suite가 필요합니다.
+- **정식 제공(GA):** 게스트 수명 주기 정책(증명·비활성·후원자 상태를 확인해 게스트를 자동 비활성화·제거, Entra ID Governance)과 My Account의 게스트 후원 관리, AD 개체 보호(지정한 AD 사용자·그룹은 Entra 프로비저닝으로만 바꿀 수 있고 AD에서 직접 바꾸면 차단, Entra ID P1), 액세스 패키지 드리프트 보고서, PIM 사용자 지정 확장(역할 활성화 전후에 자체 REST API로 티켓·규정 확인), Lifecycle Workflows 상대 시간 트리거, 에이전트 ID 수명 주기 정책(60일 비활성 에이전트 비활성화 기본 정책, Agent 365와 Entra ID P1 또는 Microsoft 365 E7), IT 관리자용 Microsoft MCP Server, Private Access 커넥터의 부하 분산·상태 보고·진단 개선이 정식 제공됐습니다. 드리프트 보고서와 PIM 사용자 지정 확장에는 Entra ID Governance 또는 Entra Suite가 필요합니다.
 - **미리 보기:** Azure RBAC의 PIM 전용 모드, 에이전트·에이전트 ID의 Azure 리소스 JIT 접근, 조건부 액세스 정책 계획(plan), Verified ID와 Face Check로 본인 확인을 요구하는 조건부 액세스 권한 부여 제어, 아래 [Entra 백업·복구](#entra-backup-recovery)에서 설명한 영구 삭제 보호와 Backup and Recovery Premium이 추가됐습니다.
+
+- **12월 블로그에 추가된 정식 제공 항목:** [Microsoft Entra 12월 새 기능 블로그](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/4556459)(2026-12-04)는 위 항목 외에도 내부 게스트 사용자가 리소스 테넌트 로그인에 [패스키를 등록·사용](https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-passkeys-fido2)하는 기능과, Windows 365 for Agents에서 에이전트가 쓰는 Cloud PC까지 [조건부 액세스](https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id)를 적용하는 기능 등을 정식 제공으로 표시했습니다(SAP IAG 비즈니스 역할 관리, External ID 브랜딩의 사용자 지정 특성 로그인 텍스트, Global Secure Access 네트워크 트래픽의 Purview 데이터 보호도 GA). 라이선스 표시는 각각 Microsoft Entra ID, 그리고 Microsoft Entra ID·Microsoft Agent 365·Windows 365 for Agents입니다.
 
 미리 보기 기능은 운영 정책의 유일한 통제로 쓰지 말고, 정식 제공 기능부터 시범 테넌트에서 라이선스와 대상 범위를 확인하세요.
 

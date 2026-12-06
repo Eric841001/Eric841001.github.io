@@ -586,15 +586,15 @@ Copilot을 사용하도록 설정하기 전에 다음을 확인합니다.
 
 [Microsoft 지원 문서](https://support.microsoft.com/en-us/outlook/calendar/change-the-meeting-organizer)는 클래식 Windows용 Outlook, 온라인(Teams) 회의, 그룹·공유 사서함의 회의, 암호화된 회의를 아직 지원하지 않는다고 설명합니다. 관리자는 [Invoke-ChangeMeetingOrganizer](https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/invoke-changemeetingorganizer)로 주최자를 바꿀 수 있지만, Teams 회의가 연결된 경우 Teams 온라인 회의의 주최자는 바뀌지 않으므로 새 주최자가 회의 링크를 다시 넣어야 합니다. Teams 회의 지원 일정은 메시지 센터 공지로 확인하세요.
 
-## 회의 중 사이드 채팅(Insider) {/* #meeting-side-chat-insider */}
+## 회의 중 사이드 채팅 {/* #meeting-side-chat-insider */}
 
-Microsoft 365 Insider 블로그(2026-12-02 게시, 12-03 갱신)에 따르면 Teams 회의 채팅에서 회의 창을 벗어나지 않고 특정 참가자 한 명 이상과 새 채팅을 시작하거나 기존 채팅을 이어 갈 수 있고, 회의 채팅과 이 채팅 사이를 오갈 수 있습니다. Microsoft 365 Insider 블로그 게시물이며, 본문은 이 기능을 데스크톱·웹·모바일에 넓게 배포하고 있다고만 밝혔습니다(데스크톱 빌드 26102311900부터). 게시물에는 일반 제공(GA) 일정, 대상 채널 이름, 관리자 설정이나 제한 사항이 없으므로, 일반 사용자에게 안내하기 전에 회의 채팅 정책과 외부 참가자가 있는 회의에서 실제 동작을 확인하세요. [Insider 블로그 원문](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/chat-with-specific-people-during-a-microsoft-teams-meeting/4570284)
+Microsoft 365 Insider 블로그(2026-12-02 게시, 12-03 갱신)에 따르면 Teams 회의 채팅에서 회의 창을 벗어나지 않고 특정 참가자 한 명 이상과 새 채팅을 시작하거나 기존 채팅을 이어 갈 수 있고, 회의 채팅과 이 채팅 사이를 오갈 수 있습니다. Microsoft 365 Insider 블로그 게시물이며, 본문은 이 기능을 데스크톱·웹·모바일에 넓게 배포하고 있다고만 밝혔습니다(데스크톱 빌드 26102311900부터). 이후 [Teams 10~12월 새 기능 게시물](https://techcommunity.microsoft.com/blog/microsoftteamsblog/what-s-new-in-microsoft-teams-october-december-2026/4572650)(2026-12-04)은 회의 창을 벗어나지 않고 회의 채팅에서 1:1 또는 소그룹 사이드 채팅을 시작하고 이어 가는 기능을 별도 표시 없이 소개했습니다. 이 게시물은 따로 표시하지 않은 항목을 정식 제공(GA)으로 분류합니다. 두 게시물 모두 관리자 설정이나 제한 사항은 설명하지 않으므로, 일반 사용자에게 안내하기 전에 회의 채팅 정책과 외부 참가자가 있는 회의에서 실제 동작을 확인하세요. [Insider 블로그 원문](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/chat-with-specific-people-during-a-microsoft-teams-meeting/4570284)
 
 ## 로드맵에 추가된 회의 항목 {/* #roadmap-meeting-security-2026-12 */}
 
 2026년 11월 말~12월 초 Microsoft 365 로드맵에 등록되거나 갱신된 항목입니다. 따로 표시하지 않은 항목은 개발 중이며, 예정 시기는 바뀔 수 있습니다.
 
-- **회의 녹화·메모의 민감도 레이블 상속([582254](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582254), 2027년 1월 예정):** 레이블 정책에서 상속을 켜면 레이블이 붙은 회의의 MP4 녹화와 Loop 메모에 같은 레이블이 적용됩니다. 로드맵상 대상은 GCC·GCC High·DoD 정부 클라우드입니다.
+- **회의 녹화·메모의 민감도 레이블 상속([582254](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582254), 2027년 1월 예정):** 레이블 정책에서 상속을 켜면 레이블이 붙은 회의의 MP4 녹화와 Loop 메모에 같은 레이블이 적용됩니다. 로드맵상 대상은 GCC·GCC High·DoD 정부 클라우드입니다. [Teams 10~12월 새 기능 게시물](https://techcommunity.microsoft.com/blog/microsoftteamsblog/what-s-new-in-microsoft-teams-october-december-2026/4572650)(2026-12-04)은 이 레이블 상속을 클라우드 구분 없이, 미리 보기 표시 없이(게시물 기준 정식 제공) 소개했으므로 상용 클라우드 테넌트는 레이블 정책에서 설정이 보이는지 직접 확인하세요(운영 권고).
 - **외부 봇 탐지·활동 보고서([582050](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582050), 2027년 2월 예정):** 관리자가 테넌트 회의·이벤트에서 외부 봇이 탐지되고 회의에 접근한 기록을 Teams 관리 센터에서 추적할 수 있게 됩니다. 대상은 상용 클라우드와 GCC입니다.
 - **회의에 들어올 수 있는 외부 노트테이커 봇 허용 목록([580451](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=580451), 2027년 3월 예정):** 관리자가 조직에서 주최하는 회의에 참가할 수 있는 외부 회의 봇 목록을 구성할 수 있게 됩니다. 나머지 봇은 모두 차단하거나 현재의 엄격한 로비 절차를 거치게 할 수 있고, 허용된 봇은 일반 외부 참가자처럼 취급돼 회의 정책이 상황에 맞게 적용됩니다. 대상은 상용 클라우드와 GCC입니다.
 - **화면 공유 일시 중지([582049](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582049), 2027년 1월 예정):** 발표자가 화면 공유를 멈춘 상태에서 내용을 비공개로 고친 뒤 다시 공유할 수 있습니다. 일시 중지 동안 참석자는 마지막 화면을 봅니다. 대상은 상용 클라우드의 데스크톱·Mac 앱입니다.
@@ -604,13 +604,25 @@ Microsoft 365 Insider 블로그(2026-12-02 게시, 12-03 갱신)에 따르면 Te
 - **Teams 워크플로에 Copilot 추가([582104](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582104), 2027년 1월 예정):** 미리 만든 템플릿이나 사용자 지정 워크플로에서 Copilot으로 정보 요약, 콘텐츠 생성, 데이터 변환을 수행하고, 필요하면 사람의 검토 단계를 넣을 수 있습니다. 대상은 상용 클라우드의 데스크톱·Mac·Android·iOS입니다.
 - **워크플로 필드 값의 AI 생성([582564](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582564), 2027년 1월 예정):** Teams에서 워크플로를 만들 때 지원되는 필드에 원하는 값을 자연어로 설명하면, 실행 시 앞 단계의 정보를 바탕으로 AI가 값을 생성합니다. 대상은 상용 클라우드의 데스크톱·Mac입니다.
 
+위 두 워크플로 항목은 [Teams 10~12월 새 기능 게시물](https://techcommunity.microsoft.com/blog/microsoftteamsblog/what-s-new-in-microsoft-teams-october-december-2026/4572650)(2026-12-04)에 미리 보기 표시 없이(게시물 기준 정식 제공) 포함됐습니다. 게시물은 클라우드·플랫폼 범위를 밝히지 않으므로 로드맵의 대상 범위와 함께 확인하세요.
+
 ## 의심스러운 회의·참가자 신고(미리 보기) {/* #report-suspicious-meetings */}
 
-Defender for Office 365 또는 Defender XDR를 사용하는 조직에서는 사용자가 예약 회의나 Meet now 회의, 또는 개별 참가자를 회의 중이나 회의 후에 **보안 문제로 신고**할 수 있습니다. Teams가 의심스럽다고 표시한 참가자가 문제없다고 판단되면 피드백을 보낼 수도 있습니다. 관리자는 Teams 관리 센터의 `Allow users to report meetings` 정책으로 신고 기능을 켜고 끄며, 신고를 Microsoft에 공유할지는 Defender 포털에서 따로 정합니다.
+Defender for Office 365 또는 Defender XDR를 사용하는 조직에서는 사용자가 예약 회의나 Meet now 회의, 또는 개별 참가자를 회의 중이나 회의 후에 **보안 문제로 신고**할 수 있습니다. Teams가 의심스럽다고 표시한 참가자가 문제없다고 판단되면 피드백을 보낼 수도 있습니다. 관리자는 Teams 관리 센터의 `Allow users to report meetings` 정책으로 신고 기능을 켜고 끄며, 신고를 Microsoft에 공유할지는 Defender 포털에서 따로 정합니다. [Teams 10~12월 새 기능 게시물](https://techcommunity.microsoft.com/blog/microsoftteamsblog/what-s-new-in-microsoft-teams-october-december-2026/4572650)(2026-12-04)은 회의뿐 아니라 통화와 의심스러운 외부 사용자·게스트 초대도 Teams 안에서 신고할 수 있고 신고가 Teams 관리 센터에 표시된다고 미리 보기 표시 없이 소개했습니다. 다만 [Learn 문서](https://learn.microsoft.com/en-us/microsoftteams/end-user-reporting-teams-meeting)(2026-09-17)는 아직 미리 보기로 표시하므로 이 글은 미리 보기로 둡니다.
 
-[Microsoft 365 로드맵](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573157)에는 **Teams 회의 사칭 보호(Impersonation Protection)** 가 배포 중(Rolling out, 정식 제공 2026년 11월)으로 올라 있습니다. Teams가 사칭이 의심되는 참가자나 회의 주최자를 감지하면 경고와 위험 표시를 보여 주어, 사용자가 참가 여부를 판단하도록 돕습니다. 같은 로드맵의 [Facilitator 보호 스킬](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573450)은 회의 기록을 AI로 검사해 외부 사용자가 민감한 정보를 받아 내려는 사회공학 시도를 경고하고, 회의를 끝내거나 정보 공유를 잠시 제한하는 선택지를 줍니다. 두 기능 모두 관리 설정과 라이선스 조건은 공식 문서가 나오면 확인하세요.
+[Microsoft 365 로드맵](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573157)에는 **Teams 회의 사칭 보호(Impersonation Protection)** 가 배포 중(Rolling out, 정식 제공 2026년 11월)으로 올라 있습니다. Teams가 사칭이 의심되는 참가자나 회의 주최자를 감지하면 경고와 위험 표시를 보여 주어, 사용자가 참가 여부를 판단하도록 돕습니다. 같은 로드맵의 [Facilitator 보호 스킬](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573450)은 회의 기록을 AI로 검사해 외부 사용자가 민감한 정보를 받아 내려는 사회공학 시도를 경고하고, 회의를 끝내거나 정보 공유를 잠시 제한하는 선택지를 줍니다. 12월 4일 Teams 새 기능 게시물은 회의·통화에서 브랜드 사칭과 고위험 상호작용을 찾는 사칭 탐지를 미리 보기 표시 없이 소개했고, Facilitator 보호 스킬은 외부 참가자가 있을 때 음성 피싱과 사회공학 시도를 탐지하는 공개 미리 보기로 안내했습니다. AI로 만든 딥페이크 분석은 Teams 인증 타사 보안 공급자와의 연동으로 회의 오디오·비디오를 실시간 분석하며, 탐지 결과는 Defender에 표시됩니다. 두 기능의 관리 설정과 라이선스 조건은 게시물에도 없으므로 공식 문서가 나오면 확인하세요.
 
 조사 단계에서는 Defender XDR 고급 헌팅의 `CallActivityEvents`와, 2026년 11월 추가된 Teams 합성 미디어(딥페이크) 탐지 테이블 `SyntheticMediaDetectionEvents`를 함께 사용하세요. 출처: [Teams 회의 보안 신고](https://learn.microsoft.com/en-us/microsoftteams/end-user-reporting-teams-meeting), [Defender for Office 365 새 기능](https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new).
+
+## 10~12월 Teams 관리·보안 기능 {/* #teams-admin-security-2026-q4 */}
+
+[Teams 10~12월 새 기능 게시물](https://techcommunity.microsoft.com/blog/microsoftteamsblog/what-s-new-in-microsoft-teams-october-december-2026/4572650)(2026-12-04)에 미리 보기 표시 없이 실린 관리·보안 기능입니다. 이 게시물은 따로 표시하지 않은 항목을 정식 제공으로 분류하지만, 라이선스와 클라우드별 범위는 밝히지 않았습니다.
+
+- **보안 탐지 보고서:** Teams 관리 센터의 Security Detection Report는 사칭, 악성 URL, 무기화 가능 파일 형식 같은 메시징 보안 탐지를 한곳에서 보여 주고 상세 데이터를 내보낼 수 있습니다. TAC Protection 보고서에서는 사용자가 보안 문제로 신고하거나 문제없다고 표시한 메시지와 게스트 초대 신고 신호를 보고 내려받을 수 있습니다.
+- **QR 코드·파일 보호:** 외부 메시지로 공유된 QR 코드 이미지는 기본적으로 가려져 사용자가 직접 표시해야 보거나 스캔할 수 있고, Teams는 메시지 속 악성 QR 코드를 거의 실시간으로 탐지합니다. 관리자는 무기화 가능 파일 보호(Weaponizable File Protection)에서 차단할 파일 확장자를 직접 정하거나 Microsoft 권장 기본 목록을 계속 쓸 수 있습니다.
+- **사용자 지정 관리자 역할:** Teams 관리 센터에 사용자 지정 역할 기반 액세스 제어(RBAC)가 도입되어, Teams 정책 관리에 필요한 세부 권한만 가진 역할을 만들어 관리 업무를 위임할 수 있습니다.
+- **Graph API 전사 접근 제어:** 새 설정으로 앱과 에이전트가 Microsoft Graph API를 통해 회의 전사(화자 표시 포함 여부 각각)에 접근할 수 있는지 관리자가 정할 수 있습니다.
+- **회의 동의 문구:** 관리자는 Teams 관리 센터에서 참가자가 회의 참가 전에 보는 기본 동의 문구를 조직 고유의 문구로 바꿀 수 있습니다.
 
 ## 캐나다 시간대 변경과 Teams Rooms {/* #canada-time-zone-2026 */}
 

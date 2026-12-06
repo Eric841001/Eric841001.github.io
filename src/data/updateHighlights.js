@@ -1,12 +1,14 @@
 // Shared by home highlights and document update notices.
 export const updateGuide = '/knowledge/copilot/official-update-catchup-2026-10';
-export const verifiedOn = '2026-12-06';
+export const verifiedOn = '2026-12-07';
 export const modelUpdate = {
   title: 'GPT-6.2 Sol·Astra · 순차 배포',
   date: '2026-11-20',
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Microsoft Teams', title: 'Teams 관리·보안 기능 정리', description: 'Teams 관리 센터의 보안 탐지 보고서, 외부 메시지 QR 코드 가림과 악성 QR 탐지, 차단 파일 확장자 지정, 사용자 지정 관리자 역할, Graph API 전사 접근 제어, 회의 동의 문구 변경을 정리했습니다.', date: '2026-12-04', status: 'Teams 블로그 · 미리 보기 표시 없음 · 라이선스 미공개', path: '/knowledge/microsoft365/teams#teams-admin-security-2026-q4'},
+  {category: 'Microsoft Entra', title: '내부 게스트 패스키·W365 for Agents 조건부 액세스', description: '내부 게스트 사용자의 리소스 테넌트 패스키 로그인과, Windows 365 for Agents에서 에이전트가 쓰는 Cloud PC의 조건부 액세스 적용이 정식 제공으로 발표됐습니다.', date: '2026-12-04', status: 'Entra 블로그 · GA', path: '/knowledge/azure/identity#entra-november-2026'},
   {category: 'Agent 365', title: 'Business Analytics는 아직 Frontier', description: '로드맵은 현재 Launched로 표시되지만 Learn 문서는 Frontier 미리 보기로 안내합니다. Copilot 라이선스 50개 이상 할당과 지출 정책 설정 등이 전제이고(청구 켜기·접근 권한 설정도 필요), 타사 에이전트 데이터는 Agent 365 라이선스가 필요합니다.', date: '2026-12-04', status: 'Frontier 미리 보기 · 로드맵 Launched', path: '/knowledge/copilot/copilot-cowork-cost-governance#ignite-2026-cowork-status'},
   {category: 'Microsoft Teams', title: '1:1 전화 통화 녹음 동의 출시 중', description: '명시적 동의가 필요한 1:1 PSTN 통화에서 녹음·전사가 시작되면 전화 참가자가 키패드로 동의하거나 거부합니다. 회의 노트테이커 봇 허용 목록(2027년 3월 예정)도 로드맵에 올라왔습니다.', date: '2026-12-04', status: '로드맵 · 출시 중 · 12월 GA 예정', path: '/knowledge/microsoft365/teams#roadmap-meeting-security-2026-12'},
   {category: 'Microsoft Copilot', title: '생성형 UI 응답', description: '정보 탐색과 판단, 작업 실행을 돕는 더 시각적이고 대화형인 응답을 생성형 UI로 제공하는 항목이 로드맵에 추가됐습니다.', date: '2026-12-04', status: '로드맵 · 개발 중 · 2026년 12월 예정', path: `${updateGuide}#roadmap-copilot-december-2026`},
@@ -22,10 +24,10 @@ export const updateHighlights = [
   {category: 'Copilot Studio', title: 'Copilot Studio 11월 변경 목록', description: '메모리·자연어 앱 만들기·Teams Phone Agent 연결의 정식 제공, 작업 에이전트, 제작자 자격 증명 에이전트의 공유 통제를 정리했습니다.', date: '2026-12-04', status: '변경 목록 갱신 · 메모리는 일부 지역 순차 배포', path: `${updateGuide}#copilot-studio-whats-new-november-2026`},
   {category: 'Microsoft Purview', title: 'Cowork 근거 제한에 민감 정보 유형 사용', description: '레이블이 없어도 민감 정보 유형으로 분류된 파일·메일을 Cowork 근거에서 제외하는 DLP 조건이 로드맵에 추가됐습니다. 접근 권한은 바뀌지 않습니다.', date: '2026-12-04', status: '로드맵 · 2027년 1월 예정', path: '/knowledge/security/dlp#cowork-dlp-sit-roadmap'},
   {category: 'Defender for Endpoint', title: 'Linux 데스크톱 지원 정식 제공', description: 'Defender 101.26102.0001 이상에서 Linux 데스크톱 지원이 GA가 됐고, 변조 방지 감사 모드가 12월 초부터 기본 사용으로 순차 적용됩니다. 데스크톱은 MDE P2(E5·E7) 권한이 필요합니다.', date: '2026-12-03', status: 'GA · 감사 모드 기본 사용', path: '/knowledge/knowledge-center/mde-linux-onboarding'},
-  {category: 'Microsoft Entra', title: '11월 Entra 변경 요약', description: '게스트 수명 주기 정책, AD 그룹 보호, PIM 사용자 지정 확장, 에이전트 ID 수명 주기 정책 등의 정식 제공과 PIM 전용 모드·본인 확인 조건부 액세스 미리 보기를 정리했습니다.', date: '2026-12-03', status: 'GA 9건 · 미리 보기 다수', path: '/knowledge/azure/identity#entra-november-2026'},
+  {category: 'Microsoft Entra', title: '11월 Entra 변경 요약', description: '게스트 수명 주기 정책, AD 개체 보호, PIM 사용자 지정 확장, 에이전트 ID 수명 주기 정책 등의 정식 제공과 PIM 전용 모드·본인 확인 조건부 액세스 미리 보기를 정리했습니다.', date: '2026-12-03', status: 'GA 9건 · 미리 보기 다수', path: '/knowledge/azure/identity#entra-november-2026'},
   {category: 'Microsoft Copilot', title: '12월 초 로드맵의 Copilot 항목', description: '응답을 PowerPoint·Excel·PDF로 내보내기, 복사 시 출처 포함 설정, Workspaces 섹션·Project 연결, 프롬프트 13개 범주 분류 등 개발 중 항목을 정리했습니다.', date: '2026-12-01', status: '로드맵 · 개발 중', path: `${updateGuide}#roadmap-copilot-december-2026`},
   {category: 'Defender for Office 365', title: 'Continue in Advanced Hunting', description: 'Threat Explorer·Campaigns 조사 맥락을 그대로 고급 헌팅 쿼리로 넘길 수 있습니다. 조사 절차서에 경로를 추가하세요.', date: '2026-11-30', status: '2026년 12월 변경 목록', path: '/knowledge/security/defender-for-office365#continue-in-advanced-hunting'},
-  {category: 'Microsoft Teams', title: '회의 중 사이드 채팅(Insider)', description: '회의 창을 벗어나지 않고 특정 참가자와 채팅을 시작하거나 이어 갈 수 있습니다. Insider 기준 안내이므로 회의 채팅 정책과 외부 참가자 회의에서 동작을 확인하세요.', date: '2026-12-02', status: 'Insider 블로그 · 데스크톱·웹·모바일 배포 중', path: '/knowledge/microsoft365/teams#meeting-side-chat-insider'},
+  {category: 'Microsoft Teams', title: '회의 중 사이드 채팅', description: '회의 창을 벗어나지 않고 특정 참가자와 채팅을 시작하거나 이어 갈 수 있습니다. 관리자 설정과 제한 사항은 공개되지 않았으므로 회의 채팅 정책과 외부 참가자 회의에서 동작을 확인하세요.', date: '2026-12-04', status: 'Teams 블로그 12-04 · 미리 보기 표시 없음', path: '/knowledge/microsoft365/teams#meeting-side-chat-insider'},
   {category: 'Microsoft Copilot', title: '12월 1일 Copilot 릴리스 노트', description: 'Planner Agent 채팅, 페더레이션 커넥터의 쓰기 작업(실행 전 사용자 확인), Cowork 고객 서비스 플러그인, Teams의 새 Copilot 화면 등 7개 항목을 정리했습니다.', date: '2026-12-01', status: '릴리스 노트 · 테넌트 내 단계적 배포', path: `${updateGuide}#release-notes-december-1-2026`},
   {category: 'Exchange Online', title: 'Admin API 권한 교체', description: 'Exchange Online Admin API는 정식 제공 상태이며, Exchange.ManageV2·ManageAsAppV2 대신 전용 권한 Exchange.AdminAPI.Manage·ManageAsApp으로 바꿔야 합니다. RBAC 역할은 계속 필요합니다.', date: '2026-09-25', status: '공식 문서 기준 · GA · 기존 권한 폐기 예정', path: '/knowledge/microsoft365/exchange-online#exchange-admin-api-permissions'},
   {category: 'Microsoft Entra', title: '에이전트 위험 기반 조건부 액세스(미리 보기)', description: 'ID Protection의 에이전트 위험으로 고위험 에이전트를 차단하는 정책과 라이선스(E7 또는 Agent 365+P2/E5), 오프라인 탐지·OBO 귀속 특성을 정리했습니다.', date: '2026-11-17', status: 'Preview', path: '/knowledge/security/conditional-access#agent-risk-policy'},

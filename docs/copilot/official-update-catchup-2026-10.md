@@ -135,7 +135,7 @@ Microsoft의 [What's New in Microsoft Copilot — November 2026](https://techcom
 | Workspaces의 Work IQ 메모리 | 11월 Frontier, 12월 전 세계 | [11월 18일 메모리 확대](#work-iq-memory-personalization)의 GA 순차 배포 범위와 구분해 대표 사용자 화면을 확인합니다. |
 | Workspaces 추천 | 11월 Frontier, 12월 전 세계 | Copilot이 사용자의 현재 업무 흐름에 맞는 Workspaces를 추천합니다. 추천 범위가 사용자 권한에 따라 정해지는지 시범 사용자로 확인하고, 공유 권한이 넓은 Workspaces를 먼저 정리하세요. |
 | Cowork 정부 클라우드 | 11월 GCC 배포, 12월 GCC-High 예정 | 정부 클라우드 테넌트는 상용 클라우드와 제공 시점이 다르므로 테넌트 유형별로 확인합니다. |
-| Teams 순차 통역 | 11월 배포 | 지출 정책을 설정한 뒤 회의 주최자에게 Copilot Credits 사용량으로 과금됩니다. 정책을 켜기 전에 사용 부서와 월 한도를 정합니다. |
+| Teams 순차 통역 | 11월 배포 | 지출 정책을 설정한 뒤 회의 주최자에게 Copilot Credits 사용량으로 과금됩니다. 정책을 켜기 전에 사용 부서와 월 한도를 정합니다. 기존 동시 통역 방식은 바뀌지 않았으며, 여전히 Microsoft Copilot 라이선스가 있는 대상 참석자에게 월 20시간이 포함된 개인 청취 방식입니다(Teams 블로그 12-04). |
 | Microsoft 365 Insights Agent | 11월 배포 | 에이전트 도입·참여도와 사용자 피드백을 확인합니다. [Insights Agent V2](#insights-agent-v2)의 피드백 공유 설정과 조회 권한을 함께 검토합니다. |
 | 관리자 주도 Copilot 온보딩 | 12월 Frontier, 2027년 1월 전 세계 | 1월 전 세계 배포 전에 사용자 안내 문구와 담당자를 정해 둡니다. |
 | OneNote의 Copilot 기능 | 11월 Frontier | Frontier 등록 사용자에게만 먼저 표시됩니다. |
