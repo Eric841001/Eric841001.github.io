@@ -601,6 +601,18 @@ Microsoft는 2026년 11월 5일 Exchange Server, SharePoint Server, Skype for Bu
 
 모두 계획이므로 일정은 바뀔 수 있습니다. 지금은 지원되는 버전으로 올리고, 최신 보안 업데이트와 사용 가능한 보호 기능을 켜 두세요. 자동 업데이트가 변경 관리 절차와 충돌하지 않는지도 미리 검토하세요.
 
+## Exchange Server SE OWA 취약점 CVE-2026-145693 — 2026년 12월 {/* #exchange-cve-2026-145693 */}
+
+Microsoft는 2026년 12월 6일 온-프레미스 Exchange Server의 [CVE-2026-145693](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693)을 공개했습니다. MSRC는 심각도를 긴급(Critical, CVSS 기본 점수 9.3)으로, 악용이 탐지된 상태로 표시합니다. [Exchange 팀 블로그](https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588)에 따르면 공격자가 특수하게 만든 메일을 보내고 사용자가 OWA(Outlook on the web)에서 그 메일을 연 뒤 특정 상호작용 조건이 맞으면 브라우저에서 임의의 JavaScript가 실행될 수 있습니다.
+
+- **영향 범위:** Exchange Server SE(모든 업데이트 수준)가 영향을 받습니다. Exchange Online은 영향이 없습니다. 지원이 끝난 Exchange 2016·2019는 영구적으로 취약한 것으로 보라고 안내합니다.
+- **완화 방법 1(권장):** [Exchange Emergency Mitigation Service](https://learn.microsoft.com/en-us/exchange/exchange-emergency-mitigation-service)(EM 서비스)를 켜 두고 2026년 6월 SU 이상으로 업데이트한 서버에는 자동 완화가 이미 배포됐습니다(12월 7일 갱신: 완화 정의 파일 전 세계 배포 완료). 6월 SU보다 오래된 버전은 새 완화를 확인하지 못합니다. 적용 여부는 Exchange Health Checker 보고서의 EEMS 항목이나 적용된 완화 조회 절차로 확인합니다.
+- **완화 방법 2:** EM 서비스를 쓸 수 없는 환경(연결 끊김·폐쇄망)은 최신 EOMT(Exchange on-premises Mitigation Tool)를 받아 관리자 권한 Exchange 관리 셸에서 `.\EOMT.ps1 -CVE "CVE-2026-145693"`을 실행합니다(MSRC FAQ는 `CVE-2026-42897`을 지정하라고 안내하지만, EOMT가 갱신된 12월 7일 블로그는 위 명령을 씁니다). 이 완화는 2026년 5월 CVE-2026-42897과 같으므로, 그 완화가 남아 있는 서버는 이미 완화된 상태입니다.
+- **완화 후 알려진 문제:** OWA 일정 인쇄가 동작하지 않고, 받는 사람의 OWA 읽기 창에서 인라인 이미지가 제대로 보이지 않을 수 있으며, `OWACalendar.Proxy` 상태 세트가 비정상으로 표시되거나 게시된 일정이 오류 500을 낼 수 있습니다. Internet Explorer나 IE 모드 Edge로 OWA에 접속하면 완화가 동작하지 않습니다.
+- **영구 수정:** Exchange Server SE용 보안 업데이트는 준비 중이며 출시일은 아직 공개되지 않았습니다.
+
+운영 권고: 온-프레미스 Exchange가 남아 있다면 오늘 EM 서비스 상태와 완화 적용 여부부터 확인하고, 모니터링에서 `OWACalendar.Proxy` 경고가 늘어도 완화 때문인지 구분할 수 있도록 운영 팀에 알리세요. 보안 업데이트가 나오면 이 절을 갱신합니다.
+
 ## Outlook 모바일의 사용자 지정 MailTips(로드맵) {/* #custom-mailtips-mobile-roadmap */}
 
 Microsoft 365 로드맵([582585](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582585), 2026-12-04 등록, 개발 중, 2027년 1월 예정)에 따르면 iOS·Android용 Outlook이 Exchange Online에서 조직이 설정한 사용자 지정 MailTips를 표시합니다. 메일 작성 중 받는 사람에 대한 안내가 모바일에서도 보이므로, 외부 수신자 경고 같은 기존 MailTips 문구가 모바일 화면에 맞는지 미리 확인하세요. 대상은 상용·GCC·GCC High·DoD 클라우드입니다.

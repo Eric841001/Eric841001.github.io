@@ -72,7 +72,7 @@ toc_max_heading_level: 2
 
 - **macOS 체크인 주기:** 새로 등록한 macOS 기기의 Intune 관리 에이전트는 등록 직후 15분 동안 3분마다, 이후 2시간 동안 15분마다 서비스에 확인합니다. 등록이 끝난 뒤의 정기 체크인 주기는 약 8시간에서 1시간으로 줄어듭니다. 앱·스크립트 배포에 걸리는 시간을 안내하는 운영 문서와 지원 응대 문구를 함께 고치세요.
 - **Windows 업데이트 유지 관리 기간:** `Devices > Manage devices > Maintenance windows > Create profile`에서 OS·드라이버 업데이트 작업을 실행할 기간과 시작일, 시간, 길이, 반복 일정을 정합니다. 기존 업데이트 링이나 Autopatch 일정과 겹치지 않는지 확인하세요.
-- **사용자 지정 준수 스크립트 평가 주기:** Windows·macOS에서 15분, 30분, 1~8시간 중에서 고를 수 있습니다. 주기를 짧게 하면 준수 상태가 빨리 반영되지만 기기 자원을 더 씁니다.
+- **사용자 지정 준수 스크립트 평가 주기:** Windows에서 15분, 30분, 1~8시간 중에서 고를 수 있습니다. Intune What's new는 처음에 Windows·macOS로 안내했으나 2026-12-07 갱신에서 적용 대상을 Windows로 좁혔습니다. 주기를 짧게 하면 준수 상태가 빨리 반영되지만 기기 자원을 더 씁니다.
 - **PowerShell 스크립트 할당:** Windows PowerShell 스크립트도 그룹 제외와 기본 제공 All Users·All Devices 그룹 할당을 지원합니다. 넓게 할당한 뒤 제외로 범위를 좁힌다면 제외 그룹을 관리할 담당자를 정하세요.
 - **Remote Help 진단 공유:** 사용자가 참석하는 Windows 세션에서 사용자가 동의하면 헬프데스크 담당자가 시스템 정보와 자원 사용량을 볼 수 있습니다. 사용자는 공유 내용을 보고 언제든 중단할 수 있고, 거절해도 지원 세션은 계속됩니다. 이 기능은 순차 배포 중입니다.
 - **Edge for Business 다운로드 위치:** Windows 앱 보호 정책에서 `Send org data to`를 `Selected apps`로 정하고 OneDrive for Business를 허용 대상으로 고르면, Edge 업무 프로필에서 내려받은 파일이 로컬 디스크 대신 OneDrive for Business에 저장됩니다. Microsoft Edge 158 이상이 필요합니다.
