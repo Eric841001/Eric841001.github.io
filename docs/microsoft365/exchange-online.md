@@ -609,9 +609,9 @@ Microsoft는 2026년 12월 6일 온-프레미스 Exchange Server의 [CVE-2026-14
 - **완화 방법 1(권장):** [Exchange Emergency Mitigation Service](https://learn.microsoft.com/en-us/exchange/exchange-emergency-mitigation-service)(EM 서비스)를 켜 두고 2026년 6월 SU 이상으로 업데이트한 서버에는 자동 완화가 이미 배포됐습니다(12월 7일 갱신: 완화 정의 파일 전 세계 배포 완료). 6월 SU보다 오래된 버전은 새 완화를 확인하지 못합니다. 적용 여부는 Exchange Health Checker 보고서의 EEMS 항목이나 적용된 완화 조회 절차로 확인합니다.
 - **완화 방법 2:** EM 서비스를 쓸 수 없는 환경(연결 끊김·폐쇄망)은 최신 EOMT(Exchange on-premises Mitigation Tool)를 받아 관리자 권한 Exchange 관리 셸에서 `.\EOMT.ps1 -CVE "CVE-2026-145693"`을 실행합니다(MSRC FAQ는 `CVE-2026-42897`을 지정하라고 안내하지만, EOMT가 갱신된 12월 7일 블로그는 위 명령을 씁니다). 이 완화는 2026년 5월 CVE-2026-42897과 같으므로, 그 완화가 남아 있는 서버는 이미 완화된 상태입니다.
 - **완화 후 알려진 문제:** OWA 일정 인쇄가 동작하지 않고, 받는 사람의 OWA 읽기 창에서 인라인 이미지가 제대로 보이지 않을 수 있으며, `OWACalendar.Proxy` 상태 세트가 비정상으로 표시되거나 게시된 일정이 오류 500을 낼 수 있습니다. Internet Explorer나 IE 모드 Edge로 OWA에 접속하면 완화가 동작하지 않습니다.
-- **영구 수정:** Exchange Server SE용 보안 업데이트는 준비 중이며 출시일은 아직 공개되지 않았습니다.
+- **영구 수정:** 아직 나오지 않았습니다. 12월 8일 나온 [2026년 12월 Exchange Server SE 보안 업데이트](https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442)([KB5133455](https://support.microsoft.com/help/5133455), 빌드 15.2.2562.58)는 다른 Exchange 취약점 13건을 고치지만 CVE-2026-145693의 영구 수정은 포함하지 않습니다. Microsoft는 영구 수정을 향후 Exchange SE 업데이트로 제공할 예정이며(출시일 미공개), 그때까지는 완화가 필요하다고 안내합니다. 같은 글은 Windows Server 업데이트도 정기적으로 설치하라고 하며(12월에는 Exchange에 영향을 줄 수 있는 [CVE-2026-135353](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353)), 12월 .NET 업데이트([CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748))는 모든 Exchange 서버에 설치하라고 안내합니다.
 
-운영 권고: 온-프레미스 Exchange가 남아 있다면 오늘 EM 서비스 상태와 완화 적용 여부부터 확인하고, 모니터링에서 `OWACalendar.Proxy` 경고가 늘어도 완화 때문인지 구분할 수 있도록 운영 팀에 알리세요. 보안 업데이트가 나오면 이 절을 갱신합니다.
+운영 권고: 온-프레미스 Exchange가 남아 있다면 EM 서비스 상태와 완화 적용 여부부터 확인하고, 모니터링에서 `OWACalendar.Proxy` 경고가 늘어도 완화 때문인지 구분할 수 있도록 운영 팀에 알리세요. 12월 SU는 일정대로 설치하되, 설치 후에도 이 CVE의 완화는 그대로 유지되어 있는지 확인하세요. 영구 수정이 나오면 이 절을 갱신합니다.
 
 ## Outlook 모바일의 사용자 지정 MailTips(로드맵) {/* #custom-mailtips-mobile-roadmap */}
 

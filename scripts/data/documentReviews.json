@@ -3100,11 +3100,26 @@
   },
   "/knowledge/microsoft365/exchange-online": {
     "file": "docs/microsoft365/exchange-online.md",
-    "checkedOn": "2026-12-08",
+    "checkedOn": "2026-12-09",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-08): CVE-2026-145693(Exchange Server SE OWA, 12-06 공개, 악용 탐지) 영향 범위·EM 서비스 자동 완화·EOMT·알려진 문제·영구 수정 미출시를 새 절로 추가했습니다. 이번 대조·수정(2026-12-04): Outlook 모바일 사용자 지정 MailTips 로드맵(582585) 추가. 2026-12-02 추가 대조: Exchange Online Admin API GA와 권한 교체, 2026-11-05 온-프레미스 서버 보안 이니셔티브 계획. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-09): 12-08 공개된 2026년 12월 Exchange Server SE 보안 업데이트(KB5133455, 15.2.2562.58)가 CVE-2026-145693 영구 수정을 포함하지 않는다는 점과 함께 설치할 Windows Server·.NET 업데이트 안내를 영구 수정 항목에 반영했습니다. 이번 대조·수정(2026-12-08): CVE-2026-145693(Exchange Server SE OWA, 12-06 공개, 악용 탐지) 영향 범위·EM 서비스 자동 완화·EOMT·알려진 문제·영구 수정 미출시를 새 절로 추가했습니다. 이번 대조·수정(2026-12-04): Outlook 모바일 사용자 지정 MailTips 로드맵(582585) 추가. 2026-12-02 추가 대조: Exchange Online Admin API GA와 권한 교체, 2026-11-05 온-프레미스 서버 보안 이니셔티브 계획. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Released: December 2026 Exchange Server Security Updates",
+        "url": "https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442",
+        "checkedFor": "Exchange SE RTM 대상 12월 SU, FAQ 'permanent fix for CVE-2026-145693 is not yet available… future Exchange SE update… mitigation is required', Windows Server CVE-2026-135353·.NET CVE-2026-142748 설치 안내 (2026-12-08 게시, RSS 본문으로 확인)"
+      },
+      {
+        "title": "KB5133455 — Exchange Server SE RTM 보안 업데이트(2026-12-08)",
+        "url": "https://support.microsoft.com/help/5133455",
+        "checkedFor": "해결 CVE 13건 목록(CVE-2026-145693 없음), SU13, KB5133453 대체"
+      },
+      {
+        "title": "Exchange Server build numbers and release dates",
+        "url": "https://learn.microsoft.com/en-us/exchange/new-features/build-numbers-and-release-dates",
+        "checkedFor": "Exchange Server SE RTM Dec26SU, December 8, 2026, 15.2.2562.58"
+      },
       {
         "title": "Exchange Emergency Mitigation Service",
         "url": "https://learn.microsoft.com/en-us/exchange/exchange-emergency-mitigation-service",
@@ -3460,11 +3475,16 @@
   },
   "/knowledge/microsoft365/teams": {
     "file": "docs/microsoft365/teams.md",
-    "checkedOn": "2026-12-07",
+    "checkedOn": "2026-12-09",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-07 오후): 같은 게시물의 MOERA 전용 조직 외부 메시지 발신 한도(도입 예정, 일정·한도 미공개)를 관리·보안 절에 추가했습니다. 이번 대조·수정(2026-12-07): Teams 10~12월 새 기능 게시물(12-04)로 사이드 채팅(제목에서 Insider 제거), 582254 레이블 상속·워크플로 582104/582564의 게시물 표시, 통화·외부 사용자·게스트 초대 신고(Learn은 미리 보기 유지), 사칭 탐지·Facilitator 보호 스킬(공개 미리 보기)·딥페이크 연동을 보충하고 '10~12월 Teams 관리·보안 기능' 절(보안 탐지 보고서·QR·무기화 파일·RBAC·Graph 전사 접근·동의 문구)을 추가했습니다. 이번 대조·수정(2026-12-06): 로드맵 RSS 12-04 23:55Z 빌드에서 갱신된 580451(외부 노트테이커 봇 허용 목록, 개발 중, 2027년 3월, Worldwide·GCC)과 577543(1:1 PSTN 통화 녹음·전사 명시적 동의, 출시 중, 2026년 12월 GA, 4개 클라우드, Android·iOS)을 #roadmap-meeting-security-2026-12에 추가하고 도입 문장을 '등록되거나 갱신된 항목'으로 바꿨습니다. 이번 대조·수정(2026-12-05): 로드맵 582104(Teams 워크플로의 Copilot)·582564(워크플로 필드 AI 생성) 추가, 582700 문장의 녹음 동의 문서 설명 확인. 이번 대조·수정(2026-12-05): 로드맵 582700(전화 참가자 명시적 동의에 Copilot 포함) 추가. 이번 대조·수정(2026-12-03): 사이드 채팅 문장을 원문 표현(배포 중, 채널 미명시)으로 정정, 로드맵 582049 화면 공유 일시 중지 추가. 이번 대조·수정(2026-12-03): 로드맵 회의 보안 항목 2개(582254 정부 클라우드 레이블 상속, 582050 외부 봇 보고서) 추가. 이번 대조·수정(2026-12-03): 사이드 채팅이 미리 보기 채널 대상 배포임을 명확히 하고 GA 일정·채널 이름이 게시물에 없음을 명시. 이번 대조·수정(2026-12-03): 회의 중 사이드 채팅(Insider) 추가. 이번 대조·수정(2026-12-03): 화면 요청과 Invoke-ChangeMeetingOrganizer를 구분하고 cmdlet은 원래 주최자 사서함이 있을 때 쓰도록 정정. 이번 대조·수정(2026-12-03): 회의 주최자 변경은 현재 주최자나 편집 권한이 있는 대리인이 요청하고, 퇴사자 회의는 관리자가 Invoke-ChangeMeetingOrganizer를 쓰도록 수정. 출처 날짜 표기를 삭제. 2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents, 로드맵의 회의 사칭 보호(573157)·Facilitator 보호 스킬(573450). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-09): 로드맵 RSS 12-08 갱신으로 582104(GA 2027년 2월로 연기·웹 추가), 582564(웹 추가), 582700(GCC 추가)의 일정·대상을 고쳤습니다. 이번 대조·수정(2026-12-07 오후): 같은 게시물의 MOERA 전용 조직 외부 메시지 발신 한도(도입 예정, 일정·한도 미공개)를 관리·보안 절에 추가했습니다. 이번 대조·수정(2026-12-07): Teams 10~12월 새 기능 게시물(12-04)로 사이드 채팅(제목에서 Insider 제거), 582254 레이블 상속·워크플로 582104/582564의 게시물 표시, 통화·외부 사용자·게스트 초대 신고(Learn은 미리 보기 유지), 사칭 탐지·Facilitator 보호 스킬(공개 미리 보기)·딥페이크 연동을 보충하고 '10~12월 Teams 관리·보안 기능' 절(보안 탐지 보고서·QR·무기화 파일·RBAC·Graph 전사 접근·동의 문구)을 추가했습니다. 이번 대조·수정(2026-12-06): 로드맵 RSS 12-04 23:55Z 빌드에서 갱신된 580451(외부 노트테이커 봇 허용 목록, 개발 중, 2027년 3월, Worldwide·GCC)과 577543(1:1 PSTN 통화 녹음·전사 명시적 동의, 출시 중, 2026년 12월 GA, 4개 클라우드, Android·iOS)을 #roadmap-meeting-security-2026-12에 추가하고 도입 문장을 '등록되거나 갱신된 항목'으로 바꿨습니다. 이번 대조·수정(2026-12-05): 로드맵 582104(Teams 워크플로의 Copilot)·582564(워크플로 필드 AI 생성) 추가, 582700 문장의 녹음 동의 문서 설명 확인. 이번 대조·수정(2026-12-05): 로드맵 582700(전화 참가자 명시적 동의에 Copilot 포함) 추가. 이번 대조·수정(2026-12-03): 사이드 채팅 문장을 원문 표현(배포 중, 채널 미명시)으로 정정, 로드맵 582049 화면 공유 일시 중지 추가. 이번 대조·수정(2026-12-03): 로드맵 회의 보안 항목 2개(582254 정부 클라우드 레이블 상속, 582050 외부 봇 보고서) 추가. 이번 대조·수정(2026-12-03): 사이드 채팅이 미리 보기 채널 대상 배포임을 명확히 하고 GA 일정·채널 이름이 게시물에 없음을 명시. 이번 대조·수정(2026-12-03): 회의 중 사이드 채팅(Insider) 추가. 이번 대조·수정(2026-12-03): 화면 요청과 Invoke-ChangeMeetingOrganizer를 구분하고 cmdlet은 원래 주최자 사서함이 있을 때 쓰도록 정정. 이번 대조·수정(2026-12-03): 회의 주최자 변경은 현재 주최자나 편집 권한이 있는 대리인이 요청하고, 퇴사자 회의는 관리자가 Invoke-ChangeMeetingOrganizer를 쓰도록 수정. 출처 날짜 표기를 삭제. 2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents, 로드맵의 회의 사칭 보호(573157)·Facilitator 보호 스킬(573450). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Microsoft 365 로드맵 RSS — 582104·582564·582700",
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
+        "checkedFor": "582104 In development·GA February CY2027·Android/Desktop/iOS/Mac/Web·Worldwide, 582564 GA January CY2027·Desktop/Mac/Web, 582700 GA January CY2027·Worldwide/GCC/GCC High/DoD (2026-12-08 00:19Z 갱신)"
+      },
       {
         "title": "What's New in Microsoft Teams | October - December 2026",
         "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/what-s-new-in-microsoft-teams-october-december-2026/4572650",
@@ -3919,11 +3939,16 @@
   },
   "/knowledge/playbooks/intune-deployment-playbook": {
     "file": "docs/playbooks/intune-deployment-playbook.md",
-    "checkedOn": "2026-12-08",
+    "checkedOn": "2026-12-09",
     "kind": "설계·실행 프레임워크",
-    "scope": "이번 대조·수정(2026-12-08): Intune What's new 12-07 갱신으로 사용자 지정 준수 스크립트 평가 주기의 적용 대상을 Windows로 정정했습니다. 이번 대조·수정(2026-12-05): Microsoft 365 컴패니언 앱 종료(12월 16일, 자동 설치 설정 해제·Intune 할당 삭제·제거 스크립트·사용자 안내) 추가. 이번 대조·수정(2026-12-04 밤): 준수 설정 링크를 메시지 센터가 가리키는 #device-properties로 수정. 이번 대조·수정(2026-12-04 오후): Windows 11 빌드 리비전 다섯 자리 대비(메시지 센터 2026-12-04) 추가. 이번 대조·수정(2026-12-03): Client Broker의 오프라인 기기 안내를 KB의 Uninstall 단계 설명으로 옮김. 이번 대조·수정(2026-12-03): Client Broker 공지 날짜를 KB5138362 게시일(2026-12-01)로 정정. 이번 대조·수정(2026-12-03): Client Broker 앱 삭제 조건을 기기·사용자 설치 상태 기준으로 정정. 이번 대조·수정(2026-12-03): 유지 관리 기간 항목 날짜(2026-11-30) 복원, Autopatch Client Broker 사용 중지(KB5138362) 추가. 이번 대조·수정(2026-12-03): 유지 관리 기간 항목에서 날짜가 엇갈리는 메시지 센터 표기를 빼고 '그룹 정책에 이어 Intune에서도' 제공된다는 원문 표현으로 수정. 2026-12-02 추가 대조: Intune 11월 30일 주간 변경: 회사 포털의 DDM 사용 가능 VPP·LOB 앱 설치와 회사 포털 DDM 구성 요건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조·수정(2026-12-01 오후): Intune 11월 30일 주간 DDM 회사 포털 항목, 유지 관리 기간 Intune 구성, Autopatch .NET 보고서 추가. 이번 대조·정리(2026-12-01): 오늘 추가된 Exchange·Windows·iOS 부분은 이미 확인됐다는 지시에 따라 제외하고, 2026년 10월 변경(26H2 보안 기준, VPP 무제한 라이선스 앱, Remote Help 5.2.1210.0)과 Android eSIM 일괄 활성화·초기화(Android 15 이상, 최대 100대, COBO·COSU·COPE, 하루 500회 Wipe 한도, MAA)를 Intune 변경 기록과 Wipe 문서로 다시 대조했습니다. Apple Business Manager를 'Apple Business(이전 이름 Apple Business Manager)'로 고쳤습니다. 'Windows Update for Business' 제목 문구를 'Windows 업데이트 정책'으로 바꾸고(ID 유지) 업데이트 링·Autopatch 관계를 설명하는 문장과 출처를 넣었습니다. 링크가 없던 참고 자료 5개 중 4개를 공식 문서에 연결하고, 막연한 'Microsoft Learn' 항목을 업데이트 링 문서로 바꿨습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Windows 11 23H2 Enterprise·Education 업데이트 종료, Windows 10 Enterprise LTSC 2021·IoT Enterprise LTSC 2021·Windows Server 2016의 2027년 1월 종료 일정과 날짜 표기 차이. 이전 검토: 이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
+    "scope": "이번 대조·수정(2026-12-09): Windows 메시지 센터 12-08 항목으로 12월 보안 업데이트 배포·12월 비보안 미리 보기 없음·핫패치 PowerShell 업데이트(KB5141820·KB5141821)와 Windows Server 2025 핫패치 SMI-S 조치(KB5134635)를 Windows 업데이트 관리 목록에 추가했습니다. 이번 대조·수정(2026-12-08): Intune What's new 12-07 갱신으로 사용자 지정 준수 스크립트 평가 주기의 적용 대상을 Windows로 정정했습니다. 이번 대조·수정(2026-12-05): Microsoft 365 컴패니언 앱 종료(12월 16일, 자동 설치 설정 해제·Intune 할당 삭제·제거 스크립트·사용자 안내) 추가. 이번 대조·수정(2026-12-04 밤): 준수 설정 링크를 메시지 센터가 가리키는 #device-properties로 수정. 이번 대조·수정(2026-12-04 오후): Windows 11 빌드 리비전 다섯 자리 대비(메시지 센터 2026-12-04) 추가. 이번 대조·수정(2026-12-03): Client Broker의 오프라인 기기 안내를 KB의 Uninstall 단계 설명으로 옮김. 이번 대조·수정(2026-12-03): Client Broker 공지 날짜를 KB5138362 게시일(2026-12-01)로 정정. 이번 대조·수정(2026-12-03): Client Broker 앱 삭제 조건을 기기·사용자 설치 상태 기준으로 정정. 이번 대조·수정(2026-12-03): 유지 관리 기간 항목 날짜(2026-11-30) 복원, Autopatch Client Broker 사용 중지(KB5138362) 추가. 이번 대조·수정(2026-12-03): 유지 관리 기간 항목에서 날짜가 엇갈리는 메시지 센터 표기를 빼고 '그룹 정책에 이어 Intune에서도' 제공된다는 원문 표현으로 수정. 2026-12-02 추가 대조: Intune 11월 30일 주간 변경: 회사 포털의 DDM 사용 가능 VPP·LOB 앱 설치와 회사 포털 DDM 구성 요건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조·수정(2026-12-01 오후): Intune 11월 30일 주간 DDM 회사 포털 항목, 유지 관리 기간 Intune 구성, Autopatch .NET 보고서 추가. 이번 대조·정리(2026-12-01): 오늘 추가된 Exchange·Windows·iOS 부분은 이미 확인됐다는 지시에 따라 제외하고, 2026년 10월 변경(26H2 보안 기준, VPP 무제한 라이선스 앱, Remote Help 5.2.1210.0)과 Android eSIM 일괄 활성화·초기화(Android 15 이상, 최대 100대, COBO·COSU·COPE, 하루 500회 Wipe 한도, MAA)를 Intune 변경 기록과 Wipe 문서로 다시 대조했습니다. Apple Business Manager를 'Apple Business(이전 이름 Apple Business Manager)'로 고쳤습니다. 'Windows Update for Business' 제목 문구를 'Windows 업데이트 정책'으로 바꾸고(ID 유지) 업데이트 링·Autopatch 관계를 설명하는 문장과 출처를 넣었습니다. 링크가 없던 참고 자료 5개 중 4개를 공식 문서에 연결하고, 막연한 'Microsoft Learn' 항목을 업데이트 링 문서로 바꿨습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Windows 11 23H2 Enterprise·Education 업데이트 종료, Windows 10 Enterprise LTSC 2021·IoT Enterprise LTSC 2021·Windows Server 2016의 2027년 1월 종료 일정과 날짜 표기 차이. 이전 검토: 이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Windows message center — 2026-12-08",
+        "url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
+        "checkedFor": "December 2026 security update available, no December non-security preview (resume January 2027), hotpatch PowerShell KB5141820·KB5141821, Server 2025 hotpatch SMI-S: KB5134633에 CVE-2026-81965~81968 보호 없음 → KB5134635 수동 설치(재시작), January 2027 baseline, hotpatch resumes February 2027"
+      },
       {
         "title": "Intune what's new — week of November 30, 2026",
         "url": "https://learn.microsoft.com/en-us/intune/whats-new/#install-available-declarative-vpp-and-lob-apps-in-company-portal",
