@@ -18,6 +18,7 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 
 </ReadingSummary>
 
+- [12월 8일 Copilot·Cowork 보안·거버넌스 정리](#secure-govern-copilot-cowork-december-8) · Agent 365 도구 거버넌스·메모리 보존 GA, SIT 기반 근거 제외 DLP(2027년 1월 미리 보기), compliant web search 일정
 - [Copilot Studio 11월 변경 목록](#copilot-studio-whats-new-november-2026) · 메모리·자연어 앱 정식 제공, 작업 에이전트, 공유 통제
 - [12월 초 로드맵 Copilot·Cowork 항목](#roadmap-copilot-december-2026) · 응답 내보내기 형식 확대, Workspaces 섹션, Cowork DLP 근거 제한(개발 중)
 - [12월 1일 릴리스 노트](#release-notes-december-1-2026) · Planner Agent 채팅, 페더레이션 커넥터 쓰기 작업, Teams의 새 Copilot 화면
@@ -45,6 +46,35 @@ description: Copilot·Copilot Studio의 기능별 제공 상태와 앱·라이�
 - [10월 22일 Insights Agent V2](#insights-agent-v2) · Frontier preview
 - [고객 대화형 Harness](#customer-conversation-harness) · 10월 Preview → 11월 18일 GA
 - [10월 21일 Cowork 플러그인](#cowork-role-skills) · 기능별 순차 배포
+
+</ReadingSection>
+
+<ReadingSection>
+<ReadingSummary>
+
+## 12월 8일 Copilot·Cowork 보안·거버넌스 정리 {/* #secure-govern-copilot-cowork-december-8 */}
+
+</ReadingSummary>
+
+[Microsoft Copilot 블로그(2026-12-08)](https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026/ba-p/4580096)가 Ignite 2026에서 발표한 Copilot·Cowork 보안·거버넌스 기능을 제공 상태별로 정리했습니다. 상태는 게시물 기준이며, 테넌트 적용 시점은 Message center와 관리 화면에서 확인하세요.
+
+| 기능 | 게시물의 제공 상태 | 내용 |
+| --- | --- | --- |
+| Agent 365 도구 거버넌스(Copilot·Cowork) | 정식 제공(GA) | Microsoft 365 관리 센터에서 플러그인·스킬의 제공 여부, 차단, 특정 사용자·그룹 할당을 관리하고 조직 전용 플러그인을 가져올 수 있습니다. |
+| 기본 제공 민감 정보 유형(SIT) 정확도 개선 | 2027년 1월 순차 배포 | 400개가 넘는 기본 제공 SIT의 정확도를 개선하며, 가장 많이 쓰는 100여 개부터 시작합니다. |
+| SharePoint·OneDrive 자동 레이블 확장 | 정식 제공(GA), 기본 라이브러리 레이블은 공개 미리 보기 | 테넌트당 하루 레이블 처리량이 10만 개에서 50만 개로, 시뮬레이션 일치 항목이 400만 개에서 2,000만 개로 늘었고, 속성 기준으로 사이트를 지정하는 Adaptive scope를 쓸 수 있습니다. |
+| SIT 기준 Copilot 근거(grounding) 제외 DLP | 2027년 1월 공개 미리 보기 | 선택한 SIT와 일치하는 콘텐츠를 레이블 없이도 근거에서 제외합니다. 나머지 허용된 맥락은 그대로 쓰고 사용자 접근 권한은 바뀌지 않습니다. |
+| 프롬프트 DLP의 첨부 파일·링크 확장 | 2027년 1월 공개 미리 보기 | 프롬프트에 추가한 파일을 SIT로 검사해 일치하면 Copilot이 처리하지 않습니다. |
+| 정책 팁 URL | 2027년 1월 공개 미리 보기 | Copilot 처리를 차단한 DLP 정책 팁에 안내 URL을 넣을 수 있습니다. |
+| Copilot 메모리 보존·삭제(Data Lifecycle Management) | 정식 제공(GA) | 다른 위치처럼 보존 정책을 만들어 Copilot 메모리를 일정 기간 보존하거나 삭제하거나 둘 다 적용합니다. |
+| Copilot compliant web search | 상용 2027년 1분기 GA, GCC·GCC High 2027년 2분기 GA | 쿼리 데이터를 Microsoft 규정 준수 경계 밖에 기록·저장하지 않고 지역 내에서 처리하며, Web IQ 큐레이션 색인을 경계 안에서 실행합니다. 켜면 Copilot의 웹 근거는 이 색인에서만 가져옵니다. |
+| SharePoint Admin Agent | 정식 제공(GA) | 관리자가 자연어로 과다 공유 탐지, 콘텐츠 수명 주기, 저장소를 관리합니다. |
+| Content Governance Hub | 관리자용 GA, 사이트 소유자용 공개 미리 보기 | SAM 보고서·에이전트 권장 사항·관리 작업을 SharePoint 관리 센터에 모으고, 실행 전 시험 실행과 예상 영향 확인, 승인 관리자 추적을 지원합니다. |
+| 카탈로그 관리(사용자 지정 SharePoint 속성) | 정식 제공(GA) | 메타데이터로 사이트를 부서·지역·사용자 유형 등으로 묶고, CSV·속성 모음 값·Entra 확장 특성으로 그룹을 조정한 뒤 그룹 단위로 콘텐츠 검색 제한 같은 일괄 작업을 실행합니다. |
+
+게시물은 레이블이 지정된 파일·메일의 근거 차단, SIT가 포함된 프롬프트 차단, SIT가 포함된 프롬프트의 외부 웹 검색 전송 차단은 이미 정식 제공 중이고, 외부 발신자 메일 제외는 공개 미리 보기라고 밝힙니다. 근거 규칙과 프롬프트 규칙은 하나의 DLP 정책에서 함께 구성할 수 있습니다.
+
+운영 권고: 레이블 기반 근거 차단만 쓰고 있다면, 2027년 1월 미리 보기가 열릴 때 SIT 기반 근거 제외를 시험 테넌트에서 먼저 검증하세요. 정부 클라우드 테넌트는 compliant web search의 GA 시기가 상용과 다르므로 웹 근거 정책을 따로 계획하세요.
 
 </ReadingSection>
 

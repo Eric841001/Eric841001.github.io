@@ -138,12 +138,12 @@ Copilot Studio 에이전트의 통제는 한 포털에서 끝나지 않습니다
 
 11월 17일 발표에서 Cowork의 앱 구축과 Copilot Managed Runtime, Planner·Viva Engage 플러그인은 <strong>일반 공급(GA)</strong>으로 확인됐습니다. Brand Kit은 순차 배포 중이며, Microsoft-Decision-1.1 기반 노력 수준 조정·병렬 하위 에이전트, Work IQ 기반 작업 추천과 Agent 365 Business Analytics는 **Frontier**입니다.
 
-Agent 365 Business Analytics의 [Learn 문서](https://learn.microsoft.com/en-us/a365-business-analytics/introduction)(2026년 11월 24일 갱신)와 [접근 관리 문서](https://learn.microsoft.com/en-us/a365-business-analytics/manage/access)(12월 4일(UTC) 갱신)도 이 앱을 Frontier 미리 보기 프로그램 기능으로 안내합니다. 주요 전제 조건은 테넌트에 Copilot 라이선스 50개 이상 할당과, 사용량 기반 서비스 이용과 비용 인사이트에 필요한 지출 정책 설정입니다. 이 밖에 접근 관리 페이지에서 접근 권한 할당, 역할별 소비(consumption) 인사이트 켜기, Microsoft 365 관리 센터에서 청구(billing) 켜기도 전제 조건으로 안내됩니다. Agent 365 라이선스는 앱 접근에는 필요 없지만 타사 에이전트 데이터를 보려면 필요합니다. [로드맵 577548](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577548)은 12월 4일(UTC) 갱신에서 상태를 Launched로 표시하고, 미리 보기 날짜 2026년 11월과 정식 제공(GA) 날짜 2026년 12월을 함께 적고 있습니다. (운영 권고) Learn 문서의 Frontier 표시가 바뀌기 전까지는 미리 보기 기능으로 다룹니다.
+Agent 365 Business Analytics의 [Learn 문서](https://learn.microsoft.com/en-us/a365-business-analytics/introduction)(2026년 11월 24일 갱신)와 [접근 관리 문서](https://learn.microsoft.com/en-us/a365-business-analytics/manage/access)(12월 4일(UTC) 갱신)도 이 앱을 Frontier 미리 보기 프로그램 기능으로 안내합니다. 주요 전제 조건은 테넌트에 Copilot 라이선스 50개 이상 할당과, 사용량 기반 서비스 이용과 비용 인사이트에 필요한 지출 정책 설정입니다. 이 밖에 접근 관리 페이지에서 접근 권한 할당, 역할별 소비(consumption) 인사이트 켜기, Microsoft 365 관리 센터에서 청구(billing) 켜기도 전제 조건으로 안내됩니다. Agent 365 라이선스는 앱 접근에는 필요 없지만 타사 에이전트 데이터를 보려면 필요합니다. [로드맵 577548](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577548)은 상태를 Launched로 표시하고, 미리 보기 날짜 2026년 11월과 정식 제공(GA) 날짜 2026년 12월을 함께 적고 있습니다. 12월 9일(UTC) 갱신에서 대상 클라우드가 상용(Worldwide)만 남고 GCC·GCC High·DoD는 빠졌습니다. (운영 권고) Learn 문서의 Frontier 표시가 바뀌기 전까지는 미리 보기 기능으로 다룹니다.
 
 - **GA와 Frontier 분리:** GA 기능도 안전 배포로 사용자별 표시 시점이 다를 수 있습니다. Frontier의 Auto·추천·분석 결과를 전사 표준 기능이나 보장된 절감 효과로 간주하지 않습니다.
 - **비용과 모델 통제:** Auto는 단계별 모델과 추론 노력을 선택하고 복잡한 작업을 하위 에이전트로 나눌 수 있습니다. 같은 과제로 모델·하위 에이전트 수, 지연, 성공률, Copilot Credits와 재시도 비용을 함께 측정합니다.
 - **가치 지표 해석:** Business Analytics의 assisted hours와 금액 환산은 추정치입니다. 실제 업무 시간 표본, 품질 재작업과 승인 비용을 별도로 대조하고 재무 성과로 직접 전환하지 않습니다.
-- **공공 부문:** GCC용 Cowork는 11월 순차 배포로 발표됐습니다. 상용 클라우드 제공 상태나 일반 GA를 GCC·소버린 환경에 그대로 적용하지 않습니다.
+- **공공 부문:** GCC용 Cowork는 11월 순차 배포로 발표됐고, [로드맵 571637](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571637)은 12월 9일(UTC) 갱신에서 GCC용 Cowork를 Launched(GA 2026년 11월)로 표시합니다. 이 갱신에서 항목 이름이 'Copilot Cowork for GCC'로 바뀌고 대상에서 GCC High가 빠졌으므로, GCC High 일정은 별도 공지로 확인하세요. 상용 클라우드 제공 상태나 일반 GA를 GCC·소버린 환경에 그대로 적용하지 않습니다.
 
 출처: [What’s new in Copilot Cowork at Ignite 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-copilot-cowork-at-ignite-2026/4572242), [Copilot Home](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/home-your-starting-place-for-work-in-the-microsoft-copilot-app/4573945).
 

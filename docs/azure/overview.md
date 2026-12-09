@@ -116,13 +116,13 @@ hide_title: true
 
 <strong>지난 안내(2026-11-02 개정):</strong> 이때 Azure Automation이 영향 제품 목록에 추가되었고, 일정에 한 시간 오차가 생길 수 있다며 임시 시간대 매핑(Alberta → `Canada Central Standard Time`, British Columbia → `Yukon Standard Time`, Manitoba → `SA Pacific Standard Time`)이 제시되었습니다.
 
-<strong>현재 안내(2026-11-24 최종 수정):</strong> Azure 제품 전체를 영향이 완화된(Impact mitigated) 항목으로 분류하고 Automation 항목과 Azure용 임시 매핑을 따로 두지 않습니다. 임시 매핑을 적용한 일정이 있다면 현재 시간대 설정과 예약 실행 시각을 다시 확인하세요.
+<strong>현재 안내(2026-12-08 최종 수정):</strong> Azure 제품 전체를 영향이 완화된(Impact mitigated) 항목으로 분류하고 Automation 항목과 Azure용 임시 매핑을 따로 두지 않습니다. 운영 권고: 임시 매핑을 적용한 일정이 있다면 현재 시간대 설정과 예약 실행 시각을 다시 확인하세요.
 
 출처: [Microsoft의 제품별 시간대 변경 안내](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes). 현재 안내는 Azure Products를 "No significant impact anticipated"로 표시합니다.
 
-같은 안내의 **확인된 영향** 표에는 아직 해결되지 않은 두 항목이 있습니다(11월 24일 기준).
+같은 안내의 **확인된 영향** 표에 남은 항목은 Power Pages 하나입니다(12월 8일 기준). SQL Server와 .NET Framework 앱은 12월 8일 갱신에서 영향이 완화된 항목으로 옮겨졌습니다.
 
-- **SQL Server와 .NET Framework 앱:** British Columbia·Alberta·Manitoba 시간대에서 **2027년 1월 1일 첫 한 시간** 동안 이전 표준시 오프셋으로 변환될 수 있습니다. SQL Server의 `AT TIME ZONE`도 같은 결과를 낼 수 있어 연말 보고와 예약 작업에 영향을 줍니다. Windows 11 25H2·26H1·26H2는 11월 19일 .NET Framework 업데이트로 해결되며, 다른 Windows·Windows Server 버전은 수정이 예정돼 있습니다. 연말 일괄 작업은 해당 시간을 피하거나 UTC 기준으로 검증하세요.
+- **SQL Server와 .NET Framework 앱:** British Columbia·Alberta·Manitoba 시간대에서 **2027년 1월 1일 첫 한 시간** 동안 이전 표준시 오프셋으로 변환될 수 있습니다. SQL Server의 `AT TIME ZONE`도 같은 결과를 낼 수 있었습니다. 현재 안내는 최신 .NET Framework 업데이트를 설치하면 해결된다고 밝힙니다(11월 안내에서는 Windows 11 25H2·26H1·26H2만 해결, 다른 버전은 수정 예정이었음). 운영 권고: 해당 시간대의 서버·PC에 최신 .NET Framework 업데이트가 설치됐는지 확인하고, 연말 일괄 작업은 UTC 기준으로 한 번 더 검증하세요.
 - **Power Pages:** 서버에서 형식을 지정한 날짜(Liquid 출력, 상대 날짜 필터, Excel 내보내기)가 한 시간 어긋날 수 있습니다. 서비스 수정은 12월 12일을 목표로 진행 중입니다.
 
 ## 참고 자료 {/* #references */}
