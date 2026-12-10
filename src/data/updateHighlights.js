@@ -1,14 +1,17 @@
 // Shared by home highlights and document update notices.
 export const updateGuide = '/knowledge/copilot/official-update-catchup-2026-10';
-export const verifiedOn = '2026-12-10';
+export const verifiedOn = '2026-12-11';
 export const modelUpdate = {
   title: 'GPT-6.2 Sol·Astra · 순차 배포',
   date: '2026-11-20',
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Windows', title: 'IIS 대역 외 보안 업데이트(악용 확인)', description: 'IIS 취약점 CVE-2026-105519(긴급, 악용 확인)를 고치는 Windows 대역 외 업데이트가 나왔습니다. 12월 보안 업데이트를 아직 배포하지 않았다면 이 업데이트를 대신 설치하고, 인터넷에 노출된 IIS 서버부터 적용하세요.', date: '2026-12-10', status: 'MSRC · 긴급 · 악용 확인', path: '/knowledge/playbooks/intune-deployment-playbook#intune-week-of-november-30-2026'},
+  {category: 'Exchange Server', title: 'Exchange Server SE CU1 출시', description: 'CU1(KB5086984)은 2026년 10월까지의 보안 변경만 포함하므로 설치 후 CU1용 12월 SU를 적용해야 합니다. Exchange 2019 키를 쓰던 서버는 새 제품 키가, 설치에는 Visual C++ v14가 필요합니다.', date: '2026-12-10', status: 'Exchange 블로그 · 정식 출시', path: '/knowledge/microsoft365/exchange-online#exchange-se-cu1'},
+  {category: 'Microsoft Copilot', title: '커넥터 쓰기 작업 GA·Work IQ 연동', description: 'Copilot Chat·Cowork의 커넥터 쓰기 작업이 정식 제공되고, 커넥터를 Work IQ API로 다른 에이전트 런타임에서도 쓸 수 있게 됐습니다. Salesforce는 공개 미리 보기, ServiceNow는 관리자 게시 커넥터이며, 새 커넥터 기본 끄기 등 관리자 통제가 늘었습니다.', date: '2026-12-10', status: 'Copilot 블로그 · GA·미리 보기 혼재', path: `${updateGuide}#connectors-november-2026`},
+  {category: 'Exchange Server', title: 'Exchange Server SE OWA 취약점 긴급 완화', description: 'CVE-2026-145693(긴급, 악용 탐지)은 Exchange Server SE의 OWA에 영향을 줍니다. EM 서비스가 켜진 6월 이후 버전은 자동 완화되고, 폐쇄망은 EOMT로 완화합니다. 12월 정기 보안 업데이트(RTM KB5133455, CU1 KB5133456)에도 영구 수정은 들어 있지 않아 완화를 유지해야 하며, CU1만 설치해서는 보호되지 않습니다.', date: '2026-12-10', status: '긴급 · 악용 탐지 · 영구 수정 미출시', path: '/knowledge/microsoft365/exchange-online#exchange-cve-2026-145693'},
   {category: 'Microsoft Copilot', title: 'Copilot·Cowork 보안·거버넌스 상태 정리', description: 'Agent 365 도구 거버넌스와 Copilot 메모리 보존·삭제는 정식 제공, SIT 기준 근거 제외와 첨부 파일 프롬프트 DLP는 2027년 1월 공개 미리 보기, compliant web search는 상용 2027년 1분기 GA 예정입니다.', date: '2026-12-08', status: 'Copilot 블로그 · GA·미리 보기 혼재', path: `${updateGuide}#secure-govern-copilot-cowork-december-8`},
-  {category: 'Exchange Server', title: 'Exchange Server SE OWA 취약점 긴급 완화', description: 'CVE-2026-145693(긴급, 악용 탐지)은 Exchange Server SE의 OWA에 영향을 줍니다. EM 서비스가 켜진 6월 이후 버전은 자동 완화되고, 폐쇄망은 EOMT로 완화합니다. 12월 8일 정기 보안 업데이트(KB5133455)에도 영구 수정은 들어 있지 않아 완화를 유지해야 합니다.', date: '2026-12-08', status: '긴급 · 악용 탐지 · 영구 수정 미출시', path: '/knowledge/microsoft365/exchange-online#exchange-cve-2026-145693'},
   {category: 'Microsoft Teams', title: 'Teams 관리·보안 기능 정리', description: 'Teams 관리 센터의 보안 탐지 보고서, 외부 메시지 QR 코드 가림과 악성 QR 탐지, 차단 파일 확장자 지정, 사용자 지정 관리자 역할, Graph API 전사 접근 제어, 회의 동의 문구 변경을 정리했습니다.', date: '2026-12-04', status: 'Teams 블로그 · 미리 보기 표시 없음 · 라이선스 미공개', path: '/knowledge/microsoft365/teams#teams-admin-security-2026-q4'},
   {category: 'Microsoft Entra', title: '내부 게스트 패스키·W365 for Agents 조건부 액세스', description: '내부 게스트 사용자의 리소스 테넌트 패스키 로그인과, Windows 365 for Agents에서 에이전트가 쓰는 Cloud PC의 조건부 액세스 적용이 정식 제공으로 발표됐습니다.', date: '2026-12-03', status: 'Entra 블로그 · GA', path: '/knowledge/azure/identity#entra-november-2026'},
   {category: 'Agent 365', title: 'Business Analytics는 아직 Frontier', description: '로드맵은 현재 Launched로 표시되지만 Learn 문서는 Frontier 미리 보기로 안내합니다. Copilot 라이선스 50개 이상 할당과 지출 정책 설정 등이 전제이고(청구 켜기·접근 권한 설정도 필요), 타사 에이전트 데이터는 Agent 365 라이선스가 필요합니다.', date: '2026-12-04', status: 'Frontier 미리 보기 · 로드맵 Launched', path: '/knowledge/copilot/copilot-cowork-cost-governance#ignite-2026-cowork-status'},

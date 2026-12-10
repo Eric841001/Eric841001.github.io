@@ -609,9 +609,23 @@ Microsoft는 2026년 12월 6일 온-프레미스 Exchange Server의 [CVE-2026-14
 - **완화 방법 1(권장):** [Exchange Emergency Mitigation Service](https://learn.microsoft.com/en-us/exchange/exchange-emergency-mitigation-service)(EM 서비스)를 켜 두고 2026년 6월 SU 이상으로 업데이트한 서버에는 자동 완화가 이미 배포됐습니다(12월 7일 갱신: 완화 정의 파일 전 세계 배포 완료). 6월 SU보다 오래된 버전은 새 완화를 확인하지 못합니다. 적용 여부는 Exchange Health Checker 보고서의 EEMS 항목이나 적용된 완화 조회 절차로 확인합니다.
 - **완화 방법 2:** EM 서비스를 쓸 수 없는 환경(연결 끊김·폐쇄망)은 최신 EOMT(Exchange on-premises Mitigation Tool)를 받아 관리자 권한 Exchange 관리 셸에서 `.\EOMT.ps1 -CVE "CVE-2026-145693"`을 실행합니다(MSRC FAQ는 `CVE-2026-42897`을 지정하라고 안내하지만, EOMT가 갱신된 12월 7일 블로그는 위 명령을 씁니다). 이 완화는 2026년 5월 CVE-2026-42897과 같으므로, 그 완화가 남아 있는 서버는 이미 완화된 상태입니다.
 - **완화 후 알려진 문제:** OWA 일정 인쇄가 동작하지 않고, 받는 사람의 OWA 읽기 창에서 인라인 이미지가 제대로 보이지 않을 수 있으며, `OWACalendar.Proxy` 상태 세트가 비정상으로 표시되거나 게시된 일정이 오류 500을 낼 수 있습니다. Internet Explorer나 IE 모드 Edge로 OWA에 접속하면 완화가 동작하지 않습니다.
-- **영구 수정:** 아직 나오지 않았습니다. 12월 8일 나온 [2026년 12월 Exchange Server SE 보안 업데이트](https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442)([KB5133455](https://support.microsoft.com/help/5133455), 빌드 15.2.2562.58)는 다른 Exchange 취약점 13건을 고치지만 CVE-2026-145693의 영구 수정은 포함하지 않습니다. Microsoft는 영구 수정을 향후 Exchange SE 업데이트로 제공할 예정이며(출시일 미공개), 그때까지는 완화가 필요하다고 안내합니다. 같은 글은 Windows Server 업데이트도 정기적으로 설치하라고 하며(12월에는 Exchange에 영향을 줄 수 있는 [CVE-2026-135353](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353)), 12월 .NET 업데이트([CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748))는 모든 Exchange 서버에 설치하라고 안내합니다. 12월 9일 추가된 FAQ에 따르면 이 .NET 취약점은 .NET Framework 4.8과 4.8.1 모두에 해당하므로 4.8.1로 먼저 올릴 필요는 없고, Windows Server 업데이트와 Exchange SU의 설치 순서는 상관없으며, 12월 취약점이 모두 공개된 상태이므로 미루지 말고 바로 설치하라고 권고합니다.
+- **영구 수정:** 아직 나오지 않았습니다. 12월 8일 나온 [2026년 12월 Exchange Server SE 보안 업데이트](https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442)([KB5133455](https://support.microsoft.com/help/5133455), 빌드 15.2.2562.58)는 다른 Exchange 취약점 13건을 고치지만 CVE-2026-145693의 영구 수정은 포함하지 않습니다. 12월 10일 이 글에 Exchange SE CU1용 12월 보안 업데이트([KB5133456](https://support.microsoft.com/help/5133456), 빌드 15.2.2956.6)가 추가됐지만, 영구 수정이 없다는 안내는 그대로입니다. Microsoft는 영구 수정을 향후 Exchange SE 업데이트로 제공할 예정이며(출시일 미공개), 그때까지는 완화가 필요하다고 안내합니다. 같은 글은 Windows Server 업데이트도 정기적으로 설치하라고 하며(12월에는 Exchange에 영향을 줄 수 있는 [CVE-2026-135353](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353)), 12월 .NET 업데이트([CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748))는 모든 Exchange 서버에 설치하라고 안내합니다. 12월 9일 추가된 FAQ에 따르면 이 .NET 취약점은 .NET Framework 4.8과 4.8.1 모두에 해당하므로 4.8.1로 먼저 올릴 필요는 없고, Windows Server 업데이트와 Exchange SU의 설치 순서는 상관없으며, 12월 취약점이 모두 공개된 상태이므로 미루지 말고 바로 설치하라고 권고합니다.
+- **CU1 설치 시 주의:** MSRC는 12월 10일 개정(v1.1)에서 FAQ를 추가해, Exchange SE CU1을 설치했다고 이 취약점으로부터 보호되는 것은 아니며 CU1을 설치했다면 이어서 2026년 12월 보안 업데이트를 설치해야 한다고 안내합니다. CU1에는 2026년 10월까지의 보안 변경만 들어 있습니다([아래 CU1 절](#exchange-se-cu1) 참고).
 
-운영 권고: 온-프레미스 Exchange가 남아 있다면 EM 서비스 상태와 완화 적용 여부부터 확인하고, 모니터링에서 `OWACalendar.Proxy` 경고가 늘어도 완화 때문인지 구분할 수 있도록 운영 팀에 알리세요. 12월 SU는 일정대로 설치하되, 설치 후에도 이 CVE의 완화는 그대로 유지되어 있는지 확인하세요. 영구 수정이 나오면 이 절을 갱신합니다.
+운영 권고: 온-프레미스 Exchange가 남아 있다면 EM 서비스 상태와 완화 적용 여부부터 확인하고, 모니터링에서 `OWACalendar.Proxy` 경고가 늘어도 완화 때문인지 구분할 수 있도록 운영 팀에 알리세요. 12월 SU는 일정대로 설치하되(CU1로 올린 서버는 CU1용 12월 SU까지), 설치 후에도 이 CVE의 완화는 그대로 유지되어 있는지 확인하세요. 영구 수정이 나오면 이 절을 갱신합니다.
+
+## Exchange Server SE CU1 — 2026년 12월 10일 {/* #exchange-se-cu1 */}
+
+Microsoft는 2026년 12월 10일 [Exchange Server SE 누적 업데이트 1(CU1)](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076)([KB5086984](https://support.microsoft.com/help/5086984), 빌드 15.2.2956.4)을 공개했습니다. CU1은 Exchange SE 출시 이후 2026년 10월까지의 보안 변경만 포함하므로, 설치 뒤 CU1용 최신 SU(현재 12월 SU KB5133456)를 설치해야 최신 상태가 됩니다.
+
+- **새 제품 키 필요:** Exchange 2019 Standard·Enterprise 제품 키를 쓰던 Exchange 2019·SE RTM 서버를 CU1 이상으로 현재 위치 업그레이드할 때와 CU1 이상을 새로 설치할 때는 Exchange SE CU1용 새 제품 키를 입력해야 합니다. 입력하지 않으면 기능이 제한된 평가판 모드가 될 수 있습니다. 한 번 입력하면 이후 CU에서는 다시 바꿀 필요가 없습니다.
+- **필수 구성 요소 변경:** Visual C++ v14 재배포 패키지가 필요하고 UCMA(Unified Communications Managed API) 4.0은 더 이상 필요하지 않습니다. CU1 설치 후에는 다른 용도가 없다면 이전 Visual C++ 재배포 패키지를 제거할 수 있습니다.
+- **TLS 1.3:** Windows Server 2022 이상에서 SMTP를 포함한 모든 프로토콜이 TLS 1.3을 지원하며, 이 OS에 CU1을 설치하면 기본으로 켜집니다. 기존 서버의 TLS 설정은 바뀌지 않지만 새 서버에는 조직 기준에 맞춘 조정이 필요할 수 있습니다.
+- **인증서:** ECC 인증서를 쓰기 위한 레지스트리 키가 더 이상 필요하지 않고, `New-ExchangeCertificate`의 새 `-NotBefore`·`-NotAfter` 매개 변수로 자체 서명 인증서 수명(기존 5년 고정)을 지정할 수 있습니다.
+- **EAS 클라이언트 버전 차단:** 설정 재정의로 아주 오래되었거나 지원되지 않는 Exchange ActiveSync 클라이언트 버전의 연결을 막을 수 있습니다.
+- **지원 정책:** N-1 정책을 유지해 다음 CU가 나올 때까지 RTM과 CU1 모두에 보안 업데이트를 제공합니다. 다만 하이브리드 구성과 온-프레미스 사서함의 클라우드 보관을 쓰는 고객은 최신 CU를 실행해야 지원됩니다.
+
+운영 권고: CU 설치 전에는 Windows Server 업데이트가 모두 적용되도록 서버를 다시 시작하고, 설치 후 Exchange Health Checker로 추가 조치를 확인하세요. 새 제품 키와 Visual C++ v14를 미리 준비하고, 하이브리드 환경이라면 CU1 적용 일정을 먼저 잡으세요. CU1 이후에도 CVE-2026-145693 완화는 유지해야 합니다.
 
 ## Outlook 모바일의 사용자 지정 MailTips(로드맵) {/* #custom-mailtips-mobile-roadmap */}
 
