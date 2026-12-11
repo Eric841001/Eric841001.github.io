@@ -1,12 +1,13 @@
 // Shared by home highlights and document update notices.
 export const updateGuide = '/knowledge/copilot/official-update-catchup-2026-10';
-export const verifiedOn = '2026-12-11';
+export const verifiedOn = '2026-12-12';
 export const modelUpdate = {
   title: 'GPT-6.2 Sol·Astra · 순차 배포',
   date: '2026-11-20',
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Windows', title: 'Bluetooth 통화 대역 외 업데이트·VBScript 2단계 FAQ', description: '12월 보안 업데이트 후 Bluetooth 핸즈프리(HFP) 통화가 안 될 수 있는 문제를 고치는 선택적 대역 외 업데이트가 나왔습니다. VBScript FOD는 2027년 출시 예정인 다음 Windows 11 연례 기능 업데이트와 Windows Server 2028부터 기본으로 꺼질 예정이며(24H2·Server 2025는 계속 켜짐), OOBE 품질 업데이트 건너뛰기 시점 정책도 정리했습니다.', date: '2026-12-11', status: 'Windows 메시지 센터 · IT Pro 블로그', path: '/knowledge/playbooks/intune-deployment-playbook#windows-management-december-10-11-2026'},
   {category: 'Windows', title: 'IIS 대역 외 보안 업데이트(악용 확인)', description: 'IIS 취약점 CVE-2026-105519(긴급, 악용 확인)를 고치는 Windows 대역 외 업데이트가 나왔습니다. 12월 보안 업데이트를 아직 배포하지 않았다면 이 업데이트를 대신 설치하고, 인터넷에 노출된 IIS 서버부터 적용하세요.', date: '2026-12-10', status: 'MSRC · 긴급 · 악용 확인', path: '/knowledge/playbooks/intune-deployment-playbook#intune-week-of-november-30-2026'},
   {category: 'Exchange Server', title: 'Exchange Server SE CU1 출시', description: 'CU1(KB5086984)은 2026년 10월까지의 보안 변경만 포함하므로 설치 후 CU1용 12월 SU를 적용해야 합니다. Exchange 2019 키를 쓰던 서버는 새 제품 키가, 설치에는 Visual C++ v14가 필요합니다.', date: '2026-12-10', status: 'Exchange 블로그 · 정식 출시', path: '/knowledge/microsoft365/exchange-online#exchange-se-cu1'},
   {category: 'Microsoft Copilot', title: '커넥터 쓰기 작업 GA·Work IQ 연동', description: 'Copilot Chat·Cowork의 커넥터 쓰기 작업이 정식 제공되고, 커넥터를 Work IQ API로 다른 에이전트 런타임에서도 쓸 수 있게 됐습니다. Salesforce는 공개 미리 보기, ServiceNow는 관리자 게시 커넥터이며, 새 커넥터 기본 끄기 등 관리자 통제가 늘었습니다.', date: '2026-12-10', status: 'Copilot 블로그 · GA·미리 보기 혼재', path: `${updateGuide}#connectors-november-2026`},

@@ -96,6 +96,16 @@ toc_max_heading_level: 2
 
 출처: [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center).
 
+### 12월 10–11일 Windows 관리 변경 {/* #windows-management-december-10-11-2026 */}
+
+- **Bluetooth 핸즈프리 통화 대역 외 업데이트(2026-12-11):** 2026년 12월 Windows 보안 업데이트를 설치한 뒤 Bluetooth 핸즈프리 프로필(HFP)을 쓰는 기기에서 Microsoft Phone Link(휴대폰과 연결)를 포함해 전화를 걸거나 받지 못할 수 있는 문제를 해결합니다. 비보안 누적 대역 외 업데이트로, Windows Update의 선택적 업데이트와 Microsoft Update 카탈로그에서 받을 수 있습니다. 핫패치 등록 기기에는 같은 문제를 고치는 대역 외 핫패치가 Windows Update로 자동 설치되며 재시작이 필요 없습니다. KB: Windows 11 26H2·25H2·24H2 KB5143899(핫패치 KB5143900), 26H1 KB5143901.
+- **OOBE 품질 업데이트 건너뛰기 시점 정책:** [Windows IT Pro 블로그](https://techcommunity.microsoft.com/blog/windows-itpro-blog/configure-windows-quality-update-experience-during-oobe/4580795)에 따르면 2026년 1월 Windows 11에 처음 도입된 OOBE(첫 실행 설정) 중 품질 업데이트에, 2026년 11월 비보안 업데이트가 정책 제어를 추가했습니다. 설정 카탈로그 `System > OOBE`의 *Configure when users can skip quality updates during OOBE* 정책으로 건너뛰기 옵션을 바로 표시하거나 15·20·30·45·60분 뒤에 표시할 수 있고, 구성하지 않으면 10분 뒤에 표시됩니다. 이 정책은 표시 시점만 정하며 건너뛰기 옵션 자체를 끌 수는 없고, 일부 지역이나 중요 드라이버 설치 중에는 Windows가 표시를 늦출 수 있습니다. 블로그는 정책 이름을 `ConfigureOOBEUpdatesSkipTimer`로, 제안된 CSP 이름을 `./Device/Vendor/MSFT/Policy/Config/System/ConfigureQualityUpdateSkip`로 함께 적고 있으므로 배포 전에 Intune에 표시되는 실제 이름을 확인하세요.
+- **VBScript 사용 중단 2단계 준비:** [VBScript 사용 중단 FAQ](https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478)(2026-12-11)에 따르면 2단계는 2027년 출시 예정인 다음 Windows 11 연례 기능 업데이트와 Windows Server 2028에 맞춰 시작되며, 이때 VBScript FOD(주문형 기능)가 기본으로 꺼집니다. 영향은 2024년 이후 출시 버전(Windows 11 24H2·Windows Server 2025부터)에만 있고, 2023년까지 출시되어 지원 중인 버전은 영향을 받지 않습니다. 2단계에서도 `설정 > 시스템 > 선택적 기능`이나 관리자 PowerShell의 `Add-WindowsCapability`로 다시 설치할 수 있습니다. 2024년 이후 클라이언트 버전은 응용 프로그램 이벤트 로그에 원본 `VBScriptDeprecationAlert`, 이벤트 ID 4096 경고를 남기지만, 같은 사용자·호스트 실행 파일은 10분 동안 반복 경고가 억제되고 이전 항목이 지워지거나 덮어써질 수 있으므로 결과가 비어 있다는 것만으로 의존성이 없다고 판단하면 안 됩니다. Classic ASP는 VBScript 외 언어로 바꾸거나 ASP.NET으로 이전하라고 권장합니다.
+
+운영 권고: Bluetooth 통화를 쓰는 사용자가 많다면 대역 외 업데이트를 선택적 업데이트로 배포할지 결정하세요. VBScript는 2단계 전에 의존성 목록과 담당자를 정하고, 일부 기기에서 VBScript를 끈 상태로 업무 흐름을 시험하세요.
+
+출처: [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center), [Configure Windows quality update experience during OOBE](https://techcommunity.microsoft.com/blog/windows-itpro-blog/configure-windows-quality-update-experience-during-oobe/4580795), [VBScript deprecation: Frequently asked questions](https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478).
+
 ### Windows 11 빌드 리비전 다섯 자리 대비 {/* #windows-build-revision-five-digits */}
 
 Windows 메시지 센터(2026-12-04)에 따르면 Windows 11 빌드 리비전 번호가 9999를 넘어 일부 버전에서 다섯 자리가 됐습니다(예: 26300.10075). 11월 비보안 미리 보기 업데이트(KB5132057)가 26H2·25H2에 처음 다섯 자리 번호를 적용했고, 2026년 12월 보안 업데이트가 26H2·25H2·24H2에서 다섯 자리 번호를 쓰는 첫 보안 업데이트입니다. 업데이트 동작은 바뀌지 않지만, 빌드 리비전이 네 자리를 넘지 않는다고 가정한 준수 정책·필터·스크립트·보고서는 예상대로 동작하지 않을 수 있습니다. 예를 들어 최대 OS 버전을 `10.0.26200.9999`처럼 지정한 준수 정책은 기기를 비준수로 판정할 수 있습니다.
