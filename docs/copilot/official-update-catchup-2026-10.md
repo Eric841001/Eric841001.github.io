@@ -61,7 +61,7 @@ Microsoft는 2026년 12월 10일 [Copilot 커넥터 11월 업데이트](https://
 
 - **Work IQ 연동:** 한 번 연결한 커넥터를 Microsoft Copilot 화면뿐 아니라 Work IQ API를 통해 Microsoft Foundry, Copilot Studio, GitHub Copilot, ChatGPT, Claude나 자체 하니스 같은 에이전트 런타임에서도 쓸 수 있습니다. 런타임마다 따로 설정하거나 로그인할 필요가 없고, 관리는 Microsoft 365 관리 센터와 Agent 365에서 합니다. synced·federated 커넥터 모두 MCP·A2A·REST 인터페이스에 참여합니다.
 - **쓰기 작업(GA):** Copilot Chat과 Cowork에서 커넥터 쓰기 작업이 정식 제공되어, 연결된 앱의 레코드를 만들고 고치고 지울 수 있습니다. Copilot이 작업을 제안하면 사용자가 검토·승인한 뒤 실행됩니다.
-- **Salesforce(공개 미리 보기):** Ignite에서 발표한 Copilotforce 협력의 일부로, 미리 만든 영업 스킬과 실시간 CRM 데이터를 Copilot Chat·Cowork에 제공하는 플러그인입니다. Salesforce 베타 MCP 서버를 쓰며, 필드 수준 보안과 영역 기반 접근을 따르고 모든 작업은 로그인한 Salesforce 사용자 권한으로 실행·감사 기록됩니다.
+- **Salesforce(공개 미리 보기):** Ignite에서 발표한 Copilotforce 협력의 일부로, 미리 만든 영업 스킬과 실시간 CRM 데이터를 Copilot Chat·Cowork에 제공하는 플러그인입니다. Salesforce 베타 MCP 서버를 쓰며, 필드 수준 보안과 영역 기반 접근을 따르고 모든 작업은 로그인한 Salesforce 사용자 권한으로 실행·감사 기록됩니다. Microsoft 365 로드맵([583107](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583107), 12월 11일 등록, 개발 중)은 공개 미리 보기 상태라고 하면서 GA를 2027년 1월로 표시합니다.
 - **ServiceNow(관리자 게시 커넥터):** 인스턴스의 ServiceNow ITSM MCP 서버를 OAuth 2.0(클라이언트 ID·비밀)으로 연결합니다. 인시던트 조회와 작업 메모·재할당·에스컬레이션·해결, 새 인시던트·카탈로그 요청을 지원하고, 관리자가 대상 사용자·그룹을 고를 수 있습니다. 기존 ServiceNow synced 커넥터(Knowledge·Catalog·Tickets)와 함께 쓸 수 있습니다.
 - **새 커넥터·hybrid 커넥터:** 법률 17개·소프트웨어 5개, 모두 22개 커넥터가 정식 제공됐고, 인덱싱과 실시간 접근을 합친 hybrid 커넥터가 GitHub·Dropbox·ServiceNow·Salesforce에 전 세계 제공됩니다. 다음 대상은 Asana입니다.
 - **개발·보안:** MCP 서버 URL을 사용자가 고른 지역·환경 값으로 정하는 매개 변수화, federated 커넥터 MCP 도구용 고정 송신 IP 공개(방화벽 허용 목록에 추가 가능), Chat·Word·Excel·PowerPoint·Cowork 간 커넥터 로그인 유지가 추가됐습니다.
