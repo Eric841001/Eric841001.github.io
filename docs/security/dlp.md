@@ -137,7 +137,7 @@ Microsoft 365 로드맵([582697](https://www.microsoft.com/en-us/microsoft-365/r
 
 ### Purview 기기 정보 읽기 전용 권한(미리 보기) {/* #purview-device-visibility-read-only */}
 
-[Microsoft Security Community 블로그(2026-12-09)](https://techcommunity.microsoft.com/t5/microsoft-security-community/least-privilege-device-visibility-in-microsoft-purview/ba-p/4579218)에 따르면 Purview의 기존 `View-Only Device Management` 역할로 `Settings > Device onboarding > Devices`의 기기 목록·상세·내보내기를 볼 수 있게 됐습니다. 현재 미리 보기이며 앞으로 몇 주에 걸쳐 모든 고객에게 제공됩니다. 이전에는 지원되는 Entra 관리자 역할이나 Entra 전역 읽기 권한자 역할이 필요했습니다.
+[Microsoft Security Community 블로그(2026-12-08)](https://techcommunity.microsoft.com/t5/microsoft-security-community/least-privilege-device-visibility-in-microsoft-purview/ba-p/4579218)에 따르면 Purview의 기존 `View-Only Device Management` 역할로 `Settings > Device onboarding > Devices`의 기기 목록·상세·내보내기를 볼 수 있게 됐습니다. 현재 미리 보기이며 앞으로 몇 주에 걸쳐 모든 고객에게 제공됩니다. 이전에는 지원되는 Entra 관리자 역할이나 Entra 전역 읽기 권한자 역할이 필요했습니다.
 
 - **정책 동기화 정보:** 기기 정보와 DLP 정책 정보는 별도 권한입니다. 정책 동기화 정보와 해당 필터까지 보려면 `View-Only DLP Compliance Management` 역할도 필요합니다.
 - **역할 그룹:** 두 역할만 담은 사용자 지정 Purview 역할 그룹을 만들거나, 두 역할이 기본 포함된 기존 Purview 역할 그룹(Compliance Administrator, Security Reader 등)을 씁니다. 이름이 비슷한 Entra 역할이 아니라 Purview 포털에서 할당합니다.

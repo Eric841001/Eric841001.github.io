@@ -63,7 +63,7 @@ Microsoft는 2026년 12월 10일 [Copilot 커넥터 11월 업데이트](https://
 - **쓰기 작업(GA):** Copilot Chat과 Cowork에서 커넥터 쓰기 작업이 정식 제공되어, 연결된 앱의 레코드를 만들고 고치고 지울 수 있습니다. Copilot이 작업을 제안하면 사용자가 검토·승인한 뒤 실행됩니다.
 - **Salesforce(공개 미리 보기):** Ignite에서 발표한 Copilotforce 협력의 일부로, 미리 만든 영업 스킬과 실시간 CRM 데이터를 Copilot Chat·Cowork에 제공하는 플러그인입니다. Salesforce 베타 MCP 서버를 쓰며, 필드 수준 보안과 영역 기반 접근을 따르고 모든 작업은 로그인한 Salesforce 사용자 권한으로 실행·감사 기록됩니다.
 - **ServiceNow(관리자 게시 커넥터):** 인스턴스의 ServiceNow ITSM MCP 서버를 OAuth 2.0(클라이언트 ID·비밀)으로 연결합니다. 인시던트 조회와 작업 메모·재할당·에스컬레이션·해결, 새 인시던트·카탈로그 요청을 지원하고, 관리자가 대상 사용자·그룹을 고를 수 있습니다. 기존 ServiceNow synced 커넥터(Knowledge·Catalog·Tickets)와 함께 쓸 수 있습니다.
-- **새 커넥터·hybrid 커넥터:** 법률 17개·소프트웨어 5개 등 22개 커넥터가 정식 제공됐고, 인덱싱과 실시간 접근을 합친 hybrid 커넥터가 GitHub·Dropbox·Zoom·ServiceNow·Salesforce에 전 세계 제공됩니다.
+- **새 커넥터·hybrid 커넥터:** 법률 17개·소프트웨어 5개, 모두 22개 커넥터가 정식 제공됐고, 인덱싱과 실시간 접근을 합친 hybrid 커넥터가 GitHub·Dropbox·ServiceNow·Salesforce에 전 세계 제공됩니다. 다음 대상은 Asana입니다.
 - **개발·보안:** MCP 서버 URL을 사용자가 고른 지역·환경 값으로 정하는 매개 변수화, federated 커넥터 MCP 도구용 고정 송신 IP 공개(방화벽 허용 목록에 추가 가능), Chat·Word·Excel·PowerPoint·Cowork 간 커넥터 로그인 유지가 추가됐습니다.
 - **관리자 통제:** `Agents > Settings > Agent and plugin access`에서 모든 에이전트·플러그인을 한 번에 차단하고 고른 커넥터만 켤 수 있으며, 이후 나오는 커넥터도 같은 설정을 따릅니다. 전역 on/off가 Microsoft 게시 커넥터에도 적용되고, 테넌트 전체 단계적 제공 범위와 커넥터별 표시·단계적 배포를 설정할 수 있습니다. 초안 상태 연결 알림과 배포 대상 확대 알림 이메일은 미리 보기, Jira Data Center·Confluence 온-프레미스의 증분 ID 크롤(Graph 커넥터 에이전트 4.0.7)은 비공개 미리 보기입니다.
 
