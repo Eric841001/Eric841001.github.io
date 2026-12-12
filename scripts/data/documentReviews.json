@@ -3135,11 +3135,16 @@
   },
   "/knowledge/microsoft365/exchange-online": {
     "file": "docs/microsoft365/exchange-online.md",
-    "checkedOn": "2026-12-11",
+    "checkedOn": "2026-12-12",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-11): 12-10 공개된 Exchange SE CU1(KB5086984) 절을 새로 추가하고, CVE-2026-145693 절에 CU1용 12월 SU(KB5133456)와 MSRC v1.1의 CU1 FAQ(CU1만으로는 보호되지 않음)를 보충했습니다. 이번 대조·수정(2026-12-10): 12월 SU 글의 12-09 FAQ 추가분(.NET 4.8·4.8.1 모두 해당, 설치 순서 무관, 즉시 설치 권고)을 영구 수정 항목에 보충했습니다. 이번 대조·수정(2026-12-09): 12-08 공개된 2026년 12월 Exchange Server SE 보안 업데이트(KB5133455, 15.2.2562.58)가 CVE-2026-145693 영구 수정을 포함하지 않는다는 점과 함께 설치할 Windows Server·.NET 업데이트 안내를 영구 수정 항목에 반영했습니다. 이번 대조·수정(2026-12-08): CVE-2026-145693(Exchange Server SE OWA, 12-06 공개, 악용 탐지) 영향 범위·EM 서비스 자동 완화·EOMT·알려진 문제·영구 수정 미출시를 새 절로 추가했습니다. 이번 대조·수정(2026-12-04): Outlook 모바일 사용자 지정 MailTips 로드맵(582585) 추가. 2026-12-02 추가 대조: Exchange Online Admin API GA와 권한 교체, 2026-11-05 온-프레미스 서버 보안 이니셔티브 계획. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-12 오후): Learn 새 Outlook for Windows 전환 단계 문서(12-04 갱신)로 옵트인·옵트아웃(2027년 3월 권장, 자동 전환 없음)·컷오버(12개월 사전 공지, 클래식 최소 2029년 지원) 절을 추가했습니다. 이번 대조·수정(2026-12-11): 12-10 공개된 Exchange SE CU1(KB5086984) 절을 새로 추가하고, CVE-2026-145693 절에 CU1용 12월 SU(KB5133456)와 MSRC v1.1의 CU1 FAQ(CU1만으로는 보호되지 않음)를 보충했습니다. 이번 대조·수정(2026-12-10): 12월 SU 글의 12-09 FAQ 추가분(.NET 4.8·4.8.1 모두 해당, 설치 순서 무관, 즉시 설치 권고)을 영구 수정 항목에 보충했습니다. 이번 대조·수정(2026-12-09): 12-08 공개된 2026년 12월 Exchange Server SE 보안 업데이트(KB5133455, 15.2.2562.58)가 CVE-2026-145693 영구 수정을 포함하지 않는다는 점과 함께 설치할 Windows Server·.NET 업데이트 안내를 영구 수정 항목에 반영했습니다. 이번 대조·수정(2026-12-08): CVE-2026-145693(Exchange Server SE OWA, 12-06 공개, 악용 탐지) 영향 범위·EM 서비스 자동 완화·EOMT·알려진 문제·영구 수정 미출시를 새 절로 추가했습니다. 이번 대조·수정(2026-12-04): Outlook 모바일 사용자 지정 MailTips 로드맵(582585) 추가. 2026-12-02 추가 대조: Exchange Online Admin API GA와 권한 교체, 2026-11-05 온-프레미스 서버 보안 이니셔티브 계획. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Stages of migration to new Outlook for Windows",
+        "url": "https://learn.microsoft.com/en-us/microsoft-365-apps/outlook/get-started/guide-product-availability",
+        "checkedFor": "3단계(옵트인 현재·옵트아웃 2027년 3월부터 권장·Microsoft 자동 전환 없음·컷오버 12개월 사전 공지·클래식 최소 2029년 지원), 데스크톱 Outlook 한정 (updated_at 2026-12-04)"
+      },
       {
         "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
         "url": "https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076",

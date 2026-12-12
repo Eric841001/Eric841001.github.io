@@ -639,6 +639,16 @@ Microsoft 365 로드맵([582585](https://www.microsoft.com/en-us/microsoft-365/r
 
 11월 24일 기준 공식 안내는 Outlook·Exchange Online을 **업데이트 배포 완료(Updates have been released)** 상태로 분류하고, 관리자에게 Exchange Online PowerShell cmdlet으로 회의를 보정하도록 안내합니다. 보정 후에는 단일·반복 회의 모두 참석자 화면의 시간을 확인하고, 적용 절차는 [현재 공식 안내](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/canada-2026-time-zone-changes)에서 확인하세요.
 
+## 새 Outlook for Windows 전환 단계 {/* #new-outlook-migration-stages */}
+
+Microsoft Learn의 [새 Outlook for Windows 전환 단계](https://learn.microsoft.com/en-us/microsoft-365-apps/outlook/get-started/guide-product-availability) 문서(2026-12-04 갱신)는 전환을 옵트인(opt-in), 옵트아웃(opt-out), 컷오버(cutover)의 세 단계로 설명합니다. 이 내용은 데스크톱용 Outlook for Windows에 해당하며 Windows 메일·일정 앱에는 해당하지 않습니다.
+
+- **1단계 옵트인(현재):** 새 Outlook은 기본으로 꺼져 있고, 사용자는 클래식 Outlook 오른쪽 위의 *Try the new Outlook* 토글로 새 환경을 써 보고 클래식으로 돌아갈 수 있습니다. 두 버전을 함께 실행할 수도 있습니다.
+- **2단계 옵트아웃(2027년 3월부터 권장):** Microsoft는 2027년 3월부터 관리자가 관리자 제어 마이그레이션 정책 등으로 새 Outlook을 기본 환경으로 만들고, 사용자가 옵트아웃할 수 있게 하라고 권장합니다. 시점과 방식은 조직이 정하며, Microsoft는 이 단계에서 사용자를 자동으로 전환하거나 조직 구성을 바꾸지 않습니다. 사용자는 필요하면 클래식 Outlook으로 돌아갈 수 있습니다.
+- **3단계 컷오버:** 사용자가 클래식 Outlook으로 돌아갈 수 없고, Microsoft 365 구독으로 새로 배포하는 Outlook은 새 Outlook for Windows가 됩니다. 프로덕션 링에 적용되기 최소 12개월 전에 관리자에게 알리며, 영구·구독 라이선스로 설치된 기존 클래식 Outlook은 최소 2029년까지 지원됩니다.
+
+운영 권고: 2027년 3월을 기준으로 클래식 Outlook에 의존하는 추가 기능과 업무 흐름이 있는 부서를 미리 파악하고, 관리자 제어 마이그레이션 정책을 시범 그룹에 먼저 적용하세요. 컷오버 일정은 아직 공지되지 않았으므로 12개월 사전 공지를 기다리면서 준비 상태를 점검하세요.
+
 ## 참고 자료 {/* #references */}
 
 - [Exchange Online 문서](https://learn.microsoft.com/en-us/exchange/exchange-online)
