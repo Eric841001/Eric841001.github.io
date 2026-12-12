@@ -98,6 +98,8 @@ Microsoft는 2026년 12월 10일 [Copilot 커넥터 11월 업데이트](https://
 
 게시물은 레이블이 지정된 파일·메일의 근거 차단, SIT가 포함된 프롬프트 차단, SIT가 포함된 프롬프트의 외부 웹 검색 전송 차단은 이미 정식 제공 중이고, 외부 발신자 메일 제외는 공개 미리 보기라고 밝힙니다. 근거 규칙과 프롬프트 규칙은 하나의 DLP 정책에서 함께 구성할 수 있습니다.
 
+Microsoft 365 로드맵도 관련 항목을 보여 줍니다. [580459](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=580459)(UTC 기준 12월 11일 등록, 개발 중, Worldwide)는 Cowork의 Purview DLP가 프롬프트에 업로드·참조·첨부한 파일(로컬 업로드, OneDrive·SharePoint 파일, 파일 링크, 클라우드 첨부)을 SIT로 검사해, 일치하면 파일 내용이 모델에 닿기 전에 처리를 막고 외부 웹 검색에서도 제외한다고 설명하며 미리 보기 2027년 1월·GA 2월로 표시합니다. 기존 Copilot DLP 정책 구성을 그대로 쓰고 일치 항목은 감사와 Activity Explorer에 기록됩니다. 기본 라이브러리 레이블을 기존 SharePoint 파일에 자동 적용하는 [575283](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575283)은 GCC·GCC High·DoD 대상으로 출시 중(Rolling out), 2026년 12월 GA로 표시됩니다.
+
 운영 권고: 레이블 기반 근거 차단만 쓰고 있다면, 2027년 1월 미리 보기가 열릴 때 SIT 기반 근거 제외를 시험 테넌트에서 먼저 검증하세요. 정부 클라우드 테넌트는 compliant web search의 GA 시기가 상용과 다르므로 웹 근거 정책을 따로 계획하세요.
 
 </ReadingSection>
