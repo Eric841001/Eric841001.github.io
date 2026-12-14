@@ -649,6 +649,18 @@ Microsoft Learn의 [새 Outlook for Windows 전환 단계](https://learn.microso
 
 운영 권고: 2027년 3월을 기준으로 클래식 Outlook에 의존하는 추가 기능과 업무 흐름이 있는 부서를 미리 파악하고, 관리자 제어 마이그레이션 정책을 시범 그룹에 먼저 적용하세요. 이 문서에는 컷오버 날짜가 없고 프로덕션 적용 최소 12개월 전에 알린다고만 되어 있으므로, 공지를 기다리는 동안 준비 상태를 점검하세요.
 
+## 메시지 추적 보존 기간 사용자 지정 — 2026년 12월 30일 정식 제공 {/* #message-trace-retention-2026 */}
+
+Microsoft는 [Exchange 팀 블로그(2026-12-14)](https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133)에서 Exchange Online의 메시지 추적(Message Trace) 보존 기간 사용자 지정을 **2026년 12월 30일 정식 제공**한다고 발표했습니다. 규정·법률·내부 규정 준수 요구로 메시지 추적 기록을 90일보다 짧게 보관해야 하는 조직만을 위한 기능입니다.
+
+- **기본값과 선택지:** 모든 테넌트의 기본값은 90일입니다. 출시 시점에는 7일·21일·90일 세 가지 기간만 고를 수 있고 일수를 직접 입력할 수 없습니다. 설정은 테넌트 전체에 적용되어 자회사·지역·사용자 그룹별로 다르게 둘 수 없습니다.
+- **설정 방법:** 출시 시점에는 Exchange Online PowerShell의 `Get-MessageTraceRetentionConfiguration`과 `Set-MessageTraceRetentionConfiguration`으로만 확인·변경하며, Exchange 관리 센터에서는 아직 설정할 수 없습니다.
+- **되돌릴 수 없음:** 변경을 제출해 수락되면 1–2일 전환 기간 중에도 취소·롤백할 수 없고, 365일 동안 다시 바꿀 수 없습니다(90일로 되돌리는 것 포함).
+- **반영 방식:** 바뀐 조회 한도는 변경 후 1–2일 뒤 적용됩니다. 기간을 줄이면 새 기간보다 오래된 추적 기록은 검색되지 않고, 나중에 다시 늘려도 검색 가능한 기록은 시간이 지나며 점차 쌓일 뿐 이미 만료된 기록은 복원되지 않습니다.
+- **적용 범위:** 메시지 추적과 메시지 추적 세부 정보에만 적용되며, 메일 자체, 사서함 내용, Microsoft Purview 보존 정책, 소송 보존·인플레이스 보존에는 영향이 없습니다. 보존 기간을 줄여도 비용이 줄거나 조회 성능·검색 경험이 좋아지지 않습니다.
+
+Microsoft는 대부분의 조직이 90일 기본값을 유지하면 되고 아무 조치도 필요 없으며, 시험 삼아 바꾸지 말라고 안내합니다. 운영 권고: 보존 기간을 줄여야 하는 경우에만 법무·규정 준수·보안 팀과 사고 조사에 필요한 추적 기간을 먼저 합의한 뒤 변경하세요.
+
 ## 참고 자료 {/* #references */}
 
 - [Exchange Online 문서](https://learn.microsoft.com/en-us/exchange/exchange-online)

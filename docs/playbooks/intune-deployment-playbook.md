@@ -106,6 +106,16 @@ toc_max_heading_level: 2
 
 출처: [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center), [Configure Windows quality update experience during OOBE](https://techcommunity.microsoft.com/blog/windows-itpro-blog/configure-windows-quality-update-experience-during-oobe/4580795), [VBScript deprecation: Frequently asked questions](https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478).
 
+### 12월 14일 Windows 관리 변경 {/* #windows-management-december-14-2026 */}
+
+- **핫패치 시작 오류 대역 외 핫패치(2026-12-14):** 2026년 12월 Windows 핫패치를 설치한 뒤 일부 엔터프라이즈 기기가 시작하지 못하고 0xC0000428 오류를 표시한 문제를 막는 비보안 누적 대역 외 핫패치입니다. 기기를 다시 시작할 때 시작 과정에서 로드되는 일부 핫패치 드라이버의 서명을 Windows가 확인하지 못해 생기는 문제로, Microsoft 자체 환경의 제한된 수의 엔터프라이즈 기기에서만 확인됐고 외부 보고는 없습니다. 예방 조치로 핫패치에 등록된 엔터프라이즈 기기에만 자동 설치되며 재시작이 필요 없습니다. KB: Windows 11 26H2·25H2·24H2 KB5144098, Windows Server 2025 KB5143994.
+- **향상된 데이터 삭제(enhanced data sanitization):** [Windows IT Pro 블로그](https://techcommunity.microsoft.com/blog/windows-itpro-blog/enhanced-data-sanitization-in-windows/4581495)(2026-12-14)에 따르면 Windows 11의 Cloud rebuild가 일반 제공되며 이 기능이 들어 있습니다. 지원되는 저장 장치 하드웨어의 지우기 기능으로 대상 디스크의 데이터를 지운 뒤 Windows와 필요한 드라이버를 다시 설치합니다. 설정 > 시스템 > 복구의 *Rebuild this PC*나 Windows RE의 Cloud rebuild에서 *Remove & sanitize*를 고르고, 디스크가 여러 개면 Windows 디스크만 또는 모든 디스크를 선택합니다. Windows RE에서 DataSanitization.exe를 실행하면 재설치 없이 삭제만 할 수 있지만, 이후 Windows를 다시 설치하기 전까지 기기가 부팅되지 않습니다. 제공 시작 업데이트: Windows 11 26H1 11월 비보안 업데이트(KB5132265), 26H2·25H2 10월 비보안 업데이트(KB5127936), 24H2 11월 보안 업데이트(KB5132061), Windows Server 2025 11월 보안 업데이트(KB5131080, 명령줄만).
+- **Windows Remote Help:** [Intune 변경 기록](https://learn.microsoft.com/en-us/intune/whats-new/) 12월 7일 주간에 참석형(attended) 지원용 Remote Help for Windows 5.2.1284.0이 추가됐습니다. 안정성과 사용자 경험 개선이 포함됩니다.
+
+운영 권고: 데이터 삭제 결과는 저장 장치가 보고한 값이며 Windows가 독립적으로 검증하지 못한다고 Microsoft가 안내하므로, 기기를 폐기·양도하기 전에 제조사에 지원 여부를 확인하고 작업 전 데이터를 백업하세요. 핫패치 등록 기기는 대역 외 핫패치가 자동 설치됐는지 확인합니다.
+
+출처: [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center), [Enhanced data sanitization in Windows](https://techcommunity.microsoft.com/blog/windows-itpro-blog/enhanced-data-sanitization-in-windows/4581495), [What's new in Microsoft Intune](https://learn.microsoft.com/en-us/intune/whats-new/).
+
 ### Windows 11 빌드 리비전 다섯 자리 대비 {/* #windows-build-revision-five-digits */}
 
 Windows 메시지 센터(2026-12-04)에 따르면 Windows 11 빌드 리비전 번호가 9999를 넘어 일부 버전에서 다섯 자리가 됐습니다(예: 26300.10075). 11월 비보안 미리 보기 업데이트(KB5132057)가 26H2·25H2에 처음 다섯 자리 번호를 적용했고, 2026년 12월 보안 업데이트가 26H2·25H2·24H2에서 다섯 자리 번호를 쓰는 첫 보안 업데이트입니다. 업데이트 동작은 바뀌지 않지만, 빌드 리비전이 네 자리를 넘지 않는다고 가정한 준수 정책·필터·스크립트·보고서는 예상대로 동작하지 않을 수 있습니다. 예를 들어 최대 OS 버전을 `10.0.26200.9999`처럼 지정한 준수 정책은 기기를 비준수로 판정할 수 있습니다.
