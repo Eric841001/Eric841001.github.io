@@ -98,7 +98,7 @@ Microsoft는 2026년 12월 10일 [Copilot 커넥터 11월 업데이트](https://
 
 게시물은 레이블이 지정된 파일·메일의 근거 차단, SIT가 포함된 프롬프트 차단, SIT가 포함된 프롬프트의 외부 웹 검색 전송 차단은 이미 정식 제공 중이고, 외부 발신자 메일 제외는 공개 미리 보기라고 밝힙니다. 근거 규칙과 프롬프트 규칙은 하나의 DLP 정책에서 함께 구성할 수 있습니다.
 
-Microsoft 365 로드맵도 관련 항목을 보여 줍니다. [580459](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=580459)(UTC 기준 12월 11일 등록, 개발 중, Worldwide)는 Cowork의 Purview DLP가 프롬프트에 업로드·참조·첨부한 파일(로컬 업로드, OneDrive·SharePoint 파일, 파일 링크, 클라우드 첨부)을 SIT로 검사해, 일치하면 파일 내용이 모델에 닿기 전에 처리를 막고 외부 웹 검색에서도 제외한다고 설명하며 미리 보기 2027년 1월·GA 2월로 표시합니다. 기존 Copilot DLP 정책 구성을 그대로 쓰고 일치 항목은 감사와 Activity Explorer에 기록됩니다. 기본 라이브러리 레이블을 기존 SharePoint 파일에 자동 적용하는 [575283](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575283)은 GCC·GCC High·DoD 대상으로 출시 중(Rolling out), 2026년 12월 GA로 표시됩니다.
+Microsoft 365 로드맵도 관련 항목을 보여 줍니다. [580459](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=580459)(UTC 기준 12월 11일 등록, 개발 중, Worldwide)는 Cowork의 Purview DLP가 프롬프트에 업로드·참조·첨부한 파일(로컬 업로드, OneDrive·SharePoint 파일, 파일 링크, 클라우드 첨부)을 SIT로 검사해, 일치하면 파일 내용이 모델에 닿기 전에 처리를 막고 외부 웹 검색에서도 제외한다고 설명하며 미리 보기 2027년 1월·GA 3월로 표시합니다(12월 16일(UTC) 갱신에서 GA가 2월에서 3월로 바뀜). 기존 Copilot DLP 정책 구성을 그대로 쓰고 일치 항목은 감사와 Activity Explorer에 기록됩니다. 기본 라이브러리 레이블을 기존 SharePoint 파일에 자동 적용하는 [575283](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575283)은 GCC·GCC High·DoD 대상으로 출시 중(Rolling out), 2026년 12월 GA로 표시됩니다.
 
 운영 권고: 레이블 기반 근거 차단만 쓰고 있다면, 2027년 1월 미리 보기가 열릴 때 SIT 기반 근거 제외를 시험 테넌트에서 먼저 검증하세요. 정부 클라우드 테넌트는 compliant web search의 GA 시기가 상용과 다르므로 웹 근거 정책을 따로 계획하세요.
 
@@ -141,8 +141,8 @@ Microsoft 365 로드맵도 관련 항목을 보여 줍니다. [580459](https://w
 | [복사 시 출처 포함 설정(581795)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581795) | 2026년 12월 | 기본으로 켜져 있는 `Copy with sources`를 유지하면 응답을 복사할 때 인용 출처가 함께 복사되고, 끄면 본문만 복사됩니다. |
 | [Copilot Workspaces 섹션 구성(582069)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582069) | 2027년 1월 | 파일·페이지 등을 계획·조사·산출물 같은 이름 있는 섹션으로 묶고, 모든 구성원이 같은 구성을 봅니다. |
 | [Workspaces에 기존 Project 연결(582068)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582068) | 2027년 1월 | 기존 Copilot Project를 참조로 추가하면 파일을 복사하지 않고 Project의 지원 파일과 결과물을 응답에 활용합니다. |
-| [프롬프트 분류 세분화(581736)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581736) | 2026년 12월 | Copilot 라이선스 사용자의 Copilot Chat 프롬프트를 13개 범주·41개 하위 범주로 분류해 Microsoft Copilot 대시보드의 기존 4개 범주를 대체합니다. |
-| [Cowork DLP: 민감 정보 유형으로 근거 제한(582559)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582559) | 2027년 1월(미리 보기·정식 제공) | Copilot·Cowork DLP 정책에 `Content contains sensitive information types` 조건과 `Restrict Copilot from processing content` 작업을 지정하면, 해당 민감 정보 유형으로 이미 분류된 파일·메일은 레이블이 없어도 Cowork 응답 근거에서 빠집니다. 사용자의 접근 권한과 검색 노출은 바뀌지 않습니다. |
+| [프롬프트 분류 세분화(581736)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581736) | 2026년 12월(12월 16일(UTC) 기준 출시 중) | Copilot 라이선스 사용자의 Copilot Chat 프롬프트를 13개 범주·41개 하위 범주로 분류해 Microsoft Copilot 대시보드의 기존 4개 범주를 대체합니다. |
+| [Cowork DLP: 민감 정보 유형으로 근거 제한(582559)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582559) | 미리 보기 2027년 1월, 정식 제공 2월(12월 16일(UTC) 갱신) | Copilot·Cowork DLP 정책에 `Content contains sensitive information types` 조건과 `Restrict Copilot from processing content` 작업을 지정하면, 해당 민감 정보 유형으로 이미 분류된 파일·메일은 레이블이 없어도 Cowork 응답 근거에서 빠집니다. 사용자의 접근 권한과 검색 노출은 바뀌지 않습니다. |
 | [Outlook 모바일·Mac의 회의 준비(582703)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582703) | 2027년 1월 | 회의 초대 메일 상단의 Copilot 카드에서 사용자가 접근할 수 있는 관련 메일·문서·채팅을 바탕으로 3~4개 요점의 회의 요약을 받습니다(Android·iOS·Mac). |
 | [시스템에서 비즈니스 스킬 학습(579976)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579976) | 2027년 2월(미리 보기 2026년 11월) | 기존 업무 흐름과 비즈니스 로직에서 에이전트용 비즈니스 스킬 제안을 만들고, 제안을 검토·수정한 뒤 승인해 활성화해야만 적용됩니다. |
 | [Edge 사이드바·새 탭의 Copilot 정부 클라우드 지원(582706)](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582706) | 2027년 1월 | Edge 오른쪽 사이드 창과 새 탭 페이지의 Copilot이 GCC·GCC High·DoD 정부 클라우드를 지원합니다. |

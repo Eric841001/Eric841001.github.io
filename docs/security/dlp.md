@@ -125,7 +125,7 @@ Microsoft Defender for Cloud Apps의 **파일 정책은 2027년 1월 6일 종료
 
 ## Cowork 근거 제한에 민감 정보 유형 사용(로드맵) {/* #cowork-dlp-sit-roadmap */}
 
-Microsoft 365 로드맵([582559](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582559), 2026-12-04 등록, 개발 중, 2027년 1월 미리 보기·정식 제공 예정)에 따르면 Copilot·Cowork DLP 정책에서 민감 정보 유형(SIT)으로 Cowork의 응답 근거를 제한할 수 있게 됩니다. 정책에 `Content contains sensitive information types` 조건과 `Restrict Copilot from processing content` 작업을 지정하면, 해당 유형으로 이미 분류된 파일·메일은 레이블이 없어도 Cowork 근거에서 빠집니다. 사용자의 접근 권한과 검색 노출은 바뀌지 않으므로, 접근 자체를 막아야 하는 자료는 권한과 레이블로 따로 통제하세요.
+Microsoft 365 로드맵([582559](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582559), 2026-12-04 등록, 개발 중, 2027년 1월 미리 보기·2월 정식 제공 예정, 12월 16일(UTC) 갱신에서 정식 제공이 1월에서 2월로 바뀜)에 따르면 Copilot·Cowork DLP 정책에서 민감 정보 유형(SIT)으로 Cowork의 응답 근거를 제한할 수 있게 됩니다. 정책에 `Content contains sensitive information types` 조건과 `Restrict Copilot from processing content` 작업을 지정하면, 해당 유형으로 이미 분류된 파일·메일은 레이블이 없어도 Cowork 근거에서 빠집니다. 사용자의 접근 권한과 검색 노출은 바뀌지 않으므로, 접근 자체를 막아야 하는 자료는 권한과 레이블로 따로 통제하세요.
 
 ## Copilot Studio 에이전트 DLP(로드맵) {/* #copilot-studio-agents-dlp-roadmap */}
 

@@ -150,9 +150,9 @@ Defender 포털의 소프트웨어 목록에서 앱을 열고 **Software evidenc
 
 ASR 규칙을 적용할 Windows 기기에서는 Microsoft Defender Antivirus가 **활성 모드**로 실행되어야 합니다. 수동 모드에 EDR 차단 모드를 더해도 이 조건을 대신하지 못합니다. 규칙별 클라우드 보호 요구 사항과 백신 구성 요소 버전도 확인하세요.
 
-Warn 모드의 **Unblock**은 영구 예외가 아닌 24시간 임시 해제입니다. 플랫폼 `4.18.26060`부터는 해제에 관리자 승인이 필요합니다. 모든 규칙과 관리 도구가 Warn 모드를 지원하는 것은 아니므로, 파일럿에서 해당 규칙의 지원 여부와 승인 절차를 함께 시험하세요. 지속적인 예외가 필요하면 규칙별 제외 설정을 검토합니다.
+Warn 모드의 **Unblock**은 영구 예외가 아닌 24시간 임시 해제입니다. 플랫폼 `4.18.26060`부터는 해제에 관리자 승인이 필요합니다. 2026년 12월 14일 배포된 플랫폼 `4.18.26110.10`에는 이 승인 요구를 관리자가 구성하는 설정(`AttackSurfaceReductionRequireAdminToUnblock`)이 추가돼 표준 사용자도 Warn 탐지를 해제하도록 할 수 있으며, 기본값은 관리자 권한 요구 그대로입니다. 이 설정은 아직 ASR 개요 문서가 아닌 Defender 릴리스 노트에만 안내돼 있습니다. 모든 규칙과 관리 도구가 Warn 모드를 지원하는 것은 아니므로, 파일럿에서 해당 규칙의 지원 여부와 승인 절차를 함께 시험하세요. 지속적인 예외가 필요하면 규칙별 제외 설정을 검토합니다.
 
-근거: [ASR 요구 사항과 모드별 동작](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview).
+근거: [ASR 요구 사항과 모드별 동작](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview), [Defender 릴리스 노트(백신 플랫폼 4.18.26110.10)](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases).
 
 ## 배포 단계 {/* #deployment-journey */}
 
@@ -313,13 +313,13 @@ Warn 모드의 **Unblock**은 영구 예외가 아닌 24시간 임시 해제입�
 
 ## 로컬 AI 에이전트 검색 {/* #local-ai-discovery */}
 
-Windows·macOS의 지원 대상 로컬 AI 에이전트와 구성된 MCP 서버 검색은 정식 제공됩니다. WSL 검색과 일부 macOS VS Code 확장 목록 수집은 미리 보기이므로 지원 표를 구분해서 확인하세요.
+Windows·macOS의 지원 대상 로컬 AI 에이전트와 구성된 MCP 서버 검색은 정식 제공됩니다. Linux와 WSL 검색, 일부 macOS VS Code 확장 목록 수집은 미리 보기이므로 지원 표를 구분해서 확인하세요. 2026년 12월 16일 갱신된 안내에 따르면 Linux에서 MCP 서버 구성을 검색하려면 기기가 Insiders-Slow 업데이트 채널에 있어야 하고, WSL에서는 MCP 서버 구성 검색을 아직 지원하지 않습니다.
 
-상용 클라우드, Defender for Endpoint P2, 기기 온보딩이 필요합니다. 최소 버전은 Windows 백신 플랫폼 `4.18.26090.9`, macOS `101.26072.0017`입니다. 원칙적으로 백신 활성 모드와 실시간 보호가 필요하며, 지원 표에 명시된 VS Code 확장 목록 수집에는 예외가 있습니다. 이 예외가 MCP 구성 검색이나 런타임 보호까지 허용한다는 뜻은 아닙니다.
+상용 클라우드, Defender for Endpoint P2, 기기 온보딩이 필요합니다. 최소 버전은 Windows 백신 플랫폼 `4.18.26090.9`, macOS `101.26072.0017`, Linux(미리 보기) `101.26102.0001`입니다. 원칙적으로 백신 활성 모드와 실시간 보호가 필요하며, 지원 표에 명시된 VS Code 확장 목록 수집에는 예외가 있습니다. 이 예외가 MCP 구성 검색이나 런타임 보호까지 허용한다는 뜻은 아닙니다.
 
 P2로 목록과 Advanced Hunting을 조회할 수 있지만, 위험 수준·위험 지표·보안 권고에는 <strong>Microsoft 365 E7, 또는 Microsoft Agent 365와 P2의 조합</strong>이 필요합니다. 프로세스가 실행된 사실만으로 발견될 수 있으므로 목록에 있다는 이유만으로 실제 서비스 사용이나 접근 성공을 단정하지 마세요.
 
-출처: [Microsoft 공식 안내](https://learn.microsoft.com/en-us/defender-endpoint/discover-local-ai-agents).
+출처: [Microsoft 공식 안내](https://learn.microsoft.com/en-us/defender-endpoint/discover-local-ai-agents), [Defender for Endpoint 새 기능](https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint).
 
 ## 참고 자료 {/* #references */}
 

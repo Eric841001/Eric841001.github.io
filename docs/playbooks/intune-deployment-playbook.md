@@ -116,6 +116,18 @@ toc_max_heading_level: 2
 
 출처: [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center), [Enhanced data sanitization in Windows](https://techcommunity.microsoft.com/blog/windows-itpro-blog/enhanced-data-sanitization-in-windows/4581495), [What's new in Microsoft Intune](https://learn.microsoft.com/en-us/intune/whats-new/).
 
+### 12월 Intune 정식 제공 전환과 eSIM 보고 {/* #intune-december-2026-updates */}
+
+- **Windows 업데이트 유지 관리 기간 정식 제공:** [Intune 12월 블로그](https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-december/ba-p/4537398)(2026-12-16)에 따르면 위 2611 항목의 유지 관리 기간이 일반 제공됩니다. 자동 업데이트 작업은 다운로드·설치·재시작, 설치·재시작, 재시작만 중에서 고르고, 시작일·시간·길이와 한 번 또는 매일·매주·매월 반복을 정합니다. 월간 보안·핫패치, .NET·Defender 업데이트, 드라이버, 펌웨어, 기능 업데이트를 포함한 모든 Windows Update 콘텐츠에 적용되고 기기의 현지 시간을 따릅니다. 작업은 기간이 끝난 뒤에도 마무리될 수 있고 사용자가 직접 업데이트를 시작할 수도 있습니다. 대상은 2026년 2월 보안 업데이트 이상을 설치한 Windows 11 24H2 이상 기기입니다.
+- **EAM 자동 업데이트 정식 제공:** Enterprise App Management 카탈로그 앱을 Required로 할당하고 자동 업데이트를 켜면, 카탈로그에 새 버전이 나올 때 새 앱이나 대체(supersedence) 관계를 매번 만들지 않아도 대상 기기의 앱이 업데이트됩니다. 먼저 시험해야 하는 앱은 업데이트마다 검토하는 방식을 유지할 수 있습니다.
+- **Windows 소프트웨어 준수 정책(공개 미리 보기 배포 중):** Intune이 제한 앱을 감지하면 기기를 비준수로 표시합니다. 제한 앱은 MSI 제품 코드나 패키지 전체 이름으로 지정하며, 지원되는 로컬 AI 에이전트 호스트 앱도 포함됩니다. 준수 기기를 요구하는 Conditional Access 정책이 있으면 보호된 리소스 접근이 막히고 사용자에게 앱 제거 안내가 표시됩니다.
+- **Android 로컬 작업 정식 제공:** 위 2611 항목의 Android Enterprise 완전 관리·전용 기기 로컬 작업이 일반 제공됩니다. 예를 들어 기기를 충전기에 올리면 Managed Home Screen에서 전역 로그아웃을 실행할 수 있습니다.
+- **Windows eSIM 상태 보고(Graph 베타):** [Intune 변경 기록](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-december-14-2026) 12월 14일 주간에 따르면 Microsoft Graph 베타 `GET /deviceManagement/deviceESimStatuses`로 테넌트 전체 Windows 기기의 eSIM 프로필 상태(식별자, 설치 상태, 다운로드·설치 오류)를 읽기 전용으로 조회해 일괄 보고·내보내기에 쓸 수 있습니다. 이 API로 eSIM 프로필을 만들거나 바꾸거나 지울 수는 없습니다.
+
+운영 권고: 유지 관리 기간을 쓰려면 대상 기기가 OS 버전과 2026년 2월 보안 업데이트 조건을 충족하는지 먼저 확인하세요. 소프트웨어 준수 정책은 미리 보기이므로 Conditional Access와 연결하기 전에 시험 그룹에서 오탐과 사용자 안내를 검증하세요.
+
+출처: [What's new in Microsoft Intune – December](https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-december/ba-p/4537398), [What's new in Microsoft Intune](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-december-14-2026).
+
 ### Windows 11 빌드 리비전 다섯 자리 대비 {/* #windows-build-revision-five-digits */}
 
 Windows 메시지 센터(2026-12-04)에 따르면 Windows 11 빌드 리비전 번호가 9999를 넘어 일부 버전에서 다섯 자리가 됐습니다(예: 26300.10075). 11월 비보안 미리 보기 업데이트(KB5132057)가 26H2·25H2에 처음 다섯 자리 번호를 적용했고, 2026년 12월 보안 업데이트가 26H2·25H2·24H2에서 다섯 자리 번호를 쓰는 첫 보안 업데이트입니다. 업데이트 동작은 바뀌지 않지만, 빌드 리비전이 네 자리를 넘지 않는다고 가정한 준수 정책·필터·스크립트·보고서는 예상대로 동작하지 않을 수 있습니다. 예를 들어 최대 OS 버전을 `10.0.26200.9999`처럼 지정한 준수 정책은 기기를 비준수로 판정할 수 있습니다.

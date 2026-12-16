@@ -619,6 +619,7 @@ Microsoft는 2026년 12월 6일 온-프레미스 Exchange Server의 [CVE-2026-14
 Microsoft는 2026년 12월 10일 [Exchange Server SE 누적 업데이트 1(CU1)](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076)([KB5086984](https://support.microsoft.com/help/5086984), 빌드 15.2.2956.4)을 공개했습니다. CU1은 Exchange SE 출시 이후 2026년 10월까지의 보안 변경만 포함하므로, 설치 뒤 CU1용 최신 SU(현재 12월 SU KB5133456)를 설치해야 최신 상태가 됩니다.
 
 - **새 제품 키 필요:** Exchange 2019 Standard·Enterprise 제품 키를 쓰던 Exchange 2019·SE RTM 서버를 CU1 이상으로 현재 위치 업그레이드할 때와 CU1 이상을 새로 설치할 때는 Exchange SE CU1용 새 제품 키를 입력해야 합니다. 입력하지 않으면 기능이 제한된 평가판 모드가 될 수 있습니다. 한 번 입력하면 이후 CU에서는 다시 바꿀 필요가 없습니다.
+- **AD 준비:** 12월 15일 갱신에 따르면 Exchange 2019 CU15나 Exchange SE RTM에서 CU1로 업그레이드할 때는 PrepareAD를 실행해야 하지만 PrepareSchema는 필요하지 않습니다.
 - **필수 구성 요소 변경:** Visual C++ v14 재배포 패키지가 필요하고 UCMA(Unified Communications Managed API) 4.0은 더 이상 필요하지 않습니다. CU1 설치 후에는 다른 용도가 없다면 이전 Visual C++ 재배포 패키지를 제거할 수 있습니다.
 - **TLS 1.3:** Windows Server 2022 이상에서 SMTP를 포함한 모든 프로토콜이 TLS 1.3을 지원하며, 이 OS에 CU1을 설치하면 기본으로 켜집니다. 기존 서버의 TLS 설정은 바뀌지 않지만 새 서버에는 조직 기준에 맞춘 조정이 필요할 수 있습니다.
 - **인증서:** ECC 인증서를 쓰기 위한 레지스트리 키가 더 이상 필요하지 않고, `New-ExchangeCertificate`의 새 `-NotBefore`·`-NotAfter` 매개 변수로 자체 서명 인증서 수명(기존 5년 고정)을 지정할 수 있습니다.
@@ -626,6 +627,17 @@ Microsoft는 2026년 12월 10일 [Exchange Server SE 누적 업데이트 1(CU1)]
 - **지원 정책:** N-1 정책을 유지해 다음 CU가 나올 때까지 RTM과 CU1 모두에 보안 업데이트를 제공합니다. 다만 하이브리드 구성과 온-프레미스 사서함의 클라우드 보관을 쓰는 고객은 최신 CU를 실행해야 지원됩니다.
 
 운영 권고: CU 설치 전에는 Windows Server 업데이트가 모두 적용되도록 서버를 다시 시작하고, 설치 후 Exchange Health Checker로 추가 조치를 확인하세요. 새 제품 키와 Visual C++ v14를 미리 준비하고, 하이브리드 환경이라면 CU1 적용 일정을 먼저 잡으세요. CU1 이후에도 CVE-2026-145693 완화는 유지해야 합니다.
+
+## Exchange 서버 ASP.NET 키 교체 스크립트 — 2026년 12월 15일 {/* #exchange-aspnet-key-reset */}
+
+Exchange 팀은 2026년 12월 15일 Exchange 웹 애플리케이션이 쓰는 ASP.NET 키를 교체하는 [Reset-ExchangeAspNetKeys.ps1](https://techcommunity.microsoft.com/t5/exchange-team-blog/resetting-asp-net-keys-on-exchange-servers/ba-p/4581608)을 공개했습니다. 보안 취약점 등으로 서버의 레지스트리나 파일에 무단 접근이 있어 키가 노출됐을 수 있다면, 원인 취약점을 먼저 해결한 뒤 키를 교체하는 용도입니다.
+
+- **대상:** Exchange Server SE RTM과 CU1에서 작성·시험됐습니다. 지원이 끝난 Exchange 2016·2019에서는 실행을 막지 않지만 시험되지 않았으며 경고를 표시합니다. 관리 도구만 설치한 서버와 Edge Transport 서버에는 필요 없습니다.
+- **절차:** 사서함 서버를 한 대씩 유지 관리 기간에 클라이언트 트래픽에서 빼고, 관리자 권한 Windows PowerShell(x86이나 PowerShell 7이 아님)에서 먼저 `-Check`로 현재 구성을 확인한 뒤 실행합니다. 실행 중에는 IIS와 Managed Availability 서비스가 멈추므로 모든 Exchange 웹 프로토콜을 쓸 수 없고, 이후 사용자가 다시 로그인해야 할 수 있습니다.
+- **백업과 종료 코드:** `-BackupOldKeys`는 기존 키를 저장한 뒤 같은 실행에서 교체합니다. 백업한 키는 복원하면 다시 유효해지므로 필요 없어지면 삭제하세요. 종료 코드 2는 새 Data Protection 키가 아직 만들어지지 않았다는 뜻으로 오류가 아니며, 나중에 `-Check`로 확인합니다.
+- **업데이트 후 재확인:** CU와 SU는 web.config 파일을 교체하므로, 업데이트 뒤에는 `-Check`로 명시적 키가 추가되지 않았는지 확인합니다.
+
+운영 권고: 키 교체는 보안 업데이트 적용을 대신하지 않습니다. 최신 CU와 SU를 먼저 적용하고, 키 노출이 의심되는 서버에만 다운타임을 잡아 순서대로 실행하세요.
 
 ## Outlook 모바일의 사용자 지정 MailTips(로드맵) {/* #custom-mailtips-mobile-roadmap */}
 

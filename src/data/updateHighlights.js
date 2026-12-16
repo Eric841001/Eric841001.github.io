@@ -1,12 +1,15 @@
 // Shared by home highlights and document update notices.
 export const updateGuide = '/knowledge/copilot/official-update-catchup-2026-10';
-export const verifiedOn = '2026-12-16';
+export const verifiedOn = '2026-12-17';
 export const modelUpdate = {
   title: 'GPT-6.2 Sol·Astra · 순차 배포',
   date: '2026-11-20',
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Microsoft Intune', title: '유지 관리 기간·EAM 자동 업데이트 GA', description: 'Windows 업데이트 유지 관리 기간, Required 할당 EAM 앱 자동 업데이트, Android 로컬 작업이 정식 제공됩니다. 유지 관리 기간은 2026년 2월 보안 업데이트 이상의 Windows 11 24H2 이상이 대상이며, Windows 소프트웨어 준수 정책은 공개 미리 보기로 배포 중입니다.', date: '2026-12-16', status: 'Intune 블로그 · GA·미리 보기 혼재', path: '/knowledge/playbooks/intune-deployment-playbook#intune-december-2026-updates'},
+  {category: 'Exchange Server', title: 'ASP.NET 키 교체 스크립트 공개', description: 'Reset-ExchangeAspNetKeys.ps1은 키 노출이 의심되는 Exchange SE 사서함 서버의 ASP.NET 키를 교체합니다. 실행 중 IIS가 멈추므로 서버별 유지 관리 기간이 필요하고, 보안 업데이트 적용을 대신하지 않습니다. CU1 업그레이드에는 PrepareAD가 필요합니다.', date: '2026-12-15', status: 'Exchange 블로그', path: '/knowledge/microsoft365/exchange-online#exchange-aspnet-key-reset'},
+  {category: 'Microsoft Defender', title: 'ASR 해제 승인 설정·Linux AI 에이전트 검색', description: '백신 플랫폼 4.18.26110.10에 ASR Warn 해제의 관리자 승인 요구를 구성하는 설정이 추가됐습니다(기본값은 관리자 승인). 로컬 AI 에이전트 검색은 Linux(101.26102.0001 이상)에서도 미리 보기로 제공됩니다.', date: '2026-12-16', status: 'Defender 릴리스 노트 · 미리 보기 포함', path: '/knowledge/security/defender-for-endpoint#local-ai-discovery'},
   {category: 'Exchange Online', title: '메시지 추적 보존 기간 사용자 지정 12월 30일 GA', description: '규정·법률·내부 규정 준수상 90일보다 짧게 보관해야 하는 조직만 7일·21일·90일 중 선택해 메시지 추적 보존 기간을 줄일 수 있습니다. 출시 시점에는 Exchange Online PowerShell로만 설정하며, 변경을 수락하면 되돌릴 수 없고 365일 동안 다시 바꿀 수 없습니다.', date: '2026-12-14', status: '2026-12-30 정식 제공 예정', path: '/knowledge/microsoft365/exchange-online#message-trace-retention-2026'},
   {category: 'Windows', title: '핫패치 시작 오류 대역 외 핫패치·데이터 삭제', description: '12월 핫패치 후 일부 엔터프라이즈 기기가 0xC0000428 오류로 시작하지 못하는 문제(Microsoft 내부 환경에서만 확인)를 막는 대역 외 핫패치가 자동 설치됩니다. Windows 11 Cloud rebuild에는 향상된 데이터 삭제(enhanced data sanitization)가 추가됐습니다.', date: '2026-12-14', status: '자동 설치 · 일반 제공', path: '/knowledge/playbooks/intune-deployment-playbook#windows-management-december-14-2026'},
   {category: 'Agent 365', title: 'Business Analytics GA 2027년 1월로 이동', description: '로드맵 577548이 12월 14일(UTC) Launched에서 In development로 바뀌고 GA 날짜가 2027년 1월로 옮겨졌습니다. 대상 클라우드에 GCC가 다시 표시됩니다. Learn 문서는 계속 Frontier 미리 보기로 안내하며, Copilot 라이선스 50개 이상 할당과 지출 정책 설정 등이 전제입니다.', date: '2026-12-14', status: 'Frontier 미리 보기 · 로드맵 In development', path: '/knowledge/copilot/copilot-cowork-cost-governance#ignite-2026-cowork-status'},

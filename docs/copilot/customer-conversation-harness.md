@@ -19,7 +19,7 @@ Microsoft는 2026년 10월 21일 공개 미리 보기로 소개한 Customer Conv
 - **관리와 비용:** 10월 발표에 따르면 에이전트를 만들면 Microsoft Agent 365에 표시되고, 관리자는 소유자·채널·Entra 에이전트 ID·지식·도구·권한과 사용량을 확인할 수 있습니다. [Customer Conversation 개요](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation)대로 이 harness는 사용량 기반 과금이며, Copilot Credits는 고객의 사용뿐 아니라 에이전트 제작·테스트·평가 과정에서도 소비될 수 있습니다. 실제 지역·테넌트 메뉴, 연결 권한과 예산을 파일럿에서 확인하세요.
 - **도입 판단:** 고객 채널, 인증, 생성형 판단과 고정 절차의 경계, 사람 이관, 녹음·보존 및 실패 복구를 먼저 설계하세요. 10월 발표는 Microsoft Contact Center Intelligence(CCI)와 통합해 기존 컨택 센터의 전화·라우팅·대기열을 유지한 채 연결할 수 있다고 설명합니다. 이 통합이 필요하면 현재 전화·라우팅 환경과 지원 조건을 별도로 검토합니다.
 
-출처: [11월 18일 정식 출시 발표](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/), [10월 공개 미리 보기 발표](https://techcommunity.microsoft.com/blog/copilot-studio-blog/introducing-the-customer-conversation-harness-in-microsoft-copilot-studio/4563954).
+출처: [11월 18일 정식 출시 발표](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/), [Copilot Studio 변경 목록](https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new)(12월 14일 갱신에서 2026년 11월 항목에 GA 추가), [10월 공개 미리 보기 발표](https://techcommunity.microsoft.com/blog/copilot-studio-blog/introducing-the-customer-conversation-harness-in-microsoft-copilot-studio/4563954).
 
 ## 채널별 배포 조건
 
