@@ -549,17 +549,20 @@ Microsoft Migration Orchestrator는 **Exchange 사서함, OneDrive, Teams 채팅
 
 ---
 
-## SMTP AUTH 기본 인증 기본 비활성화 — 2026년 12월 말 {/* #smtp-auth-basic-2026 */}
+## SMTP AUTH 기본 인증 기본 비활성화 — 2027년 1월 말 시작 {/* #smtp-auth-basic-2026 */}
 
-Microsoft의 일정 안내(2026-01-29 개정 3.0)에 따르면 **2026년 12월 말 기존 테넌트에서 SMTP AUTH 기본 인증(Basic Authentication)이 기본으로 꺼집니다.** 관리자는 필요하면 다시 켤 수 있습니다. 2026년 12월 이후 새로 만든 테넌트에서는 처음부터 사용할 수 없고 OAuth만 지원합니다. 최종 제거일은 2027년 하반기에 발표할 예정입니다.
+Exchange 팀의 [2026년 12월 16일 안내](https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078)에 따르면 SMTP AUTH 기본 인증(Basic Authentication) 비활성화는 **2027년 1월 말부터 천천히 단계적으로 배포**되며, 모든 테넌트와 트래픽에 한꺼번에 적용되지 않습니다. 앞서 2026-01-29 일정 안내(개정 3.0)는 2026년 12월 말 기존 테넌트에서 기본으로 끄되 관리자가 필요하면 켤 수 있다고 했고, 2026년 12월 이후 새로 만든 테넌트에서는 기본으로 사용할 수 없고 OAuth가 지원 인증 방식이 되며, 최종 제거일은 2027년 하반기에 발표할 예정이라고 밝혔습니다. 12월 16일 안내의 댓글에서 예외 기한(2027년 3월 31일)과 이 일정의 관계를 묻자 Microsoft 담당자는 2027년 3월 31일 전에 추가로 안내하겠다고 답했습니다.
 
-복합기·스캐너, 업무 시스템의 알림 메일, 오래된 스크립트처럼 사용자 이름과 암호로 `smtp.office365.com`에 접속하는 장치·앱은 12월 말 이후 메일 발송에 실패할 수 있습니다.
+Microsoft는 배포가 테넌트에 도달하면 기본 인증을 쓰는 앱·장치·워크플로가 영향을 받는다고 설명합니다. 운영 참고: 실제 환경에서는 복합기·스캐너, 업무 시스템의 알림 메일, 오래된 스크립트처럼 사용자 이름과 암호로 `smtp.office365.com`에 접속하는 경우가 대표적입니다.
 
-- **사용처 찾기:** 메일 발송 계정과 장치 목록을 담당 부서별로 정리하고, 메일 흐름 보고서와 로그인 로그에서 기본 인증으로 SMTP에 접속한 기록을 찾습니다.
-- **전환:** 앱은 OAuth로 바꾸고, OAuth를 지원하지 않는 장치는 커넥터를 이용한 직접 전송이나 사내 릴레이 같은 다른 발송 방식을 검토합니다. 이때 [Reject Direct Send](#reject-direct-send)를 켜거나 켤 예정이라면, 새 발송 경로의 메일이 커넥터에 귀속되는지 먼저 시험하세요. 그렇지 않으면 장치가 보낸 메일이 거부될 수 있습니다.
-- **임시 재활성화:** 관리자가 다시 켤 수 있습니다. 일정 안내 본문에는 설정 절차가 없습니다. 2026년 11월 19일 게시글 댓글에서 Microsoft 담당자는 미리 제외(opt-out)하는 방법은 현재 계획이 없고, 다시 켜는 절차와 날짜는 곧 안내하겠다고 답했습니다. 실제 적용 일정은 Message center에서 확인하세요. 다시 켜는 것은 전환이 끝날 때까지의 임시 조치로만 쓰고, 담당자와 종료 시점을 정해 두세요.
+- **사용처 찾기:** Exchange 관리 센터(EAC)의 **SMTP AUTH Clients Submission** 보고서로 아직 기본 인증으로 SMTP AUTH 클라이언트 제출을 하는 사서함을 확인합니다. 이 보고서는 배포가 테넌트에 도달할 때 영향을 받을 앱·장치·워크플로의 사서함을 보여 줍니다.
+- **전환:** Microsoft는 가능한 곳마다 앱과 장치를 지원되는 최신 인증(OAuth)으로 옮기라고 권장합니다. 운영 권고: OAuth를 지원하지 않는 장치는 커넥터를 이용한 직접 전송이나 사내 릴레이 같은 다른 발송 방식을 검토합니다. 이때 [Reject Direct Send](#reject-direct-send)를 켜거나 켤 예정이라면, 새 발송 경로의 메일이 커넥터에 귀속되는지 먼저 시험하세요. 그렇지 않으면 장치가 보낸 메일이 거부될 수 있습니다.
+- **예외 요청:** 이전에는 Microsoft 지원에 요청해야 했지만, 이제 전역 관리자나 Exchange 관리자가 Microsoft 365 관리 센터의 셀프 서비스 진단(`https://aka.ms/SMTPBasicAuthDiag`)에서 한 번에 최대 10개, 모두 50개 사서함까지 예외를 요청할 수 있습니다. 예외 사서함은 **2027년 3월 31일까지** 기본 인증을 계속 쓸 수 있고, 같은 진단에서 현재 예외도 조회합니다. 서비스의 어떤 설정도 이 예외를 대신하지 않으며, `SmtpClientAuthenticationDisabled = $false` 같은 설정은 이 변경에서 사서함을 제외하지 않습니다.
+- **장애 대응:** 계획된 서비스 변경이므로 배포 후 메일 흐름이 막혀도(업무상 중요한 메일 포함) 긴급 에스컬레이션을 요청할 수 없다고 안내합니다.
 
-출처: [Updated Exchange Online SMTP AUTH Basic Authentication deprecation timeline](https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835).
+운영 권고: 보고서로 영향 사서함을 먼저 정리하고, 예외는 OAuth 전환이 끝날 때까지 2027년 3월 31일까지만 쓰는 임시 조치로 두세요. 예외 사서함마다 담당자와 전환 완료 시점을 정해 두는 것이 좋습니다.
+
+출처: [Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon](https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078)(2026-12-16), [Updated Exchange Online SMTP AUTH Basic Authentication deprecation timeline](https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835).
 
 ## Exchange Online EWS 종료 — 2027년 4월 {/* #ews-retirement-2027 */}
 

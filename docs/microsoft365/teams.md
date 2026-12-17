@@ -582,9 +582,9 @@ Copilot을 사용하도록 설정하기 전에 다음을 확인합니다.
 
 ## 회의 주최자 변경 {/* #change-meeting-organizer */}
 
-담당자가 바뀌는 회의는 현재 주최자나 주최자의 회의를 편집할 수 있는 대리인이 새 Outlook, 웹용 Outlook, Teams 일정에서 <strong>Change organizer</strong>로 같은 조직의 다른 사용자 한 명에게 넘길 수 있습니다. 이 화면에서 요청하면 새 주최자가 요청을 수락해야 변경되고, 반복 회의는 앞으로의 회의만 넘어갑니다. 넘긴 뒤 이전 주최자는 참석자로 자동 추가되지 않으며, 외부·온-프레미스 참석자는 기존 회의 취소와 새 초대를 받습니다. 현재 주최자가 직접 요청할 수 없으면(예: 퇴사 예정자) 원래 주최자의 사서함이 남아 있는 동안 관리자가 아래의 `Invoke-ChangeMeetingOrganizer`로 넘길 수 있습니다.
+담당자가 바뀌는 회의는 현재 주최자나 주최자의 회의를 편집할 수 있는 대리인이 새 Outlook, 웹용 Outlook, Teams 일정에서 <strong>Change organizer</strong>로 같은 조직(테넌트)의 다른 사용자 한 명에게 넘길 수 있습니다. 새 주최자가 요청을 수락해야 변경되고, 반복 회의는 앞으로의 회의만 넘어갑니다. 요청할 때 이전 주최자를 참석자로 남길지 고를 수 있습니다. 같은 Exchange Online 조직의 참석자 일정은 다시 응답하지 않아도 갱신되지만, 외부·온-프레미스 참석자는 이전 주최자의 회의 종료 메시지와 새 주최자의 초대를 받아 다시 응답해야 합니다. 관리자는 아래의 `Invoke-ChangeMeetingOrganizer`로 현재 주최자의 사서함을 지정해 넘길 수도 있습니다. 운영 권고: 퇴사 예정자처럼 주최자가 직접 요청하기 어려운 경우에 쓰고, 그 사서함이 삭제되기 전에 처리하세요.
 
-[Microsoft 지원 문서](https://support.microsoft.com/en-us/outlook/calendar/change-the-meeting-organizer)는 클래식 Windows용 Outlook, 온라인(Teams) 회의, 그룹·공유 사서함의 회의, 암호화된 회의를 아직 지원하지 않는다고 설명합니다. 관리자는 [Invoke-ChangeMeetingOrganizer](https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/invoke-changemeetingorganizer)로 주최자를 바꿀 수 있지만, Teams 회의가 연결된 경우 Teams 온라인 회의의 주최자는 바뀌지 않으므로 새 주최자가 회의 링크를 다시 넣어야 합니다. Teams 회의 지원 일정은 메시지 센터 공지로 확인하세요.
+[Microsoft 지원 문서](https://support.microsoft.com/en-us/outlook/calendar/change-the-meeting-organizer)(2026년 12월 16일 갱신)에 따르면 클래식 Windows용 Outlook은 지원하지 않으며, 암호화된 회의, Teams 채널 회의 링크가 있는 회의, 그룹·공유 사서함의 회의, 이미 시작한 단일 회의, 지난 반복 회의는 넘길 수 없습니다. Teams 회의가 추가된 회의는 새 주최자가 수락할 때 새 주최자 소유의 새 Teams 회의 링크가 만들어지며, 원래 Teams 회의의 설정은 이어지지 않으므로 새 주최자가 필요한 설정을 다시 적용해야 합니다. Microsoft 365 로드맵 [569431](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569431)(Worldwide·GCC·GCC High·DoD, 웹)은 12월 17일(UTC) 갱신에서 개발 중에서 출시 중(Rolling out)으로 바뀌었습니다. 관리자는 [Invoke-ChangeMeetingOrganizer](https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/invoke-changemeetingorganizer)로 주최자를 바꿀 수 있지만, 이 cmdlet 문서는 온라인 회의 정보가 있으면 새 주최자가 기존 온라인 회의에 참가하거나 관리할 권한이 없을 수 있으므로 새 온라인 회의 정보로 직접 갱신하라고 안내합니다.
 
 ## 회의 중 사이드 채팅 {/* #meeting-side-chat-insider */}
 

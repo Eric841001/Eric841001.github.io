@@ -1,12 +1,14 @@
 // Shared by home highlights and document update notices.
 export const updateGuide = '/knowledge/copilot/official-update-catchup-2026-10';
-export const verifiedOn = '2026-12-17';
+export const verifiedOn = '2026-12-18';
 export const modelUpdate = {
   title: 'GPT-6.2 Sol·Astra · 순차 배포',
   date: '2026-11-20',
   path: `${updateGuide}#gpt-6-2-sol-astra`,
 };
 export const updateHighlights = [
+  {category: 'Exchange Online', title: 'SMTP AUTH 기본 인증 2027년 1월 말부터 단계적 비활성화', description: '기본 인증 SMTP AUTH 비활성화가 2027년 1월 말부터 천천히 배포됩니다. EAC의 SMTP AUTH Clients Submission 보고서로 영향 사서함을 찾고, 필요하면 셀프 서비스 진단으로 최대 50개 사서함을 2027년 3월 31일까지 예외로 둘 수 있습니다. SmtpClientAuthenticationDisabled 설정은 예외가 되지 않습니다.', date: '2026-12-16', status: 'Exchange 블로그 · 2027년 1월 말 시작', path: '/knowledge/microsoft365/exchange-online#smtp-auth-basic-2026'},
+  {category: 'Microsoft Teams', title: '회의 주최자 변경 지원 문서 갱신', description: '12월 16일 갱신된 지원 문서에 따르면 Outlook의 Change organizer로 Teams 회의가 추가된 회의를 넘기면 새 주최자가 수락할 때 새 Teams 회의 링크가 만들어지고, 원래 회의 설정은 이어지지 않습니다. Teams 채널 회의 링크가 있는 회의는 넘길 수 없습니다. 로드맵 569431(Outlook)은 출시 중으로 바뀌었습니다.', date: '2026-12-16', status: '지원 문서 갱신 · 로드맵 출시 중', path: '/knowledge/microsoft365/teams#change-meeting-organizer'},
   {category: 'Microsoft Intune', title: '유지 관리 기간·EAM 자동 업데이트 GA', description: 'Windows 업데이트 유지 관리 기간, Required 할당 EAM 앱 자동 업데이트, Android 로컬 작업이 정식 제공됩니다. 유지 관리 기간은 2026년 2월 보안 업데이트 이상의 Windows 11 24H2 이상이 대상이며, Windows 소프트웨어 준수 정책은 공개 미리 보기로 배포 중입니다.', date: '2026-12-16', status: 'Intune 블로그 · GA·미리 보기 혼재', path: '/knowledge/playbooks/intune-deployment-playbook#intune-december-2026-updates'},
   {category: 'Exchange Server', title: 'ASP.NET 키 교체 스크립트 공개', description: 'Reset-ExchangeAspNetKeys.ps1은 키 노출이 의심되는 Exchange SE 사서함 서버의 ASP.NET 키를 교체합니다. 실행 중 IIS가 멈추므로 서버별 유지 관리 기간이 필요하고, 보안 업데이트 적용을 대신하지 않습니다. CU1 업그레이드에는 PrepareAD가 필요합니다.', date: '2026-12-15', status: 'Exchange 블로그', path: '/knowledge/microsoft365/exchange-online#exchange-aspnet-key-reset'},
   {category: 'Microsoft Defender', title: 'ASR 해제 승인 설정·Linux AI 에이전트 검색', description: '백신 플랫폼 4.18.26110.10에 ASR Warn 해제의 관리자 승인 요구를 구성하는 설정이 추가됐습니다(기본값은 관리자 승인). 로컬 AI 에이전트 검색은 Linux(101.26102.0001 이상)에서도 미리 보기로 제공됩니다.', date: '2026-12-16', status: 'Defender 릴리스 노트 · 미리 보기 포함', path: '/knowledge/security/defender-for-endpoint#local-ai-discovery'},
@@ -50,7 +52,6 @@ export const updateHighlights = [
   {category: 'Microsoft 365 Licensing', title: '12월 1일 Partner Center 공지', description: '교육용 Copilot SKU가 기본 구독 없이 재출시됐고 12월 가격 목록 오류(18달러)의 임시 대응 방법이 안내됐습니다. A1 레거시 상품 가격 목록 변경과 파트너 계약 갱신도 정리했습니다.', date: '2026-12-01', status: '12월 1일 시행 · 가격 목록 오류 1월 1일까지 수정', path: '/knowledge/licensing/july-2026-microsoft-licensing-update#december-2026-partner-announcements'},
   {category: 'Microsoft Intune', title: '회사 포털 DDM 앱·Autopatch 변경', description: 'iOS·iPadOS 회사 포털의 DDM 앱 설치 조건, Intune 유지 관리 기간 구성, Windows 11 .NET Framework 배포 보고서와 Autopatch Client Broker 사용 중지(2027년 2월 1일까지 Intune 정리)를 정리했습니다.', date: '2026-12-01', status: '11월 30일 주간 변경 · 12월 1일 Client Broker 공지', path: '/knowledge/playbooks/intune-deployment-playbook#intune-week-of-november-30-2026'},
   {category: 'Microsoft Purview', title: '자동 레이블 정책, 레거시 Office 파일 지원', description: 'SharePoint·OneDrive 자동 레이블이 .doc·.ppt·.xls 파일도 지원합니다. 지원 전에 만든 정책은 새로 만들거나 수정한 파일에만 적용되므로, 기존 레거시 파일은 정책을 편집·저장해 다시 검사하세요.', date: '2026-12-01', status: '적용 범위 확대 · 기존 정책 재저장 필요', path: '/knowledge/security/purview-information-protection'},
-  {category: 'Exchange Online', title: 'SMTP AUTH 기본 인증 12월 말 기본 비활성화', description: '기존 테넌트에서 기본 인증 SMTP 발송이 기본으로 꺼집니다. 복합기·업무 시스템의 발송 방식을 OAuth나 다른 경로로 옮기세요.', date: '2026-12-01', status: '2026년 12월 말 · 다시 켜기 가능', path: '/knowledge/microsoft365/exchange-online#smtp-auth-basic-2026'},
   {category: 'Windows', title: 'Windows Server 2016·Windows 10 LTSC 2021 지원 종료', description: '2027년 1월 12일 종료 일정과 ESU, IoT Enterprise LTSC 2021과의 차이, Intune에서 대상 기기를 찾는 방법을 정리했습니다.', date: '2026-12-01', status: '2027-01-12 종료 · ESU 결정 필요', path: '/knowledge/playbooks/intune-deployment-playbook#windows-lifecycle-2027'},
   {category: 'Exchange Online', title: 'EWS 2027년 4월 완전 종료', description: '단계적 비활성화와 7일 전 예고, EWSAllowedAppIDs, 테넌트 간 일정 공유와 하이브리드의 Exchange Server SE 요구를 정리했습니다.', date: '2026-12-01', status: '단계적 비활성화 중 · 2027년 4월 종료', path: '/knowledge/microsoft365/exchange-online#ews-retirement-2027'},
   {category: 'Exchange Online', title: 'Reject Direct Send 정식 제공', description: '기존 테넌트는 직접 켜야 합니다. 정상 발송원의 파트너 커넥터를 먼저 만들고 거부 오류와 메시지 추적으로 확인하세요.', date: '2026-11-16', status: 'GA · 기존 테넌트 직접 활성화', path: '/knowledge/microsoft365/exchange-online#reject-direct-send'},
