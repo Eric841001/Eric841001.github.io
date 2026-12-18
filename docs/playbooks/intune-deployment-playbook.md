@@ -123,10 +123,11 @@ toc_max_heading_level: 2
 - **Windows 소프트웨어 준수 정책(공개 미리 보기 배포 중):** Intune이 제한 앱을 감지하면 기기를 비준수로 표시합니다. 제한 앱은 MSI 제품 코드나 패키지 전체 이름으로 지정하며, 지원되는 로컬 AI 에이전트 호스트 앱도 포함됩니다. 준수 기기를 요구하는 Conditional Access 정책이 있으면 보호된 리소스 접근이 막히고 사용자에게 앱 제거 안내가 표시됩니다.
 - **Android 로컬 작업 정식 제공:** 위 2611 항목의 Android Enterprise 완전 관리·전용 기기 로컬 작업이 일반 제공됩니다. 예를 들어 기기를 충전기에 올리면 Managed Home Screen에서 전역 로그아웃을 실행할 수 있습니다.
 - **Windows eSIM 상태 보고(Graph 베타):** [Intune 변경 기록](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-december-14-2026) 12월 14일 주간에 따르면 Microsoft Graph 베타 `GET /deviceManagement/deviceESimStatuses`로 테넌트 전체 Windows 기기의 eSIM 프로필 상태(식별자, 설치 상태, 다운로드·설치 오류)를 읽기 전용으로 조회해 일괄 보고·내보내기에 쓸 수 있습니다. 이 API로 eSIM 프로필을 만들거나 바꾸거나 지울 수는 없습니다.
+- **데스크톱 앱 카메라·마이크·위치 앱별 제어(예고):** [Windows IT Pro 블로그](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/get-ready-for-per-app-camera-microphone-and-location-controls/ba-p/4583436)(2026-12-17 게시)에 따르면 앞으로 두어 달에 걸쳐 Windows Insider 밖으로 넓게 제공될 예정입니다. 지금은 desktop 앱 전체를 한 스위치로 관리하지만, 앞으로는 Win32 앱도 처음 사용할 때 허용 여부를 묻고 `설정 > 개인 정보 및 보안`에 앱별 스위치가 생깁니다. 관리자는 Intune에서 카메라·마이크·위치별로 신뢰 앱을 미리 허용하거나 승인되지 않은 앱을 차단하고, 서명 없는 앱 전체에 하나의 정책을 정할 수 있습니다. 서명이 없거나 잘못된 앱은 개별 지정이 안 되고 묶음으로만 관리되며, 업데이트로 서명 방식이 바뀌면 기존 정책이 그 앱과 맞지 않게 될 수 있습니다. 기존 허용·거부 결정은 그대로 이어집니다.
 
-운영 권고: 유지 관리 기간을 쓰려면 대상 기기가 OS 버전과 2026년 2월 보안 업데이트 조건을 충족하는지 먼저 확인하세요. 소프트웨어 준수 정책은 미리 보기이므로 Conditional Access와 연결하기 전에 시험 그룹에서 오탐과 사용자 안내를 검증하세요.
+운영 권고: 유지 관리 기간을 쓰려면 대상 기기가 OS 버전과 2026년 2월 보안 업데이트 조건을 충족하는지 먼저 확인하세요. 소프트웨어 준수 정책은 미리 보기이므로 Conditional Access와 연결하기 전에 시험 그룹에서 오탐과 사용자 안내를 검증하세요. 카메라·마이크를 쓰는 업무용 데스크톱 앱(회의·통화·스캔 도구 등)은 모든 실행 파일의 서명 상태를 미리 확인하고, 앱별 허용 정책을 Insider 시험 기기에서 먼저 검증하세요.
 
-출처: [What's new in Microsoft Intune – December](https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-december/ba-p/4537398), [What's new in Microsoft Intune](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-december-14-2026).
+출처: [What's new in Microsoft Intune – December](https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-december/ba-p/4537398), [What's new in Microsoft Intune](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-december-14-2026), [Get ready for per-app camera, microphone, and location controls](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/get-ready-for-per-app-camera-microphone-and-location-controls/ba-p/4583436).
 
 ### Windows 11 빌드 리비전 다섯 자리 대비 {/* #windows-build-revision-five-digits */}
 

@@ -664,9 +664,9 @@ Microsoft Learn의 [새 Outlook for Windows 전환 단계](https://learn.microso
 
 운영 권고: 2027년 3월을 기준으로 클래식 Outlook에 의존하는 추가 기능과 업무 흐름이 있는 부서를 미리 파악하고, 관리자 제어 마이그레이션 정책을 시범 그룹에 먼저 적용하세요. 이 문서에는 컷오버 날짜가 없고 프로덕션 적용 최소 12개월 전에 알린다고만 되어 있으므로, 공지를 기다리는 동안 준비 상태를 점검하세요.
 
-## 메시지 추적 보존 기간 사용자 지정 — 2026년 12월 30일 정식 제공 {/* #message-trace-retention-2026 */}
+## 메시지 추적 보존 기간 사용자 지정 — 2027년 1월 8일 정식 제공 {/* #message-trace-retention-2026 */}
 
-Microsoft는 [Exchange 팀 블로그(2026-12-14)](https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133)에서 Exchange Online의 메시지 추적(Message Trace) 보존 기간 사용자 지정을 **2026년 12월 30일 정식 제공**한다고 발표했습니다. 규정·법률·내부 규정 준수 요구로 메시지 추적 기록을 90일보다 짧게 보관해야 하는 조직만을 위한 기능입니다.
+Microsoft는 [Exchange 팀 블로그(2026-12-14)](https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133)에서 Exchange Online의 메시지 추적(Message Trace) 보존 기간 사용자 지정을 2026년 12월 30일 정식 제공한다고 발표했고, 12월 18일 갱신에서 정식 제공일을 **2027년 1월 8일**로 바꿨습니다. 규정·법률·내부 규정 준수 요구로 메시지 추적 기록을 90일보다 짧게 보관해야 하는 조직만을 위한 기능입니다.
 
 - **기본값과 선택지:** 모든 테넌트의 기본값은 90일입니다. 출시 시점에는 7일·21일·90일 세 가지 기간만 고를 수 있고 일수를 직접 입력할 수 없습니다. 설정은 테넌트 전체에 적용되어 자회사·지역·사용자 그룹별로 다르게 둘 수 없습니다.
 - **설정 방법:** 출시 시점에는 Exchange Online PowerShell의 `Get-MessageTraceRetentionConfiguration`과 `Set-MessageTraceRetentionConfiguration`으로만 확인·변경하며, Exchange 관리 센터에서는 아직 설정할 수 없습니다.
