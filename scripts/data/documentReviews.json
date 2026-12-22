@@ -22,11 +22,16 @@
   },
   "/knowledge/architecture/azure-landing-zone-architecture": {
     "file": "docs/architecture/azure-landing-zone-architecture.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-22",
     "kind": "설계·실행 프레임워크",
-    "scope": "이번 대조·정리(2026-12-01): '한국어 요약'의 고유 내용(업무 시스템 이전 전 운영 기반, 관리 그룹·구독·네트워크·접근 권한·보안 정책과 운영 담당자 지정, 모니터링·비용 기준 재사용)을 핵심 요약에 합치고 #한국어-요약 span을 남겼습니다. NSG 흐름 로그 신규 생성 불가·2027년 9월 30일 종료·VNet 흐름 로그 이전 안내와 관리 그룹 권장 사항(조직도·환경별 관리 그룹 지양, 루트 할당 최소화, 워크로드 RBAC 범위)을 대조했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 개별 대조·수정: Azure Policy·RBAC·비용·보안 설정의 적용 범위는 직접 구성하고 예외를 시험해야 한다는 점을 명시했습니다.",
+    "scope": "이번 대조·수정(2026-12-22): Azure Virtual Desktop 2026년 12월 변경(새 호스트 풀 기본 배포 범위 Regional, Modern Auto-Reconnect GA)을 원문과 대조해 업무 시나리오에 짧게 추가했습니다. 이번 대조·정리(2026-12-01): '한국어 요약'의 고유 내용(업무 시스템 이전 전 운영 기반, 관리 그룹·구독·네트워크·접근 권한·보안 정책과 운영 담당자 지정, 모니터링·비용 기준 재사용)을 핵심 요약에 합치고 #한국어-요약 span을 남겼습니다. NSG 흐름 로그 신규 생성 불가·2027년 9월 30일 종료·VNet 흐름 로그 이전 안내와 관리 그룹 권장 사항(조직도·환경별 관리 그룹 지양, 루트 할당 최소화, 워크로드 RBAC 범위)을 대조했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 개별 대조·수정: Azure Policy·RBAC·비용·보안 설정의 적용 범위는 직접 구성하고 예외를 시험해야 한다는 점을 명시했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "What's new in Azure Virtual Desktop",
+        "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new#december-2026",
+        "checkedFor": "23개 지역 포털 기본 배포 범위 Regional, 2027년 1월 말까지 전체 제공 예정, 기존 호스트 풀 영향 없음; Modern Auto-Reconnect GA, Windows App 2.0.1314.0 이상 (updated_at 2026-12-18, 2026-12-22 확인)"
+      },
       {
         "title": "azure-landing",
         "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/",
@@ -340,11 +345,31 @@
   },
   "/knowledge/azure/identity": {
     "file": "docs/azure/identity.md",
-    "checkedOn": "2026-12-07",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-07): Entra 12월 새 기능 블로그(12-03 게시, 12-04 갱신)로 GA 항목의 라이선스 표시(게스트 수명 주기 ID Governance, AD 개체 보호 P1·사용자 포함, 에이전트 ID 수명 주기 Agent 365+P1 또는 E7)와 내부 게스트 패스키·Windows 365 for Agents 조건부 액세스 GA를 추가했습니다. 이번 대조·수정(2026-12-05): Graph PowerShell의 Windows PowerShell 5.x 사용 중지 기간과 v3 일정(Microsoft 365 개발자 블로그) 추가, 별도 서브에이전트 원문 대조 6문장 불일치 0·표현 3곳 정밀화. 이번 대조·수정(2026-12-05): Graph PowerShell과 Exchange Online 모듈의 같은 세션 충돌(이슈 3576, 2.42.0 MSAL 4.92.0 변경, IT Pros 재발 보고) 추가, 별도 서브에이전트 원문 대조 후 5문장 정정(재대조 불일치 0). 이번 대조·수정(2026-12-05): Microsoft Graph PowerShell 대화형 로그인 변경(2027-02-23, 2.37.0 이상 필요) 추가. 이번 대조·수정(2026-12-04): 11월 Entra GA 목록에 Private Access 커넥터 개선을 추가(GA 9건), 백업·복구 참조 방향과 날짜 표기 정정. 2026-12-04 추가 대조: 2026년 11월 Entra 새 기능(12-03 게시)의 GA·미리 보기 항목 요약. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-22): Entra Connect CVE-2026-20961 하드 매치 차단과 InvalidHardMatch 대응을 추가하고 Graph PowerShell 최신 버전 확인일을 갱신했습니다. 이번 대조·수정(2026-12-07): Entra 12월 새 기능 블로그(12-03 게시, 12-04 갱신)로 GA 항목의 라이선스 표시(게스트 수명 주기 ID Governance, AD 개체 보호 P1·사용자 포함, 에이전트 ID 수명 주기 Agent 365+P1 또는 E7)와 내부 게스트 패스키·Windows 365 for Agents 조건부 액세스 GA를 추가했습니다. 이번 대조·수정(2026-12-05): Graph PowerShell의 Windows PowerShell 5.x 사용 중지 기간과 v3 일정(Microsoft 365 개발자 블로그) 추가, 별도 서브에이전트 원문 대조 6문장 불일치 0·표현 3곳 정밀화. 이번 대조·수정(2026-12-05): Graph PowerShell과 Exchange Online 모듈의 같은 세션 충돌(이슈 3576, 2.42.0 MSAL 4.92.0 변경, IT Pros 재발 보고) 추가, 별도 서브에이전트 원문 대조 후 5문장 정정(재대조 불일치 0). 이번 대조·수정(2026-12-05): Microsoft Graph PowerShell 대화형 로그인 변경(2027-02-23, 2.37.0 이상 필요) 추가. 이번 대조·수정(2026-12-04): 11월 Entra GA 목록에 Private Access 커넥터 개선을 추가(GA 9건), 백업·복구 참조 방향과 날짜 표기 정정. 2026-12-04 추가 대조: 2026년 11월 Entra 새 기능(12-03 게시)의 GA·미리 보기 항목 요약. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "MSRC CVE-2026-20961",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20961",
+        "checkedFor": "API 기준 2026-12-08 공개, Important, CVSS 7.2, 공개됨·미악용, Exploitation Less Likely, 고객 조치 필요, FAQ의 차단 조건과 InvalidHardMatch 모니터링 (2026-12-22 확인)"
+      },
+      {
+        "title": "Entra Connect 동기화 오류 문제 해결",
+        "url": "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-sync-errors#invalidhardmatch",
+        "checkedFor": "InvalidHardMatch(103)·AttributeUpdateNotAllowed(96), 차단 조건, writeback 제외, 해결 방법 (updated_at 2026-12-08, 2026-12-22 확인)"
+      },
+      {
+        "title": "Microsoft Entra 새 기능(하드 매치 변경 공지)",
+        "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new#upcoming-change--microsoft-entra-connect-security-update-to-block-hard-match-for-users-with-microsoft-entra-roles",
+        "checkedFor": "영향 없는 범위(역할 없는 사용자, 소프트 매치, 기존 동기화) (2026-12-22 확인)"
+      },
+      {
+        "title": "PowerShell Gallery Microsoft.Graph.Authentication",
+        "url": "https://www.powershellgallery.com/packages/Microsoft.Graph.Authentication",
+        "checkedFor": "최신·시험판 포함 최신이 2.42.0(2026-12-02 게시), v3 없음 (2026-12-22 확인); powershell-v3 브랜치는 git ls-remote로 존재 확인"
+      },
       {
         "title": "What's new in Microsoft Entra: December 2026",
         "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/4556459",
@@ -754,11 +779,16 @@
   },
   "/knowledge/copilot/copilot-cowork-cost-governance": {
     "file": "docs/copilot/copilot-cowork-cost-governance.md",
-    "checkedOn": "2026-12-16",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-16): Agent 365 Business Analytics Learn 소개 문서 12-15 갱신(Frontier 표시 유지, 기본 접근 대상·할당 주체 표 추가)을 #ignite-2026-cowork-status에 반영하고, 접근 관리 문서 갱신일(12-15)과 전제 조건 출처(소개 문서)·소비 인사이트 기본값(GM 켜짐, 비즈니스 리더는 관리자가 켬)을 원문 대조로 고쳤습니다. 이번 대조·수정(2026-12-15): 로드맵 577548의 12-14(UTC) 갱신(Launched→In development, GA 2026년 12월→2027년 1월, 대상 클라우드에 GCC 다시 표시)을 #ignite-2026-cowork-status에 반영했습니다. Learn Business Analytics 문서는 11-24 갱신 그대로(Frontier)입니다. 이번 대조·수정(2026-12-10): 로드맵 577548 대상 클라우드가 Worldwide만 남은 12-09 갱신과 571637(GCC용 Cowork Launched·GA 2026년 11월, GCC High 제외)을 반영했습니다. 이번 대조·수정(2026-12-06): Agent 365 Business Analytics의 Learn 문서(Frontier 미리 보기, 전제 조건)와 로드맵 577548의 Launched 표시·미리 보기/정식 제공 예정 시기를 #ignite-2026-cowork-status에 추가하고, Learn의 Frontier 표시가 바뀌기 전까지 미리 보기로 다룬다는 운영 권고를 구분해 적었습니다. 별도 원문 대조에서 전제 조건 목록 보완 등 5건을 고쳤습니다. 이번 대조·정리(2026-12-01): 핵심 요약과 중복되던 한국어 요약의 GA·플러그인 문단을 삭제하고 고유 내용(사용 대상·비용 승인자·결과 검토자 지정, 완료 조건·중단·재실행 담당자)을 핵심 요약으로 옮겼습니다. 하위 업데이트 절을 담는 제목을 '최신 기능·배포 상태 점검'(기존 ID 한국어-요약 유지)으로 바꿨습니다. Cowork GA·라이선스·Credits 과금, 지출 정책 기반 접근 통제, Auto-apply new services 기본값, Cost Management API의 Credits 보고, Purview DLP 지원 상태, GPT-6.2 Sol·Astra 배포 범위, Ignite Cowork 기능별 GA/Frontier 상태, 메모리 Preview·보존·감사 한계를 현재 문서와 대조했습니다. GPT-6.2 Sol 배포 대상에 Chat·Excel·PowerPoint·Word를 추가했고, Microsoft Copilot 명칭을 적용했으며 참고 자료에 Cowork 관리·Purview 문서를 추가했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 2026-11-22 대조: GPT-6.2 Sol·Astra의 Cowork·Copilot Studio 대상, eligible users·Frontier 범위, OpenAI 하위처리자·지역 조건과 모델 전환 검증 기준을 확인했습니다. 기존 다른 절의 전체 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-22): Business Analytics 접근 관리 문서 갱신일과 기본 접근 정책·관리 역할을 고치고, Managed Runtime 자동 할당(583236)·에이전트 가치 지표(583100)·Cowork GCC High(583099) 로드맵을 반영했습니다(Frontier 상태 유지). 이번 대조·수정(2026-12-16): Agent 365 Business Analytics Learn 소개 문서 12-15 갱신(Frontier 표시 유지, 기본 접근 대상·할당 주체 표 추가)을 #ignite-2026-cowork-status에 반영하고, 접근 관리 문서 갱신일(12-15)과 전제 조건 출처(소개 문서)·소비 인사이트 기본값(GM 켜짐, 비즈니스 리더는 관리자가 켬)을 원문 대조로 고쳤습니다. 이번 대조·수정(2026-12-15): 로드맵 577548의 12-14(UTC) 갱신(Launched→In development, GA 2026년 12월→2027년 1월, 대상 클라우드에 GCC 다시 표시)을 #ignite-2026-cowork-status에 반영했습니다. Learn Business Analytics 문서는 11-24 갱신 그대로(Frontier)입니다. 이번 대조·수정(2026-12-10): 로드맵 577548 대상 클라우드가 Worldwide만 남은 12-09 갱신과 571637(GCC용 Cowork Launched·GA 2026년 11월, GCC High 제외)을 반영했습니다. 이번 대조·수정(2026-12-06): Agent 365 Business Analytics의 Learn 문서(Frontier 미리 보기, 전제 조건)와 로드맵 577548의 Launched 표시·미리 보기/정식 제공 예정 시기를 #ignite-2026-cowork-status에 추가하고, Learn의 Frontier 표시가 바뀌기 전까지 미리 보기로 다룬다는 운영 권고를 구분해 적었습니다. 별도 원문 대조에서 전제 조건 목록 보완 등 5건을 고쳤습니다. 이번 대조·정리(2026-12-01): 핵심 요약과 중복되던 한국어 요약의 GA·플러그인 문단을 삭제하고 고유 내용(사용 대상·비용 승인자·결과 검토자 지정, 완료 조건·중단·재실행 담당자)을 핵심 요약으로 옮겼습니다. 하위 업데이트 절을 담는 제목을 '최신 기능·배포 상태 점검'(기존 ID 한국어-요약 유지)으로 바꿨습니다. Cowork GA·라이선스·Credits 과금, 지출 정책 기반 접근 통제, Auto-apply new services 기본값, Cost Management API의 Credits 보고, Purview DLP 지원 상태, GPT-6.2 Sol·Astra 배포 범위, Ignite Cowork 기능별 GA/Frontier 상태, 메모리 Preview·보존·감사 한계를 현재 문서와 대조했습니다. GPT-6.2 Sol 배포 대상에 Chat·Excel·PowerPoint·Word를 추가했고, Microsoft Copilot 명칭을 적용했으며 참고 자료에 Cowork 관리·Purview 문서를 추가했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 2026-11-22 대조: GPT-6.2 Sol·Astra의 Cowork·Copilot Studio 대상, eligible users·Frontier 범위, OpenAI 하위처리자·지역 조건과 모델 전환 검증 기준을 확인했습니다. 기존 다른 절의 전체 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Set up roles and access in Agent 365 Business Analytics (Frontier)",
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/business-analytics/manage/access",
+        "checkedFor": "Frontier 표시, 기본 정책 3개, 파티션·권한 집합, 관리 역할, 24시간 내 적용 (updated_at 2026-12-16T00:48Z, 2026-12-22 확인)"
+      },
       {
         "title": "Introduction to Agent 365 Business Analytics (Frontier)",
         "url": "https://learn.microsoft.com/en-us/a365-business-analytics/introduction",
@@ -767,12 +797,12 @@
       {
         "title": "Microsoft 365 로드맵 RSS — 577548",
         "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
-        "checkedFor": "577548 In development·GA January CY2027·Preview November CY2026·Worldwide·GCC (a10:updated 2026-12-14T17:59:32Z), 이전 12-09 값 Launched·GA December CY2026·Worldwide only와 비교"
+        "checkedFor": "583236 GA 2027-02, 583100 미리 보기 2027-02·GA 04, 583099 GCC High GA 2027-01, 577548 변동 없음 (2026-12-22 확인)"
       },
       {
         "title": "Microsoft 365 로드맵 RSS — 577548·571637",
         "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
-        "checkedFor": "577548 Launched·GA December CY2026·Preview November CY2026·Worldwide only(12-09 00:44Z), 571637 'Copilot Cowork for GCC' Launched·GA November CY2026·GCC only(12-09 00:12Z)"
+        "checkedFor": "583236 GA 2027-02, 583100 미리 보기 2027-02·GA 04, 583099 GCC High GA 2027-01, 577548 변동 없음 (2026-12-22 확인)"
       },
       {
         "title": "Introduction to Agent 365 Business Analytics (Frontier)",
@@ -1240,9 +1270,9 @@
   },
   "/knowledge/copilot/microsoft-scout": {
     "file": "docs/copilot/microsoft-scout.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·정리(2026-12-01): Autopilot(구 Scout)의 제공 상태를 11월 공식 블로그와 대조해 Frontier 자격 고객 대상 순차 배포(GA 아님), Frontier 등록·Copilot 라이선스·사용량 기반 과금·관리·보안 요구 조건, 미리 보기 기간 후 확대 계획, Agent 365 거버넌스 옵션을 확인·반영했습니다. 예약 작업 한도(사용자당 활성 10개/전체 50개), Power Platform 비사용, connected experiences 정책 비적용, 레거시 Power Platform 예약 프롬프트의 2026-12-31 사용 중지와 이후 미실행, 채팅 기록 보존, 공개 미리 보기 프롬프트의 Power Automate 관리, 인벤토리 스크립트를 관리자 문서로 재확인해 보강했습니다. 사용자 가이드의 Task Hub/작업 아이콘→Scheduled 탭 경로와 Teams·Outlook·모바일 제외를 반영하고, 관리자 문서에 남은 Work IQ 탭 메모와의 차이를 명시했습니다. '한국어 요약'의 내용을 상단 제공 상태 섹션에 합치고 앵커를 보존했으며, 관련 글을 내부 링크로 연결했습니다. 이번 대조·수정(2026-12-01): Autopilot 첫 소개 문장을 Frontier 순차 배포 상태로 수정. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 2026-11-18 대조: 11월 17일 Autopilot Frontier 배포 시작과 사용 조건을 영문 본문·한국어 요약에 일치시켰습니다. 새 예약 작업의 지원 앱, 활성 10개·전체 50개 한도, 기존 Power Platform 예약 프롬프트의 12월 31일 종료와 정책 차이를 다시 확인했습니다.",
+    "scope": "이번 대조·수정(2026-12-22): 레거시 Power Platform 예약 프롬프트 사용 중지일을 관리자 안내 갱신본에 맞춰 2027년 1월 25일로 고쳤습니다. 이번 대조·정리(2026-12-01): Autopilot(구 Scout)의 제공 상태를 11월 공식 블로그와 대조해 Frontier 자격 고객 대상 순차 배포(GA 아님), Frontier 등록·Copilot 라이선스·사용량 기반 과금·관리·보안 요구 조건, 미리 보기 기간 후 확대 계획, Agent 365 거버넌스 옵션을 확인·반영했습니다. 예약 작업 한도(사용자당 활성 10개/전체 50개), Power Platform 비사용, connected experiences 정책 비적용, 레거시 Power Platform 예약 프롬프트의 2026-12-31 사용 중지와 이후 미실행, 채팅 기록 보존, 공개 미리 보기 프롬프트의 Power Automate 관리, 인벤토리 스크립트를 관리자 문서로 재확인해 보강했습니다. 사용자 가이드의 Task Hub/작업 아이콘→Scheduled 탭 경로와 Teams·Outlook·모바일 제외를 반영하고, 관리자 문서에 남은 Work IQ 탭 메모와의 차이를 명시했습니다. '한국어 요약'의 내용을 상단 제공 상태 섹션에 합치고 앵커를 보존했으며, 관련 글을 내부 링크로 연결했습니다. 이번 대조·수정(2026-12-01): Autopilot 첫 소개 문장을 Frontier 순차 배포 상태로 수정. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 2026-11-18 대조: 11월 17일 Autopilot Frontier 배포 시작과 사용 조건을 영문 본문·한국어 요약에 일치시켰습니다. 새 예약 작업의 지원 앱, 활성 10개·전체 50개 한도, 기존 Power Platform 예약 프롬프트의 12월 31일 종료와 정책 차이를 다시 확인했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -1273,7 +1303,7 @@
       {
         "title": "새 예약 작업과 기존 프롬프트의 관리 조건",
         "url": "https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts",
-        "checkedFor": "레거시 Power Platform 예약 프롬프트의 2026-12-31 사용 중지와 이후 미실행, 활성 10개/전체 50개 한도, M365 규정 준수 경계, connected experiences 비적용, 공개 미리 보기 프롬프트의 Power Automate 관리를 확인했습니다(2026-11-03)."
+        "checkedFor": "레거시 예약 프롬프트 2027-01-25 사용 중지, 공개 미리 보기 프롬프트는 2026-12-31 전 만료까지 Power Automate에서 실행 (updated_at 2026-12-14, 2026-12-22 확인)"
       },
       {
         "title": "Task Hub와 초기 지원 앱",
@@ -1347,11 +1377,41 @@
   },
   "/knowledge/copilot/official-update-catchup-2026-10": {
     "file": "docs/copilot/official-update-catchup-2026-10.md",
-    "checkedOn": "2026-12-17",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-17): 로드맵 12월 16일(UTC) 갱신으로 580459 GA 2월→3월, 581736 개발 중→출시 중, 582559 GA 1월→2월을 반영했습니다. 이번 대조·수정(2026-12-12 밤): 보안·거버넌스 절에 로드맵 580459(Cowork 프롬프트 파일 DLP, 미리 보기 2027년 1월·GA 2월)·575283(정부 클라우드 기본 라이브러리 레이블 자동 적용, 출시 중·12월 GA)을 보충했습니다. 이번 대조·수정(2026-12-11 오후): Salesforce(Copilotforce) 로드맵 583107의 GA 2027년 1월 표시를 보충했습니다. 이번 대조·수정(2026-12-11): 별도 원문 대조에서 Copilot 커넥터 11월 업데이트의 hybrid 커넥터 목록에 없는 Zoom을 빼고 다음 대상 Asana를 적었으며, 22개 신규 커넥터가 법률 17개·소프트웨어 5개로 전부임을 분명히 했습니다. 이번 대조·수정(2026-12-11): 12-10 Copilot 커넥터 11월 업데이트(Work IQ 연동, 쓰기 작업 GA, Salesforce 공개 미리 보기, ServiceNow, 관리자 통제)를 새 절로 추가했습니다. 이번 대조·수정(2026-12-10): 12-08 Copilot 블로그의 Copilot·Cowork 보안·거버넌스 정리(Agent 365 도구 거버넌스·메모리 보존 GA, SIT 정확도·SIT 기반 근거 제외·첨부 파일 DLP·정책 팁 URL 2027년 1월, compliant web search 일정, SharePoint 관리 기능)를 새 절로 추가했습니다. 이번 대조·수정(2026-12-07): Teams 순차 통역 행에 기존 동시 통역(Copilot 라이선스 참석자 월 20시간, 개인 청취) 유지 설명을 추가했습니다. 이번 대조·수정(2026-12-06): 로드맵 581864(생성형 UI 응답, 개발 중, 2026년 12월 GA, 데스크톱·웹, Worldwide)를 #roadmap-copilot-december-2026 표에 추가했습니다. 이번 대조·수정(2026-12-05): 로드맵 582706(Edge Copilot 정부 클라우드) 추가. 이번 대조·수정(2026-12-04): Copilot Studio 11월 변경 목록 6개, 로드맵 582559·582703·579976 추가. 이번 대조·수정(2026-12-03): 로드맵 581736 대상(대시보드)을 명확히 하고 운영 조언을 표 밖으로 분리, 581795 기본 활성화 반영. 이번 대조·수정(2026-12-03): 12월 초 로드맵 Copilot 항목 5개(582253·581795·582069·582068·581736) 추가. 이번 대조·수정(2026-12-03): 릴리스 노트의 단계적 배포를 테넌트 내 사용자 단위로 정정하고 페이지 이름을 Microsoft 365 Copilot 릴리스 노트로 수정. 이번 대조·수정(2026-12-03): Copilot 릴리스 노트 12월 1일 항목 7개(Planner Agent, 페더레이션 커넥터 쓰기, Cowork 고객 서비스, Sales 에이전트, Contact Center, agent node, Teams 새 화면) 추가. 이번 대조·수정(2026-12-01): 11월 월간 업데이트(Workspaces 메모리 Frontier·12월 전 세계, Workspaces 추천, Cowork GCC·GCC-High, Teams 순차 통역 과금, Insights Agent, 관리자 주도 온보딩, OneNote, PowerPoint 근거 자료, HR 플러그인)와 12월 1일 구매 조건 시행 공지. 이전 검토: 이번 대조: GPT-6.2 Sol·Astra의 앱별 eligible users·Frontier 범위, 전 세계 순차 배포, OpenAI 하위처리자·지역 조건과 모델 평가 기준을 확인했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조: 11월 18일 Microsoft 공식 발표의 Customer Conversation Harness 일반 공급 안내와 10월 Preview 기록을 구분했습니다. 기존 채널별 제약은 유지하며 GA를 모든 개별 기능의 제공으로 확대하지 않았습니다.",
+    "scope": "이번 대조·수정(2026-12-22): GPT-6.3 Astra·Grok·Mistral Large 4 모델 절과 12월 15일 릴리스 노트 절을 추가하고, 공유 플러그인 레지스트리 GA·Work IQ 콘텐츠 이해·SharePoint 도구 미리 보기·로드맵 3건·Studio harness GA 표기·Cowork GCC High 일정을 반영했습니다. 이번 대조·수정(2026-12-17): 로드맵 12월 16일(UTC) 갱신으로 580459 GA 2월→3월, 581736 개발 중→출시 중, 582559 GA 1월→2월을 반영했습니다. 이번 대조·수정(2026-12-12 밤): 보안·거버넌스 절에 로드맵 580459(Cowork 프롬프트 파일 DLP, 미리 보기 2027년 1월·GA 2월)·575283(정부 클라우드 기본 라이브러리 레이블 자동 적용, 출시 중·12월 GA)을 보충했습니다. 이번 대조·수정(2026-12-11 오후): Salesforce(Copilotforce) 로드맵 583107의 GA 2027년 1월 표시를 보충했습니다. 이번 대조·수정(2026-12-11): 별도 원문 대조에서 Copilot 커넥터 11월 업데이트의 hybrid 커넥터 목록에 없는 Zoom을 빼고 다음 대상 Asana를 적었으며, 22개 신규 커넥터가 법률 17개·소프트웨어 5개로 전부임을 분명히 했습니다. 이번 대조·수정(2026-12-11): 12-10 Copilot 커넥터 11월 업데이트(Work IQ 연동, 쓰기 작업 GA, Salesforce 공개 미리 보기, ServiceNow, 관리자 통제)를 새 절로 추가했습니다. 이번 대조·수정(2026-12-10): 12-08 Copilot 블로그의 Copilot·Cowork 보안·거버넌스 정리(Agent 365 도구 거버넌스·메모리 보존 GA, SIT 정확도·SIT 기반 근거 제외·첨부 파일 DLP·정책 팁 URL 2027년 1월, compliant web search 일정, SharePoint 관리 기능)를 새 절로 추가했습니다. 이번 대조·수정(2026-12-07): Teams 순차 통역 행에 기존 동시 통역(Copilot 라이선스 참석자 월 20시간, 개인 청취) 유지 설명을 추가했습니다. 이번 대조·수정(2026-12-06): 로드맵 581864(생성형 UI 응답, 개발 중, 2026년 12월 GA, 데스크톱·웹, Worldwide)를 #roadmap-copilot-december-2026 표에 추가했습니다. 이번 대조·수정(2026-12-05): 로드맵 582706(Edge Copilot 정부 클라우드) 추가. 이번 대조·수정(2026-12-04): Copilot Studio 11월 변경 목록 6개, 로드맵 582559·582703·579976 추가. 이번 대조·수정(2026-12-03): 로드맵 581736 대상(대시보드)을 명확히 하고 운영 조언을 표 밖으로 분리, 581795 기본 활성화 반영. 이번 대조·수정(2026-12-03): 12월 초 로드맵 Copilot 항목 5개(582253·581795·582069·582068·581736) 추가. 이번 대조·수정(2026-12-03): 릴리스 노트의 단계적 배포를 테넌트 내 사용자 단위로 정정하고 페이지 이름을 Microsoft 365 Copilot 릴리스 노트로 수정. 이번 대조·수정(2026-12-03): Copilot 릴리스 노트 12월 1일 항목 7개(Planner Agent, 페더레이션 커넥터 쓰기, Cowork 고객 서비스, Sales 에이전트, Contact Center, agent node, Teams 새 화면) 추가. 이번 대조·수정(2026-12-01): 11월 월간 업데이트(Workspaces 메모리 Frontier·12월 전 세계, Workspaces 추천, Cowork GCC·GCC-High, Teams 순차 통역 과금, Insights Agent, 관리자 주도 온보딩, OneNote, PowerPoint 근거 자료, HR 플러그인)와 12월 1일 구매 조건 시행 공지. 이전 검토: 이번 대조: GPT-6.2 Sol·Astra의 앱별 eligible users·Frontier 범위, 전 세계 순차 배포, OpenAI 하위처리자·지역 조건과 모델 평가 기준을 확인했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조: 11월 18일 Microsoft 공식 발표의 Customer Conversation Harness 일반 공급 안내와 10월 Preview 기록을 구분했습니다. 기존 채널별 제약은 유지하며 GA를 모든 개별 기능의 제공으로 확대하지 않았습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
+        "checkedFor": "앱별 eligible users, Chat은 Frontier, 사용량 기반 과금 (원문 2026-12-17, 2026-12-22 확인)"
+      },
+      {
+        "title": "Available today: Mistral Large 4 and more Grok availability",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112",
+        "checkedFor": "Grok Frontier 밖 확대·하위처리자, Mistral Large 4 Frontier Cowork·독립 처리자·EU/EFTA, Copilot Credits (원문 2026-12-15, 2026-12-22 확인)"
+      },
+      {
+        "title": "Your plugins, available across all apps",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076",
+        "checkedFor": "공유 플러그인 레지스트리 GA 앱 목록, PowerPoint 12월 말 완료 목표 (원문 2026-12-15, 2026-12-22 확인)"
+      },
+      {
+        "title": "Now available: Work IQ context enhancements for agents",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052",
+        "checkedFor": "콘텐츠 이해·SharePoint 도구 공개 미리 보기, 60개 이상 작업, Copilot 라이선스+Copilot Credits (원문 2026-12-17, 2026-12-22 확인)"
+      },
+      {
+        "title": "Microsoft 365 Copilot release notes",
+        "url": "https://learn.microsoft.com/en-us/copilot/improve/release-notes",
+        "checkedFor": "December 15, 2026 항목(12-02~12-15 배포) 관리자 관련 항목 (updated_at 2026-12-16T00:46Z, 2026-12-22 확인)"
+      },
+      {
+        "title": "Microsoft 365 로드맵 RSS",
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
+        "checkedFor": "571400 Launched·GA 12월, 582729·583106 GA 2027-01, 583238 GA 2027-02, 583099 GCC High GA 2027-01 (2026-12-22 확인)"
+      },
       {
         "title": "Microsoft 365 로드맵 581736",
         "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581736",
@@ -1475,7 +1535,7 @@
       {
         "title": "Copilot Studio changes",
         "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new",
-        "checkedFor": "2026-12-04 갱신본의 November 2026 항목 6개와 각 상태 표시(메모리·자연어 앱·Teams Phone 정식 제공, 성공 기준 미리 보기), Customer Conversation harness 10월 미리 보기 표기를 확인했다."
+        "checkedFor": "November 2026에 Customer Conversation harness GA 행 존재 (updated_at 2026-12-16T01:04Z, 2026-12-22 확인)"
       },
       {
         "title": "Copilot Agent Kit model assessment",
@@ -1533,11 +1593,21 @@
   },
   "/knowledge/copilot/overview": {
     "file": "docs/copilot/overview.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-01): 최신 모델 안내에 GPT-6.2 Sol·Astra와 Claude Fable 5.2 추가, Microsoft Copilot harness와 Work IQ 기본 추가 반영, 대비 상투 표현 정리. 개별 대조한 항목: Copilot, 제품명과 접속 주소, Start with Copilot, then scale into governed agents and real business outcomes, Visual Adoption Journey, July 2026 Model Update — Historical Context, 한국어 요약. 제품 조건과 작성자의 설계 권고·예시를 구분했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
+    "scope": "이번 대조·수정(2026-12-22): 현재 모델 안내 문장에 GPT-6.3 Astra·Grok·Mistral Large 4를 추가했습니다. 이번 대조·수정(2026-12-01): 최신 모델 안내에 GPT-6.2 Sol·Astra와 Claude Fable 5.2 추가, Microsoft Copilot harness와 Work IQ 기본 추가 반영, 대비 상투 표현 정리. 개별 대조한 항목: Copilot, 제품명과 접속 주소, Start with Copilot, then scale into governed agents and real business outcomes, Visual Adoption Journey, July 2026 Model Update — Historical Context, 한국어 요약. 제품 조건과 작성자의 설계 권고·예시를 구분했습니다. 한글 요약과 상황별 바로가기 세 곳의 연결 대상을 확인했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
+        "checkedFor": "대상 앱과 Frontier 범위 (원문 2026-12-17, 2026-12-22 확인)"
+      },
+      {
+        "title": "Available today: Mistral Large 4 and more Grok availability",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112",
+        "checkedFor": "Grok Frontier 밖 확대·하위처리자, Mistral Large 4 Frontier Cowork·독립 처리자·EU/EFTA, Copilot Credits (원문 2026-12-15, 2026-12-22 확인)"
+      },
       {
         "title": "copilot-models",
         "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-1-sol-and-claude-sonnet-5-5-in-microsoft-copilot/4560801",
@@ -2448,11 +2518,16 @@
   },
   "/knowledge/knowledge-center/mde-linux-onboarding": {
     "file": "docs/knowledge-center/mde-linux-onboarding.md",
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-10): Linux 12월 빌드 101.26102.0001 릴리스 기록에서 Fedora 45 지원 항목이 빠진 12-09 갱신과 사전 요구 사항의 Fedora 범위(x64 33–44, ARM64 40–44)를 반영해 Fedora 45 지원 문장을 고쳤습니다. 이번 대조·수정(2026-12-04 밤): Debian 문제 표현을 원문(could)에 맞추고 12월 Linux 릴리스 출처 추가. 이번 대조·수정(2026-12-04 오후): 12월 Linux 빌드 101.26102.0001이 릴리스 정보에 게시된 내용(Fedora 45, RemoteUrl 도메인, Magento 탐지, Debian 업그레이드 문제 수정)으로 정정하고 Linux 메모리 검사 GA 추가. 이번 대조·수정(2026-12-04): Linux 데스크톱 GA 빌드가 릴리스 정보에 아직 없음을 명시하고 제목·범위 문장을 12월 변경과 데스크톱 포함으로 수정. 2026-12-04 추가 대조: Linux 데스크톱 지원 GA(101.26102.0001 이상)와 Linux 변조 방지 감사 모드 GA·12월 초 기본 사용. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-22): 지난 '12월 예정' 문장을 실제 상태로 고치고 Linux 새 네트워크 보호와 기존 네트워크 보호 지원 종료 절차를 추가했습니다. 이번 대조·수정(2026-12-10): Linux 12월 빌드 101.26102.0001 릴리스 기록에서 Fedora 45 지원 항목이 빠진 12-09 갱신과 사전 요구 사항의 Fedora 범위(x64 33–44, ARM64 40–44)를 반영해 Fedora 45 지원 문장을 고쳤습니다. 이번 대조·수정(2026-12-04 밤): Debian 문제 표현을 원문(could)에 맞추고 12월 Linux 릴리스 출처 추가. 이번 대조·수정(2026-12-04 오후): 12월 Linux 빌드 101.26102.0001이 릴리스 정보에 게시된 내용(Fedora 45, RemoteUrl 도메인, Magento 탐지, Debian 업그레이드 문제 수정)으로 정정하고 Linux 메모리 검사 GA 추가. 이번 대조·수정(2026-12-04): Linux 데스크톱 GA 빌드가 릴리스 정보에 아직 없음을 명시하고 제목·범위 문장을 12월 변경과 데스크톱 포함으로 수정. 2026-12-04 추가 대조: Linux 데스크톱 지원 GA(101.26102.0001 이상)와 Linux 변조 방지 감사 모드 GA·12월 초 기본 사용. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Network protection for Linux (preview)",
+        "url": "https://learn.microsoft.com/en-us/defender-endpoint/network-protection-linux",
+        "checkedFor": "버전·채널 조건, 고급 헌팅 테이블, 2027-01-31 비활성, 관리 구성 제거, 차단 미지원 (updated_at 2026-12-21, 2026-12-22 확인)"
+      },
       {
         "title": "Defender for Endpoint releases — Linux December 2026 101.26102.0001",
         "url": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases",
@@ -2496,12 +2571,12 @@
       {
         "title": "Defender feature availability",
         "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-        "checkedFor": "December 2026 항목의 Linux 메모리 검사 GA(101.26071.0005 이상)를 확인했다."
+        "checkedFor": "12월 항목: Remote Registry Hardening(미리 보기), Linux 새 네트워크 보호(미리 보기, 101.26072.0004+, Insiders-Slow, 기존 기능 101.27012.*부터 미지원); 'Custom data collection GA·이벤트 한도 25,000→75,000'은 2026년 5월 항목임 (updated_at 2026-12-21, 2026-12-22 확인)"
       },
       {
         "title": "ignite-endpoint",
         "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-what%E2%80%99s-new-in-endpoint-security/4573835",
-        "checkedFor": "Linux 파일 이벤트 사용자 지정 수집이 2026-12-09 공개 미리 보기 예정이고 Linux 내장 오프보딩의 날짜는 밝히지 않았음을 확인했습니다."
+        "checkedFor": "RSS pubDate 2026-12-17 게시: 상태 대시보드 2026-12-16 공개 미리 보기, Linux 파일·Windows 레지스트리 사용자 지정 수집 2026-12-09 공개 미리 보기 발표, 공유 Android·iOS 지원(Entra 공유 기기 모드+Intune) (2026-12-22 확인)"
       }
     ],
     "reviewLevel": "설정·적용 조건 확인",
@@ -2907,9 +2982,9 @@
   },
   "/knowledge/licensing/july-2026-microsoft-licensing-update": {
     "file": "docs/licensing/july-2026-microsoft-licensing-update.md",
-    "checkedOn": "2026-12-06",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-06): Copilot 라이선스 옵션 문서(12-04 갱신)가 적격 구독 없는 구매를 안내하도록 바뀐 점을 반영해 '아직 기존 add-on 기준' 문장을 고쳤습니다. 이번 대조·수정(2026-12-03): Microsoft 365 없는 Copilot 상품의 포함 범위(Copilot 안의 Office 기능 vs Office 앱 안의 Copilot)를 원문대로 정정하고, 지난 날짜 표현과 레거시 가격 파일 문장을 원문에 맞춤. 2026-12-03 추가 대조: 12월 1일 Microsoft Copilot 블로그의 Microsoft 365 구독 없는 Copilot 출시와 포함·제외 기능 설명. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-22): 교육용 Copilot 12월 가격 목록 오류 해결 갱신을 반영하고, 2027년 1월 1일부터 바뀌는 P3·Capacity Pack 구매 조건과 CSP 오퍼, A2 VL 가격 안내를 추가했습니다. 이번 대조·수정(2026-12-06): Copilot 라이선스 옵션 문서(12-04 갱신)가 적격 구독 없는 구매를 안내하도록 바뀐 점을 반영해 '아직 기존 add-on 기준' 문장을 고쳤습니다. 이번 대조·수정(2026-12-03): Microsoft 365 없는 Copilot 상품의 포함 범위(Copilot 안의 Office 기능 vs Office 앱 안의 Copilot)를 원문대로 정정하고, 지난 날짜 표현과 레거시 가격 파일 문장을 원문에 맞춤. 2026-12-03 추가 대조: 12월 1일 Microsoft Copilot 블로그의 Microsoft 365 구독 없는 Copilot 출시와 포함·제외 기능 설명. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -3035,7 +3110,7 @@
       {
         "title": "pc-2026-12",
         "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december",
-        "checkedFor": "교육용 Copilot SKU 재출시와 18달러 가격 목록 오류·임시 대응, A1 레거시 상품 5개 가격 목록 제외(가격 변경 없음), MPA 자동 적용과 프랑스 예외를 대조했다."
+        "checkedFor": "EDU Copilot 가격 오류 해결 갱신, 12-16 P3·Capacity Pack($200→$250) 변경과 CSP 오퍼, 12-18 A2 VL 가격 안내 (updated_at 2026-12-21, 2026-12-22 확인)"
       }
     ],
     "reviewLevel": "설정·적용 조건 확인",
@@ -3397,11 +3472,16 @@
   },
   "/knowledge/microsoft365/onedrive": {
     "file": "docs/microsoft365/onedrive.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·정리(2026-12-01): '한국어 요약'의 고유 내용(퇴사자 파일 처리, 폴더 이동·공유 정책 적용 전 대상 사용자·파일 소유자·예외 처리 결정)을 핵심 요약에 합치고 앵커를 보존했습니다. 미할당 계정 일정(60일 읽기 전용, 93일 보관 또는 휴지통, 275일 eDiscovery 불가, 누적 미납 365일 삭제 대상, 2026-07-01 기준 계정은 2027-07-01 이전 삭제 없음, EDU·GCC·DoD 제외)과 삭제된 사용자 OneDrive 기본 30일 보존·변경 가능 조건을 현재 문서와 대조해 일치함을 확인했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 개별 대조·수정: 민감도 레이블·DLP·보존·감사 통제는 대상 작업별 구성과 시험이 필요함을 명시했습니다. Windows용 OneDrive의 조직 허용 목록, 차단 목록 우선순위, 개인 계정 동기화 제한과 기존 로컬 파일 보존을 확인했습니다.",
+    "scope": "이번 대조·수정(2026-12-22): OneDrive 종량제 추가 저장소(로드맵 562352, Launched·GA 2026-11) 절을 추가했습니다. 이번 대조·정리(2026-12-01): '한국어 요약'의 고유 내용(퇴사자 파일 처리, 폴더 이동·공유 정책 적용 전 대상 사용자·파일 소유자·예외 처리 결정)을 핵심 요약에 합치고 앵커를 보존했습니다. 미할당 계정 일정(60일 읽기 전용, 93일 보관 또는 휴지통, 275일 eDiscovery 불가, 누적 미납 365일 삭제 대상, 2026-07-01 기준 계정은 2027-07-01 이전 삭제 없음, EDU·GCC·DoD 제외)과 삭제된 사용자 OneDrive 기본 30일 보존·변경 가능 조건을 현재 문서와 대조해 일치함을 확인했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 개별 대조·수정: 민감도 레이블·DLP·보존·감사 통제는 대상 작업별 구성과 시험이 필요함을 명시했습니다. Windows용 OneDrive의 조직 허용 목록, 차단 목록 우선순위, 개인 계정 동기화 제한과 기존 로컬 파일 보존을 확인했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Microsoft 365 로드맵 RSS",
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
+        "checkedFor": "562352 Launched, GA 2026-11, 미리 보기 2026-07, Worldwide (2026-12-22 확인)"
+      },
       {
         "title": "onedrive-overview",
         "url": "https://learn.microsoft.com/en-us/sharepoint/onedrive-overview",
@@ -3499,11 +3579,21 @@
   },
   "/knowledge/microsoft365/sharepoint": {
     "file": "docs/microsoft365/sharepoint.md",
-    "checkedOn": "2026-12-03",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-03): 조직 전체 페이지 템플릿 로드맵 항목(581865) 추가. 이번 대조·정리(2026-12-01): 권위 있는 사이트 설명(PowerShell·CSOM 구성, 최대 100개, 개인 사이트 제외, 반영 최대 72시간)을 구성 가이드와 대조했고, 11월 4일 릴리스 노트의 Copilot > Search > Authoritative content 화면과 Global admin/Global reader 표기를 확인했습니다. 참고 자료의 릴리스 노트 링크를 #august-11-2026에서 본문과 같은 #november-4-2026으로 고치고 구성 가이드 링크를 추가했습니다. .agent 파일 전환(11월 중순 순차 배포, 12월 초 완료 예상, 2027년 3월 말까지 작동, 4월 초~중순 사용 중지, 비공개 전환·Teams 재추가, 사용 이력 미이전, Agent Chat 웹 파트 제공 예정·로드맵 575298)을 Learn 문서와 11월 23일 5.0 개정 블로그로 대조했습니다. 이름 없는 참고 자료 4개에 공식 링크를 달고 Microsoft Copilot 명칭과 '사이트 생성이 아니라' 대비 문장을 정리했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): 에이전트 전환 기능의 12월 초 완료 예상, 2027년 4월 사용 중지 일정과 Learn 문서의 표현 차이, Agent Chat 웹 파트 로드맵 일정. 이전 검토: 이번 대조: 허브 연결과 접근 권한, 에이전트 생성·업그레이드의 11월 중순 순차 배포 일정, .agent 종료 일정, 공유 권한·Teams 재추가·사용 이력·웹 파트의 제공 상태.",
+    "scope": "이번 대조·수정(2026-12-22): 조직 전체 페이지 템플릿의 Targeted Release·GA 일정과 조건, Entra B2B 외부 공유 전환(557682)을 추가하고 에이전트 전환 배포 완료 예상 문장의 시제를 고쳤습니다. 이번 대조·수정(2026-12-03): 조직 전체 페이지 템플릿 로드맵 항목(581865) 추가. 이번 대조·정리(2026-12-01): 권위 있는 사이트 설명(PowerShell·CSOM 구성, 최대 100개, 개인 사이트 제외, 반영 최대 72시간)을 구성 가이드와 대조했고, 11월 4일 릴리스 노트의 Copilot > Search > Authoritative content 화면과 Global admin/Global reader 표기를 확인했습니다. 참고 자료의 릴리스 노트 링크를 #august-11-2026에서 본문과 같은 #november-4-2026으로 고치고 구성 가이드 링크를 추가했습니다. .agent 파일 전환(11월 중순 순차 배포, 12월 초 완료 예상, 2027년 3월 말까지 작동, 4월 초~중순 사용 중지, 비공개 전환·Teams 재추가, 사용 이력 미이전, Agent Chat 웹 파트 제공 예정·로드맵 575298)을 Learn 문서와 11월 23일 5.0 개정 블로그로 대조했습니다. 이름 없는 참고 자료 4개에 공식 링크를 달고 Microsoft Copilot 명칭과 '사이트 생성이 아니라' 대비 문장을 정리했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): 에이전트 전환 기능의 12월 초 완료 예상, 2027년 4월 사용 중지 일정과 Learn 문서의 표현 차이, Agent Chat 웹 파트 로드맵 일정. 이전 검토: 이번 대조: 허브 연결과 접근 권한, 에이전트 생성·업그레이드의 11월 중순 순차 배포 일정, .agent 종료 일정, 공유 권한·Teams 재추가·사용 이력·웹 파트의 제공 상태.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Introducing organization-wide page templates in SharePoint",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/introducing-organization-wide-page-templates-in-sharepoint/ba-p/4580471",
+        "checkedFor": "Targeted Release 배포, GA 2027-01 초~02 초, Brand Center·승인·Multi-Geo·대상 지정 없음 (원문 2026-12-15, 2026-12-22 확인)"
+      },
+      {
+        "title": "Microsoft 365 로드맵 RSS",
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
+        "checkedFor": "557682 Rolling out(WW·GCC·GCCH·DoD), 581865 개발 중·2026-12 (2026-12-22 확인)"
+      },
       {
         "title": "spo-permissions",
         "url": "https://learn.microsoft.com/en-us/sharepoint/understanding-permission-levels",
@@ -3552,7 +3642,7 @@
       {
         "title": "Agent upgrade",
         "url": "https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents",
-        "checkedFor": "11월 중순 Agent Builder 전환, 2027년 3월 말까지 .agent 작동, 비공개 전환·Teams 재추가, 사용 이력 미이전, Agent Chat 웹 파트 coming soon을 확인했습니다."
+        "checkedFor": ".agent 파일 2027년 3월 말까지 동작 (updated_at 2026-12-02T19:04Z, 2026-12-22 확인)"
       },
       {
         "title": "Transition preparation",
@@ -3575,9 +3665,9 @@
   },
   "/knowledge/microsoft365/teams": {
     "file": "docs/microsoft365/teams.md",
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-18): 회의 주최자 변경 지원 문서의 12-16 갱신(Teams 회의 지원·새 링크 생성, 이전 주최자 참석자 유지 선택, 넘길 수 없는 회의 목록)과 로드맵 569431의 12-17(UTC) 출시 중 전환을 #change-meeting-organizer에 반영하고, Invoke-ChangeMeetingOrganizer 문장을 cmdlet 문서 표현에 맞췄습니다. 이번 대조·수정(2026-12-16): 로드맵 582049의 12-15(UTC) 갱신(대상 클라우드 Worldwide→Worldwide·GCC·GCC High·DoD, 상태·날짜 그대로)을 반영했습니다. 이번 대조·수정(2026-12-11): 별도 원문 대조에서 로드맵 API로 582049의 현재 대상이 Desktop·Mac·Web(Worldwide), 미리 보기 2027년 1월·GA 2월, 최종 갱신 12-11 00:04Z임을 확인해 플랫폼에 웹을 추가하고 일정 근거를 12월 11일 갱신 기준으로 바꿨습니다. 이번 대조·수정(2026-12-10): 로드맵 RSS 12-09 갱신으로 582104(GA 다시 2027년 1월)와 582049(미리 보기 2027년 1월·GA 2월)의 일정을 고쳤습니다. 이번 대조·수정(2026-12-09): 로드맵 RSS 12-08 갱신으로 582104(GA 2027년 2월로 연기·웹 추가), 582564(웹 추가), 582700(GCC 추가)의 일정·대상을 고쳤습니다. 이번 대조·수정(2026-12-07 오후): 같은 게시물의 MOERA 전용 조직 외부 메시지 발신 한도(도입 예정, 일정·한도 미공개)를 관리·보안 절에 추가했습니다. 이번 대조·수정(2026-12-07): Teams 10~12월 새 기능 게시물(12-04)로 사이드 채팅(제목에서 Insider 제거), 582254 레이블 상속·워크플로 582104/582564의 게시물 표시, 통화·외부 사용자·게스트 초대 신고(Learn은 미리 보기 유지), 사칭 탐지·Facilitator 보호 스킬(공개 미리 보기)·딥페이크 연동을 보충하고 '10~12월 Teams 관리·보안 기능' 절(보안 탐지 보고서·QR·무기화 파일·RBAC·Graph 전사 접근·동의 문구)을 추가했습니다. 이번 대조·수정(2026-12-06): 로드맵 RSS 12-04 23:55Z 빌드에서 갱신된 580451(외부 노트테이커 봇 허용 목록, 개발 중, 2027년 3월, Worldwide·GCC)과 577543(1:1 PSTN 통화 녹음·전사 명시적 동의, 출시 중, 2026년 12월 GA, 4개 클라우드, Android·iOS)을 #roadmap-meeting-security-2026-12에 추가하고 도입 문장을 '등록되거나 갱신된 항목'으로 바꿨습니다. 이번 대조·수정(2026-12-05): 로드맵 582104(Teams 워크플로의 Copilot)·582564(워크플로 필드 AI 생성) 추가, 582700 문장의 녹음 동의 문서 설명 확인. 이번 대조·수정(2026-12-05): 로드맵 582700(전화 참가자 명시적 동의에 Copilot 포함) 추가. 이번 대조·수정(2026-12-03): 사이드 채팅 문장을 원문 표현(배포 중, 채널 미명시)으로 정정, 로드맵 582049 화면 공유 일시 중지 추가. 이번 대조·수정(2026-12-03): 로드맵 회의 보안 항목 2개(582254 정부 클라우드 레이블 상속, 582050 외부 봇 보고서) 추가. 이번 대조·수정(2026-12-03): 사이드 채팅이 미리 보기 채널 대상 배포임을 명확히 하고 GA 일정·채널 이름이 게시물에 없음을 명시. 이번 대조·수정(2026-12-03): 회의 중 사이드 채팅(Insider) 추가. 이번 대조·수정(2026-12-03): 화면 요청과 Invoke-ChangeMeetingOrganizer를 구분하고 cmdlet은 원래 주최자 사서함이 있을 때 쓰도록 정정. 이번 대조·수정(2026-12-03): 회의 주최자 변경은 현재 주최자나 편집 권한이 있는 대리인이 요청하고, 퇴사자 회의는 관리자가 Invoke-ChangeMeetingOrganizer를 쓰도록 수정. 출처 날짜 표기를 삭제. 2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents, 로드맵의 회의 사칭 보호(573157)·Facilitator 보호 스킬(573450). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-22): 회의 녹화·전사 권한 정책, 음성 안내, 타사 오디오 캡처 탐지, AI 통제, 음성 피싱 탐지 로드맵 5건을 추가했습니다. 이번 대조·수정(2026-12-18): 회의 주최자 변경 지원 문서의 12-16 갱신(Teams 회의 지원·새 링크 생성, 이전 주최자 참석자 유지 선택, 넘길 수 없는 회의 목록)과 로드맵 569431의 12-17(UTC) 출시 중 전환을 #change-meeting-organizer에 반영하고, Invoke-ChangeMeetingOrganizer 문장을 cmdlet 문서 표현에 맞췄습니다. 이번 대조·수정(2026-12-16): 로드맵 582049의 12-15(UTC) 갱신(대상 클라우드 Worldwide→Worldwide·GCC·GCC High·DoD, 상태·날짜 그대로)을 반영했습니다. 이번 대조·수정(2026-12-11): 별도 원문 대조에서 로드맵 API로 582049의 현재 대상이 Desktop·Mac·Web(Worldwide), 미리 보기 2027년 1월·GA 2월, 최종 갱신 12-11 00:04Z임을 확인해 플랫폼에 웹을 추가하고 일정 근거를 12월 11일 갱신 기준으로 바꿨습니다. 이번 대조·수정(2026-12-10): 로드맵 RSS 12-09 갱신으로 582104(GA 다시 2027년 1월)와 582049(미리 보기 2027년 1월·GA 2월)의 일정을 고쳤습니다. 이번 대조·수정(2026-12-09): 로드맵 RSS 12-08 갱신으로 582104(GA 2027년 2월로 연기·웹 추가), 582564(웹 추가), 582700(GCC 추가)의 일정·대상을 고쳤습니다. 이번 대조·수정(2026-12-07 오후): 같은 게시물의 MOERA 전용 조직 외부 메시지 발신 한도(도입 예정, 일정·한도 미공개)를 관리·보안 절에 추가했습니다. 이번 대조·수정(2026-12-07): Teams 10~12월 새 기능 게시물(12-04)로 사이드 채팅(제목에서 Insider 제거), 582254 레이블 상속·워크플로 582104/582564의 게시물 표시, 통화·외부 사용자·게스트 초대 신고(Learn은 미리 보기 유지), 사칭 탐지·Facilitator 보호 스킬(공개 미리 보기)·딥페이크 연동을 보충하고 '10~12월 Teams 관리·보안 기능' 절(보안 탐지 보고서·QR·무기화 파일·RBAC·Graph 전사 접근·동의 문구)을 추가했습니다. 이번 대조·수정(2026-12-06): 로드맵 RSS 12-04 23:55Z 빌드에서 갱신된 580451(외부 노트테이커 봇 허용 목록, 개발 중, 2027년 3월, Worldwide·GCC)과 577543(1:1 PSTN 통화 녹음·전사 명시적 동의, 출시 중, 2026년 12월 GA, 4개 클라우드, Android·iOS)을 #roadmap-meeting-security-2026-12에 추가하고 도입 문장을 '등록되거나 갱신된 항목'으로 바꿨습니다. 이번 대조·수정(2026-12-05): 로드맵 582104(Teams 워크플로의 Copilot)·582564(워크플로 필드 AI 생성) 추가, 582700 문장의 녹음 동의 문서 설명 확인. 이번 대조·수정(2026-12-05): 로드맵 582700(전화 참가자 명시적 동의에 Copilot 포함) 추가. 이번 대조·수정(2026-12-03): 사이드 채팅 문장을 원문 표현(배포 중, 채널 미명시)으로 정정, 로드맵 582049 화면 공유 일시 중지 추가. 이번 대조·수정(2026-12-03): 로드맵 회의 보안 항목 2개(582254 정부 클라우드 레이블 상속, 582050 외부 봇 보고서) 추가. 이번 대조·수정(2026-12-03): 사이드 채팅이 미리 보기 채널 대상 배포임을 명확히 하고 GA 일정·채널 이름이 게시물에 없음을 명시. 이번 대조·수정(2026-12-03): 회의 중 사이드 채팅(Insider) 추가. 이번 대조·수정(2026-12-03): 화면 요청과 Invoke-ChangeMeetingOrganizer를 구분하고 cmdlet은 원래 주최자 사서함이 있을 때 쓰도록 정정. 이번 대조·수정(2026-12-03): 회의 주최자 변경은 현재 주최자나 편집 권한이 있는 대리인이 요청하고, 퇴사자 회의는 관리자가 Invoke-ChangeMeetingOrganizer를 쓰도록 수정. 출처 날짜 표기를 삭제. 2026-12-02 추가 대조: 회의 주최자 변경(지원 앱·제한·cmdlet의 Teams 회의 한계)과 의심스러운 회의·참가자 신고(미리 보기)·SyntheticMediaDetectionEvents, 로드맵의 회의 사칭 보호(573157)·Facilitator 보호 스킬(573450). 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
@@ -3593,17 +3683,17 @@
       {
         "title": "Microsoft 365 로드맵 RSS — 582049",
         "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
-        "checkedFor": "582049 In development·Preview January CY2027·GA February CY2027·Worldwide·GCC·GCC High·DoD·Desktop·Mac·Web (a10:updated 2026-12-15T00:20:34Z), 이전 12-11 값 Worldwide only와 비교"
+        "checkedFor": "579860·559609 출시 중 GA 2026-12(WW·GCC·GCCH·DoD), 582982 GA 2027-03(WW·GCC), 577399·580443 미리 보기 2027-01·GA 02 (2026-12-22 확인)"
       },
       {
         "title": "Microsoft 365 로드맵 RSS — 582104·582049",
         "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
-        "checkedFor": "582104 GA January CY2027(12-09 00:12Z), 582049 Preview January CY2027·GA February CY2027·Worldwide — 12-09 00:12Z에는 Desktop/Mac, 12-11 00:04Z 갱신에서 Desktop/Mac/Web으로 확인"
+        "checkedFor": "579860·559609 출시 중 GA 2026-12(WW·GCC·GCCH·DoD), 582982 GA 2027-03(WW·GCC), 577399·580443 미리 보기 2027-01·GA 02 (2026-12-22 확인)"
       },
       {
         "title": "Microsoft 365 로드맵 RSS — 582104·582564·582700",
         "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
-        "checkedFor": "582104 In development·GA February CY2027·Android/Desktop/iOS/Mac/Web·Worldwide, 582564 GA January CY2027·Desktop/Mac/Web, 582700 GA January CY2027·Worldwide/GCC/GCC High/DoD (2026-12-08 00:19Z 갱신)"
+        "checkedFor": "579860·559609 출시 중 GA 2026-12(WW·GCC·GCCH·DoD), 582982 GA 2027-03(WW·GCC), 577399·580443 미리 보기 2027-01·GA 02 (2026-12-22 확인)"
       },
       {
         "title": "What's New in Microsoft Teams | October - December 2026",
@@ -4056,13 +4146,43 @@
     "file": "docs/playbooks/intune-deployment-playbook.md",
     "checkedOn": "2026-12-22",
     "kind": "설계·실행 프레임워크",
-    "scope": "이번 대조·수정(2026-12-22): 별도 원문 대조에서 개발 중 기능 목록의 표시 갱신일이 12-16이고 12-21은 메타데이터 시각뿐임을 확인해, JIT 자동 활성화 항목이 12월 21일 갱신에서 빠졌다는 표현을 12월 22일 확인 시점에 목록에 없다는 표현으로 고쳤습니다. 이번 대조·수정(2026-12-22): Intune 개발 중 기능 목록 12월 21일(UTC) 갱신에서 iOS/iPadOS JIT 등록 자동 활성화 항목이 빠진 것을 확인하고, 변경 기록에 출시 안내가 없어 '목록에서 빠짐·적용 여부 미확인'으로 고쳤습니다(macOS 15 최소 버전은 목록에 그대로). 이번 대조·수정(2026-12-19): Windows IT Pro 블로그(12-17 게시) 데스크톱 앱 카메라·마이크·위치 앱별 제어 예고를 #intune-december-2026-updates에 추가했습니다. 이번 대조·수정(2026-12-17): Intune 12월 블로그(12-16)의 Windows 업데이트 유지 관리 기간·EAM 자동 업데이트·Android 로컬 작업 GA와 Windows 소프트웨어 준수 정책 공개 미리 보기, Intune 변경 기록 12월 14일 주간 Windows eSIM 상태 Graph 베타 조회로 #intune-december-2026-updates 절을 추가했습니다. 이번 대조·수정(2026-12-15): Windows 메시지 센터(12-14) 핫패치 시작 오류 대역 외 핫패치(KB5144098·KB5143994), Windows IT Pro 블로그(12-14) 향상된 데이터 삭제, Intune 변경 기록 12월 7일 주간 Remote Help 5.2.1284.0으로 #windows-management-december-14-2026 절을 추가했습니다. 이번 대조·수정(2026-12-14): 별도 원문 대조에서 VBScript FAQ의 2단계 대상을 2027년 이후 출시 클라이언트 버전으로 분명히 하고, 24H2·Server 2025는 지원 종료까지 FOD가 켜진 상태로 남는다는 설명을 넣었습니다. 이번 대조·수정(2026-12-12): 12월 10–11일 Windows 관리 변경 절(Bluetooth HFP 대역 외 업데이트 KB5143899·KB5143900·KB5143901, OOBE 품질 업데이트 건너뛰기 시점 정책, VBScript 사용 중단 2단계 FAQ)을 추가했습니다. 이번 대조·수정(2026-12-11): Windows 메시지 센터 12-10 항목과 MSRC 고객 안내로 IIS 대역 외 보안 업데이트(CVE-2026-105519)와 버전별 KB를 추가했습니다. 이번 대조·수정(2026-12-10): Windows 메시지 센터 12-08 21:00 PT 항목으로 Windows Server 2025 대역 외 핫패치 KB5143439를 추가했습니다. 이번 대조·수정(2026-12-09): Windows 메시지 센터 12-08 항목으로 12월 보안 업데이트 배포·12월 비보안 미리 보기 없음·핫패치 PowerShell 업데이트(KB5141820·KB5141821)와 Windows Server 2025 핫패치 SMI-S 조치(KB5134635)를 Windows 업데이트 관리 목록에 추가했습니다. 이번 대조·수정(2026-12-08): Intune What's new 12-07 갱신으로 사용자 지정 준수 스크립트 평가 주기의 적용 대상을 Windows로 정정했습니다. 이번 대조·수정(2026-12-05): Microsoft 365 컴패니언 앱 종료(12월 16일, 자동 설치 설정 해제·Intune 할당 삭제·제거 스크립트·사용자 안내) 추가. 이번 대조·수정(2026-12-04 밤): 준수 설정 링크를 메시지 센터가 가리키는 #device-properties로 수정. 이번 대조·수정(2026-12-04 오후): Windows 11 빌드 리비전 다섯 자리 대비(메시지 센터 2026-12-04) 추가. 이번 대조·수정(2026-12-03): Client Broker의 오프라인 기기 안내를 KB의 Uninstall 단계 설명으로 옮김. 이번 대조·수정(2026-12-03): Client Broker 공지 날짜를 KB5138362 게시일(2026-12-01)로 정정. 이번 대조·수정(2026-12-03): Client Broker 앱 삭제 조건을 기기·사용자 설치 상태 기준으로 정정. 이번 대조·수정(2026-12-03): 유지 관리 기간 항목 날짜(2026-11-30) 복원, Autopatch Client Broker 사용 중지(KB5138362) 추가. 이번 대조·수정(2026-12-03): 유지 관리 기간 항목에서 날짜가 엇갈리는 메시지 센터 표기를 빼고 '그룹 정책에 이어 Intune에서도' 제공된다는 원문 표현으로 수정. 2026-12-02 추가 대조: Intune 11월 30일 주간 변경: 회사 포털의 DDM 사용 가능 VPP·LOB 앱 설치와 회사 포털 DDM 구성 요건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조·수정(2026-12-01 오후): Intune 11월 30일 주간 DDM 회사 포털 항목, 유지 관리 기간 Intune 구성, Autopatch .NET 보고서 추가. 이번 대조·정리(2026-12-01): 오늘 추가된 Exchange·Windows·iOS 부분은 이미 확인됐다는 지시에 따라 제외하고, 2026년 10월 변경(26H2 보안 기준, VPP 무제한 라이선스 앱, Remote Help 5.2.1210.0)과 Android eSIM 일괄 활성화·초기화(Android 15 이상, 최대 100대, COBO·COSU·COPE, 하루 500회 Wipe 한도, MAA)를 Intune 변경 기록과 Wipe 문서로 다시 대조했습니다. Apple Business Manager를 'Apple Business(이전 이름 Apple Business Manager)'로 고쳤습니다. 'Windows Update for Business' 제목 문구를 'Windows 업데이트 정책'으로 바꾸고(ID 유지) 업데이트 링·Autopatch 관계를 설명하는 문장과 출처를 넣었습니다. 링크가 없던 참고 자료 5개 중 4개를 공식 문서에 연결하고, 막연한 'Microsoft Learn' 항목을 업데이트 링 문서로 바꿨습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Windows 11 23H2 Enterprise·Education 업데이트 종료, Windows 10 Enterprise LTSC 2021·IoT Enterprise LTSC 2021·Windows Server 2016의 2027년 1월 종료 일정과 날짜 표기 차이. 이전 검토: 이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
+    "scope": "이번 대조·수정(2026-12-22): MDM 전용 등록 CNAME 자동 검색 지원 종료, Autopatch 업데이트 종류별 승인, 12월 업데이트 0x800f081f·PxHlpa64.sys 알려진 문제, Autopilot 장치 준비 데스크톱 온보딩, 개발 중 JIT 알림·Defender Controlled Configuration, 2027년 1월 ReFS 이동식 미디어 차단을 원문과 대조해 추가하고 컴패니언 앱 종료를 과거 시제로 고쳤습니다. 이번 대조·수정(2026-12-22): 별도 원문 대조에서 개발 중 기능 목록의 표시 갱신일이 12-16이고 12-21은 메타데이터 시각뿐임을 확인해, JIT 자동 활성화 항목이 12월 21일 갱신에서 빠졌다는 표현을 12월 22일 확인 시점에 목록에 없다는 표현으로 고쳤습니다. 이번 대조·수정(2026-12-22): Intune 개발 중 기능 목록 12월 21일(UTC) 갱신에서 iOS/iPadOS JIT 등록 자동 활성화 항목이 빠진 것을 확인하고, 변경 기록에 출시 안내가 없어 '목록에서 빠짐·적용 여부 미확인'으로 고쳤습니다(macOS 15 최소 버전은 목록에 그대로). 이번 대조·수정(2026-12-19): Windows IT Pro 블로그(12-17 게시) 데스크톱 앱 카메라·마이크·위치 앱별 제어 예고를 #intune-december-2026-updates에 추가했습니다. 이번 대조·수정(2026-12-17): Intune 12월 블로그(12-16)의 Windows 업데이트 유지 관리 기간·EAM 자동 업데이트·Android 로컬 작업 GA와 Windows 소프트웨어 준수 정책 공개 미리 보기, Intune 변경 기록 12월 14일 주간 Windows eSIM 상태 Graph 베타 조회로 #intune-december-2026-updates 절을 추가했습니다. 이번 대조·수정(2026-12-15): Windows 메시지 센터(12-14) 핫패치 시작 오류 대역 외 핫패치(KB5144098·KB5143994), Windows IT Pro 블로그(12-14) 향상된 데이터 삭제, Intune 변경 기록 12월 7일 주간 Remote Help 5.2.1284.0으로 #windows-management-december-14-2026 절을 추가했습니다. 이번 대조·수정(2026-12-14): 별도 원문 대조에서 VBScript FAQ의 2단계 대상을 2027년 이후 출시 클라이언트 버전으로 분명히 하고, 24H2·Server 2025는 지원 종료까지 FOD가 켜진 상태로 남는다는 설명을 넣었습니다. 이번 대조·수정(2026-12-12): 12월 10–11일 Windows 관리 변경 절(Bluetooth HFP 대역 외 업데이트 KB5143899·KB5143900·KB5143901, OOBE 품질 업데이트 건너뛰기 시점 정책, VBScript 사용 중단 2단계 FAQ)을 추가했습니다. 이번 대조·수정(2026-12-11): Windows 메시지 센터 12-10 항목과 MSRC 고객 안내로 IIS 대역 외 보안 업데이트(CVE-2026-105519)와 버전별 KB를 추가했습니다. 이번 대조·수정(2026-12-10): Windows 메시지 센터 12-08 21:00 PT 항목으로 Windows Server 2025 대역 외 핫패치 KB5143439를 추가했습니다. 이번 대조·수정(2026-12-09): Windows 메시지 센터 12-08 항목으로 12월 보안 업데이트 배포·12월 비보안 미리 보기 없음·핫패치 PowerShell 업데이트(KB5141820·KB5141821)와 Windows Server 2025 핫패치 SMI-S 조치(KB5134635)를 Windows 업데이트 관리 목록에 추가했습니다. 이번 대조·수정(2026-12-08): Intune What's new 12-07 갱신으로 사용자 지정 준수 스크립트 평가 주기의 적용 대상을 Windows로 정정했습니다. 이번 대조·수정(2026-12-05): Microsoft 365 컴패니언 앱 종료(12월 16일, 자동 설치 설정 해제·Intune 할당 삭제·제거 스크립트·사용자 안내) 추가. 이번 대조·수정(2026-12-04 밤): 준수 설정 링크를 메시지 센터가 가리키는 #device-properties로 수정. 이번 대조·수정(2026-12-04 오후): Windows 11 빌드 리비전 다섯 자리 대비(메시지 센터 2026-12-04) 추가. 이번 대조·수정(2026-12-03): Client Broker의 오프라인 기기 안내를 KB의 Uninstall 단계 설명으로 옮김. 이번 대조·수정(2026-12-03): Client Broker 공지 날짜를 KB5138362 게시일(2026-12-01)로 정정. 이번 대조·수정(2026-12-03): Client Broker 앱 삭제 조건을 기기·사용자 설치 상태 기준으로 정정. 이번 대조·수정(2026-12-03): 유지 관리 기간 항목 날짜(2026-11-30) 복원, Autopatch Client Broker 사용 중지(KB5138362) 추가. 이번 대조·수정(2026-12-03): 유지 관리 기간 항목에서 날짜가 엇갈리는 메시지 센터 표기를 빼고 '그룹 정책에 이어 Intune에서도' 제공된다는 원문 표현으로 수정. 2026-12-02 추가 대조: Intune 11월 30일 주간 변경: 회사 포털의 DDM 사용 가능 VPP·LOB 앱 설치와 회사 포털 DDM 구성 요건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다. 이번 대조·수정(2026-12-01 오후): Intune 11월 30일 주간 DDM 회사 포털 항목, 유지 관리 기간 Intune 구성, Autopatch .NET 보고서 추가. 이번 대조·정리(2026-12-01): 오늘 추가된 Exchange·Windows·iOS 부분은 이미 확인됐다는 지시에 따라 제외하고, 2026년 10월 변경(26H2 보안 기준, VPP 무제한 라이선스 앱, Remote Help 5.2.1210.0)과 Android eSIM 일괄 활성화·초기화(Android 15 이상, 최대 100대, COBO·COSU·COPE, 하루 500회 Wipe 한도, MAA)를 Intune 변경 기록과 Wipe 문서로 다시 대조했습니다. Apple Business Manager를 'Apple Business(이전 이름 Apple Business Manager)'로 고쳤습니다. 'Windows Update for Business' 제목 문구를 'Windows 업데이트 정책'으로 바꾸고(ID 유지) 업데이트 링·Autopatch 관계를 설명하는 문장과 출처를 넣었습니다. 링크가 없던 참고 자료 5개 중 4개를 공식 문서에 연결하고, 막연한 'Microsoft Learn' 항목을 업데이트 링 문서로 바꿨습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Windows 11 23H2 Enterprise·Education 업데이트 종료, Windows 10 Enterprise LTSC 2021·IoT Enterprise LTSC 2021·Windows Server 2016의 2027년 1월 종료 일정과 날짜 표기 차이. 이전 검토: 이번 대조·수정(2026-12-01): iOS·iPadOS 새 등록 프로필의 웹 기반 등록 기본값 전환(2027년 초)과 준비 항목, 2611 이후 What's new·개발 중 목록의 추가 항목 여부. 이전 검토: 이번 대조: Intune 서비스 릴리스 2611(11월 16일 주간, 원문 2026-11-17 갱신)의 macOS 체크인 주기, Windows 업데이트 유지 관리 기간, 사용자 지정 준수 스크립트 평가 주기, PowerShell 스크립트 그룹 제외, Remote Help 진단 공유, Edge for Business 다운로드 위치, 설정 카탈로그·Android Enterprise·CIS 감사·Windows Server Insider 미리 보기 항목과 개발 중 목록의 iOS JIT 자동 활성화·macOS 최소 버전 계획을 확인해 새 절로 추가했습니다. 기존 다른 절의 전체 문장 재검증을 뜻하지 않습니다. 이전 대조: 이번에 대조·수정한 항목: Scoped permissions의 GA 안내 삭제와 선택형 미리 보기·되돌릴 수 없는 활성화 조건.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
       {
+        "title": "Preparing for end of support for CNAME auto-discovery in Windows MDM-only enrollment",
+        "url": "https://techcommunity.microsoft.com/t5/intune-customer-success/preparing-for-end-of-support-for-cname-auto-discovery-in-windows/ba-p/4564973",
+        "checkedFor": "2026-12-15부터 MDM 전용 등록 CNAME 자동 검색 미지원, 등록 서버 URL 수동 입력 가능성, Entra join/hybrid만 쓰면 영향 없을 가능성 높음·기존 등록 기기는 등록 유지 (RSS pubDate 2026-12-16, 2026-12-22 확인)"
+      },
+      {
+        "title": "Granular controls for multiple updates in Windows Autopatch",
+        "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/granular-controls-for-multiple-updates-in-windows-autopatch/ba-p/4572668",
+        "checkedFor": "한 품질 업데이트 정책으로 Windows 품질·.NET·QMR 관리, 종류별 자동/수동 승인, 자동 승인 연기가 링 연기를 대체(5일+2일→2일), QMR 기본 수동, 기존 핫패치 정책 편집 불가 (RSS pubDate 2026-12-15, 2026-12-22 확인)"
+      },
+      {
+        "title": "Windows 11, version 25H2 known issues and notifications",
+        "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2",
+        "checkedFor": "KB5135566 0x800f081f(KB5127936 설치 기기, 26H2·25H2·24H2) Mitigated 2026-12-18, 자동 복구·Reinstall now; PxHlpa64.sys 3.1.16 이하 부팅 실패 KB5135566로 해결, KB5143112로 복구 (updated_at 2026-12-18, 2026-12-22 확인)"
+      },
+      {
+        "title": "What's new in Windows Autopilot device preparation",
+        "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/whats-new",
+        "checkedFor": "Desktop onboarding in Company Portal, Date added 2026-12-08, Windows 11 (2026-12-22 확인)"
+      },
+      {
+        "title": "Introducing desktop onboarding for Windows Autopilot device preparation",
+        "url": "https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811",
+        "checkedFor": "구성 절차(회사 포털 Required·차단 앱·설정 Yes, 새 정책 기본 Yes/기존 No), ESP 배포 미적용, 초기 동기화 필수 앱만 추적 (RSS pubDate 2026-12-10, 2026-12-22 확인)"
+      },
+      {
+        "title": "Hardening changes for ReFS volumes on removable media",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/hardening-changes-for-refs-volumes-on-removable-media",
+        "checkedFor": "2026-10-13 감사 단계, 2027년 1월 보안 업데이트 적용 단계, 이벤트 ID 524, RefsRemovableDeviceMountPolicy 0/1/2, GP 우선, 재시작 필요 (2026-12-22 확인)"
+      },
+      {
         "title": "Microsoft Intune: In development",
         "url": "https://learn.microsoft.com/en-us/intune/whats-new/in-development",
-        "checkedFor": "12월 21일(UTC) 갱신에서 iOS/iPadOS JIT 등록 자동 활성화 항목 삭제, macOS 최소 지원 버전 업데이트 항목 유지 (2026-12-22 확인)"
+        "checkedFor": "JIT 등록 알림(Apple MDM 푸시 인증서 갱신 시, 11월 릴리스부터 예정)과 Defender 바이러스 백신 Controlled Configuration 항목 (ms.date 2026-12-16, updated_at 2026-12-21, 2026-12-22 확인)"
       },
       {
         "title": "What's new in Microsoft Intune",
@@ -4087,7 +4207,7 @@
       {
         "title": "Windows message center — Out-of-band hotpatch update (startup issue)",
         "url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
-        "checkedFor": "12월 핫패치 후 일부 엔터프라이즈 기기 0xC0000428 시작 실패, Microsoft 내부 환경에서만 관찰, 비보안 누적 OOB 핫패치, 핫패치 등록 엔터프라이즈 기기 자동 설치·재시작 없음, KB5144098(26H2·25H2·24H2)·KB5143994(Server 2025) (2026-12-14 14:00 PT)"
+        "checkedFor": "ReFS 30일 알림 2026-12-11 (2026-12-22 확인)"
       },
       {
         "title": "Enhanced data sanitization in Windows",
@@ -4102,7 +4222,7 @@
       {
         "title": "Windows message center — Out-of-band update for Bluetooth hands-free calling",
         "url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
-        "checkedFor": "12월 보안 업데이트 후 HFP 통화 불가(Phone Link 포함), 비보안 선택적 OOB, 핫패치 자동·재시작 없음, KB5143899·KB5143900·KB5143901 (2026-12-11 14:00 PT)"
+        "checkedFor": "ReFS 30일 알림 2026-12-11 (2026-12-22 확인)"
       },
       {
         "title": "Configure Windows quality update experience during OOBE",
@@ -4117,7 +4237,7 @@
       {
         "title": "Windows message center — Out-of-band update to address IIS vulnerability",
         "url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
-        "checkedFor": "CVE-2026-105519 OOB, 12월 보안 업데이트 미배포 시 대신 설치, 핫패치 제공, 버전별 KB5143578–KB5143588 (2026-12-10 10:00 PT)"
+        "checkedFor": "ReFS 30일 알림 2026-12-11 (2026-12-22 확인)"
       },
       {
         "title": "Customer guidance for the out-of-band IIS security update CVE-2026-105519",
@@ -4127,12 +4247,12 @@
       {
         "title": "Windows message center — Out-of-band hotpatch update for Windows Server 2025",
         "url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
-        "checkedFor": "KB5143439, CVE-2026-122215 수정이 10월 OOB KB5134137 설치 기기에 적용되지 않던 문제, 루트 인증서 갱신, 핫패치 기기 자동 설치, 일반 업데이트 기기는 KB5134635에 포함 (2026-12-08 21:00 PT)"
+        "checkedFor": "ReFS 30일 알림 2026-12-11 (2026-12-22 확인)"
       },
       {
         "title": "Windows message center — 2026-12-08",
         "url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
-        "checkedFor": "December 2026 security update available, no December non-security preview (resume January 2027), hotpatch PowerShell KB5141820·KB5141821, Server 2025 hotpatch SMI-S: KB5134633에 CVE-2026-81965~81968 보호 없음 → KB5134635 수동 설치(재시작), January 2027 baseline, hotpatch resumes February 2027"
+        "checkedFor": "ReFS 30일 알림 2026-12-11 (2026-12-22 확인)"
       },
       {
         "title": "Intune what's new — week of November 30, 2026",
@@ -4147,7 +4267,7 @@
       {
         "title": "In development for Microsoft Intune",
         "url": "https://learn.microsoft.com/en-us/intune/whats-new/in-development",
-        "checkedFor": "2611 릴리스의 iOS/iPadOS JIT 등록 자동 활성화 대상 조건(필수 Authenticator·기존 SSO 확장 정책)과 macOS 27 출시 후 macOS 15 이상 지원 계획이 아직 개발 중 항목임을 확인했습니다."
+        "checkedFor": "JIT 등록 알림(Apple MDM 푸시 인증서 갱신 시, 11월 릴리스부터 예정)과 Defender 바이러스 백신 Controlled Configuration 항목 (ms.date 2026-12-16, updated_at 2026-12-21, 2026-12-22 확인)"
       },
       {
         "title": "intune-esim",
@@ -4207,7 +4327,7 @@
       {
         "title": "win-message-center",
         "url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
-        "checkedFor": "2026-12-04 항목의 다섯 자리 빌드 리비전, KB5132057, 12월 보안 업데이트 대상(26H2·25H2·24H2), 9999 최대 OS 버전 비준수 예시와 업데이트 정책 변경 불필요를 확인했다."
+        "checkedFor": "ReFS 30일 알림 2026-12-11 (2026-12-22 확인)"
       },
       {
         "title": "intune-update-rings",
@@ -4237,7 +4357,7 @@
       {
         "title": "Microsoft 365 companion apps retirement (2026-11-05 갱신)",
         "url": "https://learn.microsoft.com/en-us/microsoft-365-apps/companions/companion-app-retirement",
-        "checkedFor": "Calendar·People·Files 종료일 2026-12-16, 데이터 영향 없음, 업데이트·보안 수정 중단, 세 가지 설치 경로, Apps 관리 센터 자동 설치 설정 해제 경로, Intune Win32 앱 Required/Available 할당 삭제, Platform scripts 배포와 3회 재시도, 사용자 제거 방법(하나 제거 시 모두 제거)을 확인했다."
+        "checkedFor": "2026-12-16 종료, 그 전에 작동 중단 안내 (updated_at 2026-11-05, 2026-12-22 확인)"
       }
     ],
     "reviewLevel": "설계 참고사항 확인",
@@ -5112,11 +5232,31 @@
   },
   "/knowledge/security/conditional-access": {
     "file": "docs/security/conditional-access.md",
-    "checkedOn": "2026-12-02",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "2026-12-02 추가 대조: 에이전트 위험 기반 조건부 액세스(미리 보기)의 라이선스·역할·탐지 특성과 Dynamic Agent Risk. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-22): 조건부 액세스 정책 변경을 사전에 막는 Entra 리소스 정책(미리 보기)의 동작과 라이선스 조건을 추가했습니다. 2026-12-02 추가 대조: 에이전트 위험 기반 조건부 액세스(미리 보기)의 라이선스·역할·탐지 특성과 Dynamic Agent Risk. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Microsoft Entra resource policy 개요",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-overview",
+        "checkedFor": "doNotEnforce/enforce, 기존 리소스 미검사, 권한 대체 안 함 (updated_at 2026-11-19, 2026-12-22 확인)"
+      },
+      {
+        "title": "지원 리소스 유형",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-supported-resources",
+        "checkedFor": "conditionalAccessPolicy·named location 포함 (updated_at 2026-11-12, 2026-12-22 확인)"
+      },
+      {
+        "title": "Tenant Governance 라이선스",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/licensing#resource-policy-preview",
+        "checkedFor": "Entra ID Governance 서비스 플랜 필요, P1/P2만으로 불충분 (updated_at 2026-12-08, 2026-12-22 확인)"
+      },
+      {
+        "title": "Entra 블로그 리소스 정책 소개(RSS)",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/help-prevent-risky-changes-before-they-happen-with-microsoft/ba-p/4580046",
+        "checkedFor": "RSS pubDate 2026-12-09, 활성 CA 정책 삭제 방지 예시 (2026-12-22 확인)"
+      },
       {
         "title": "ID Protection for agents",
         "url": "https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents",
@@ -5246,9 +5386,34 @@
     "file": "docs/security/defender-for-endpoint.md",
     "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-22): 별도 원문 대조에서 ASR 해제 승인 설정이 Defender CSP 문서에도 있음을 확인해 릴리스 노트에만 안내돼 있다는 문장을 고치고 CSP 경로·기본값을 넣었으며, Linux MCP 검색 근거를 AI 에이전트 지원 표(12-16 갱신)로 밝혔습니다. 이번 대조·수정(2026-12-17): Defender 릴리스 노트(12-15 갱신)의 백신 플랫폼 4.18.26110.10(12-14) ASR Warn 해제 승인 구성 설정과, 로컬 AI 에이전트 검색 안내(12-16 갱신)의 Linux·WSL 미리 보기, Linux 최소 버전 101.26102.0001, Insiders-Slow 조건, WSL MCP 구성 검색 미지원을 반영했습니다. 이번 대조·수정(2026-12-10): Linux 12월 빌드 101.26102.0001 릴리스 기록에서 Fedora 45 지원 항목이 빠진 12-09 갱신과 사전 요구 사항의 Fedora 범위(x64 33–44, ARM64 40–44)를 반영해 Fedora 45 지원 문장을 고쳤습니다. 이번 대조·수정(2026-12-06 밤): 12월 Linux 빌드 101.26102.0001의 변조 방지 감사 모드 GA(12월 초부터 기본 사용 순차 적용)·Fedora 45 지원을 추가하고, macOS 12월 빌드 문구를 원문(동작 모니터링·Node.js 인벤토리 '확장')에 맞췄습니다. 이번 대조·수정(2026-12-04 밤): macOS 빌드 안내 문장에 12월 빌드 반영. 이번 대조·수정(2026-12-04 오후): 12월 macOS 빌드 101.26102.0009와 Linux 메모리 검사 GA 추가. 이번 대조·수정(2026-12-04): 12월 Linux 변경을 반영해 절 제목을 10~12월로 수정. 2026-12-04 추가 대조: Linux 데스크톱 지원 GA 전환. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-22): Ignite 발표 항목의 현재 상태(상태 대시보드 미리 보기, 사용자 지정 수집 확장의 Learn 미반영)를 고치고 12월 Remote Registry Hardening과 Linux 새 네트워크 보호를 추가했습니다. 이번 대조·수정(2026-12-22): 별도 원문 대조에서 ASR 해제 승인 설정이 Defender CSP 문서에도 있음을 확인해 릴리스 노트에만 안내돼 있다는 문장을 고치고 CSP 경로·기본값을 넣었으며, Linux MCP 검색 근거를 AI 에이전트 지원 표(12-16 갱신)로 밝혔습니다. 이번 대조·수정(2026-12-17): Defender 릴리스 노트(12-15 갱신)의 백신 플랫폼 4.18.26110.10(12-14) ASR Warn 해제 승인 구성 설정과, 로컬 AI 에이전트 검색 안내(12-16 갱신)의 Linux·WSL 미리 보기, Linux 최소 버전 101.26102.0001, Insiders-Slow 조건, WSL MCP 구성 검색 미지원을 반영했습니다. 이번 대조·수정(2026-12-10): Linux 12월 빌드 101.26102.0001 릴리스 기록에서 Fedora 45 지원 항목이 빠진 12-09 갱신과 사전 요구 사항의 Fedora 범위(x64 33–44, ARM64 40–44)를 반영해 Fedora 45 지원 문장을 고쳤습니다. 이번 대조·수정(2026-12-06 밤): 12월 Linux 빌드 101.26102.0001의 변조 방지 감사 모드 GA(12월 초부터 기본 사용 순차 적용)·Fedora 45 지원을 추가하고, macOS 12월 빌드 문구를 원문(동작 모니터링·Node.js 인벤토리 '확장')에 맞췄습니다. 이번 대조·수정(2026-12-04 밤): macOS 빌드 안내 문장에 12월 빌드 반영. 이번 대조·수정(2026-12-04 오후): 12월 macOS 빌드 101.26102.0009와 Linux 메모리 검사 GA 추가. 이번 대조·수정(2026-12-04): 12월 Linux 변경을 반영해 절 제목을 10~12월로 수정. 2026-12-04 추가 대조: Linux 데스크톱 지원 GA 전환. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Defender for Endpoint 상태 대시보드 개요",
+        "url": "https://learn.microsoft.com/en-us/defender-endpoint/health-dashboard",
+        "checkedFor": "Plan 1/2, Security Reader, Endpoints > Health dashboard, 최근 30일, 지원 OS, 모바일 제외, 공개 미리 보기 (updated_at 2026-12-15, 2026-12-22 확인)"
+      },
+      {
+        "title": "사용자 지정 데이터 수집",
+        "url": "https://learn.microsoft.com/en-us/defender-endpoint/custom-data-collection",
+        "checkedFor": "Linux 파일·레지스트리 이벤트 확장 미기재, 75,000건 한도 (updated_at 2026-11-01, 2026-12-22 확인)"
+      },
+      {
+        "title": "Remote Registry Hardening",
+        "url": "https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts#remote-registry-hardening",
+        "checkedFor": "원격 레지스트리 하이브 저장 차단, 서비스·로컬 작업 영향 없음, 보호 대상이 다른 기기일 수 있음 (updated_at 2026-12-21, 2026-12-22 확인)"
+      },
+      {
+        "title": "Predictive shielding",
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/shield-predict-threats",
+        "checkedFor": "예측 차단 작업에 Defender for Endpoint 라이선스 필요 (updated_at 2026-12-21, 2026-12-22 확인)"
+      },
+      {
+        "title": "Network protection for Linux (preview)",
+        "url": "https://learn.microsoft.com/en-us/defender-endpoint/network-protection-linux",
+        "checkedFor": "연결 탐지·과거 조사 GA, DNS 탐지 미리 보기, 차단 미지원, 기존 기능 2027-01-31 백엔드 비활성·Not configured·JSON 제거 (updated_at 2026-12-21, 2026-12-22 확인)"
+      },
       {
         "title": "Defender for Endpoint releases — Linux December 2026 101.26102.0001",
         "url": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases",
@@ -5297,7 +5462,7 @@
       {
         "title": "mde-october",
         "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-        "checkedFor": "Tamper protection in audit mode for Linux GA (ms.date 2026-12-04) · December 2026 항목의 macOS 빌드 GA와 Linux 메모리 검사 GA를 확인했다."
+        "checkedFor": "12월 항목: Remote Registry Hardening(미리 보기), Linux 새 네트워크 보호(미리 보기, 101.26072.0004+, Insiders-Slow, 기존 기능 101.27012.*부터 미지원); 'Custom data collection GA·이벤트 한도 25,000→75,000'은 2026년 5월 항목임 (updated_at 2026-12-21, 2026-12-22 확인)"
       },
       {
         "title": "store-inventory",
@@ -5332,7 +5497,7 @@
       {
         "title": "ignite-endpoint",
         "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-what%E2%80%99s-new-in-endpoint-security/4573835",
-        "checkedFor": "2026-11-17 발표의 ClickFix 자동 복구 연말 완료 예정, 사용자 지정 데이터 수집 12월 9일 공개 미리 보기, 상태 대시보드 날짜 미정을 확인했습니다."
+        "checkedFor": "RSS pubDate 2026-12-17 게시: 상태 대시보드 2026-12-16 공개 미리 보기, Linux 파일·Windows 레지스트리 사용자 지정 수집 2026-12-09 공개 미리 보기 발표, 공유 Android·iOS 지원(Entra 공유 기기 모드+Intune) (2026-12-22 확인)"
       },
       {
         "title": "Defender CSP — Configuration/AttackSurfaceReductionRequireAdminToUnblock",
@@ -5391,11 +5556,36 @@
   },
   "/knowledge/security/defender-xdr": {
     "file": "docs/security/defender-xdr.md",
-    "checkedOn": "2026-12-02",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "2026-12-02 추가 대조: Azure 포털의 Sentinel 지원 종료(2027-03-31)와 Defender 포털 전환 시 데이터 정책·AMPLS·역할·Workspace Manager·커넥터 변경. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-22): 12월 DisruptionAndResponseEvents 확장, DLP 경고의 동작 전환, Sentinel 테이블 단위 중복 수집 중지와 Excel 내보내기, Defender for Cloud Apps SSPM 기본 사용·앱 거버넌스 통합 RBAC를 추가했습니다. 2026-12-02 추가 대조: Azure 포털의 Sentinel 지원 종료(2027-03-31)와 Defender 포털 전환 시 데이터 정책·AMPLS·역할·Workspace Manager·커넥터 변경. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Defender XDR 새 기능",
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new#december-2026",
+        "checkedFor": "DisruptionAndResponseEvents 결과·AlertId·FailureReason (미리 보기) (updated_at 2026-12-16, 2026-12-22 확인)"
+      },
+      {
+        "title": "Microsoft Sentinel 새 기능",
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
+        "checkedFor": "12월: 테이블 단위 중복 수집 중지, Lower Defender data costs Excel 내보내기 (updated_at 2026-12-21, 2026-12-22 확인)"
+      },
+      {
+        "title": "Defender XDR 테이블 중복 수집 중지",
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/manage-table-tiers-retention-isoc#stop-duplicate-ingestion-for-one-defender-xdr-table",
+        "checkedFor": "대상 조건(90일 이하), 권한, 되돌리기 없음, 90일 보존 (updated_at 2026-12-21, 2026-12-22 확인)"
+      },
+      {
+        "title": "Defender for Cloud Apps 릴리스 노트",
+        "url": "https://learn.microsoft.com/en-us/defender-cloud-apps/release-notes#december-2026",
+        "checkedFor": "SSPM 기본 사용(기존 연결 포함, Secure Score·Exposure Management 반영), 앱 거버넌스 통합 RBAC 미리 보기 (updated_at 2026-12-21, 2026-12-22 확인)"
+      },
+      {
+        "title": "DLP 동작 헌팅 모범 사례(Defender 블로그 RSS)",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/best-practices-hunt-for-data-loss-prevention-behaviors-in/ba-p/4573838",
+        "checkedFor": "RSS pubDate 2026-12-21 (2026-12-22 확인)"
+      },
       {
         "title": "Microsoft Sentinel overview — retirement timeline",
         "url": "https://learn.microsoft.com/en-us/azure/sentinel/overview",
@@ -5503,11 +5693,21 @@
   },
   "/knowledge/security/dlp": {
     "file": "docs/security/dlp.md",
-    "checkedOn": "2026-12-17",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-17): 로드맵 582559의 12월 16일(UTC) 갱신으로 정식 제공 예정이 2027년 1월에서 2월로 바뀐 것을 반영했습니다. 이번 대조·수정(2026-12-11): 별도 원문 대조에서 Purview 최소 권한 기기 정보 블로그의 게시 날짜를 게시물 표시일(2026-12-08)로 고쳤습니다. 이번 대조·수정(2026-12-10): Purview 기기 정보 읽기 전용 권한(View-Only Device Management, 미리 보기·수 주 내 전체 제공)과 정책 동기화 정보에 필요한 View-Only DLP Compliance Management를 새 절로 추가했습니다. 이번 대조·수정(2026-12-05): Copilot Studio 에이전트 DLP 로드맵 문장에서 원문이 밝힌 에이전트별 범위 지정을 미공개로 적은 부분 정정. 이번 대조·수정(2026-12-05): Copilot Studio 에이전트 DLP 로드맵(582697) 추가. 이번 대조·수정(2026-12-04): Cowork DLP의 민감 정보 유형 근거 제한 로드맵(582559) 추가. 이번 대조·정리(2026-12-01): MDCA 섹션을 제외하고 FTP·SFTP 전송 보호(MC1404319의 2026년 10월 GA 일정, 기본 꺼짐, 지원 동작, Activity explorer 활동명), 네트워크 데이터 보안 라이선스·한도·지연, macOS 27 권한(미리 보기 표기 삭제, Accessibility→Device Control and Data Access, Not updated 상태), Teams DLP 적용 방식과 라이선스를 대조했습니다. Teams 채팅 DLP는 E5 계열 라이선스가 필요하다는 내용을 라이선스 섹션에 추가했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Defender for Cloud Apps 파일 정책의 2027-01-06 종료와 Purview DLP·자동 레이블 지정 이전. 이전 검토: 2026-11-30 추가 대조: 네트워크 데이터 보안의 Azure Firewall 연동(미리 보기) 라이선스와 종량제 불필요 조건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-22): Defender에서 Purview DLP 경고가 기본적으로 동작(behavior)으로 처리되는 변경과 조회·API·규칙 해제 절차를 추가했습니다. 이번 대조·수정(2026-12-17): 로드맵 582559의 12월 16일(UTC) 갱신으로 정식 제공 예정이 2027년 1월에서 2월로 바뀐 것을 반영했습니다. 이번 대조·수정(2026-12-11): 별도 원문 대조에서 Purview 최소 권한 기기 정보 블로그의 게시 날짜를 게시물 표시일(2026-12-08)로 고쳤습니다. 이번 대조·수정(2026-12-10): Purview 기기 정보 읽기 전용 권한(View-Only Device Management, 미리 보기·수 주 내 전체 제공)과 정책 동기화 정보에 필요한 View-Only DLP Compliance Management를 새 절로 추가했습니다. 이번 대조·수정(2026-12-05): Copilot Studio 에이전트 DLP 로드맵 문장에서 원문이 밝힌 에이전트별 범위 지정을 미공개로 적은 부분 정정. 이번 대조·수정(2026-12-05): Copilot Studio 에이전트 DLP 로드맵(582697) 추가. 이번 대조·수정(2026-12-04): Cowork DLP의 민감 정보 유형 근거 제한 로드맵(582559) 추가. 이번 대조·정리(2026-12-01): MDCA 섹션을 제외하고 FTP·SFTP 전송 보호(MC1404319의 2026년 10월 GA 일정, 기본 꺼짐, 지원 동작, Activity explorer 활동명), 네트워크 데이터 보안 라이선스·한도·지연, macOS 27 권한(미리 보기 표기 삭제, Accessibility→Device Control and Data Access, Not updated 상태), Teams DLP 적용 방식과 라이선스를 대조했습니다. Teams 채팅 DLP는 E5 계열 라이선스가 필요하다는 내용을 라이선스 섹션에 추가했습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 이번 대조·수정(2026-12-01): Defender for Cloud Apps 파일 정책의 2027-01-06 종료와 Purview DLP·자동 레이블 지정 이전. 이전 검토: 2026-11-30 추가 대조: 네트워크 데이터 보안의 Azure Firewall 연동(미리 보기) 라이선스와 종량제 불필요 조건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Best practices: Hunt for data loss prevention behaviors in Microsoft Defender (Defender 블로그 RSS)",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/best-practices-hunt-for-data-loss-prevention-behaviors-in/ba-p/4573838",
+        "checkedFor": "RSS pubDate 2026-12-21: 기본 제공 경고 조정 규칙 9/1 추가·10/12 적용, BehaviorInfo/BehaviorEntities, alerts_v2 미반환, 규칙 해제 경로 (2026-12-22 확인)"
+      },
+      {
+        "title": "Defender XDR 경고 조정",
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#tune-an-alert",
+        "checkedFor": "경고 조정 앵커 존재 확인 (2026-12-22 확인)"
+      },
       {
         "title": "Least-privilege device visibility in Microsoft Purview",
         "url": "https://techcommunity.microsoft.com/t5/microsoft-security-community/least-privilege-device-visibility-in-microsoft-purview/ba-p/4579218",
@@ -5584,11 +5784,16 @@
   },
   "/knowledge/security/information-barriers": {
     "file": "docs/security/information-barriers.md",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·정리(2026-12-01): 조직 모드(Legacy 250개·사용자당 1개, 새 모드 5,000개·사용자당 최대 10개), Microsoft 365 그룹만 지원, 범위 지정 디렉터리 검색 후 24시간 대기, 감사 로깅 요구를 공식 문서와 대조해 현재 문구가 맞음을 확인했습니다. 정책 적용이 약 30분 뒤 시작되고 시간당 약 5,000명씩 처리된다는 내용을 롤백 절차에 추가했습니다. 한국어 요약 섹션과 링크 없는 참고 자료는 없었습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 조직 모드별 세그먼트 수, 양방향 정책, 서비스별 활성화, Teams 기존 채팅, SharePoint·OneDrive 모드와 보고서 명령을 대조했습니다. 2022-03-15 이전 활성화 테넌트의 Implicit 모드 예외와 비대칭 통신 미지원 조건을 보완했습니다.",
+    "scope": "이번 대조·수정(2026-12-22): Legacy(IB v1) 테넌트의 IB v2 옵트인 업그레이드 로드맵 일정을 추가했습니다. 이번 대조·정리(2026-12-01): 조직 모드(Legacy 250개·사용자당 1개, 새 모드 5,000개·사용자당 최대 10개), Microsoft 365 그룹만 지원, 범위 지정 디렉터리 검색 후 24시간 대기, 감사 로깅 요구를 공식 문서와 대조해 현재 문구가 맞음을 확인했습니다. 정책 적용이 약 30분 뒤 시작되고 시간당 약 5,000명씩 처리된다는 내용을 롤백 절차에 추가했습니다. 한국어 요약 섹션과 링크 없는 참고 자료는 없었습니다. 2026-12-01 한국어화: 영어 본문·표·화면 문구와 설명(description)을 한국어로 옮기고 기존 헤딩 ID를 명시적으로 유지했습니다. 번역 과정에서 수치·날짜·조건은 원문 의미를 유지했고 사실 재대조는 하지 않았습니다. 조직 모드별 세그먼트 수, 양방향 정책, 서비스별 활성화, Teams 기존 채팅, SharePoint·OneDrive 모드와 보고서 명령을 대조했습니다. 2022-03-15 이전 활성화 테넌트의 Implicit 모드 예외와 비대칭 통신 미지원 조건을 보완했습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Microsoft 365 로드맵 115482(RSS)",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=115482",
+        "checkedFor": "개발 중, 옵트인, 미리 보기 2027년 3월·GA 2027년 9월, Worldwide(Standard Multi-Tenant), RSS updated 2026-12-17 (2026-12-22 확인)"
+      },
       {
         "title": "ib-overview",
         "url": "https://learn.microsoft.com/en-us/purview/information-barriers",
@@ -5597,7 +5802,7 @@
       {
         "title": "ib-policies",
         "url": "https://learn.microsoft.com/en-us/purview/information-barriers-policies",
-        "checkedFor": "모드별 세그먼트 한도, Microsoft 365 그룹만 IB 그룹으로 지원, 24시간 대기, 감사 로깅, 정책 적용 30분 후 시작·시간당 약 5,000명 처리를 확인했습니다."
+        "checkedFor": "Legacy 모드 조직은 향후 최신 IB로 업그레이드 가능, 로드맵 참조 (2026-12-22 확인)"
       },
       {
         "title": "ib-sharepoint",
@@ -5712,11 +5917,16 @@
   },
   "/knowledge/security/purview-information-protection": {
     "file": "docs/security/purview-information-protection.md",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-22",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-04): 반복 분류 동의 화면 로드맵(582702) 추가. 2026-12-02 추가 대조: SharePoint·OneDrive 자동 레이블의 레거시 Office 형식(.doc·.ppt·.xls) 지원과 기존 정책 재저장 조건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-22): 반복 분류 동의 화면 로드맵(582702)의 일정을 현재 표시(2027년 1월 GA, 미리 보기 일정 없음)로 고쳤습니다. 이번 대조·수정(2026-12-04): 반복 분류 동의 화면 로드맵(582702) 추가. 2026-12-02 추가 대조: SharePoint·OneDrive 자동 레이블의 레거시 Office 형식(.doc·.ppt·.xls) 지원과 기존 정책 재저장 조건. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "Microsoft 365 로드맵 RSS",
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
+        "checkedFor": "582702 In development, GA 2027-01, Preview 범주 없음 (2026-12-04T23:09Z 갱신, 2026-12-22 확인)"
+      },
       {
         "title": "Learn about data governance with Microsoft Purview — retirement notice",
         "url": "https://learn.microsoft.com/en-us/purview/data-governance-overview",

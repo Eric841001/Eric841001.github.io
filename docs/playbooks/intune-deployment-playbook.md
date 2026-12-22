@@ -129,6 +129,18 @@ toc_max_heading_level: 2
 
 출처: [What's new in Microsoft Intune – December](https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-december/ba-p/4537398), [What's new in Microsoft Intune](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-december-14-2026), [Get ready for per-app camera, microphone, and location controls](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/get-ready-for-per-app-camera-microphone-and-location-controls/ba-p/4583436).
 
+### 12월 중순 Windows 등록·업데이트 변경 {/* #windows-enrollment-updates-mid-december-2026 */}
+
+- **MDM 전용 등록의 CNAME 자동 검색 지원 종료(2026년 12월 15일부터):** [Intune Customer Success 블로그](https://techcommunity.microsoft.com/t5/intune-customer-success/preparing-for-end-of-support-for-cname-auto-discovery-in-windows/ba-p/4564973)(2026-12-16)에 따르면 Intune은 2026년 12월 15일부터 Windows MDM 전용(MDM-only) 등록에서 `EnterpriseEnrollment` DNS CNAME 레코드를 이용한 자동 검색을 지원하지 않습니다. 등록 화면이 등록 서버 정보를 제공하지 않으면 사용자가 `https://enrollment.manage.microsoft.com/enrollmentserver/discovery.svc`를 직접 입력해야 할 수 있습니다. Microsoft Entra join·Microsoft Entra hybrid join 등록처럼 이 CNAME 검색에 기대지 않는 방식만 쓰면 영향이 없을 가능성이 높고, 이미 등록된 기기는 등록이 유지됩니다. MDM 전용 등록 자체가 없어지는 것은 아닙니다.
+- **Autopatch 품질 업데이트 정책의 업데이트 종류별 승인:** [Windows IT Pro 블로그](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/granular-controls-for-multiple-updates-in-windows-autopatch/ba-p/4572668)(2026-12-15)에 따르면 Intune의 품질 업데이트 정책 하나로 Windows 품질 업데이트, 지원되는 .NET Framework 업데이트, 빠른 컴퓨터 복구(Quick machine recovery) 업데이트를 함께 관리하고, 종류마다 자동 또는 수동 승인을 고를 수 있습니다. 자동 승인은 0–30일 연기를 둘 수 있고, 이 연기는 업데이트 링이나 Autopatch 그룹의 연기에 더해지는 것이 아니라 그 연기를 대체합니다. 예를 들어 업데이트 링 연기가 5일이고 품질 업데이트 정책 연기가 2일이면 기기는 출시 7일 뒤가 아니라 2일 뒤에 업데이트를 받습니다. 수동 승인은 연기 없이 승인 즉시 제공되며, 기한·유예 기간 같은 업데이트 링의 다른 설정은 그대로 적용됩니다. 빠른 컴퓨터 복구 업데이트의 기본 승인 방식은 수동입니다. 테넌트에 승인 기능이 들어오기 전에 만든 핫패치용 품질 업데이트 정책은 더 이상 편집할 수 없으므로, 핫패치 설정을 바꾸려면 새 정책을 만들어야 합니다.
+- **12월 보안 업데이트 0x800f081f 설치 실패(완화됨):** [Windows 11 릴리스 상태](https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5127msgdesc)에 따르면 2026년 10월 미리 보기 업데이트(KB5127936)를 설치했던 일부 기기에서 12월 보안 업데이트(KB5135566)와 이후 업데이트가 다운로드 후 설치 중 0x800f081f 오류로 반복 실패하며, 99%까지 진행한 뒤 실패하기도 합니다. 대상은 Windows 11 26H2·25H2·24H2이며 상태는 완화됨(Mitigated, 2026-12-18 갱신)입니다. 해당 기기는 이제 Windows Update를 통해 자동 복구를 시작해 업데이트를 설치합니다. 자동 복구가 되지 않으면 `Start > Settings > System > Recovery`의 *Fix problems using Windows Update*에서 *Reinstall now*를 선택하면 앱·개인 파일·설정을 유지한 채 현재 버전을 복구할 수 있습니다. 근본 원인은 향후 업데이트에서 해결할 계획입니다.
+- **PxHlpa64.sys 드라이버 부팅 실패(해결됨):** 같은 릴리스 상태 문서에 따르면 2026년 10월 28일 이후 업데이트(KB5127936)를 설치한 뒤 PxHlpa64.sys 3.1.16 이하(Adobe Photoshop Elements 9 이하, 구버전 Roxio·Corel·Sonic 디스크 굽기 소프트웨어가 설치)를 가진 기기는 VBS(가상화 기반 보안)가 켜져 있으면 시작하지 못할 수 있었습니다. 12월 보안 업데이트(KB5135566)가 추가 발생을 막고, 이미 시작하지 못하는 기기는 Windows RE에서 빠른 컴퓨터 복구 업데이트 KB5143112로 복구할 수 있습니다. 빠른 컴퓨터 복구가 켜져 있지 않으면 `Troubleshoot > Advanced options > Quick machine recovery`로 직접 들어가며, BitLocker 복구 키가 필요할 수 있습니다. [PxHlpa64.sys 문제](https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5112msgdesc)
+- **Autopilot 장치 준비의 데스크톱 온보딩:** [Autopilot 장치 준비 새 기능](https://learn.microsoft.com/en-us/autopilot/device-preparation/whats-new)(2026-12-08 추가)과 [Intune Customer Success 블로그](https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811)(2026-12-10)에 따르면 Windows 11에서 Windows Autopilot 장치 준비로 등록한 기기는 첫 로그인 뒤 회사 포털이 자동으로 열려 필수 앱 설치 진행 상황과 기기 준수 상태를 보여 줍니다. 사용자를 막지 않으므로 회사 포털을 최소화하고 바로 일할 수 있습니다. 이를 쓰려면 Microsoft Store(신규) 회사 포털을 기기(시스템) 컨텍스트로 설치하도록 등록 시점 기기 그룹에 Required로 할당하고 장치 준비 정책의 차단 앱에 넣은 뒤, 정책의 Desktop onboarding 설정 *Automatically launch the Company Portal app and display status for remaining configuration*을 Yes로 둡니다. 새 정책은 기본값이 Yes, 기존 정책은 No입니다. Enrollment Status Page를 쓰는 Windows Autopilot 배포에는 적용되지 않고, 처음 동기화할 때의 필수 앱만 추적하며, 완료 전에 재시작하면 사용자가 회사 포털을 다시 열어야 합니다.
+
+운영 권고: DNS에 `EnterpriseEnrollment` 레코드가 있다면 MDM 전용 등록 절차서와 헬프데스크 안내에 등록 서버 URL 입력 단계를 넣고, 등록 흐름을 다시 시험하세요. Autopatch 품질 업데이트 정책을 업데이트 링과 함께 쓰려면 링마다 같은 연기 값과 같은 할당 그룹으로 정책을 하나씩 만들어 기존 배포 간격을 유지하세요. 12월 업데이트 설치 실패 기기가 남아 있으면 자동 복구 여부를 확인한 뒤 *Reinstall now*를 안내합니다.
+
+출처: [Preparing for end of support for CNAME auto-discovery in Windows MDM-only enrollment](https://techcommunity.microsoft.com/t5/intune-customer-success/preparing-for-end-of-support-for-cname-auto-discovery-in-windows/ba-p/4564973), [Granular controls for multiple updates in Windows Autopatch](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/granular-controls-for-multiple-updates-in-windows-autopatch/ba-p/4572668), [Windows 11, version 25H2 known issues](https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2), [What's new in Windows Autopilot device preparation](https://learn.microsoft.com/en-us/autopilot/device-preparation/whats-new), [Introducing desktop onboarding for Windows Autopilot device preparation](https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811).
+
 ### Windows 11 빌드 리비전 다섯 자리 대비 {/* #windows-build-revision-five-digits */}
 
 Windows 메시지 센터(2026-12-04)에 따르면 Windows 11 빌드 리비전 번호가 9999를 넘어 일부 버전에서 다섯 자리가 됐습니다(예: 26300.10075). 11월 비보안 미리 보기 업데이트(KB5132057)가 26H2·25H2에 처음 다섯 자리 번호를 적용했고, 2026년 12월 보안 업데이트가 26H2·25H2·24H2에서 다섯 자리 번호를 쓰는 첫 보안 업데이트입니다. 업데이트 동작은 바뀌지 않지만, 빌드 리비전이 네 자리를 넘지 않는다고 가정한 준수 정책·필터·스크립트·보고서는 예상대로 동작하지 않을 수 있습니다. 예를 들어 최대 OS 버전을 `10.0.26200.9999`처럼 지정한 준수 정책은 기기를 비준수로 판정할 수 있습니다.
@@ -154,6 +166,8 @@ Intune Customer Success 블로그(2026-11-23)에 따르면, **2027년 초**부�
 아래는 [개발 중 기능 목록](https://learn.microsoft.com/en-us/intune/whats-new/in-development)에 올라온 계획입니다. 실제 적용 여부는 변경 기록과 테넌트에서 다시 확인하세요.
 
 - **iOS/iPadOS JIT 등록 자동 활성화(목록에서 빠짐):** 개발 중 기능 목록은 직전 판까지, Microsoft Authenticator를 필수 앱으로 배포했고 기기 SSO 확장 정책이 있지만 JIT 등록 구성이 없는 적격 테넌트에서 2611 릴리스와 함께 자동으로 켜질 예정이며 Intune이 기존 정책에 필요한 구성을 추가하므로 관리자 작업은 필요 없다고 안내했습니다. 12월 22일 확인한 목록(페이지 표시 갱신일 12월 16일)에는 이 항목이 없고, 변경 기록(What's new)에도 출시 안내가 없어 적용 여부와 시기는 확인되지 않았습니다. 목록에서 빠진 정확한 날짜도 확인하지 못했습니다. 운영 권고: 자동 적용을 기다리지 말고 SSO 확장 정책의 JIT 등록 구성을 직접 점검하세요.
+- **Apple MDM 푸시 인증서 갱신 시 JIT 등록 알림(개발 중):** 개발 중 기능 목록에 따르면 2026년 11월 릴리스부터 Intune 관리 센터에서 Apple MDM 푸시 인증서를 갱신할 때 iOS·iPadOS JIT(just-in-time) 등록 구성을 알리는 확인 문구가 표시될 예정입니다. 현재 JIT 구성 여부와 관계없이 모든 테넌트에 표시되며, 2027년 초 개인 소유 iOS·iPadOS 기기의 기본 등록 방식이 웹 기반 등록으로 바뀌는 데 대비하기 위한 것입니다. [개발 중 기능 — JIT 등록 알림](https://learn.microsoft.com/en-us/intune/whats-new/in-development#jit-registration-reminder-during-apple-mdm-push-certificate-renewal-for-ios-and-ipados-)
+- **Microsoft Defender 바이러스 백신 Controlled Configuration(개발 중):** Windows에서 이 기능을 켜면 Intune이나 Microsoft Defender for Endpoint 보안 설정 관리로 배포한 바이러스 백신 설정이 그룹 정책, Configuration Manager, 로컬 변경·스크립트의 충돌 설정보다 우선하게 됩니다. 보안 기본값만이 아니라 관리자가 정한 설정까지 덮어쓰기에서 보호하는 방식입니다. 운영 권고: 그룹 정책이나 Configuration Manager로 Defender 설정을 함께 배포하고 있다면, 출시 전에 어느 쪽 값이 실제로 적용되어야 하는지 정리해 두세요. [개발 중 기능 — Controlled Configuration](https://learn.microsoft.com/en-us/intune/whats-new/in-development#controlled-configuration-for-microsoft-defender-antivirus-on-windows)
 - **macOS 최소 지원 버전:** Apple이 macOS 27을 출시한 뒤 Intune, 회사 포털, 관리 에이전트는 macOS 15 이상을 지원합니다. 이미 등록된 macOS 14 이하 기기는 등록이 유지되지만 새로 등록할 수는 없습니다.
 
 근거: [Intune 11월 16일 주간 변경(2611)](https://learn.microsoft.com/en-us/intune/whats-new/#week-of-november-16-2026-service-release-2611), [macOS 정책 갱신 주기](https://learn.microsoft.com/en-us/intune/device-configuration/troubleshoot-device-profiles#policy-refresh-intervals), [PowerShell 스크립트 할당](https://learn.microsoft.com/en-us/intune/device-management/tools/run-powershell-scripts-windows), [Windows 서버 등록 차단 해제](https://learn.microsoft.com/en-us/intune/device-enrollment/restrictions#blocking-server-devices), [CIS 감사 기준](https://learn.microsoft.com/en-us/intune/device-security/security-baselines/cis-audit-baseline), [개발 중 기능(12월 22일 확인, JIT 자동 활성화 항목 없음)](https://learn.microsoft.com/en-us/intune/whats-new/in-development), [Intune 변경 기록](https://learn.microsoft.com/en-us/intune/whats-new/), [개발 중 기능 — macOS 최소 버전](https://learn.microsoft.com/en-us/intune/whats-new/in-development#updated-minimum-supported-version-for-macos).
@@ -230,9 +244,9 @@ Scoped permissions의 정식 제공 항목은 11월 2일 개정된 2610 변경 �
 
 ## Microsoft 365 컴패니언 앱 종료 — 2026년 12월 16일 {/* #companion-apps-retirement */}
 
-[Microsoft 365 컴패니언 앱 종료 문서](https://learn.microsoft.com/en-us/microsoft-365-apps/companions/companion-app-retirement)(2026-11-05 갱신)에 따르면 Windows 11용 Calendar·People·Files 컴패니언 앱이 2026년 12월 16일 종료되며, 그 전에 완전히 작동하지 않게 됩니다. 앱이 없어져도 일정·연락처·파일은 Microsoft 365 서비스에 그대로 남습니다. 종료 기간에는 보안 수정을 포함한 업데이트가 더 이상 제공되지 않으므로, 문제가 생기면 제거가 해결 방법입니다.
+[Microsoft 365 컴패니언 앱 종료 문서](https://learn.microsoft.com/en-us/microsoft-365-apps/companions/companion-app-retirement)(2026-11-05 갱신)에 따르면 Windows 11용 Calendar·People·Files 컴패니언 앱은 2026년 12월 16일 종료됐으며, 문서는 이 날짜 전에 앱이 완전히 작동하지 않게 된다고 안내했습니다. 앱이 없어져도 일정·연락처·파일은 Microsoft 365 서비스에 그대로 남습니다. 종료 기간에는 보안 수정을 포함한 업데이트가 더 이상 제공되지 않으므로, 문제가 생기면 제거가 해결 방법입니다.
 
-자동 정리는 없으므로 관리자가 직접 제거해야 합니다. 앱은 Microsoft 365 Apps 업데이트를 통한 자동 설치, Intune 등 배포 도구, 사용자 직접 설치의 세 경로로 들어올 수 있습니다.
+Microsoft는 자동 설치를 멈추며, 테넌트 관리자는 앱이 설치된 모든 기기에서 직접 제거해야 합니다. 앱은 Microsoft 365 Apps 업데이트를 통한 자동 설치, Intune 등 배포 도구, 사용자 직접 설치의 세 경로로 들어올 수 있습니다.
 
 - **자동 설치 설정 해제:** Microsoft는 Microsoft 365 Apps 업데이트를 통한 자동 설치를 이미 중단했지만, Microsoft 365 Apps 관리 센터의 설정은 자동으로 바뀌지 않습니다. `Device Configuration > Modern App settings > Microsoft 365 companion apps`에서 `Enable automatic installation of Microsoft 365 companion apps`를 해제하세요.
 - **Intune 할당 삭제:** `Apps > Windows`의 `Microsoft 365 companion apps` Win32 앱에 Required 또는 Available for enrolled devices 할당이 있으면 삭제합니다. Required 할당이 남아 있으면 제거한 뒤에도 Intune이 다시 설치합니다.
@@ -257,6 +271,10 @@ Intune으로 관리하는 기기 중 아래 버전이 남아 있으면 업데이
 - **찾기:** Intune 기기 목록에서 OS 버전·에디션으로 대상 기기를 걸러 담당자를 정합니다. LTSC 2021과 IoT Enterprise LTSC 2021은 종료 내용이 다르므로 에디션을 정확히 구분하세요.
 - **전환 또는 ESU:** 1월 12일 전에 전환할 수 없는 기기는 ESU 구매 여부를 결정합니다. ESU 가입 조건과 구매 방법은 각 제품의 수명 주기 페이지에 연결된 ESU 안내에서 확인하세요.
 - **준수 정책:** 종료된 버전을 준수 정책의 최소 OS 버전으로 걸러 낼지, 예외 그룹으로 관리할지 정합니다.
+
+**1월 보안 업데이트와 함께 시작되는 ReFS 이동식 미디어 차단:** [ReFS 이동식 미디어 보안 강화 문서](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/hardening-changes-for-refs-volumes-on-removable-media)와 Windows 메시지 센터의 30일 알림(2026-12-11)에 따르면, USB 디스크 같은 이동식·외장 장치의 ReFS 볼륨은 지원되지 않는 구성이며 2026년 10월 13일 보안 업데이트부터 감사가 기본으로 켜져 있습니다. 2027년 1월 보안 업데이트(적용 단계)부터는 감사와 차단이 모두 기본으로 켜져, 관리자가 설정을 바꾸지 않는 한 해당 볼륨이 마운트되지 않습니다. 지원되는 모든 Windows 플랫폼에 적용됩니다. 감사 중에는 원본 ReFS, 이벤트 ID 524 경고가 기록됩니다. 설정은 그룹 정책 또는 레지스트리 `RefsRemovableDeviceMountPolicy`(DWORD, 0 끄기·1 감사(기본값)·2 차단)로 바꾸며, 레지스트리 위치는 `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem`입니다. 두 곳에 모두 설정하면 그룹 정책이 우선하고, 바꾼 뒤에는 재시작해야 합니다.
+
+- **ReFS 점검:** 1월 업데이트 배포 전에 이벤트 ID 524가 기록된 기기를 찾아, 외장 ReFS 볼륨에 있는 데이터를 지원되는 저장소로 옮기세요.
 
 출처: [2027년 지원 종료 제품](https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2027), [Windows 10 Enterprise LTSC 2021 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-10-enterprise-ltsc-2021), [Windows 10 IoT Enterprise LTSC 2021 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-10-iot-enterprise-ltsc-2021), [Windows Server 2016 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016), [Windows 메시지 센터](https://learn.microsoft.com/en-us/windows/release-health/windows-message-center).
 
@@ -399,6 +417,8 @@ Microsoft Entra join은 기기 ID를 나타내고, Intune 등록은 기기 관�
 | Windows Autopilot | 지원되는 회사 기기 프로비저닝 시나리오. 모드, ID, 등록 요구 사항을 확인합니다 |
 | 사용자 주도 BYOD 등록 | 조직의 등록 제한에서 허용한 개인 기기 |
 | 공동 관리(Co-management) | 워크로드 담당을 계획한 상태에서 Configuration Manager와 Intune으로 함께 관리 |
+
+MDM 전용 등록에서 `EnterpriseEnrollment` DNS CNAME 자동 검색은 2026년 12월 15일부터 지원되지 않습니다. 영향과 대응은 [12월 중순 Windows 등록·업데이트 변경](#windows-enrollment-updates-mid-december-2026)을 확인하세요.
 
 ---
 

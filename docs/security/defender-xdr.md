@@ -193,6 +193,19 @@ Microsoft Defender XDR는 침해 전 방어와 침해 후 대응을 통합한 Mi
 | 공격 중단 | 사전 요구 사항, 영향 범위, 예외 처리, 조치 후 감사를 검토합니다. |
 | 사용자 지정 탐지 | 담당자, 테스트 결과, 오탐 검토, 폐기일을 요구합니다. |
 
+2026년 12월부터 고급 헌팅의 `DisruptionAndResponseEvents` 테이블(미리 보기)은 자동 공격 중단 작업 요청마다 결과(성공·실패·건너뜀)를 기록하고, 작업을 일으킨 경고와 연결합니다. 새 열로 `AlertId`와 `FailureReason`이 추가됐습니다. 운영 권고: 공격 중단 사후 감사에서 실패하거나 건너뛴 작업을 `FailureReason`별로 모아 보고, 사전 요구 사항 누락이나 예외 설정 때문인지 확인하세요. 근거: [Defender XDR 12월 변경 사항](https://learn.microsoft.com/en-us/defender-xdr/whats-new#december-2026).
+
+## 2026년 12월 경고·비용·SaaS 변경 {/* #december-2026-updates */}
+
+Defender XDR와 연결된 서비스의 2026년 12월 변경 중 SOC 운영에 영향을 주는 항목입니다.
+
+- **Purview DLP 경고가 기본적으로 동작(behavior)으로 처리:** Defender의 기본 제공 경고 조정 규칙 `Set-As-Behavior - Data Loss Prevention (DLP) Alerts`가 2026년 9월 1일 Alert tuning 페이지에 추가됐고 10월 12일부터 적용됐습니다. 이 규칙이 켜져 있으면 DLP 신호는 Defender 인시던트 큐의 경고 대신 고급 헌팅 `BehaviorInfo`·`BehaviorEntities` 테이블(`ServiceSource == "Microsoft Data Loss Prevention"`)에 남고, Purview 포털에서는 계속 경고로 보입니다. Microsoft Graph 경고 API(alerts_v2)로는 조회되지 않으므로 DLP 경고를 받아 가던 자동화·보고·SIEM 연동을 점검하세요. 필요하면 **System > Settings > Microsoft Defender XDR > Alert tuning**에서 규칙을 끌 수 있으나, 끈 시점 이후 경고에만 적용되고 이전 경고는 복구되지 않습니다. 세부 절차는 [DLP 문서](./dlp#dlp-alerts-as-behaviors)에 정리했습니다.
+- **Sentinel 중복 수집을 테이블 단위로 중지:** Defender XDR 테이블을 Log Analytics로도 스트리밍하고 있다면, 해당 테이블을 쓰는 분석 규칙·통합 문서·플레이북 등을 정리한 테이블부터 하나씩 스트리밍을 중지할 수 있습니다. 대상은 기본 보존 90일인 지원 테이블 중 분석 보존이 90일 이하인 테이블이며, 중지 후 데이터는 Defender XDR 보존 90일 동안 고급 헌팅에서 조회됩니다. 작업 영역의 테이블 설정 변경 권한(예: Log Analytics Contributor)이 필요하고, 스트리밍을 다시 켜는 옵션은 없습니다(다시 스트리밍하려면 분석 보존 기간을 확인 대화 상자에 표시된 일수 이상으로 늘려야 하며, 이때 수집·보존 요금이 발생한다고 안내합니다). 운영 권고: 중지하기 전에 데이터 수집 규칙(DCR)과 변환도 함께 확인하세요. **Lower Defender data costs** 권장 사항은 테이블별로 이 테이블을 쓰는 분석 규칙, 통합 문서, Logic App 플레이북과 이전 상태를 Excel 파일 하나로 내보낼 수 있습니다(내보내기에는 Defender 통합 RBAC의 Security data basics (read) 권한 필요).
+- **Defender for Cloud Apps SSPM 기본 사용:** 2026년 12월부터 지원되는 앱 커넥터에 SaaS 보안 상태 관리(SSPM)가 기본으로 켜집니다. 이미 연결한 지원 앱에도 적용되며, 순차 적용에 따라 해당 앱의 보안 상태 권장 사항이 Microsoft Secure Score와 Microsoft Security Exposure Management에 나타나기 시작합니다. Secure Score 추세를 보고하는 조직은 점수 변화의 원인을 설명할 수 있도록 적용 시점을 기록해 두세요.
+- **앱 거버넌스의 통합 RBAC 지원(미리 보기):** 기존에 지원되던 Microsoft Entra ID 역할 외에 Defender 통합 RBAC 사용자 지정 역할로 앱 거버넌스 접근 권한을 위임할 수 있습니다.
+
+근거: [Defender 블로그 DLP 동작 헌팅 모범 사례(2026-12-21)](https://techcommunity.microsoft.com/t5/microsoft-defender-blog/best-practices-hunt-for-data-loss-prevention-behaviors-in/ba-p/4573838), [Sentinel 12월 변경 사항](https://learn.microsoft.com/en-us/azure/sentinel/whats-new), [Defender XDR 테이블 중복 수집 중지](https://learn.microsoft.com/en-us/azure/sentinel/manage-table-tiers-retention-isoc#stop-duplicate-ingestion-for-one-defender-xdr-table), [권장 사항 Excel 내보내기](https://learn.microsoft.com/en-us/azure/sentinel/transition-soc-optimization-recommendations#export-your-recommendations-to-excel), [Defender for Cloud Apps 12월 릴리스 노트](https://learn.microsoft.com/en-us/defender-cloud-apps/release-notes#december-2026).
+
 ## 2026년 11월 사용자 지정 탐지·Identity 변경 {/* #november-2026-detection-updates */}
 
 [Defender XDR 변경 목록](https://learn.microsoft.com/en-us/defender-xdr/whats-new)의 2026년 11월 항목 중 탐지 운영에 영향을 주는 변경입니다. 미리 보기 기능은 테넌트에 따라 늦게 표시될 수 있습니다.

@@ -79,6 +79,7 @@ Azure 랜딩 존(Azure Landing Zone)은 업무 시스템을 Azure로 옮기기 �
 - 재해 복구 구축
 - 애플리케이션 현대화
 - Azure Virtual Desktop 배포
+  - 2026년 12월 변경: 지역(Regional)·지리(Geographical) 배포 범위를 모두 지원하는 23개 Azure 지역에서 Azure Portal로 새 호스트 풀을 만들 때 기본 배포 범위가 Regional로 바뀌고 있습니다. 단계적으로 배포되며 2027년 1월 말까지 모든 고객에게 제공될 예정입니다. 포털의 기본 선택값만 바뀌므로 필요하면 Geographical을 직접 고를 수 있고 기존 호스트 풀에는 영향이 없습니다. 같은 달 Modern Auto-Reconnect가 일반 제공되어, 일시적인 네트워크 중단 때 세션 호스트의 세션이 유지되고 경로가 회복되면 다시 로그인하지 않고 이어집니다. 추가 구성은 필요 없고 Windows용 Windows App 2.0.1314.0 이상이 필요합니다. 운영 권고: 호스트 풀 배포 범위를 랜딩 존의 지역 설계 기준에 맞춰 명시적으로 고르도록 배포 절차를 정하세요. 출처: [What's new in Azure Virtual Desktop — December 2026](https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new#december-2026)
 - AI와 데이터 플랫폼 구축
 - 해외 클라우드 확장
 

@@ -154,6 +154,10 @@ OneDrive는 Microsoft 365에서 개인 업무 파일의 저장, 동기화, 공�
 
 보존 정책이나 법적 보류만으로 미납 저장소가 계속 유지된다고 가정하지 마세요. 계정 상태, 적격 라이선스 또는 유료 저장·보관 옵션과 필요한 자료 이전을 함께 검토하세요. [OneDrive 보존·삭제 절차](https://learn.microsoft.com/en-us/sharepoint/retention-and-deletion)와 [미할당 계정의 현재 처리 일정](https://learn.microsoft.com/en-us/sharepoint/unlicensed-onedrive-accounts)을 참고하세요.
 
+## 종량제 추가 저장소 {/* #pay-as-you-go-storage */}
+
+Microsoft 365 로드맵 [562352](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=562352)(Launched, Worldwide, 웹, 2026-12-15(UTC) 갱신)는 OneDrive 추가 저장소용 종량제(pay-as-you-go) 소비 기반 미터를 2026년 11월 정식 제공(GA), 2026년 7월 미리 보기로 표시합니다. 관리자는 라이선스 저장 한도를 넘어 늘어날 수 있는 OneDrive 계정을 정하고, 선택한 사용자에게 필요한 만큼 공간을 더 줄 수 있습니다. 운영 권고: 과금 대상이 되는 계정 범위와 승인 담당자, 월별 사용량 확인 주기를 먼저 정한 뒤 켜세요.
+
 ## 참고 자료 {/* #references */}
 
 - [OneDrive overview](https://learn.microsoft.com/en-us/sharepoint/onedrive-overview)

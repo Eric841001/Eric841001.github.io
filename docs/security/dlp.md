@@ -111,6 +111,18 @@ macOS 27에서는 Endpoint DLP가 브라우저와 웹 사이트 정보를 가져
 - **Windows와 macOS의 앱 제어 차이:** 제한된 앱 목록이나 규칙에 추가한 제한된 앱 그룹에 속하지 않는 앱의 접근 제어는 Windows에서 지원하지만 macOS에서는 지원하지 않습니다. 같은 규칙을 배포해도 보호 범위가 같다고 가정하지 마세요. [운영체제별 지원 표](https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about)를 확인하세요.
 - **Exchange의 필수 레이블 지정:** 민감도 레이블 조건과 정책 팁을 사용하는 DLP 정책에서 필수 레이블 지정 창으로 레이블을 선택하면 정책 팁을 다시 평가하지 않습니다. 팁이 표시되지 않아도 설정한 DLP 동작은 적용됩니다. 경고 표시와 실제 전송 결과를 나누어 시험하세요. [레이블 조건과 정책 팁](https://learn.microsoft.com/en-us/purview/dlp-sensitivity-label-as-condition)을 참고하세요.
 
+## Defender에서 DLP 경고가 동작으로 바뀜 {/* #dlp-alerts-as-behaviors */}
+
+Microsoft Defender의 기본 제공 경고 조정 규칙 `Set-As-Behavior - Data Loss Prevention (DLP) Alerts`에 따라 Purview DLP 경고는 이제 기본적으로 Defender에서 경고가 아닌 동작(behavior)으로 처리됩니다. 이 규칙은 2026년 9월 1일 Alert tuning 페이지에 추가됐고 10월 12일부터 적용됐습니다. Purview 포털에서는 DLP 경고가 그대로 보이지만, Defender 인시던트 큐에는 DLP 정책 일치가 경고로 올라오지 않습니다.
+
+- **조회 위치:** 고급 헌팅의 `BehaviorInfo`(설명·시간·범주)와 `BehaviorEntities`(사용자·파일·기기 등 관련 엔터티)를 `BehaviorId`로 연결하고 `ServiceSource == "Microsoft Data Loss Prevention"`으로 거릅니다.
+- **API 연동:** 규칙이 켜져 있으면 DLP 동작은 경고를 만들지 않으므로 Microsoft Graph 경고 API(alerts_v2)로는 가져올 수 없습니다. 프로그램으로 가져와야 하면 Microsoft Graph 보안 `runHuntingQuery` API로 고급 헌팅 쿼리를 실행합니다.
+- **규칙 끄기:** Defender 포털 **System > Settings > Microsoft Defender XDR > Alert tuning**에서 해당 규칙을 열고 **Disable**을 선택하면 다시 인시던트 큐에 경고가 들어옵니다. 끈 시점 이후 경고에만 적용되고, 이미 동작으로 처리된 이전 경고는 경고로 복구되지 않습니다.
+
+운영 권고: 10월 12일 이후 DLP 경고 수가 줄었다면 이 변경 때문인지 먼저 확인하세요. DLP 경고를 기준으로 돌던 자동화, 보고서, SIEM 연동, 담당자 알림을 점검하고, 계속 경고가 필요한 정책이나 고위험 사용자에 대해서는 `BehaviorInfo` 쿼리로 사용자 지정 탐지 규칙을 만드세요.
+
+출처: [Defender 블로그 DLP 동작 헌팅 모범 사례(2026-12-21)](https://techcommunity.microsoft.com/t5/microsoft-defender-blog/best-practices-hunt-for-data-loss-prevention-behaviors-in/ba-p/4573838), [Defender XDR 경고 조정](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#tune-an-alert).
+
 ## Defender for Cloud Apps 파일 정책 종료 {/* #mdca-file-policies-retirement */}
 
 Microsoft Defender for Cloud Apps의 **파일 정책은 2027년 1월 6일 종료**됩니다. 파일 기반 데이터 보호를 계속하려면 Microsoft Purview DLP 또는 자동 레이블 지정 정책으로 옮겨야 합니다. 종료일 이후에도 같은 보호가 유지된다고 가정하지 마세요.

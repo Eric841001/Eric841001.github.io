@@ -129,7 +129,7 @@ Microsoft Autopilot은 자율적으로 동작하는 개인 업무 에이전트�
 
 [현재 사용자 가이드](https://support.microsoft.com/en-us/microsoft-365-copilot/schedule-your-most-used-copilot-prompts)는 예약 작업을 Task Hub에서 관리한다고 설명하고, Copilot 앱 왼쪽 사이드바 머리글의 작업(Task) 아이콘을 선택한 뒤 **Scheduled** 탭으로 이동하도록 안내합니다. 초기 릴리스는 Copilot Chat과 웹·데스크톱용 Microsoft Copilot에서만 제공되며 Teams, Outlook, 모바일은 포함되지 않습니다. Chat과 Cowork를 합친 Home은 아직 배포 중이므로 화면 구성이 다를 수 있습니다. 관리자 안내에는 아직 Work IQ 탭에서만 사용할 수 있다는 메모가 남아 있으므로, 사용자 교육 자료의 메뉴 경로는 실제 테넌트 화면으로 확인한 뒤 확정하세요.
 
-**기존 Power Platform 예약 프롬프트는 2026년 12월 31일에 사용 중지되며, 그 뒤에는 실행되지 않습니다.** 계속 실행해야 하는 일정은 그 전에 새 예약 작업으로 다시 만드세요. 자동으로 옮겨지지 않습니다. 이전 실행 결과는 사용자의 Copilot 채팅 기록에 남습니다. 공개 미리 보기 때 만든 프롬프트는 Copilot의 예약 화면에 보이지 않고 Power Automate에서 계속 실행되므로, [Power Automate](https://make.powerautomate.com/)에서 확인합니다. 관리자가 기존 프롬프트 목록을 파악하려면 Power Platform 관리자 역할로 [인벤토리 스크립트](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts-inventory)를 사용할 수 있습니다. 사용 중지 전까지 연결된 환경 설정은 기존 프롬프트에 계속 적용됩니다. 이 설정을 끄면 관리 화면은 숨겨지지만 기존 일정이 즉시 멈추지는 않습니다. 새 예약 작업은 이 설정으로 꺼지지 않습니다.
+**기존 Power Platform 예약 프롬프트는 2027년 1월 25일에 사용 중지되며, 그 뒤에는 실행되지 않습니다.** 관리자 안내의 2026년 12월 14일 갱신본 기준 날짜입니다. 계속 실행해야 하는 일정은 그 전에 새 예약 작업으로 다시 만드세요. 자동으로 옮겨지지 않습니다. 이전 실행 결과는 사용자의 Copilot 채팅 기록에 남습니다. 공개 미리 보기 때 만든 프롬프트는 Copilot의 예약 화면에 보이지 않고 2026년 12월 31일 전에 만료될 때까지 Power Automate에서 계속 실행되므로, [Power Automate](https://make.powerautomate.com/)에서 확인합니다. 관리자가 기존 프롬프트 목록을 파악하려면 Power Platform 관리자 역할로 [인벤토리 스크립트](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts-inventory)를 사용할 수 있습니다. 사용 중지 전까지 연결된 환경 설정은 기존 프롬프트에 계속 적용됩니다. 이 설정을 끄면 관리 화면은 숨겨지지만 기존 일정이 즉시 멈추지는 않습니다. 새 예약 작업은 이 설정으로 꺼지지 않습니다.
 
 ---
 

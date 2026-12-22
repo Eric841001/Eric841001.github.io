@@ -70,6 +70,15 @@ EDR과 자동 조사는 Plan 2 기능입니다. [Defender 플랜 요구 사항](
 
 Defender for Endpoint는 운영 모델로 설계할 때 효과가 가장 큽니다. 기기 온보딩 담당자, 예외 승인자, ASR 규칙을 감사에서 차단으로 옮기는 방식, 인시던트 에스컬레이션 경로, 엔드포인트 위험이 접근 결정에 반영되는 방식을 정하세요. Defender XDR, Intune, Conditional Access를 연결할 때는 운영 체제별 지원 기능, 위험 신호가 실제로 전달되는지, 정책 적용 결과를 함께 확인하세요.
 
+## 12월 운영 변경 {/* #december-2026-updates */}
+
+2026년 12월 Defender for Endpoint 변경 목록에 추가된 미리 보기 항목 중 운영 영향이 큰 두 가지입니다(같은 목록의 Linux·WSL 로컬 AI 에이전트 검색 미리 보기는 여기서 다루지 않습니다).
+
+- **원격 레지스트리 강화(Remote Registry Hardening, 미리 보기):** 예측 차단(predictive shielding)이 자격 증명 탈취 위험이 있다고 판단한 Windows 기기에 대해, 원격 컴퓨터가 그 기기의 레지스트리 하이브를 저장하는 작업을 막습니다. 보호 대상은 경고를 일으킨 기기와 다를 수 있습니다. Remote Registry 서비스를 끄거나 로컬 레지스트리 작업을 바꾸지는 않습니다. 예측 차단 작업은 Defender for Endpoint 기반 작업이므로 Defender for Endpoint 라이선스가 필요합니다. 운영 권고: 원격 레지스트리 저장에 의존하는 백업·인벤토리·관리 도구가 있다면 목록을 정리해 두고, 작업이 적용되면 Action center와 인시던트에서 어떤 기기가 보호 대상이 됐는지 확인하세요.
+- **Linux 새 네트워크 보호(미리 보기):** eBPF 기반으로 아웃바운드 연결과 DNS 활동을 수집합니다. 기존 Linux 네트워크 보호(미리 보기)는 `101.27012.*`부터 지원되지 않습니다. 버전 조건과 기존 설정 정리 절차는 [아래 Linux·macOS 절](#october-2026-platform-updates)과 [Linux 온보딩 가이드](../knowledge-center/mde-linux-onboarding#october-2026-support)에 정리했습니다.
+
+근거: [Defender for Endpoint 12월 변경 사항](https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint#december-2026), [원격 레지스트리 강화](https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts#remote-registry-hardening), [예측 차단과 라이선스 조건](https://learn.microsoft.com/en-us/defender-xdr/shield-predict-threats).
+
 ## 11월 운영 변경 {/* #november-2026-updates */}
 
 2026년 11월 Defender for Endpoint 변경 목록에 다음 항목이 추가됐습니다. 기능마다 제공 상태가 다르므로 운영 절차에 넣기 전에 확인하세요.
@@ -82,20 +91,21 @@ Defender for Endpoint는 운영 모델로 설계할 때 효과가 가장 큽니�
 
 ### Ignite 2026에서 발표한 12월 이후 변경 {/* #ignite-2026-endpoint-roadmap */}
 
-Microsoft는 2026년 11월 17일 Ignite 엔드포인트 보안 발표에서 아래 일정을 안내했습니다. Windows용 내장 오프보딩은 이미 Learn 11월 변경 목록에 미리 보기로 올라 있습니다. 아래 항목은 실제 포털과 변경 목록에 나타난 뒤 운영 절차에 넣으세요.
+Microsoft는 2026년 11월 17일 Ignite 엔드포인트 보안 발표에서 아래 일정을 안내했고, 같은 글은 2026년 12월 17일 다시 게시되며 상태 대시보드 공개 날짜가 추가됐습니다. Windows용 내장 오프보딩은 이미 Learn 11월 변경 목록에 미리 보기로 올라 있습니다. 아래 항목은 실제 포털과 변경 목록에 나타난 뒤 운영 절차에 넣으세요.
 
 - **ClickFix 클립보드 보호:** 클립보드를 이용한 ClickFix 공격 탐지에 이어, Defender 백신을 쓰는 모든 기기에 자동 복구가 순차 배포되고 있으며 연말까지 완료될 예정입니다. Microsoft는 새 클립보드 감시 프로세스를 `DefenderSessionHelper.exe`로 소개했습니다. 경고나 프로세스 목록에서 이 이름이 보이면 파일 경로와 디지털 서명을 확인한 뒤 정상 구성 요소로 판단하세요.
-- **사용자 지정 데이터 수집(2026년 12월 9일 공개 미리 보기 예정):** Linux 파일 생성·삭제·이름 변경 이벤트와 Windows 레지스트리 키 생성·삭제·이름 변경·조회, 값 설정 이벤트를 추가로 수집할 수 있게 됩니다. 수집량이 늘면 저장 비용과 쿼리 부하도 늘어나므로 대상 기기 그룹과 보존 기간을 먼저 정하세요.
-- **엔드포인트 상태 대시보드:** 앞으로 몇 주 안에 공개 미리 보기로 배포될 예정이라고 발표했습니다. 정확한 날짜는 발표되지 않았습니다.
+- **사용자 지정 데이터 수집 확장(2026년 12월 9일 공개 미리 보기로 발표):** 발표는 Linux 파일 생성·삭제·이름 변경 이벤트와 Windows 레지스트리 키 생성·삭제·이름 변경·조회, 값 설정 이벤트를 2026년 12월 9일 공개 미리 보기로 제공한다고 밝혔습니다. 2026년 12월 22일 확인한 Learn 변경 목록의 12월 항목과 [사용자 지정 데이터 수집 문서](https://learn.microsoft.com/en-us/defender-endpoint/custom-data-collection)에는 이 확장이 아직 없습니다. Learn의 "Custom data collection is now generally available" 항목은 2026년 5월 항목으로, 기존 기능의 정식 제공과 규칙당 이벤트 한도(기기당 24시간 기준 25,000→75,000건) 상향을 다룬 것이며 이번 Linux 파일·레지스트리 확장과는 다른 내용입니다. 포털에서 해당 이벤트 유형이 보이는지 확인한 뒤 사용하고, 수집량이 늘면 저장 비용과 쿼리 부하도 늘어나므로 대상 기기 그룹과 보존 기간을 먼저 정하세요.
+- **엔드포인트 상태 대시보드(공개 미리 보기):** 2026년 12월 16일부터 공개 미리 보기입니다. Defender 포털의 **Endpoints > Health dashboard**에서 열 수 있고, Defender for Endpoint Plan 1 또는 Plan 2와 Defender 포털의 Security Reader 역할이 필요합니다. 최근 30일 동안 서비스에 보인 기기를 대상으로 온보딩, 통신, 백신 서비스 상태, 보안 인텔리전스·엔진·플랫폼 업데이트 상태와 30일 추세를 보여 줍니다. 온보딩된 기기 기준 지원 OS는 Windows 10, Windows 11(Azure Virtual Desktop 포함), Windows Server 2016~2025, macOS, Linux이며 모바일 기기는 포함되지 않습니다. 운영 권고: 기존 기기 상태 보고서와 숫자를 비교해 본 뒤 정기 점검 화면으로 쓰세요. [상태 대시보드 개요](https://learn.microsoft.com/en-us/defender-endpoint/health-dashboard)
+- **공유 Android·iOS 기기 지원:** 발표는 Microsoft Entra 공유 기기 모드로 구성하고 Microsoft Intune으로 관리하는 공유 Android·iOS 기기에서 온보딩, 위험 평가, 위협 보호, 보안 원격 분석 수집을 지원한다고 밝혔습니다. 제공 상태와 날짜는 발표에 없으므로 Learn 문서에서 확인한 뒤 현장 기기에 적용하세요.
 - **배포 도구 내장 오프보딩의 Linux 확대:** 발표는 내장 오프보딩을 Windows와 Linux 배포 도구에 함께 넣는다고 설명합니다. Learn 변경 목록에는 Windows만 올라 있고 Linux의 제공 상태와 날짜는 밝히지 않았으므로 Linux 서버에서는 기존 오프보딩 스크립트 절차를 유지하고 [Linux 온보딩 가이드](../knowledge-center/mde-linux-onboarding#october-2026-support)의 확인 항목을 따르세요.
 
-출처: [Ignite 2026 엔드포인트 보안 발표(2026-11-17)](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-what%E2%80%99s-new-in-endpoint-security/4573835).
+출처: [Ignite 2026 엔드포인트 보안 발표(RSS 게시일 2026-12-17)](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-what%E2%80%99s-new-in-endpoint-security/4573835), [Defender for Endpoint 5월 변경 사항](https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint#may-2026).
 
 ## Linux·macOS의 10~12월 운영 변경 {/* #october-2026-platform-updates */}
 
 Amazon Linux 2 **ARM64**의 Defender 지원은 2026년 10월 31일 종료됐습니다. Linux 데스크톱 지원은 2026년 12월 정식 제공(Defender `101.26102.0001` 이상)됐으며, 데스크톱용 P2 권한과 서버용 라이선스를 구분해야 합니다. [Linux 온보딩 가이드](../knowledge-center/mde-linux-onboarding#october-2026-support)에서 종료 대상과 10월 빌드의 순차 적용 조건을 확인하세요.
 
-12월 macOS GA 빌드 `101.26102.0009`(릴리스 버전 20.126102.9.0)는 Defender 설정을 여러 MDM 프로필로 나눠 배포할 수 있도록 점(.)으로 구분한 관리 기본 설정 키를 지원하고, AI 에이전트 런타임 보호를 개선하고 동작 모니터링을 확장했으며, 취약점 관리의 소프트웨어 인벤토리 범위를 Node.js 설치로 확장했습니다. Linux는 12월에 메모리 검사가 정식 제공됐습니다(`101.26071.0005` 이상). Linux `101.26102.0001` 이상에서는 Defender 구성·파일·프로세스·서비스의 무단 변경을 차단하지 않고 탐지·경고하는 변조 방지 감사 모드가 정식 제공되며, 2026년 12월 초부터 기본 사용으로 순차 적용됩니다. 12월 Linux 빌드 `101.26102.0001` 릴리스 기록에 있던 Fedora 45(x64·ARM64) 지원 항목은 12월 9일 문서 갱신에서 빠졌고, [Linux 사전 요구 사항](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites)의 Fedora 지원 범위는 x64 33–44, ARM64 40–44입니다([macOS 12월 릴리스 기록](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#macos--december-2026--101261020009), [Linux 12월 릴리스 기록](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#linux--december-2026--101261020001)). [12월 변경 사항](https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint#december-2026)
+12월 macOS GA 빌드 `101.26102.0009`(릴리스 버전 20.126102.9.0)는 Defender 설정을 여러 MDM 프로필로 나눠 배포할 수 있도록 점(.)으로 구분한 관리 기본 설정 키를 지원하고, AI 에이전트 런타임 보호를 개선하고 동작 모니터링을 확장했으며, 취약점 관리의 소프트웨어 인벤토리 범위를 Node.js 설치로 확장했습니다. Linux는 12월에 메모리 검사가 정식 제공됐습니다(`101.26071.0005` 이상). 12월 변경 목록은 Linux의 새 네트워크 보호를 미리 보기로 소개하며, Linux `101.26072.0004` 이상과 Insiders-Slow 채널을 조건으로 적었습니다. 반면 [Linux 네트워크 보호 문서](https://learn.microsoft.com/en-us/defender-endpoint/network-protection-linux)는 의심스러운 아웃바운드 연결 탐지와 과거 연결 조사를 모든 릴리스 채널에서 쓸 수 있는 정식 제공 기능으로, 의심스러운 DNS 활동 탐지만 Insiders-Slow·Insiders-Fast 채널의 공개 미리 보기로 구분합니다. 두 문서의 상태 표기가 다르므로 운영 채널 기기에서 실제로 이벤트가 보이는지 확인하세요. 새 기능은 아직 연결을 차단하지 않고 가시성과 탐지만 제공합니다. 기존 네트워크 보호(미리 보기)는 `101.27012.*`부터 지원되지 않으며, 세부 정리 절차는 [Linux 온보딩 가이드](../knowledge-center/mde-linux-onboarding#october-2026-support)를 참고하세요. Linux `101.26102.0001` 이상에서는 Defender 구성·파일·프로세스·서비스의 무단 변경을 차단하지 않고 탐지·경고하는 변조 방지 감사 모드가 정식 제공되며, 2026년 12월 초부터 기본 사용으로 순차 적용됩니다. 12월 Linux 빌드 `101.26102.0001` 릴리스 기록에 있던 Fedora 45(x64·ARM64) 지원 항목은 12월 9일 문서 갱신에서 빠졌고, [Linux 사전 요구 사항](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites)의 Fedora 지원 범위는 x64 33–44, ARM64 40–44입니다([macOS 12월 릴리스 기록](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#macos--december-2026--101261020009), [Linux 12월 릴리스 기록](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#linux--december-2026--101261020001)). [12월 변경 사항](https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint#december-2026)
 
 macOS의 10월 추가 GA 빌드 `101.26092.0009`에는 Device Control v1 종료, 보호·시스템 확장 상태 보고와 EDR 개선이 포함됩니다. [USB 제어 전환 안내](../knowledge-center/intune-macos-usb-control#device-control-v1-retirement)에서 v2 구성과 권한·실제 적용 결과를 확인하세요. [macOS 온보딩 가이드](../knowledge-center/mde-macos-onboarding#october-2026-agent-update)에서 설치 버전과 권한 점검 방법을 확인하세요. 2026년 11월에는 `101.26092.0012`, 12월에는 `101.26102.0009` macOS GA 빌드가 나왔으므로 배포 기준 버전을 정할 때 최신 릴리스 노트를 다시 확인하세요. 근거는 [Microsoft 릴리스](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases)와 [Linux 지원·라이선스 조건](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites)입니다.
 

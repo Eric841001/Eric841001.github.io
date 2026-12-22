@@ -139,9 +139,17 @@ Partner Center의 2026년 11월 25일 공지(Ignite recap: AI Business Solutions
 
 Partner Center의 2026년 12월 1일 공지 중 라이선스 견적과 주문에 영향을 주는 항목입니다.
 
-- **교육용 Copilot 재출시:** Microsoft 365 Copilot EDU SKU(교직원용 AAW-94115, 학생용 AAW-94116)가 12월 1일부터 기본 구독 요구 조건 없이 다시 출시됐습니다. 다만 12월 가격 목록에 순가격이 18달러로 잘못 표시되는 오류가 있습니다. 12월 1일부터 31일 사이에 주문하는 신규 볼륨 라이선스 고객은 안내(empowerment guide 564)에 따라 11월 가격 목록과 SKU를 사용하고, 기존 볼륨 라이선스 고객은 기존 SKU를, CSP 고객은 12월 가격 목록과 SKU를 사용합니다. Microsoft는 1월 1일까지 오류를 고칠 예정입니다.
+- **교육용 Copilot 재출시:** Microsoft 365 Copilot EDU SKU(교직원용 AAW-94115, 학생용 AAW-94116)가 12월 1일부터 사전 요구 조건 없이 다시 출시됐습니다. 다만 12월 가격 목록에 순가격이 18달러로 잘못 표시되는 오류가 있었습니다. 당시 임시 안내는 12월 1일부터 31일 사이에 주문하는 신규 볼륨 라이선스 고객은 11월 가격 목록과 SKU를 사용하고, 기존 볼륨 라이선스 고객은 기존 SKU를, CSP 고객은 12월 가격 목록과 SKU를 사용하라는 것이었습니다. Microsoft는 이후 같은 공지에 오류가 해결됐다는 갱신을 덧붙이고 수정된 12월 가격 목록을 쓰도록 안내했습니다. 12월 18일 공지도 Copilot은 갱신된 12월 가격 목록과 SKU를 쓰라고 안내합니다.
 - **Microsoft 365 A1 CSP 레거시 상품:** A1 레거시 상품 5개가 2027년 1월부터 월간 레거시 가격 목록에 나오지 않습니다. 가격 변경은 없고 레거시 CSP에서 계속 구매·갱신·수량 추가가 가능합니다. 월간 게시가 2026년 12월로 끝나므로 마지막으로 게시된 레거시 가격 파일을 내려받아 보관하세요.
 - **Microsoft 파트너 계약(MPA)과 CSP 프로그램 가이드:** 갱신된 계약과 가이드가 12월 1일 자동으로 적용되며 대부분의 파트너는 별도 조치가 필요 없습니다. 프랑스의 직접 청구·총판 파트너는 2026년 12월 1일부터 2027년 2월 28일 사이에 갱신 조건에 명시적으로 동의해야 합니다.
+
+출처: [Partner Center 2026년 12월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december).
+
+## 12월 16~18일 Partner Center 공지 — 2027년 1월 1일부터 바뀌는 구매 조건 {/* #december-16-2026-partner-announcements */}
+
+- **AI 사전 구매 플랜(P3)과 Copilot Credit Capacity Pack(12월 16일 공지):** 2027년 1월 1일부터 Microsoft Agent·Copilot Credit·GitHub 사전 구매 플랜은 MCA-E, 직접 온라인, CSP로 새로 사거나 갱신할 수 없습니다. 적격 EA에서는 계속 살 수 있지만 내장된 단계별 볼륨 할인은 새 구매·갱신에서 빠집니다. Copilot Credit Capacity Pack(테넌트당 월 25,000 Copilot Credits)의 상업용 정가는 월 200달러에서 **250달러**로 오르고, 교육·비영리 할인과 CSP 파트너 마진이 새 구매·갱신에서 없어집니다. 기존 구매분과 기존 EA로 보호된 가격은 계약 조건에 따라 유지됩니다. 운영 권고: 1월 이후 갱신 예정인 P3와 Capacity Pack을 먼저 목록으로 만들고, 사용량 과금(pay-as-you-go)이나 AI Flex Plan(MCA-E)과 비용을 비교하세요.
+- **CSP 오퍼(12월 16일 공지):** Microsoft 365 Copilot Business 최대 15% 프로모션이 2027년 6월 30일까지 연장됩니다. 2027년 1월 1일부터 6월 30일까지 새 1년 15% Microsoft 365 E3 오퍼가 열리며 기존 20% E3 오퍼를 대체합니다(기존 E3·E5·E7 라이선스 25개 이하 고객이 새 구독으로 E3 100개 이상 구매). 3년 10% E3 오퍼와 대상 고객용 1년 30% E3 오퍼는 2027년 6월 30일까지 이어집니다.
+- **Microsoft 365 A2 볼륨 라이선스 가격(12월 18일 공지):** VL 채널에서 A2 교직원용과 학생용 가격이 서로 바뀌어 있으므로 2027년 1월 1일 가격 목록이 반영될 때까지 해당 VL 오퍼로 거래하지 말라고 안내합니다. 그 전에는 CSP나 직접 구매 A2 오퍼를 쓸 수 있습니다.
 
 출처: [Partner Center 2026년 12월 공지](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december).
 

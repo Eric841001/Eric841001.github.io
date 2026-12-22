@@ -73,6 +73,15 @@ Standard 그룹은 **하루 두 번** 갱신됩니다. 즉시 접근을 허용�
 
 미리 보기 기능은 운영 정책의 유일한 통제로 쓰지 말고, 정식 제공 기능부터 시범 테넌트에서 라이선스와 대상 범위를 확인하세요.
 
+## Entra Connect 하드 매치 차단 보안 업데이트(CVE-2026-20961) {/* #entra-connect-hard-match-cve-2026-20961 */}
+
+Microsoft는 2026년 12월 8일 Microsoft Entra Connect Sync의 권한 상승 취약점 [CVE-2026-20961](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20961)을 공개했습니다. 심각도는 Important, CVSS 기본 점수 7.2이며, 공개 여부는 "예", 악용 확인은 "아니요", 악용 가능성 평가는 "Exploitation Less Likely"입니다. MSRC는 동기화된 온-프레미스 계정의 쓰기 권한을 가진 공격자가 하드 매치를 조작해 자기 계정을 권한 있는 클라우드 계정에 연결하면 클라우드 테넌트 관리자 권한까지 얻을 수 있다고 설명합니다(이른바 Syncjacking).
+
+- **바뀌는 동작:** 보안 업데이트는 대상 클라우드 계정에 Microsoft Entra 역할이 할당돼 있거나 역할 자격(eligible)이 있을 때, 또는 이미 온-프레미스 개체와 연결돼 있을 때 하드 매치를 막습니다. Microsoft Entra ID 쪽에서는 이 하드 매치 강화가 이미 2026년 중반부터 자동 적용되고 있다고 Learn이 안내하지만, 시작일은 문서마다 다르게 적혀 있습니다(변경 공지 2026년 6월 1일, 동기화 오류 문서 7월 1일). [동기화 오류 문서](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-sync-errors#invalidhardmatch)는 이를 `InvalidHardMatch`(103, 권한 있는 클라우드 사용자 인수 차단), `AttributeUpdateNotAllowed`(96, `onPremisesObjectIdentifier`가 이미 설정됨) 등으로 구분하며, 쓰기 저장(writeback)을 켠 클라우드 관리 계정은 적용에서 제외된다고 설명합니다. 역할이 없는 클라우드 사용자의 하드 매치, 소프트 매치, 이미 하드 매치된 개체의 동기화는 [Entra 변경 공지](https://learn.microsoft.com/en-us/entra/fundamentals/whats-new#upcoming-change--microsoft-entra-connect-security-update-to-block-hard-match-for-users-with-microsoft-entra-roles) 기준으로 영향을 받지 않습니다.
+- **해야 할 일:** MSRC는 고객 조치가 필요하다고 표시하고, Microsoft Entra Connect 또는 Cloud Sync에서 `InvalidHardMatch` 동기화 오류를 모니터링한 뒤 동기화 오류 문서에 따라 계정 매핑을 고치라고 안내합니다. 역할 할당·자격이 원인이면 역할을 잠시 해제하고 하드 매치를 끝낸 뒤 다시 부여하고, `onPremisesObjectIdentifier`가 이미 설정돼 있으면 값을 `null`로 지운 뒤 동기화를 다시 실행합니다.
+
+운영 권고: 관리자 계정을 온-프레미스 AD와 하드 매치해 동기화하는 절차(계정 재연결, 휴지통 복원 후 재동기화 등)가 있다면 이번 변경으로 실패할 수 있으니 절차서를 고치세요. 관리자 역할은 클라우드 전용 계정에 두는 것이 이 공격 경로를 줄이는 기본 설계입니다.
+
 ## SMS·음성 인증 발송 방식 변경 {/* #sms-voice-provider-2027 */}
 
 Microsoft Entra의 2026년 11월 업데이트(2026-11-06)에 따르면, 조직이 SMS·음성 인증 발송에 쓸 통신 공급자를 직접 선택하는 기능이 정식 제공됐습니다. 지원 공급자는 Soprano, Telesign, Infobip이며, 인증 처리 자체는 계속 Entra가 맡습니다. **Microsoft가 제공하던 발송 방식은 2027년 2월 1일 종료**되므로 그 전에 공급자를 설정해야 합니다.
@@ -99,7 +108,7 @@ Microsoft 365 개발자 블로그([2026년 9월 16일 게시, 10월 21일 수정
 - **v3 일정:** 2026년 4분기(달력 기준)에 새 주 버전 v3.0.0을 낼 예정입니다. v3.0.0이 나오면 보안 수정이 필요한 경우를 빼고 v2의 새 버전은 나오지 않습니다. v3.x는 PowerShell 7.x에서만 지원하고 Windows PowerShell 5.x를 명시적으로 지원하지 않습니다.
 - **Microsoft 권고:** Windows PowerShell 5.1을 쓰고 있다면 지금부터 PowerShell 7.x 전환을 계획하라고 안내합니다.
 
-12월 5일 기준 v3.0.0은 아직 PowerShell Gallery에 나오지 않았고(최신 2.42.0), SDK 저장소에는 `powershell-v3` 브랜치가 있습니다. 운영 권고(이 블로그의 의견): Windows PowerShell 5.1에서 Graph 모듈을 쓰는 예약 작업과 자동화 계정의 목록을 먼저 만들고, v3 출시 전에 PowerShell 7에서 같은 스크립트를 시험하세요.
+12월 22일 기준 v3.0.0은 아직 [PowerShell Gallery](https://www.powershellgallery.com/packages/Microsoft.Graph.Authentication)에 나오지 않았고(시험판 포함 최신 2.42.0, 2026-12-02 게시), SDK 저장소에는 12월 22일에도 `powershell-v3` 브랜치가 있습니다. 운영 권고(이 블로그의 의견): Windows PowerShell 5.1에서 Graph 모듈을 쓰는 예약 작업과 자동화 계정의 목록을 먼저 만들고, v3 출시 전에 PowerShell 7에서 같은 스크립트를 시험하세요.
 
 ### Exchange Online 모듈과 같은 세션에서 쓸 때 {/* #graph-powershell-exo-conflict */}
 

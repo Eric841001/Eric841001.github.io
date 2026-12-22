@@ -113,6 +113,8 @@ IB를 설계할 때는 협업 제한 구성표, 세그먼트, 정책, 서비스�
 
 정책을 만들기 전에 조직이 **Legacy, SingleSegment, MultiSegment** 중 어느 모드인지 확인하세요. Legacy는 최대 250개 세그먼트와 사용자당 하나의 세그먼트를 지원합니다. 새 모드는 최대 5,000개를 지원하며, 사용자 다중 세그먼트는 별도 설정이 필요합니다.
 
+Microsoft Learn은 Legacy 모드 조직이 앞으로 최신 버전의 IB로 업그레이드할 수 있다고 안내하고, Learn이 연결하는 IB 로드맵 검색 결과 중 업그레이드 일정 항목은 Microsoft 365 로드맵([115482](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=115482), 개발 중)에서 다룹니다. 로드맵은 기존 IB v1 테넌트가 대형 세그먼트·다중 세그먼트·유연한 사용자 검색 같은 IB v2 기능을 쓰려면 업그레이드가 필요하고, 업그레이드는 옵트인 방식이라고 설명합니다. 2026년 12월 17일(UTC) 갱신 기준 미리 보기는 2027년 3월, 정식 제공은 2027년 9월 예정이며 대상은 Worldwide(Standard Multi-Tenant)입니다. 운영 권고: Legacy 모드 조직은 현재 세그먼트·정책·주소록 정책 목록을 정리해 두고, 미리 보기 문서가 나오면 업그레이드 조건과 기존 정책이 어떻게 바뀌는지 확인하세요. [Legacy 모드의 업그레이드 안내](https://learn.microsoft.com/en-us/purview/information-barriers-policies)
+
 Legacy에서는 기존 Exchange 주소록 정책과의 충돌, 숨김·비활성 사용자와 게스트의 Teams 적용 예외를 확인해야 합니다. SingleSegment·MultiSegment는 기존 주소록 정책에 영향을 주지 않으며 숨김 사용자에도 IB가 적용됩니다. 모드를 확인하지 않고 기존 주소록 정책을 삭제하지 마세요.
 
 Teams에 IB를 구성했더라도 SharePoint·OneDrive용 IB를 추가로 활성화해야 합니다. 이 두 서비스는 한 번에 활성화되며 각각 따로 켤 수 없습니다. Teams와 연결된 사이트의 파일까지 자동으로 보호된다고 가정하지 마세요. [모드별 사전 조건과 서비스별 활성화](https://learn.microsoft.com/en-us/purview/information-barriers-policies)를 확인하세요.

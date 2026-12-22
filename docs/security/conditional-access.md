@@ -312,6 +312,17 @@ Copilot은 사용자의 Microsoft 365 자료 접근 권한을 그대로 따릅�
 
 [Microsoft의 긴급 접근 계정 운영 지침](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)
 
+### Entra 리소스 정책으로 정책 변경 막기(미리 보기) {/* #resource-policy-change-guard */}
+
+Microsoft Entra 리소스 정책(resource policy, 미리 보기)은 Microsoft Entra Tenant Governance의 기능으로, Microsoft Graph 쓰기 요청이 실제로 반영되기 전에 조직이 정한 조건에 맞는지 평가합니다. 지원 대상에는 조건부 액세스 정책(`microsoft.graph.conditionalAccessPolicy`)과 국가·IP 이름 있는 위치가 포함되며, Microsoft Entra 블로그(2026-12-09)는 활성 조건부 액세스 정책의 실수로 인한 삭제를 막는 경우를 예로 듭니다.
+
+- **동작 방식:** 할당을 `doNotEnforce` 모드로 두면 평가 결과만 기록하고, `enforce` 모드에서는 조건에 맞지 않는 요청을 막고 정책별 설명을 돌려줍니다. 기본 제공 정책에 매개변수를 넣어 쓰거나, Rego로 사용자 지정 정책을 작성합니다. 할당해도 기존 리소스를 검사하거나 고치지 않으며, Graph 작업에 필요한 권한을 대신하지 않습니다.
+- **라이선스:** 미리 보기 기간에 정의·할당 생성과 편집, 할당 활성화 등 대부분의 작업에는 Microsoft Entra ID Governance 서비스 플랜(Entra ID Governance 또는 Microsoft Entra Suite 등)이 필요합니다. Microsoft Entra ID P1이나 P2만으로는 충족되지 않습니다.
+
+운영 권고: 조건부 액세스 변경 승인 절차에 쓰려면 먼저 모의 평가와 `doNotEnforce` 할당으로 자동화 계정·관리 도구의 정상 변경이 막히지 않는지 감사 로그로 확인한 뒤 `enforce`로 바꾸세요. 긴급 상황에 정책을 되돌리는 절차가 리소스 정책에 막히지 않는지도 함께 시험하세요.
+
+출처: [Entra 리소스 정책 개요](https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-overview), [지원 리소스 유형](https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-supported-resources), [Tenant Governance 라이선스](https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/licensing#resource-policy-preview), [Microsoft Entra 블로그 리소스 정책 소개(2026-12-09)](https://techcommunity.microsoft.com/t5/microsoft-entra-blog/help-prevent-risky-changes-before-they-happen-with-microsoft/ba-p/4580046).
+
 ## Copilot 접근 제어 {/* #copilot-access-control */}
 
 Copilot 접근 제어를 별도의 AI 정책으로 설계하지 마세요. Microsoft 365 접근 기준을 그대로 이어받고, AI에 필요한 준비 점검만 더합니다.

@@ -1,12 +1,22 @@
 // Shared by home highlights and document update notices.
 export const updateGuide = '/knowledge/copilot/official-update-catchup-2026-10';
-export const verifiedOn = '2026-12-19';
+export const verifiedOn = '2026-12-22';
 export const modelUpdate = {
-  title: 'GPT-6.2 Sol·Astra · 순차 배포',
-  date: '2026-11-20',
-  path: `${updateGuide}#gpt-6-2-sol-astra`,
+  title: 'GPT-6.3 Astra · 순차 배포',
+  date: '2026-12-17',
+  path: `${updateGuide}#gpt-6-3-astra`,
 };
 export const updateHighlights = [
+  {category: '보안', title: 'Defender에서 Purview DLP 경고가 동작으로 처리', description: '기본 제공 경고 조정 규칙으로 DLP 신호가 인시던트 큐 대신 BehaviorInfo·BehaviorEntities에 남고 alerts_v2 API로는 조회되지 않습니다. 연동 자동화를 점검하세요.', date: '2026-12-21', status: '10월 12일부터 적용', path: '/knowledge/security/dlp#dlp-alerts-as-behaviors'},
+  {category: '보안', title: 'Linux 기존 네트워크 보호 지원 종료', description: 'eBPF 기반 새 네트워크 보호가 도입되고 기존 기능은 101.27012.*부터 지원되지 않습니다. 포털 설정은 Not configured로, 관리 구성(JSON)에서는 설정을 제거하세요.', date: '2026-12-21', status: '2027-01-31까지 백엔드 비활성', path: '/knowledge/knowledge-center/mde-linux-onboarding#october-2026-support'},
+  {category: 'Teams', title: 'Teams 녹화·전사 시작 권한 정책과 음성 안내', description: '회의 정책으로 녹화·전사 시작 권한을 주최자·공동 주최자 또는 발표자로 정하고, 시작 시 음성 안내를 재생하는 정책이 출시 중입니다(2026년 12월 GA, 정부 클라우드 포함).', date: '2026-12-18', status: '출시 중', path: '/knowledge/microsoft365/teams#roadmap-meeting-security-2026-12'},
+  {category: 'Copilot', title: 'GPT-6.3 Astra·Grok·Mistral Large 4 Copilot 추가', description: 'GPT-6.3 Astra가 Cowork·Word·Excel·PowerPoint·Copilot Studio에 제공되고 Chat은 Frontier로 순차 배포됩니다. Grok은 Frontier 밖으로 확대가 시작됐고, Mistral Large 4는 Frontier Cowork에 배포되며 모두 사용량 기반 과금입니다.', date: '2026-12-17', status: '순차 배포', path: '/knowledge/copilot/official-update-catchup-2026-10#gpt-6-3-astra'},
+  {category: 'Microsoft 365 Licensing', title: 'Copilot Credit Capacity Pack 2027년 1월부터 월 250달러', description: '2027년 1월 1일부터 Capacity Pack 정가가 200달러에서 250달러로 오르고 교육·비영리 할인과 CSP 마진이 빠집니다. Agent·Copilot Credit·GitHub 사전 구매 플랜은 MCA-E·직접 온라인·CSP로 새로 사거나 갱신할 수 없습니다.', date: '2026-12-16', status: '2027년 1월 1일 시행', path: '/knowledge/licensing/july-2026-microsoft-licensing-update#december-16-2026-partner-announcements'},
+  {category: 'Intune', title: 'Windows MDM 전용 등록 CNAME 자동 검색 지원 종료', description: '2026년 12월 15일부터 EnterpriseEnrollment CNAME 자동 검색을 쓰지 않으므로, MDM 전용 등록 사용자는 등록 서버 URL을 직접 입력해야 할 수 있습니다.', date: '2026-12-16', status: '적용됨', path: '/knowledge/playbooks/intune-deployment-playbook#windows-enrollment-updates-mid-december-2026'},
+  {category: 'Windows', title: 'Autopatch 품질 업데이트 종류별 승인', description: '품질 업데이트 정책 하나로 Windows 품질·.NET·빠른 컴퓨터 복구 업데이트를 따로 승인하며, 자동 승인 연기는 업데이트 링 연기를 대체합니다.', date: '2026-12-15', status: '제공', path: '/knowledge/playbooks/intune-deployment-playbook#windows-enrollment-updates-mid-december-2026'},
+  {category: 'Copilot', title: '공유 플러그인 레지스트리 GA', description: 'IT가 한 번 승인한, Copilot 앱과 Cowork에서 쓰는 플러그인이 Word·Excel·Teams·SharePoint에도 표시됩니다. PowerPoint는 12월 말 완료 목표로 GA 배포 중입니다.', date: '2026-12-15', status: 'GA', path: '/knowledge/copilot/official-update-catchup-2026-10#plugin-catalog-ignite-2026'},
+  {category: 'Windows', title: 'ReFS 이동식 미디어 차단 1월 시작', description: '2027년 1월 보안 업데이트부터 이동식·외장 장치의 ReFS 볼륨이 기본으로 차단됩니다. 이벤트 ID 524로 영향 기기를 찾으세요.', date: '2026-12-11', status: '2027년 1월 적용 예정', path: '/knowledge/playbooks/intune-deployment-playbook#windows-lifecycle-2027'},
+  {category: '보안', title: 'Entra Connect 하드 매치 차단(CVE-2026-20961)', description: '권한 있는 역할이 할당·자격 부여됐거나 이미 온-프레미스 개체와 연결된 클라우드 계정으로의 하드 매치가 막힙니다. InvalidHardMatch 동기화 오류를 모니터링하세요.', date: '2026-12-08', status: '보안 업데이트·고객 조치 필요', path: '/knowledge/azure/identity#entra-connect-hard-match-cve-2026-20961'},
   {category: 'Exchange Online', title: '메시지 추적 보존 기간 사용자 지정 GA 2027년 1월 8일로 변경', description: '규정·법률·내부 규정 준수상 90일보다 짧게 보관해야 하는 조직만 7일·21일·90일 중 선택해 메시지 추적 보존 기간을 줄일 수 있습니다. 출시 시점에는 Exchange Online PowerShell로만 설정하며, 변경을 수락하면 되돌릴 수 없고 365일 동안 다시 바꿀 수 없습니다.', date: '2026-12-18', status: '2027-01-08 정식 제공 예정(12월 30일에서 변경)', path: '/knowledge/microsoft365/exchange-online#message-trace-retention-2026'},
   {category: 'Windows', title: '데스크톱 앱 카메라·마이크·위치 앱별 제어 예고', description: 'Win32 데스크톱 앱도 처음 사용할 때 허용을 묻고 앱별 스위치로 관리됩니다. 앞으로 두어 달에 걸쳐 일반 제공될 예정이며, 관리자는 Intune으로 신뢰 앱을 미리 허용하거나 차단하고 서명 없는 앱은 한 묶음으로만 관리합니다.', date: '2026-12-17', status: 'Windows IT Pro 블로그 · Insider 시험 중', path: '/knowledge/playbooks/intune-deployment-playbook#intune-december-2026-updates'},
   {category: 'Exchange Online', title: 'SMTP AUTH 기본 인증 2027년 1월 말부터 단계적 비활성화', description: '기본 인증 SMTP AUTH 비활성화가 2027년 1월 말부터 천천히 배포됩니다. EAC의 SMTP AUTH Clients Submission 보고서로 영향 사서함을 찾고, 필요하면 셀프 서비스 진단으로 최대 50개 사서함을 2027년 3월 31일까지 예외로 둘 수 있습니다. SmtpClientAuthenticationDisabled 설정은 예외가 되지 않습니다.', date: '2026-12-16', status: 'Exchange 블로그 · 2027년 1월 말 시작', path: '/knowledge/microsoft365/exchange-online#smtp-auth-basic-2026'},

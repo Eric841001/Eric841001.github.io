@@ -409,6 +409,8 @@ Owners, Members, Visitors 그룹에는 보통 Full Control, Edit, Read 권한이
 | 경영진 문서 | 제한된 접근 |
 | 규제 대상 데이터 | 승인되지 않으면 외부 공유 비활성화 |
 
+Microsoft 365 로드맵 [557682](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=557682)(출시 중(Rolling out), Worldwide·GCC·GCC High·DoD, 2026-12-17(UTC) 갱신)에 따르면 OneDrive와 SharePoint는 외부 사용자 초대·인증 방식으로 기존 SharePoint 일회용 암호(SPO OTP) 대신 Microsoft Entra B2B를 사용합니다. 외부 공유를 하면 디렉터리에 B2B 게스트 계정이 자동으로 만들어집니다. 운영 권고: 게스트 계정이 늘어나는 것을 전제로 Entra 외부 협업 설정, 게스트 액세스 검토와 게스트 대상 조건부 액세스 정책을 미리 점검하세요.
+
 ---
 
 </ReadingSection>
@@ -745,7 +747,19 @@ SharePoint 관리자는 선택한 사이트를 권위 있는 사이트(authorita
 
 </ReadingSummary>
 
-Microsoft 365 로드맵([581865](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581865), 2026-11-25 등록, 개발 중, 2026년 12월 예정)에 따르면 SharePoint에 조직 전체 페이지 템플릿이 추가됩니다. 조직 브랜드 센터와 연결된 SharePoint 사이트에서 템플릿을 중앙 관리하고, 테넌트의 여러 사이트에서 승인된 페이지 시작점으로 쓸 수 있습니다. 배포되면 템플릿 승인 담당자와 브랜드 센터 사이트 권한을 먼저 정하세요.
+Microsoft 365 로드맵([581865](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581865), 2026-11-25 등록, 개발 중, 2026년 12월 예정)에 따르면 SharePoint에 조직 전체 페이지 템플릿이 추가됩니다. 조직 브랜드 센터와 연결된 SharePoint 사이트에서 템플릿을 중앙 관리하고, 테넌트의 여러 사이트에서 승인된 페이지 시작점으로 쓸 수 있습니다.
+
+Microsoft는 2026년 12월 15일 SharePoint 블로그에서 이 기능이 Targeted Release 고객에게 배포되고 있으며, 전 세계 정식 제공(GA) 배포는 2027년 1월 초에 시작해 2월 초에 끝날 예정이라고 밝혔습니다(일정은 바뀔 수 있음). 로드맵 항목은 아직 개발 중·2026년 12월 예정으로 표시돼 있어 블로그 일정과 다릅니다.
+
+- **전제 조건:** 관리자가 SharePoint Brand Center를 켜야 합니다. Brand Center 연결 사이트의 사이트 편집자가 페이지를 만든 뒤 `Save as template`에서 `Organization page template`를 골라 저장하고 게시해야 작성자의 템플릿 갤러리 `From your organization`에 표시됩니다.
+- **저장 위치와 승인:** 템플릿은 연결 사이트 Site Pages 라이브러리의 Organization Templates 폴더에 저장됩니다. 게시 전 검토가 필요하면 이 라이브러리에 기존 페이지 승인 절차를 구성하며, 승인은 템플릿별이 아니라 라이브러리 단위로 적용됩니다.
+- **업데이트 영향:** 템플릿을 고쳐 다시 게시해도 이미 만든 페이지는 바뀌지 않습니다.
+- **제한 사항:** 다른 사이트의 템플릿을 조직 템플릿으로 변환하는 기능, Microsoft 기본 템플릿 숨기기 설정, 템플릿 갤러리 대상 지정(audience targeting)은 이번 릴리스에 없습니다. 게시된 템플릿은 접근 권한이 있는 작성자에게 표시됩니다.
+- **Multi-Geo:** 템플릿은 테넌트의 기본 지역(primary geography)에서 만들고 관리하며, 다른 지역의 작성자도 게시된 템플릿을 쓸 수 있습니다. 일부 웹 파트는 예상대로 동작하지 않을 수 있고 사용자 지정 구성 요소는 사용하는 지역에 있어야 하므로, 대상 지역마다 미리 보기와 결과 페이지를 시험하세요.
+
+운영 권고: Brand Center를 아직 켜지 않았다면 GA 배포 전에 설정하고, 템플릿을 만들고 게시할 담당자와 연결 사이트의 권한을 정하세요. 대상 지정이 없으므로 부서 전용 문구가 들어간 템플릿은 조직 전체에 보인다는 전제로 만드세요.
+
+출처: [Introducing organization-wide page templates in SharePoint](https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/introducing-organization-wide-page-templates-in-sharepoint/ba-p/4580471)(2026-12-15), [Microsoft 365 로드맵 581865](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581865).
 
 </ReadingSection>
 
@@ -756,7 +770,7 @@ Microsoft 365 로드맵([581865](https://www.microsoft.com/en-us/microsoft-365/r
 
 </ReadingSummary>
 
-새 에이전트 생성 방식을 `.agent` 파일 저장에서 Microsoft Copilot Agent Builder로 바꾸는 기능은 2026년 11월 중순부터 순차 배포되고 있습니다. Microsoft의 11월 23일 개정 안내(5.0)는 **2026년 12월 초 배포 완료**를 예상합니다. 날짜만으로 적용 완료를 판단하지 말고 해당 테넌트의 생성 화면과 업그레이드 버튼을 확인하세요. 기존 `.agent` 파일은 **2027년 3월 말까지** 작동합니다. 같은 개정 안내는 사용 중지를 2027년 4월 초에 시작해 4월 중순까지 마칠 계획이라고 설명하고, Learn 문서는 3월 이후 작동하지 않는다고만 적고 있습니다. 이전 준비의 기준일은 3월 말로 잡으세요. 자동 전환을 기다리지 말고 소유자와 사용 위치를 확인해 이전을 준비하세요.
+새 에이전트 생성 방식을 `.agent` 파일 저장에서 Microsoft Copilot Agent Builder로 바꾸는 기능은 2026년 11월 중순부터 순차 배포되고 있습니다. Microsoft의 11월 23일 개정 안내(5.0)는 **2026년 12월 초 배포 완료**를 예상했습니다. 날짜만으로 적용 완료를 판단하지 말고 해당 테넌트의 생성 화면과 업그레이드 버튼을 확인하세요. 기존 `.agent` 파일은 **2027년 3월 말까지** 작동합니다. 같은 개정 안내는 사용 중지를 2027년 4월 초에 시작해 4월 중순까지 마칠 계획이라고 설명하고, Learn 문서는 3월 이후 작동하지 않는다고만 적고 있습니다. 이전 준비의 기준일은 3월 말로 잡으세요. 자동 전환을 기다리지 말고 소유자와 사용 위치를 확인해 이전을 준비하세요.
 
 - 사이트 내용에 대한 일반 질문은 Copilot in SharePoint로, 사이트 안의 반복 작업은 스킬로 이전할 수 있습니다.
 - 별도 지침이 필요한 질문·검색·분석용 에이전트는 Agent Builder 전환을 검토하세요. 전환 기능과 `convert-agent-file-to-skill` 도구도 11월 중순부터 순차 배포하므로 실제 메뉴 표시를 확인하세요.
