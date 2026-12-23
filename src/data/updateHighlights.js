@@ -1,12 +1,13 @@
 // Shared by home highlights and document update notices.
 export const updateGuide = '/knowledge/copilot/official-update-catchup-2026-10';
-export const verifiedOn = '2026-12-22';
+export const verifiedOn = '2026-12-24';
 export const modelUpdate = {
   title: 'GPT-6.3 Astra · 순차 배포',
   date: '2026-12-17',
   path: `${updateGuide}#gpt-6-3-astra`,
 };
 export const updateHighlights = [
+  {category: 'Azure', title: '캐나다 시간대: .NET 앱 DateTime.Now 한 시간 지연 확인', description: 'British Columbia·Alberta·Manitoba 시간대 기기에서 .NET 10·.NET Framework 4.6.2·4.7·4.7.1·4.8·4.8.1 앱이 UTC 2027년 1월 1일부터 현지 시각을 한 시간 늦게 받을 수 있습니다. 현지 0시 이후 재시작이나 ClearCachedData 호출, DateTime.UtcNow.ToLocalTime() 사용이 완화 방법입니다.', date: '2026-12-23', status: '확인된 영향 · 완화 방법 안내', path: '/knowledge/azure/overview#canada-automation-time-zone'},
   {category: '보안', title: 'Defender에서 Purview DLP 경고가 동작으로 처리', description: '기본 제공 경고 조정 규칙으로 DLP 신호가 인시던트 큐 대신 BehaviorInfo·BehaviorEntities에 남고 alerts_v2 API로는 조회되지 않습니다. 연동 자동화를 점검하세요.', date: '2026-12-21', status: '10월 12일부터 적용', path: '/knowledge/security/dlp#dlp-alerts-as-behaviors'},
   {category: '보안', title: 'Linux 기존 네트워크 보호 지원 종료', description: 'eBPF 기반 새 네트워크 보호가 도입되고 기존 기능은 101.27012.*부터 지원되지 않습니다. 포털 설정은 Not configured로, 관리 구성(JSON)에서는 설정을 제거하세요.', date: '2026-12-21', status: '2027-01-31까지 백엔드 비활성', path: '/knowledge/knowledge-center/mde-linux-onboarding#october-2026-support'},
   {category: 'Teams', title: 'Teams 녹화·전사 시작 권한 정책과 음성 안내', description: '회의 정책으로 녹화·전사 시작 권한을 주최자·공동 주최자 또는 발표자로 정하고, 시작 시 음성 안내를 재생하는 정책이 출시 중입니다(2026년 12월 GA, 정부 클라우드 포함).', date: '2026-12-18', status: '출시 중', path: '/knowledge/microsoft365/teams#roadmap-meeting-security-2026-12'},

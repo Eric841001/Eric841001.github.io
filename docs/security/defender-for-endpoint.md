@@ -327,7 +327,7 @@ Windows·macOS의 지원 대상 로컬 AI 에이전트와 구성된 MCP 서버 �
 
 상용 클라우드, Defender for Endpoint P2, 기기 온보딩이 필요합니다. 최소 버전은 Windows 백신 플랫폼 `4.18.26090.9`, macOS `101.26072.0017`, Linux(미리 보기) `101.26102.0001`입니다. 원칙적으로 백신 활성 모드와 실시간 보호가 필요하며, 지원 표에 명시된 VS Code 확장 목록 수집에는 예외가 있습니다. 이 예외가 MCP 구성 검색이나 런타임 보호까지 허용한다는 뜻은 아닙니다.
 
-P2로 목록과 Advanced Hunting을 조회할 수 있지만, 위험 수준·위험 지표·보안 권고에는 <strong>Microsoft 365 E7, 또는 Microsoft Agent 365와 P2의 조합</strong>이 필요합니다. 프로세스가 실행된 사실만으로 발견될 수 있으므로 목록에 있다는 이유만으로 실제 서비스 사용이나 접근 성공을 단정하지 마세요.
+P2로 목록과 Advanced Hunting을 조회할 수 있지만, 위험 수준·위험 지표·보안 권고에는 <strong>Microsoft 365 E7, 또는 Microsoft Agent 365와 P2의 조합</strong>이 필요합니다. 2026년 12월 23일(UTC) 갱신된 공식 안내에는 발견된 에이전트에 대한 **Microsoft Entra Agent ID(미리 보기)** 요구 사항이 들어 있습니다. 이 기능에는 Microsoft 365 E7, 또는 Microsoft Agent 365와 Microsoft 365 E5의 조합이 필요하고, 운영 체제는 KB5132061 이후 누적 업데이트가 설치된 Windows 11(26H2 빌드 26300.9974 이상, 25H2 빌드 26200.9974 이상, 24H2 Enterprise·Education 빌드 26100.9974 이상)이어야 합니다. 이 추가 요구 사항은 Agent ID 미리 보기에만 해당하고 기본 에이전트 검색에는 적용되지 않습니다. 프로세스가 실행된 사실만으로 발견될 수 있으므로 목록에 있다는 이유만으로 실제 서비스 사용이나 접근 성공을 단정하지 마세요.
 
 출처: [Microsoft 공식 안내](https://learn.microsoft.com/en-us/defender-endpoint/discover-local-ai-agents), [AI 에이전트 지원 표(2026-12-16 갱신)](https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix), [Defender for Endpoint 새 기능](https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint).
 

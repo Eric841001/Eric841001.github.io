@@ -639,6 +639,8 @@ Defender for Office 365 또는 Defender XDR를 사용하는 조직에서는 사�
 - **타사 합성 미디어(딥페이크) 탐지 연동:** 인증된 타사 공급자의 탐지 솔루션이 회의 오디오·비디오를 분석해 Teams에 탐지 신호를 보내면, Teams가 회의 중 알림과 대응 제어를 제공합니다. 탐지 자체는 Teams가 아니라 타사 공급자가 수행합니다.
 - **책상 사용률 분석:** Teams Pro Management 포털에서 예약 가능한 책상의 사용률 분석을 볼 수 있습니다. 책상에 주변 장치가 하나 이상 연결돼 있고 Teams Shared Space 또는 Teams Shared Space - Single Space 라이선스가 있어야 합니다.
 
+로드맵 RSS의 12월 23일(UTC) 갱신에서 자동 녹화·전사 선택지 항목([570468](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570468), GA 2026년 11월)과 무기화 가능 파일 보호의 차단 확장자 사용자 지정 항목([571298](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571298), GA 2026년 12월)은 모두 Launched로 표시됩니다.
+
 운영 권고: 앞 절의 녹화·전사 시작 권한 정책(로드맵 579860)도 같은 회의 정책 영역이므로, 정책을 바꾸기 전에 주최자 교육 자료의 자동 녹화 옵션 화면을 점검하세요.
 
 ## 캐나다 시간대 변경과 Teams Rooms {/* #canada-time-zone-2026 */}
