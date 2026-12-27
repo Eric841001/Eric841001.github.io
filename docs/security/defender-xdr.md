@@ -195,6 +195,15 @@ Microsoft Defender XDR는 침해 전 방어와 침해 후 대응을 통합한 Mi
 
 2026년 12월부터 고급 헌팅의 `DisruptionAndResponseEvents` 테이블(미리 보기)은 자동 공격 중단 작업 요청마다 결과(성공·실패·건너뜀)를 기록하고, 작업을 일으킨 경고와 연결합니다. 새 열로 `AlertId`와 `FailureReason`이 추가됐습니다. 운영 권고: 공격 중단 사후 감사에서 실패하거나 건너뛴 작업을 `FailureReason`별로 모아 보고, 사전 요구 사항 누락이나 예외 설정 때문인지 확인하세요. 근거: [Defender XDR 12월 변경 사항](https://learn.microsoft.com/en-us/defender-xdr/whats-new#december-2026).
 
+같은 12월 항목에는 고급 헌팅의 새 `SOCHealth` 테이블(미리 보기)도 있습니다. 2026년 12월 27일(UTC) 갱신된 [SOCHealth 안내](https://learn.microsoft.com/en-us/defender-xdr/sochealth-overview)에 따르면, 지원되는 워크로드의 상태 기록을 이 테이블 한곳에 모으며 현재 지원 워크로드는 자동화, 즉 Microsoft Defender 작업으로 실행되는 작업과 플레이북입니다. 각 기록에는 무엇이 실행됐는지, 결과, 실패 이유가 담깁니다.
+
+- **켜는 설정이 없습니다.** 테넌트에서 테이블을 쓸 수 있게 된 시점부터 기록되고, 이전 활동은 채워 넣지 않습니다.
+- **테넌트 전체 범위입니다.** 고급 헌팅 쿼리를 실행할 수 있는 모든 사용자가 SOCHealth 기록 전체를 볼 수 있고, 기록은 90일 보관됩니다.
+- **클라우드 제한:** 미국 정부 클라우드와 소버린 클라우드에서는 제공되지 않습니다.
+- **SentinelHealth와 별개입니다.** Microsoft Sentinel 커넥터로 실행되는 플레이북과 데이터 커넥터 상태는 계속 Log Analytics의 `SentinelHealth` 테이블에서 봅니다.
+
+운영 권고: 미리 보기 기능이므로 기존 자동화 모니터링을 바로 대체하지 말고, 실패한 작업이 실제로 기록되는지 먼저 확인하세요. 고급 헌팅 권한이 있는 사용자 모두에게 기록이 보이므로 실패 사유에 민감한 정보가 남지 않는지도 점검하세요. 관련 사실 근거: [SOCHealth 안내](https://learn.microsoft.com/en-us/defender-xdr/sochealth-overview), [SOCHealth 테이블](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-sochealth-table).
+
 ## 2026년 12월 경고·비용·SaaS 변경 {/* #december-2026-updates */}
 
 Defender XDR와 연결된 서비스의 2026년 12월 변경 중 SOC 운영에 영향을 주는 항목입니다.

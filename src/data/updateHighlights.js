@@ -1,6 +1,6 @@
 // Shared by home highlights and document update notices.
 export const updateGuide = '/knowledge/copilot/official-update-catchup-2026-10';
-export const verifiedOn = '2026-12-24';
+export const verifiedOn = '2026-12-28';
 export const modelUpdate = {
   title: 'GPT-6.3 Astra · 순차 배포',
   date: '2026-12-17',
