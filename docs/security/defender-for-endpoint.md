@@ -117,6 +117,18 @@ Defender 포털의 소프트웨어 목록에서 앱을 열고 **Software evidenc
 
 근거: [Defender for Endpoint 10월 변경 사항](https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint#october-2026), [Microsoft Store 앱의 취약점 평가 범위와 확인 방법](https://learn.microsoft.com/en-us/defender-vulnerability-management/tvm-software-inventory#microsoft-store-applications).
 
+## 검색되지 않은 기기의 IP 격리 {/* #contain-ip-undiscovered-devices */}
+
+Microsoft는 2026년 12월 29일(UTC) 갱신한 Defender for Endpoint 새 기능 목록의 10월 항목에 IP 격리(Contain IP)의 **정식 제공(GA)** 을 추가했습니다. 자동 공격 중단의 일부로, Defender for Endpoint가 검색되지 않았거나 온보딩되지 않은 기기와 연결된 IP 주소를 격리합니다. IP 주소가 격리되면 온보딩된 기기가 그 IP 주소와 주고받는 트래픽을 차단해 다른 기기로 공격이 번지는 것을 막습니다.
+
+- **차단 지원 기기:** 격리된 IP와의 통신 차단은 온보딩된 Windows 10, Windows 11, Windows Server 2012 R2, Windows Server 2016 기기에서 지원됩니다.
+- **자동 적용:** 자동 공격 중단을 통해 자동으로 적용됩니다. Defender for Endpoint가 악성 IP 주소를 검색되지 않았거나 온보딩되지 않은 기기와 연결된 것으로 탐지하면 Contain IP 정책이 그 IP를 자동으로 차단합니다.
+- **확인과 해제:** 적용 사실은 해당 인시던트, 기기, IP 페이지에 표시되고 Action center의 History에서 시각과 IP 주소를 볼 수 있습니다. 인시던트에 포함된 IP는 인시던트 그래프와 증거 및 대응 탭에도 표시됩니다. Action center에서 Contain IP 작업을 열고 **Undo**를 선택하면 언제든 해제됩니다.
+
+운영 권고: 온보딩할 수 없는 프린터나 OT 장비처럼 업무에 필요한 기기의 IP가 격리될 때를 대비해 Action center에서 확인하고 해제할 담당자와 절차를 미리 정해 두세요.
+
+근거: [Defender for Endpoint 새 기능(10월 항목, 2026-12-29 갱신)](https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint#october-2026), [Contain IP 동작과 해제](https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts#contain-ip-addresses-of-undiscovered-devices).
+
 ## 통제 모델 {/* #control-model */}
 
 <div className="kc-platform-fit">
