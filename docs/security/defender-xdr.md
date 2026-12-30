@@ -204,6 +204,16 @@ Microsoft Defender XDR는 침해 전 방어와 침해 후 대응을 통합한 Mi
 
 운영 권고: 미리 보기 기능이므로 기존 자동화 모니터링을 바로 대체하지 말고, 실패한 작업이 실제로 기록되는지 먼저 확인하세요. 고급 헌팅 권한이 있는 사용자 모두에게 기록이 보이므로 실패 사유에 민감한 정보가 남지 않는지도 점검하세요. 관련 사실 근거: [SOCHealth 안내](https://learn.microsoft.com/en-us/defender-xdr/sochealth-overview), [SOCHealth 테이블](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-sochealth-table).
 
+2026년 12월 29일(UTC) 갱신된 같은 12월 항목에는 에이전트형 공격 프레임워크(AOF, agentic offensive framework)를 겨냥한 자동 공격 중단 기능 두 가지(미리 보기)도 추가됐습니다.
+
+- **손상된 앱 ID 차단(App compromise):** 공격자가 손상된 앱을 AOF와 함께 쓰면 Defender XDR이 Microsoft Entra ID에서 그 앱의 서비스 주체를 비활성화할 수 있습니다.
+- **AOF 공격 시 서버 격리:** 자동 공격 중단은 보통 Defender for Endpoint에 온보딩·관리되는 최종 사용자 워크스테이션만 격리합니다. 손상에 AOF가 관련됐다고 판단할 때에만 공격 진행을 막기 위해 서버도 격리할 수도 있습니다. 격리는 인시던트에 관련된 기기에 한정되고 필요한 Defender for Endpoint 보안 서비스 연결은 유지되며, 정해진 시간이 지나면 자동으로 해제되고 보안 운영자가 더 일찍 해제할 수도 있습니다.
+- **예외 설정:** 격리된 기기가 특정 프로세스나 대상에 접근해야 하면 선택적 격리 예외를, 특정 기기를 자동 공격 중단 격리에서 빼려면 자동 공격 중단 예외를 구성하도록 안내합니다.
+
+근거: [Defender XDR 12월 변경 사항](https://learn.microsoft.com/en-us/defender-xdr/whats-new#december-2026), [자동 공격 중단 작업과 App compromise](https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption#app-compromise), [자동 기기 격리 사전 요구 사항과 보호 장치(미리 보기)](https://learn.microsoft.com/en-us/defender-xdr/configure-attack-disruption#automatic-device-isolation-prerequisites-and-safeguards-preview).
+
+운영 권고: 서버 격리와 서비스 주체 비활성화가 업무 중단으로 이어질 수 있으므로, 핵심 서버의 예외 필요 여부와 주요 앱의 담당자·복구 절차를 미리 정해 두세요.
+
 ## 2026년 12월 경고·비용·SaaS 변경 {/* #december-2026-updates */}
 
 Defender XDR와 연결된 서비스의 2026년 12월 변경 중 SOC 운영에 영향을 주는 항목입니다.

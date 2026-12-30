@@ -5591,11 +5591,26 @@
   },
   "/knowledge/security/defender-xdr": {
     "file": "docs/security/defender-xdr.md",
-    "checkedOn": "2026-12-28",
+    "checkedOn": "2026-12-31",
     "kind": "기술·운영 가이드",
-    "scope": "이번 대조·수정(2026-12-28): 12월 새 기능의 SOCHealth 테이블(미리 보기)과 전용 안내(보관·범위·클라우드 제한)를 추가했습니다. 이번 대조·수정(2026-12-22): 12월 DisruptionAndResponseEvents 확장, DLP 경고의 동작 전환, Sentinel 테이블 단위 중복 수집 중지와 Excel 내보내기, Defender for Cloud Apps SSPM 기본 사용·앱 거버넌스 통합 RBAC를 추가했습니다. 2026-12-02 추가 대조: Azure 포털의 Sentinel 지원 종료(2027-03-31)와 Defender 포털 전환 시 데이터 정책·AMPLS·역할·Workspace Manager·커넥터 변경. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
+    "scope": "이번 대조·수정(2026-12-31): 12월 새 기능에 추가된 AOF 대응 자동 공격 중단 미리 보기 2건(손상된 앱 서비스 주체 비활성화, 서버 격리)과 격리 보호 장치·예외를 반영했습니다. 이번 대조·수정(2026-12-28): 12월 새 기능의 SOCHealth 테이블(미리 보기)과 전용 안내(보관·범위·클라우드 제한)를 추가했습니다. 이번 대조·수정(2026-12-22): 12월 DisruptionAndResponseEvents 확장, DLP 경고의 동작 전환, Sentinel 테이블 단위 중복 수집 중지와 Excel 내보내기, Defender for Cloud Apps SSPM 기본 사용·앱 거버넌스 통합 RBAC를 추가했습니다. 2026-12-02 추가 대조: Azure 포털의 Sentinel 지원 종료(2027-03-31)와 Defender 포털 전환 시 데이터 정책·AMPLS·역할·Workspace Manager·커넥터 변경. 나머지 근거는 기존 검토 기록이며 이번 날짜의 전체 문장 재검증을 뜻하지 않습니다.",
     "note": "적용 전 최신 공식 자료와 라이선스, 지원 기기와 배포 상태를 확인하고 소수 사용자를 대상으로 먼저 시험하세요.",
     "sources": [
+      {
+        "title": "What's new in Microsoft Defender XDR (12-29 갱신)",
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
+        "checkedFor": "December 2026: (Preview) 손상된 애플리케이션 ID 자동 공격 중단(Entra 서비스 주체 비활성화), (Preview) AOF 공격 시 서버 격리 (updated_at 2026-12-29T23:35Z, 2026-12-31 확인)"
+      },
+      {
+        "title": "Automatic attack disruption in Microsoft Defender XDR",
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption",
+        "checkedFor": "작업 표의 Isolate device(AOF 판단 시에만 서버 격리)·App compromise(Entra ID 서비스 주체 비활성화) (updated_at 2026-12-29T18:35Z, 2026-12-31 확인)"
+      },
+      {
+        "title": "Configure automatic attack disruption — isolation prerequisites and safeguards (preview)",
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/configure-attack-disruption",
+        "checkedFor": "보통 온보딩·관리되는 최종 사용자 워크스테이션만 격리, AOF 시 서버 격리 가능, 인시던트 관련 기기 한정·보안 서비스 연결 유지·자동 해제·조기 해제, 선택적 격리 예외·자동 공격 중단 예외 (updated_at 2026-12-29T18:35Z, 2026-12-31 확인)"
+      },
       {
         "title": "Monitor SOCHealth in the Microsoft Defender portal (preview)",
         "url": "https://learn.microsoft.com/en-us/defender-xdr/sochealth-overview",

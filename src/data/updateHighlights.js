@@ -1,12 +1,13 @@
 // Shared by home highlights and document update notices.
 export const updateGuide = '/knowledge/copilot/official-update-catchup-2026-10';
-export const verifiedOn = '2026-12-30';
+export const verifiedOn = '2026-12-31';
 export const modelUpdate = {
   title: 'GPT-6.3 Astra · 순차 배포',
   date: '2026-12-17',
   path: `${updateGuide}#gpt-6-3-astra`,
 };
 export const updateHighlights = [
+  {category: '보안', title: 'Defender XDR, AOF 공격에 앱 서비스 주체 차단·서버 격리', description: '에이전트형 공격 프레임워크(AOF)가 관련된 공격에서 자동 공격 중단이 손상된 앱의 Entra ID 서비스 주체를 비활성화할 수 있고, 평소 격리하지 않던 서버도 격리할 수 있습니다. 격리 예외와 앱 복구 절차를 점검하세요.', date: '2026-12-29', status: '미리 보기', path: '/knowledge/security/defender-xdr#automation-and-guardrails'},
   {category: '보안', title: 'Defender for Endpoint IP 격리(Contain IP) GA', description: '자동 공격 중단이 검색되지 않았거나 온보딩되지 않은 기기와 연결된 악성 IP를 격리하고, 온보딩된 Windows 10·11·Server 2012 R2·2016 기기가 그 IP와의 트래픽을 차단합니다. Action center에서 확인하고 Undo로 해제합니다.', date: '2026-12-29', status: 'GA', path: '/knowledge/security/defender-for-endpoint#contain-ip-undiscovered-devices'},
   {category: 'Azure', title: '캐나다 시간대: .NET 앱 DateTime.Now 한 시간 지연 확인', description: 'British Columbia·Alberta·Manitoba 시간대 기기에서 .NET 10·.NET Framework 4.6.2·4.7·4.7.1·4.8·4.8.1 앱이 UTC 2027년 1월 1일부터 현지 시각을 한 시간 늦게 받을 수 있습니다. 현지 0시 이후 재시작이나 ClearCachedData 호출, DateTime.UtcNow.ToLocalTime() 사용이 완화 방법입니다.', date: '2026-12-23', status: '확인된 영향 · 완화 방법 안내', path: '/knowledge/azure/overview#canada-automation-time-zone'},
   {category: '보안', title: 'Defender에서 Purview DLP 경고가 동작으로 처리', description: '기본 제공 경고 조정 규칙으로 DLP 신호가 인시던트 큐 대신 BehaviorInfo·BehaviorEntities에 남고 alerts_v2 API로는 조회되지 않습니다. 연동 자동화를 점검하세요.', date: '2026-12-21', status: '10월 12일부터 적용', path: '/knowledge/security/dlp#dlp-alerts-as-behaviors'},
